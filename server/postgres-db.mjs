@@ -39,9 +39,15 @@ export function postgresAdapter(client){
     async all(){return {results:normalize(await this.query())};}
     async run(){const r=await this.query();return {meta:{changes:r.rowCount??0}};}
   }
-  return {prepare(sql){return new Prepared(sql);},async batch(items){
-    // Compile every statement before opening a transaction.
-    const statements=items.map(p=>compilePostgres(p.sql,p.args));
-    await client.query('BEGIN');try{const results=[];for(const s of statements){const r=await client.query(s);results.push({meta:{changes:r.rowCount??0}});}await client.query('COMMIT');return results;}catch(e){try{await client.query('ROLLBACK');}catch{}throw e;}
+  // Every adapter belongs to one request/client, never shared across requests.
+  const execute=async statements=>{const results=[];for(const s of statements){const r=await client.query(s);results.push({meta:{changes:r.rowCount??0}});}return results;};
+  const transaction=async fn=>{await client.query('BEGIN');try{const result=await fn(scoped);await client.query('COMMIT');return result;}catch(e){try{await client.query('ROLLBACK');}catch{}throw e;}};
+  const prepare=sql=>new Prepared(sql);
+  const compile=items=>items.map(p=>compilePostgres(p.sql,p.args));
+  const scoped={prepare,async batch(items){return execute(compile(items));},async lockIdentity(email){
+    // Serialize first-login provisioning for the same normalized email, even across Workers.
+    // The transaction-level lock is released on commit or rollback; no stored personal-data key.
+    await client.query({text:'SELECT pg_advisory_xact_lock(hashtextextended($1, 0))',values:['pgi:identity:'+email]});
   }};
+  return {prepare,transaction,async batch(items){const statements=compile(items);return transaction(()=>execute(statements));}};
 }

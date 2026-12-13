@@ -19,3 +19,11 @@ test('adapter returns safe numeric values, counts rows and rolls back failed bat
  await DB.batch([DB.prepare('UPDATE x SET y=?').bind(3)]);assert.equal(calls.at(-1),'COMMIT');
  const unsafe=postgresAdapter({async query(){return {fields:[{name:'amount',dataTypeID:20}],rows:[{amount:'9007199254740993'}]};}});await assert.rejects(unsafe.prepare('SELECT 1').first(),/unsafe_database_integer/);
 });
+
+test('login transaction serializes identity provisioning, keeps batch in transaction and rolls back on failure',async()=>{
+ const calls=[];const DB=postgresAdapter({async query(q){calls.push(q);if(q.text==='FAIL')throw Error('failure');return {rowCount:1,rows:[],fields:[]};}});
+ await DB.transaction(async tx=>{await tx.lockIdentity('same@example.invalid');await tx.batch([tx.prepare('INSERT INTO accounts VALUES(?)').bind('a')]);});
+ assert.deepEqual(calls.map(x=>typeof x==='string'?x:x.text),['BEGIN','SELECT pg_advisory_xact_lock(hashtextextended($1, 0))','INSERT INTO accounts VALUES($1)','COMMIT']);
+ assert.deepEqual(calls[1].values,['pgi:identity:same@example.invalid']);
+ calls.length=0;await assert.rejects(DB.transaction(async tx=>{await tx.lockIdentity('same@example.invalid');await tx.batch([tx.prepare('FAIL')]);}),/failure/);assert.equal(calls.at(-1),'ROLLBACK');
+});

@@ -1,0 +1,41 @@
+name: Verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  regression:
+    # Standard runner on the public repository; no external credentials, cache or artifact storage.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: pgi_ci
+          POSTGRES_PASSWORD: local-ci-only
+          POSTGRES_DB: pgi_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U pgi_ci -d pgi_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      PGI_PG_TEST_URL: postgresql://pgi_ci:local-ci-only@127.0.0.1:5432/pgi_ci
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: npm run build

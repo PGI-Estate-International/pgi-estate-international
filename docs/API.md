@@ -55,3 +55,7 @@ POST `/integrations/import.csv` accepts UTF-8 `text/csv` with the same bearer an
 ## V0.6 storage indicator (PostgreSQL target)
 
 GET `/admin/storage` requires the administrator session. It returns `available:false` on the legacy SQLite runtime; on the PostgreSQL target it reports `database` (bytes, engineering limit, percentage and 70/85/95% status), `application_table_and_index_bytes`, `referenced_photo_object_bytes`, and `provider_quota_bytes:null`. Database size is not the provider quota meter. This endpoint never deletes data. PostgreSQL runtime and production provider connectivity are still to be validated.
+
+### V0.7 workspace and database reliability
+
+When an account has more than one workspace, tenant-scoped listing, billing, and integration-key routes require `tenant` (GET) or `tenantId` (draft creation and key mutation); omission yields `409 tenant_required` rather than choosing an organization implicitly. PostgreSQL login redemption and provisioning are transactional. Unexpected driver/database errors return `500 internal_error` instead of internal provider codes.
