@@ -1,4 +1,4 @@
-# PGI Estate International — application V0.4
+# PGI Estate International — application V0.5
 
 International real estate portal. The public GitHub repository contains publishable source only. The binding configuration, complete requirements V2.15, internal tracking, original logo and administrative records are kept in the private project documents.
 
@@ -17,7 +17,7 @@ Node 22 or later. No npm dependencies, accounts or external services required. `
 
 `npm run build` copies only the portal and approved image assets into `dist/`; it excludes source, credentials, database, test fixtures and private documents. `wrangler.example.jsonc` is a template, not an active deployment configuration. Obtain and verify the project-specific Cloudflare account, D1/R2 binding IDs, domain, TLS, DNS and mail before applying migrations; protect preview with appropriate access controls, keep all activation flags false, and test the actual provider environment. Do not use GitHub Pages for commercial operation. The GitHub Pages root has the portal UI but no backend, and must fail closed without sending personal data. No production indexation until the verified release. Do not upload `.local/` or secret files.
 
-Public REST contract: `docs/API.md`. All user writes currently require a server-managed session and matching Origin; API keys are implemented for the separately gated professional API; MCP OAuth remains unimplemented. The full V2.15 is authoritative, and every outstanding requirement remains in the private traceability matrix. No feature is production-validated merely by local tests.
+Public REST contract: `docs/API.md`. All user writes currently require a server-managed session and matching Origin; API keys are implemented for the separately gated professional API; private MCP OAuth remains unimplemented. The full V2.15 is authoritative, and every outstanding requirement remains in the private traceability matrix. No feature is production-validated merely by local tests.
 
 ## V0.4 professional integration and review
 
@@ -25,3 +25,9 @@ Public REST contract: `docs/API.md`. All user writes currently require a server-
 - Human translation proposals are reviewed by staff, cached for the exact source version, and never replace original facts or the original text. Automatic provider not connected.
 - Read-only financial period report groups the test subledger by currency and entry type, with profit/tax/MRR unavailable, not zero. No fiscal accounting certification or real payout reconciliation.
 - New tests cover scoped access, cross-tenant isolation, expiry, revocation, import limits and replay, translation moderation, and restricted financial reporting. Production remains disabled.
+
+## V0.5 integrations and export
+
+Bounded XML import through the professional API; read-only public MCP (modern and legacy protocol revisions, off by default); three-language developer documentation and partial OpenAPI; admin-only test journal export and balances by currency. The private OAuth MCP, write capabilities, actual translations, Stripe subscriptions, tax and bank reconciliation are NOT completed. Neither the MCP endpoint nor the external services have been activated or interoperability-certified. All remaining V2.15 items stay open. See `docs/API.md` for exact contract.
+
+`npm run verify:backup` runs a synthetic SQLite snapshot and restore drill in a disposable private directory. This is not a production D1/R2 backup policy or test.
