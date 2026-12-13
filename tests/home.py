@@ -4,7 +4,7 @@ import base64,re,json,os
 root=Path(__file__).resolve().parents[1]
 assets={f'assets/{p.name}': 'data:image/webp;base64,'+base64.b64encode(p.read_bytes()).decode() for p in (root/'assets').glob('*.webp')}
 css=(root/'styles.css').read_text()
-html=(root/'index.html').read_text().replace('<link rel="stylesheet" href="styles.css">','<style>'+css+'</style>').replace('<script defer src="assets/regions.js"></script>','').replace('<script defer src="app.js"></script>','')
+html=(root/'preview.html').read_text().replace('<link rel="stylesheet" href="styles.css">','<style>'+css+'</style>').replace('<script defer src="assets/regions.js"></script>','').replace('<script defer src="app.js"></script>','')
 for src,data in assets.items(): html=html.replace(src,data)
 js=(root/'app.js').read_text()
 # Local execution harness: embed assets, memory-only storage. No external traffic or payment.

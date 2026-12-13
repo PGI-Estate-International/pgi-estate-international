@@ -1,0 +1,10 @@
+.local/
+.env
+.env.*
+.dev.vars*
+.wrangler/
+node_modules/
+*.sqlite*
+*.png
+!assets/logo-officiel.png
+dist/

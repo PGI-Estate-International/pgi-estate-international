@@ -1,0 +1,3 @@
+CREATE TABLE photos (id TEXT PRIMARY KEY,listing_id TEXT NOT NULL,tenant_id TEXT NOT NULL,object_key TEXT NOT NULL UNIQUE,digest TEXT NOT NULL,bytes INTEGER NOT NULL CHECK(bytes>0 AND bytes<=307200),width INTEGER NOT NULL CHECK(width BETWEEN 1 AND 1600),height INTEGER NOT NULL CHECK(height BETWEEN 1 AND 1600),created_at INTEGER NOT NULL,UNIQUE(listing_id,digest),FOREIGN KEY(listing_id,tenant_id) REFERENCES listings(id,tenant_id));
+CREATE INDEX photos_listing ON photos(listing_id,created_at,id);
+CREATE TRIGGER photos_quota BEFORE INSERT ON photos BEGIN SELECT CASE WHEN (SELECT count(*) FROM photos WHERE listing_id=NEW.listing_id)>=10 THEN RAISE(ABORT,'photo_quota') END; END;
