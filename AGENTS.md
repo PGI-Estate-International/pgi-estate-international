@@ -1,0 +1,7 @@
+# Instructions de développement
+
+- Lire le cahier des charges directeur officiel dans le dossier documentaire privé avant chaque intervention. Version de référence au démarrage : 2.14. Le propriétaire autorise le dépôt public ; ne jamais y copier le référentiel interne complet, les coordonnées administratives, identifiants, secrets, données de clients ou informations financières privées.
+- Respecter le logo original et la maquette validée, palette ivoire #FAF9F6, beige #F0EBE1, champagne #A78A55, or profond #92743E, texte #423B32. Conserver l'original du logo dans le dossier documentaire privé. Les dérivés techniques ne changent pas le dessin.
+- Conception internationale dès le départ : pays, locale d'interface, devise de consultation, langue de chaque annonce indépendants. Traduction avec sélection visuelle et texte original ; faits immuables. Ne jamais présenter les exemples comme des biens réels.
+- Dépenses nouvelles interdites sans autorisation. Ne modifier aucun autre projet. Services financiers et externes à brancher vers la fin, tests séparés avant mise en production. Identité publique exclusivement pgi-estate.com, adresses professionnelles seulement.
+- Tenir la matrice privée des exigences et les preuves des tests ; aucune fonctionnalité n'est terminée sans test. Développer, vérifier, corriger, documenter, puis déployer. Ne jamais déclarer une intégration simulée comme active.
