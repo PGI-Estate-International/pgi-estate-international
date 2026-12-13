@@ -1,6 +1,6 @@
 # REST API V1 — implementation contract, pre-commercial
 
-Base `/api/v1`. JSON except WebP upload/download. Account routes require an authenticated cookie; write routes require matching Origin. Standard failures return `{"code":"..."}`. API keys, OAuth and MCP are not yet enabled. Public catalog returns no listings while commercial flag is false. No cross-origin access.
+Base `/api/v1`. JSON except WebP upload/download. Account routes require an authenticated cookie; write routes require matching Origin. Standard failures return `{"code":"..."}`. Professional bearer-key routes below are implemented but globally disabled by default; OAuth and MCP are not implemented. Public catalog returns no listings while commercial flag is false. No cross-origin access.
 
 | Method | Path | Purpose |
 |---|---|---|
@@ -34,3 +34,13 @@ Base `/api/v1`. JSON except WebP upload/download. Account routes require an auth
 | POST | /admin/review/{id}/reject | Staff, current version |
 
 Draft schema: country (ISO-like code in market table), city, type, transaction_type, price_minor (safe integer, original currency units), currency, area_m2 (positive number), title, description, original_lang, optional tenantId. All IDs opaque. No client may choose its own account role, market activation, payment amount or legal approval. Prices in minor currency units, no implicit FX. Free publication 30 days after review, once per verified account and tenant. These controls are not a complete country-specific legal engine or fraud system. Real activation blocked by deployment policy.
+
+## Professional integration (disabled by default)
+
+Owner session routes: GET, POST, DELETE `/me/integrations/keys` (tenant required when ambiguous). POST accepts `{ "tenantId": "…", "name": "CRM", "scopes": ["catalog:read", "catalog:write"], "days": 90 }`; the token is returned only once. DELETE accepts `id`, `tenantId`. Only trusted, provisioned professional entitlements are eligible. No self-granted plan.
+
+API routes require `Authorization: Bearer <key>`. No token in a URL. GET `/integrations/listings?limit=50&offset=0` is tenant scoped. POST `/integrations/import` requires `Idempotency-Key` and JSON `{ "items": [{ "source": "crm", "externalId": "property-1", "listing": { …draft fields… } }] }`. Updates require the current version unless content is unchanged. Imports create drafts only; per-row status is created, updated, unchanged or error. Maximum 25 items and 64 KiB request, rate limit 120 requests/hour/key; no deletion by omission. A completed request can be replayed with identical data; different data under the same key is rejected. An interrupted reservation can return import_in_progress; reconcile by listing/external ID and use a new request ID, never blindly retry with changed data. XML, MCP and production entitlement billing are not yet implemented.
+
+GET/POST `/me/listings/{id}/translations`: list approved and pending translations, propose a human translation using version, locale, title, description. GET/POST `/admin/translations`: staff review queue, approve/reject with listingId, version, locale, createdAt, action, verified; translations are version-bound, original content unchanged. GET `/admin/finance?from=<epoch-ms>&to=<epoch-ms>`: admin only, test order/journal aggregates grouped by currency, no profit, tax, MRR or statutory accounting claim.
+
+POST `/integrations/import.csv` accepts UTF-8 `text/csv` with the same bearer and idempotency headers. Required headers: `source,externalId,country,city,type,transaction_type,price_minor,currency,area_m2,title,description,original_lang`; optional `version`. Quoted commas, escaped quotes and multiline text supported. Whole-file structural errors return 400; valid rows use the same per-item draft validation as JSON. No implicit formulas or URL retrieval.

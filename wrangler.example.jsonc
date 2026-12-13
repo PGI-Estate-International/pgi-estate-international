@@ -4,7 +4,7 @@
   "main": "server/worker.mjs",
   "compatibility_date": "2026-12-13",
   "assets": {"directory": "./dist", "binding": "ASSETS", "run_worker_first": true},
-  "vars": {"APP_ORIGIN": "https://pgi-estate.com", "COMMERCIAL_ENABLED": "false", "MAIL_ENABLED": "false", "MEDIA_ENABLED": "false", "PAYMENTS_MODE": "disabled", "DATA_MODE": "production"},
+  "vars": {"APP_ORIGIN": "https://pgi-estate.com", "COMMERCIAL_ENABLED": "false", "INTEGRATIONS_ENABLED": "false", "MAIL_ENABLED": "false", "MEDIA_ENABLED": "false", "PAYMENTS_MODE": "disabled", "DATA_MODE": "production"},
   "d1_databases": [{"binding": "DB", "database_name": "pgi-estate", "database_id": "REPLACE_WITH_VERIFIED_PGI_ESTATE_DATABASE_ID", "migrations_dir": "migrations"}],
   "r2_buckets": [{"binding": "MEDIA", "bucket_name": "REPLACE_WITH_VERIFIED_PGI_ESTATE_BUCKET"}]
 }
