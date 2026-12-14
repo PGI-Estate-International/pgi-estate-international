@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PGI Estate International",
-    "version": "2026-12-14",
+    "version": "2026-12-14.3",
     "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents."
   },
   "servers": [
@@ -249,7 +249,10 @@
                 "price_asc",
                 "price_desc",
                 "area_asc",
-                "area_desc"
+                "area_desc",
+                "unit_asc",
+                "unit_desc",
+                "oldest"
               ]
             }
           },
@@ -262,6 +265,100 @@
               "format": "uuid"
             },
             "description": "Read one published listing"
+          },
+          {
+            "name": "maxRooms",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "maxBedrooms",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "photos",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          },
+          {
+            "name": "days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1",
+                "3",
+                "7",
+                "14",
+                "30"
+              ]
+            }
+          },
+          {
+            "name": "energyMax",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ]
+            }
+          },
+          {
+            "name": "minUnitPrice",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000000000000000
+            },
+            "description": "Minor currency units per square metre; currency and transaction are required."
+          },
+          {
+            "name": "maxUnitPrice",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000000000000000
+            },
+            "description": "Minor currency units per square metre; currency and transaction are required."
           }
         ],
         "responses": {
@@ -277,7 +374,8 @@
           "503": {
             "description": "Catalogue unavailable"
           }
-        }
+        },
+        "description": "Public published properties only. All monetary parameters are in minor currency units. Price per square metre comparisons require one currency and one transaction type. Keyword search covers title, description and city. Results are paginated (24 items)."
       }
     },
     "/customer-auth/session": {
@@ -595,6 +693,54 @@
             }
           }
         ]
+      }
+    },
+    "/customer-overview": {
+      "get": {
+        "operationId": "customerDashboard",
+        "summary": "Get own paginated dashboard after verified first-party sign-in",
+        "security": [
+          {
+            "verifiedBrowserSession": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "draft",
+                "pending",
+                "rejected",
+                "active",
+                "inactive"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Private counts and listings"
+          },
+          "401": {
+            "description": "Sign-in required"
+          },
+          "403": {
+            "description": "Not authorized"
+          }
+        }
       }
     }
   },
