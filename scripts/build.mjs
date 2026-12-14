@@ -3,3 +3,5 @@ import {mkdir,copyFile,readdir,rm} from 'node:fs/promises';import {join} from 'n
 await rm('dist',{recursive:true,force:true});await mkdir('dist/assets',{recursive:true});for(const name of ['portal.html','portal.js','portal.css','styles.css','developers.html','openapi.json'])await copyFile(name,join('dist',name));await copyFile('portal.html','dist/index.html');for(const name of await readdir('assets'))if(/^[a-z.-]+\.webp$/.test(name))await copyFile(join('assets',name),join('dist/assets',name));console.log('Public asset build complete; no provider connected.');
 
 await import('./public-locales.mjs');
+
+await import('./seo-guide-build.mjs');
