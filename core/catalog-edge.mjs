@@ -4,7 +4,7 @@ export const PGI_CATALOG_TYPES='house flat villa land office shop hotel garage b
 export const PGI_CATALOG_CURRENCIES='AUD BRL CAD CHF CZK DKK EUR GBP HUF ILS ISK MXN NOK NZD PLN RON SEK USD'.split(' ');
 export const PGI_AMENITIES='balcony terrace garden parking garage elevator pool cellar accessible furnished'.split(' ');
 export const PGI_EXTRA_FIELDS=['postal_code','rooms','bedrooms','amenities','energy_class'];
-const pgiPublicFields='id,country,city,postal_code,type,transaction_type,currency,price_minor,area_m2,rooms,bedrooms,amenities,energy_class,title,published_at,photo_count,photo_slots';
+const pgiPublicFields='id,country,city,postal_code,type,transaction_type,currency,price_minor,area_m2,rooms,bedrooms,amenities,energy_class,title,published_at,photo_count,photo_slots,price_per_m2_minor';
 const pgiBad=()=>Object.assign(Error('invalid_criteria'),{status:400});
 const pgiText=(x,max)=>typeof x==='string'&&x.length<=max&&/^[\p{L}\p{N}\p{M} .'\u2019-]+$/u.test(x);
 export function pgiExtraDraft(b){const out={};for(const k of PGI_EXTRA_FIELDS){if(!Object.hasOwn(b,k))continue;const v=b[k];if(k==='postal_code'){if(v===null||v==='')out[k]=null;else if(pgiText(v,20))out[k]=v.trim();else throw pgiBad()}
@@ -14,16 +14,16 @@ else if(k==='energy_class'){if(v===null||v==='')out[k]=null;else if(typeof v==='
 export function pgiPublicQuery(url,base){const q=new URL(url).searchParams,target=new URL(base+'/pgi_public_listings');const p=target.searchParams;const id=q.get('id');p.set('published','eq.true');if(id){if(!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(id))throw pgiBad();p.set('id','eq.'+id);p.set('select',pgiPublicFields+',description');p.set('limit','1');return {target,id,page:1}}
  p.set('select',pgiPublicFields);
  const exact=(key,allowed,column=key)=>{const v=q.get(key);if(!v||v==='all')return '';if(!allowed.includes(v))throw pgiBad();p.set(column,'eq.'+v);return v};
- exact('country',PGI_CATALOG_COUNTRIES);exact('type',PGI_CATALOG_TYPES);exact('transaction',['sale','rent','seasonal','invest'],'transaction_type');
+ exact('country',PGI_CATALOG_COUNTRIES);exact('type',PGI_CATALOG_TYPES);const trans=exact('transaction',['sale','rent','seasonal','invest'],'transaction_type');
  const cur=exact('currency',PGI_CATALOG_CURRENCIES);for(const [k,col] of [['city','city'],['postal','postal_code']]){const v=q.get(k)?.trim();if(v){if(!pgiText(v,k==='postal'?20:150))throw pgiBad();const column=k==='city'&&!q.get('postal')&&/^[0-9][0-9 -]{2,12}$/.test(v)?'postal_code':col;p.set(column,'ilike.*'+v+'*')}}
  const num=(key,col,op,max,integer=false)=>{const s=q.get(key);if(s===null||s==='')return null;const n=Number(s);if(!Number.isFinite(n)||n<0||n>max||(integer&&!Number.isSafeInteger(n)))throw pgiBad();p.append(col,op+'.'+n);return n};
  const minPrice=num('minPrice','price_minor','gte',1e15,true),maxPrice=num('maxPrice','price_minor','lte',1e15,true);
  const minArea=num('minArea','area_m2','gte',1e10),maxArea=num('maxArea','area_m2','lte',1e10);
- num('rooms','rooms','gte',100,true);num('bedrooms','bedrooms','gte',100,true);
+ const rooms=num('rooms','rooms','gte',100,true),maxRooms=num('maxRooms','rooms','lte',100,true),beds=num('bedrooms','bedrooms','gte',100,true),maxBeds=num('maxBedrooms','bedrooms','lte',100,true);if(rooms!==null&&maxRooms!==null&&rooms>maxRooms||beds!==null&&maxBeds!==null&&beds>maxBeds)throw pgiBad();const unitLo=num('minUnitPrice','price_per_m2_minor','gte',1e15),unitHi=num('maxUnitPrice','price_per_m2_minor','lte',1e15);if(unitLo!==null&&unitHi!==null&&unitLo>unitHi)throw pgiBad();const keyword=q.get('keyword')?.trim();if(keyword){if(!pgiText(keyword,80))throw pgiBad();p.set('or','(title.ilike.*'+keyword+'*,city.ilike.*'+keyword+'*,description.ilike.*'+keyword+'*)')}const photos=q.get('photos');if(photos){if(photos!=='1')throw pgiBad();p.set('photo_count','gt.0')}const days=q.get('days');if(days){if(!['1','3','7','14','30'].includes(days))throw pgiBad();p.set('published_at','gte.'+new Date(Date.now()-Number(days)*86400000).toISOString())}
  if(minPrice!==null&&maxPrice!==null&&minPrice>maxPrice||minArea!==null&&maxArea!==null&&minArea>maxArea)throw pgiBad();
- const energy=q.get('energy');if(energy){if(!/^[A-G]$/.test(energy))throw pgiBad();p.set('energy_class','eq.'+energy)}
+ const energy=q.get('energy');if(energy){if(!/^[A-G]$/.test(energy))throw pgiBad();p.set('energy_class','eq.'+energy)}const energyMax=q.get('energyMax');if(energyMax){if(!/^[A-G]$/.test(energyMax)||energy)throw pgiBad();p.set('energy_class','lte.'+energyMax)}
  const amen=q.get('amenities');if(amen){const list=amen.split(',');if(list.length>PGI_AMENITIES.length||list.some(x=>!PGI_AMENITIES.includes(x)))throw pgiBad();p.set('amenities','cs.{'+[...new Set(list)].join(',')+'}')}
- const sort=q.get('sort')||'recent',orders={recent:'published_at.desc,id.desc',price_asc:'price_minor.asc,id.asc',price_desc:'price_minor.desc,id.asc',area_asc:'area_m2.asc,id.asc',area_desc:'area_m2.desc,id.asc'};if(!Object.hasOwn(orders,sort))throw pgiBad();if((minPrice!==null||maxPrice!==null||sort.startsWith('price'))&&!cur)throw pgiBad();
+ const sort=q.get('sort')||'recent',orders={recent:'published_at.desc,id.desc',price_asc:'price_minor.asc,id.asc',price_desc:'price_minor.desc,id.asc',area_asc:'area_m2.asc,id.asc',area_desc:'area_m2.desc,id.asc',unit_asc:'price_per_m2_minor.asc.nullslast,id.asc',unit_desc:'price_per_m2_minor.desc.nullslast,id.asc',oldest:'published_at.asc,id.asc'};if(!Object.hasOwn(orders,sort))throw pgiBad();if((minPrice!==null||maxPrice!==null||sort.startsWith('price'))&&!cur)throw pgiBad();if((unitLo!==null||unitHi!==null||sort.startsWith('unit'))&&(!cur||!trans))throw pgiBad();
  const page=Number(q.get('page')||'1');if(!Number.isInteger(page)||page<1||page>1000)throw pgiBad();
  p.set('order',orders[sort]);p.set('limit','25');p.set('offset',String((page-1)*24));return {target,id:null,page}
 }
