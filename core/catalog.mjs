@@ -1,3 +1,4 @@
+import {marketAllowed,marketSQL} from './market-scope.mjs';
 // Pure input validation and parameterized queries; shared by future authenticated adapters.
 const kinds=new Set(['house','flat','villa','land','office','shop','hotel','garage','building','warehouse','castle','new_development']);
 const transactions=new Set(['sale','rent','seasonal','invest']);
@@ -7,11 +8,11 @@ const integer=(v,min=0,max=Number.MAX_SAFE_INTEGER)=>{if(!Number.isSafeInteger(v
 const decimal=(v,min=0)=>{if(typeof v!=='number'||!Number.isFinite(v)||v<min)throw new Error('invalid_number');return v};
 function code(v,re){if(typeof v!=='string'||!re.test(v))throw new Error('invalid_code');return v}
 function oneOf(v,s){if(!s.has(v))throw new Error('invalid_enum');return v}
-export function validateDraft(input){return {country:code(input.country,/^[A-Z]{2}$/),city:text(input.city,150),type:oneOf(input.type,kinds),transaction_type:oneOf(input.transaction_type,transactions),price_minor:integer(input.price_minor,1),currency:code(input.currency,/^[A-Z]{3}$/),area_m2:decimal(input.area_m2,0.01),title:input.title?text(input.title,150):'',description:input.description?text(input.description,20000):'',original_lang:code(input.original_lang,/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8}){0,3}$/)}}
+export function validateDraft(input){if(!marketAllowed(input.country))throw new Error('market_outside_scope');return {country:code(input.country,/^[A-Z]{2}$/),city:text(input.city,150),type:oneOf(input.type,kinds),transaction_type:oneOf(input.transaction_type,transactions),price_minor:integer(input.price_minor,1),currency:code(input.currency,/^[A-Z]{3}$/),area_m2:decimal(input.area_m2,0.01),title:input.title?text(input.title,150):'',description:input.description?text(input.description,20000):'',original_lang:code(input.original_lang,/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8}){0,3}$/)}}
 export function searchQuery(q={},now=Date.now()){
- const where=["l.state='active'","m.enabled=1","l.rule_version=m.rule_version","l.expires_at>?"],params=[integer(now)];
+ const where=["l.state='active'","m.enabled=1","l.rule_version=m.rule_version","l.expires_at>?",`l.country IN (${marketSQL})`],params=[integer(now)];
  const eq=(column,value)=>{where.push('l.'+column+'=?');params.push(value)};
- if(q.country)eq('country',code(q.country,/^[A-Z]{2}$/));if(q.type)eq('type',oneOf(q.type,kinds));if(q.transaction)eq('transaction_type',oneOf(q.transaction,transactions));if(q.currency)eq('currency',code(q.currency,/^[A-Z]{3}$/));
+ if(q.country){if(!marketAllowed(q.country))throw new Error('market_outside_scope');eq('country',code(q.country,/^[A-Z]{2}$/))};if(q.type)eq('type',oneOf(q.type,kinds));if(q.transaction)eq('transaction_type',oneOf(q.transaction,transactions));if(q.currency)eq('currency',code(q.currency,/^[A-Z]{3}$/));
  if(q.city){where.push("l.city LIKE ? ESCAPE '\\' COLLATE NOCASE");params.push('%'+text(q.city,150).replace(/[\\%_]/g,'\\$&')+'%')}
  if((q.minPrice!==undefined||q.maxPrice!==undefined||q.sort==='priceAsc'||q.sort==='priceDesc')&&!q.currency)throw new Error('currency_required');
  const bound=(key,col,op,fn)=>{if(q[key]!==undefined){where.push('l.'+col+op+'?');params.push(fn(q[key]))}};

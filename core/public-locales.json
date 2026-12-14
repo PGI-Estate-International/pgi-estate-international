@@ -77,84 +77,6 @@
     "nav": "Navigation",
     "name": "Deutsch"
   },
-  "ar": {
-    "portal": "بوابة العقارات الدولية",
-    "search": "بحث",
-    "account": "حسابي",
-    "post": "نشر إعلان عقاري",
-    "language": "اللغة",
-    "hero": "عقارك القادم في أي مكان في العالم.",
-    "subtitle": "اشترِ واستأجر واستثمر بلا حدود.",
-    "offline": "الخدمة الآمنة غير متصلة بعد. لن تُرسل أي بيانات.",
-    "skip": "انتقل إلى المحتوى",
-    "nav": "التنقل",
-    "name": "العربية"
-  },
-  "zh-Hans": {
-    "portal": "国际房地产门户",
-    "search": "搜索",
-    "account": "我的账户",
-    "post": "发布房源",
-    "language": "语言",
-    "hero": "在世界各地寻找您的下一处房产。",
-    "subtitle": "跨越国界，买房、租房与投资。",
-    "offline": "安全服务尚未连接，不会发送任何信息。",
-    "skip": "跳转至内容",
-    "nav": "导航",
-    "name": "简体中文"
-  },
-  "zh-Hant": {
-    "portal": "國際房地產入口網站",
-    "search": "搜尋",
-    "account": "我的帳戶",
-    "post": "刊登房源",
-    "language": "語言",
-    "hero": "在世界各地尋找您的下一處房產。",
-    "subtitle": "跨越國界，買房、租房與投資。",
-    "offline": "安全服務尚未連線，不會傳送任何資訊。",
-    "skip": "跳至內容",
-    "nav": "導覽",
-    "name": "繁體中文"
-  },
-  "ja": {
-    "portal": "国際不動産ポータル",
-    "search": "検索",
-    "account": "マイアカウント",
-    "post": "物件を掲載",
-    "language": "言語",
-    "hero": "世界中から、次の住まいを。",
-    "subtitle": "国境を越えて購入・賃貸・投資。",
-    "offline": "安全なサービスは未接続です。情報は送信されません。",
-    "skip": "本文へ移動",
-    "nav": "ナビゲーション",
-    "name": "日本語"
-  },
-  "ko": {
-    "portal": "국제 부동산 포털",
-    "search": "검색",
-    "account": "내 계정",
-    "post": "매물 등록",
-    "language": "언어",
-    "hero": "세계 어디에서든 다음 부동산을 찾아보세요.",
-    "subtitle": "국경을 넘어 구매, 임대, 투자하세요.",
-    "offline": "보안 서비스가 아직 연결되지 않았습니다. 정보는 전송되지 않습니다.",
-    "skip": "본문으로 이동",
-    "nav": "탐색 메뉴",
-    "name": "한국어"
-  },
-  "hi": {
-    "portal": "अंतरराष्ट्रीय रियल एस्टेट पोर्टल",
-    "search": "खोजें",
-    "account": "मेरा खाता",
-    "post": "संपत्ति सूचीबद्ध करें",
-    "language": "भाषा",
-    "hero": "आपकी अगली संपत्ति, दुनिया में कहीं भी।",
-    "subtitle": "सीमाओं के पार खरीदें, किराये पर लें और निवेश करें।",
-    "offline": "सुरक्षित सेवा अभी जुड़ी नहीं है। कोई जानकारी भेजी नहीं जाएगी।",
-    "skip": "सामग्री पर जाएँ",
-    "nav": "नेविगेशन",
-    "name": "हिन्दी"
-  },
   "nl": {
     "portal": "Internationaal vastgoedportaal",
     "search": "Zoeken",
@@ -168,19 +90,6 @@
     "nav": "Navigatie",
     "name": "Nederlands"
   },
-  "sv": {
-    "portal": "Internationell fastighetsportal",
-    "search": "Sök",
-    "account": "Mitt konto",
-    "post": "Publicera en annons",
-    "language": "Språk",
-    "hero": "Din nästa fastighet, var som helst i världen.",
-    "subtitle": "Köp, hyr och investera över gränserna.",
-    "offline": "Den säkra tjänsten är ännu inte ansluten. Ingen information skickas.",
-    "skip": "Hoppa till innehållet",
-    "nav": "Navigering",
-    "name": "Svenska"
-  },
   "pl": {
     "portal": "Międzynarodowy portal nieruchomości",
     "search": "Szukaj",
@@ -193,19 +102,6 @@
     "skip": "Przejdź do treści",
     "nav": "Nawigacja",
     "name": "Polski"
-  },
-  "tr": {
-    "portal": "Uluslararası emlak portalı",
-    "search": "Ara",
-    "account": "Hesabım",
-    "post": "İlan yayınla",
-    "language": "Dil",
-    "hero": "Dünyanın her yerinde bir sonraki gayrimenkulünüz.",
-    "subtitle": "Sınırların ötesinde satın alın, kiralayın ve yatırım yapın.",
-    "offline": "Güvenli hizmet henüz bağlı değil. Hiçbir bilgi gönderilmeyecek.",
-    "skip": "İçeriğe geç",
-    "nav": "Gezinme",
-    "name": "Türkçe"
   },
   "el": {
     "portal": "Διεθνής πύλη ακινήτων",
@@ -233,44 +129,18 @@
     "nav": "ניווט",
     "name": "עברית"
   },
-  "th": {
-    "portal": "พอร์ทัลอสังหาริมทรัพย์ระหว่างประเทศ",
-    "search": "ค้นหา",
-    "account": "บัญชีของฉัน",
-    "post": "ลงประกาศอสังหาริมทรัพย์",
-    "language": "ภาษา",
-    "hero": "อสังหาริมทรัพย์แห่งต่อไปของคุณ ไม่ว่าที่ใดในโลก",
-    "subtitle": "ซื้อ เช่า และลงทุนข้ามพรมแดน",
-    "offline": "บริการที่ปลอดภัยยังไม่ได้เชื่อมต่อ จะไม่มีการส่งข้อมูล",
-    "skip": "ข้ามไปยังเนื้อหา",
-    "nav": "การนำทาง",
-    "name": "ไทย"
-  },
-  "vi": {
-    "portal": "Cổng thông tin bất động sản quốc tế",
-    "search": "Tìm kiếm",
-    "account": "Tài khoản của tôi",
-    "post": "Đăng tin bất động sản",
-    "language": "Ngôn ngữ",
-    "hero": "Bất động sản tiếp theo của bạn, ở bất kỳ đâu trên thế giới.",
-    "subtitle": "Mua, thuê và đầu tư xuyên biên giới.",
-    "offline": "Dịch vụ bảo mật chưa được kết nối. Không có dữ liệu nào được gửi.",
-    "skip": "Chuyển đến nội dung",
-    "nav": "Điều hướng",
-    "name": "Tiếng Việt"
-  },
-  "id": {
-    "portal": "Portal properti internasional",
-    "search": "Cari",
-    "account": "Akun saya",
-    "post": "Pasang iklan properti",
-    "language": "Bahasa",
-    "hero": "Properti Anda berikutnya, di mana pun di dunia.",
-    "subtitle": "Beli, sewa, dan berinvestasi lintas batas.",
-    "offline": "Layanan aman belum terhubung. Tidak ada informasi yang akan dikirim.",
-    "skip": "Langsung ke konten",
-    "nav": "Navigasi",
-    "name": "Bahasa Indonesia"
+  "sv": {
+    "portal": "Internationell fastighetsportal",
+    "search": "Sök",
+    "account": "Mitt konto",
+    "post": "Publicera en annons",
+    "language": "Språk",
+    "hero": "Din nästa fastighet, var som helst i världen.",
+    "subtitle": "Köp, hyr och investera över gränserna.",
+    "offline": "Den säkra tjänsten är ännu inte ansluten. Ingen information skickas.",
+    "skip": "Hoppa till innehållet",
+    "nav": "Navigering",
+    "name": "Svenska"
   },
   "ro": {
     "portal": "Portal imobiliar internațional",
