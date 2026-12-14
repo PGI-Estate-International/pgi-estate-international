@@ -47,7 +47,7 @@ async function pgiHubCounts(key){
  const reqs=[['contacts','contacts',[]],['companies','companies',[]],['deals','deals',[]],['tickets','tickets',[]],['tasks','tasks',[]],['qualified','contacts',f('pgi_potential',['medium','high'])],['open_deals','deals',f('dealstage',['6653744333','6653744334','6653744335','6653744336','6653744337'])],['won_deals','deals',f('dealstage',['6653744338'])],['open_tickets','tickets',f('hs_pipeline_stage',['6653754598','6653754599','6653754600'])]];
  // HubSpot search is rate limited; two batches instead of nine simultaneous requests.
  const out={};
- for(let i=0;i<reqs.length;i+=3){
+ for(let i=0;i<reqs.length;i+=3){if(i)await new Promise(resolve=>setTimeout(resolve,1100));
   const group=await Promise.all(reqs.slice(i,i+3).map(async([name,obj,filterGroups])=>{
    const r=await pgiHubCall(key,'/crm/v3/objects/'+obj+'/search','POST',{limit:1,properties:['hs_object_id'],filterGroups});
    if(!Number.isSafeInteger(r.data?.total)||r.data.total<0)throw pgiHubError('hubspot_invalid_count');
