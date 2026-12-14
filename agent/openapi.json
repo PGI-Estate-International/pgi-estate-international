@@ -3,7 +3,7 @@
   "info": {
     "title": "PGI Estate International",
     "version": "2026-12-14",
-    "description": "Public catalogue and authorized first-party browser-session draft and moderation-request workflows. No direct publication or payment. Do not send credentials to an agent or create listings without owner consent."
+    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents."
   },
   "servers": [
     {
@@ -478,6 +478,124 @@
           }
         }
       }
+    },
+    "/agent/drafts": {
+      "post": {
+        "operationId": "agentCreateDraft",
+        "summary": "Create authorized private draft",
+        "security": [
+          {
+            "agentBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Draft"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Saved draft with id"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Verified account required"
+          },
+          "403": {
+            "description": "Invalid origin or ownership"
+          },
+          "409": {
+            "description": "Request ID reused with different payload"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9_.:-]+$"
+            }
+          }
+        ]
+      }
+    },
+    "/agent/submissions": {
+      "post": {
+        "operationId": "agentRequestReview",
+        "summary": "Request review only if holder granted review permission",
+        "security": [
+          {
+            "agentBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "draft_id"
+                ],
+                "properties": {
+                  "draft_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Review request pending"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Verified account required"
+          },
+          "403": {
+            "description": "Invalid origin or ownership"
+          },
+          "409": {
+            "description": "Request ID reused with different payload"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9_.:-]+$"
+            }
+          }
+        ]
+      }
     }
   },
   "components": {
@@ -487,6 +605,12 @@
         "in": "header",
         "name": "Cookie",
         "description": "First-party browser-managed authentication cookie header issued through the official email verification flow. Not a portable API key; never expose or copy cookies. Same-origin requests required."
+      },
+      "agentBearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "PGI scoped 30-day key",
+        "description": "Issue a revocable key in the account holder's verified browser at /agent-keys.html. Never use a session cookie as a key."
       }
     },
     "schemas": {
