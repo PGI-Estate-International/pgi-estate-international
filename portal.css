@@ -3,3 +3,34 @@
 
 /* International layout: logical alignment, no horizontal overflow from long labels. */
 .live-form label,.live-form select,.live-controls,.lang-label{min-width:0}.live-form select{max-width:100%}.live-card,.live-market,.live-panel{overflow-wrap:anywhere}html[dir=rtl] .live-hero,html[dir=rtl] .live-panel,html[dir=rtl] .live-card{text-align:start}html[dir=rtl] input[type=email],html[dir=rtl] input[type=number]{direction:ltr;text-align:start}
+
+/* Fixed PGI navigation: the Audiotel Premium Pro charcoal design, adapted to real estate. */
+body{font-size:14px;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+html{scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+.live-hero h1{font-size:clamp(25px,4.2vw,47px);line-height:1.13}
+.live-hero p{font-size:.96rem}
+.live-title{font-size:clamp(25px,3.3vw,35px)}
+.live-main h2{font-size:clamp(19px,2.1vw,25px)}
+.live-main h3{font-size:clamp(16px,1.65vw,20px)}
+.live-price{font-size:1.2rem}
+.live-main .live-muted{font-size:.86rem}
+.live-header .brand span{font-size:.86rem}
+.live-panel{padding:clamp(14px,2.2vw,24px)}
+.live-form label{font-size:.86rem}
+.pgi-fixed-nav{position:fixed;inset:auto 0 0;z-index:140;padding:7px 9px calc(7px + env(safe-area-inset-bottom));background:#2a2d31;color:#f5f5f5;border-top:1px solid #ffffff20;box-shadow:0 -12px 30px #0003}
+.pgi-fixed-nav .pgi-fixed-inner{width:min(1480px,100%);margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.pgi-fixed-nav button,.pgi-fixed-nav a{min-width:0;min-height:58px;display:grid;place-content:center;justify-items:center;gap:3px;padding:6px 4px;color:#f5f5f5;background:#34383d;border:1px solid #ffffff12;border-radius:8px;font-size:12px;font-weight:600;line-height:1.2;text-align:center;overflow-wrap:anywhere;white-space:normal}
+.pgi-fixed-nav [data-pgi-nav="publish"]{color:#f4d6aa;border-color:#a78a5559}
+.pgi-fixed-nav button:hover,.pgi-fixed-nav a:hover,.pgi-fixed-nav [aria-current="page"]{background:#43484f}
+.pgi-fixed-nav button:focus-visible,.pgi-fixed-nav a:focus-visible{outline:2px solid #f4d6aa;outline-offset:2px}
+.pgi-fixed-icon{font-size:17px;font-weight:400;line-height:1}
+.pgi-intake-status{padding:14px;margin:12px 0;border-radius:8px;background:#f0ebe1;color:#423b32;overflow-wrap:anywhere}
+@media(max-width:680px){
+ body{padding-bottom:calc(78px + env(safe-area-inset-bottom));font-size:14px}
+ .live-hero h1{font-size:clamp(24px,6.2vw,34px)}
+ .pgi-fixed-nav{padding:4px 0 calc(4px + env(safe-area-inset-bottom))}
+ .pgi-fixed-nav .pgi-fixed-inner{gap:0}
+ .pgi-fixed-nav button,.pgi-fixed-nav a{font-size:10.5px;min-height:61px;background:transparent;border:0;border-inline-end:1px solid #ffffff12;border-radius:0;padding:5px 3px}
+ .pgi-fixed-nav .pgi-fixed-inner>:last-child{border-inline-end:0}
+ .live-form input,.live-form select,.live-form textarea{font-size:16px}
+}
