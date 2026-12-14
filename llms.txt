@@ -3,6 +3,9 @@
 > International real estate portal: 30 interface languages, 43 selectable markets, a public searchable catalogue, private drafts and authenticated requests for moderation. Market availability is not a claim of active listings.
 
 ## Public pages
+- [French professional catalogue](https://pgi-estate.com/fr/annonces/)
+- [English professional catalogue](https://pgi-estate.com/en/listings/)
+- [Live public listing sitemap](https://pgi-estate.com/sitemap-listings.xml)
 - [Homepage](https://pgi-estate.com/)
 - [English guides](https://pgi-estate.com/en/guides/)
 - [French advantages](https://pgi-estate.com/fr/guides/avantages/)
@@ -20,3 +23,6 @@ GET /catalog/listings is public and read-only. In the account holder's verified 
 
 ## Photos and approval
 Up to three photos can be uploaded after saving a private draft. Images are WebP compressed and become public only after moderator approval. Approval publishes for 30 days without automatic payment.
+
+## Advanced search
+The public API and read-only MCP support location, property type, transaction, currency, budget, min/max area, min/max rooms and bedrooms, keyword, energy class or maximum energy rating, features, photographs, date window, price per square metre and eight sort orders. Monetary API values use minor currency units. Unit-price comparisons require one currency and transaction. A property page exists only for a currently published listing. Do not invent inventory or use private drafts as public listings.
