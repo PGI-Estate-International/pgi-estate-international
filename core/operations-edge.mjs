@@ -6,7 +6,7 @@ async function pgiOperations(request,base,session,json,error){
  const s=await session(request);if(s.failed)return error(503,s.response);if(!s.user)return error(401,s.response);if(!s.jwt)return error(503,s.response);
  const u=new URL(request.url),m=request.method;let rpc,args={};
  try{
- if(u.pathname==='/customer-overview'){if(m!=='GET')return error(405,s.response);rpc='pgi_customer_overview'}
+ if(u.pathname==='/customer-overview'){if(m!=='GET')return error(405,s.response);const page=Number(u.searchParams.get('page')||'1'),state=u.searchParams.get('state')||'all';if(!Number.isInteger(page)||page<1||page>1000||!['all','draft','pending','rejected','active','inactive'].includes(state))return error(400,s.response);rpc='pgi_customer_page';args={p_page:page,p_state:state}}
  else if(u.pathname==='/moderation/cockpit'){if(s.user.email?.toLowerCase()!=='contact.pgi.estate@gmail.com')return error(403,s.response);if(m!=='GET')return error(405,s.response);rpc='pgi_cockpit'}
  else if(u.pathname==='/customer-withdraw'){if(m!=='POST')return error(405,s.response);const b=await pgiBoundedJson(request,1024);if(!pgiIdValid(b.listing_id)||Object.keys(b).length!==1)return error(400,s.response);rpc='pgi_withdraw_listing';args={p_id:b.listing_id}}
  else if(u.pathname==='/moderation/queue'){if(s.user.email.toLowerCase()!=='contact.pgi.estate@gmail.com')return error(403,s.response);if(m!=='GET')return error(405,s.response);rpc='pgi_moderation_queue'}
