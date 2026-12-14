@@ -20,9 +20,9 @@ async function pgiHubContact(key,record){
  await pgiHubVerify(key);
  const email=typeof record.email==='string'?record.email.trim().toLowerCase():'';
  if(!email||email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))throw pgiHubError('invalid_email',400);
- const incoming={pgi_profile:record.profile,pgi_market:record.market,pgi_language:record.language};
- if(!/^[a-z_]{2,20}$/.test(incoming.pgi_profile)||!/^[A-Z]{2}$/.test(incoming.pgi_market)||!/^[a-z]{2}$/.test(incoming.pgi_language))throw pgiHubError('invalid_fields',400);
- const path='/crm/v3/objects/contacts/'+encodeURIComponent(email)+'?idProperty=email&properties=email,pgi_profile,pgi_market,pgi_language';
+ const incoming={pgi_profile:record.profile,pgi_market:record.market,pgi_language:record.language,pgi_offer_interest:record.offer};
+ if(!/^[a-z_]{2,20}$/.test(incoming.pgi_profile)||!/^[A-Z]{2}$/.test(incoming.pgi_market)||!/^[a-z]{2}$/.test(incoming.pgi_language)||!['listing','renewal','bump','premium7','premium30','credits','starter','pro','business','other'].includes(incoming.pgi_offer_interest))throw pgiHubError('invalid_fields',400);
+ const path='/crm/v3/objects/contacts/'+encodeURIComponent(email)+'?idProperty=email&properties=email,pgi_profile,pgi_market,pgi_language,pgi_offer_interest';
  let result=await pgiHubCall(key,path);
  let created=false;
  if(result.status===404){
