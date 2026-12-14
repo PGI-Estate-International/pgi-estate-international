@@ -52,3 +52,6 @@ The verified business identity is `no-reply@pgi-estate.com`, with replies routed
 
 ### v0.9 international browsing
 Eight embedded portal dictionaries (FR, EN, IT, ES, PT, DE, AR, ZH-Hans), browser locale detection with saved override, region-based budget currency with independent saved selection, RTL layout and 257 candidate country codes available during a read-only demonstration. No exchange rate, market activation, listing translation provider, legal or payment activation is implied. Unsupported interface languages fall back to a supported language. The public deployment remains read-only until service integration is verified.
+
+### v0.10 international landing pages
+22 embedded stable interface dictionaries for every language explicitly named in the current specification; Chinese scripts are independent, Arabic and Hebrew are RTL. Browser preference/saved interface language and country/currency remain independent. Explicit localized landing URLs use static first-render text and hreflang/canonical links; generated sitemap. No live listing translation service, FX conversion, localized legal contract, commercial market activation or payment claim. Professional/legal/local-market content and linguistic review still require verification.

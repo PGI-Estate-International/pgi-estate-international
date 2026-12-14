@@ -29,7 +29,7 @@ with tempfile.TemporaryDirectory() as work:
             page.expose_function('__localApi',bridge)
             css=(root/'styles.css').read_text()+(root/'portal.css').read_text();js=(root/'portal.js').read_text()
             encoded={'assets/'+a.name:'data:image/webp;base64,'+base64.b64encode(a.read_bytes()).decode() for a in (root/'assets').glob('*.webp')}
-            js=js.replace("img.src='assets/'+photo+'.webp'", "img.src=window.__pgiAssets['assets/'+photo+'.webp']")
+            js=js.replace("img.src=(document.documentElement.dataset.locale?'/':'')+'assets/'+photo+'.webp'", "img.src=window.__pgiAssets['assets/'+photo+'.webp']")
             html=(root/'portal.html').read_text().replace('<link rel="stylesheet" href="styles.css">','<style>'+css+'</style>').replace('<link rel="stylesheet" href="portal.css">','').replace('<script defer src="portal.js"></script>','')
             for asset in (root/'assets').glob('*.webp'):
                 html=html.replace('assets/'+asset.name,'data:image/webp;base64,'+base64.b64encode(asset.read_bytes()).decode())
