@@ -4,7 +4,7 @@ export const PGI_CATALOG_TYPES='house flat villa land office shop hotel garage b
 export const PGI_CATALOG_CURRENCIES='AUD BRL CAD CHF CZK DKK EUR GBP HUF ILS ISK MXN NOK NZD PLN RON SEK USD'.split(' ');
 export const PGI_AMENITIES='balcony terrace garden parking garage elevator pool cellar accessible furnished'.split(' ');
 export const PGI_EXTRA_FIELDS=['postal_code','rooms','bedrooms','amenities','energy_class'];
-const pgiPublicFields='id,country,city,postal_code,type,transaction_type,currency,price_minor,area_m2,rooms,bedrooms,amenities,energy_class,title,published_at';
+const pgiPublicFields='id,country,city,postal_code,type,transaction_type,currency,price_minor,area_m2,rooms,bedrooms,amenities,energy_class,title,published_at,photo_count,photo_slots';
 const pgiBad=()=>Object.assign(Error('invalid_criteria'),{status:400});
 const pgiText=(x,max)=>typeof x==='string'&&x.length<=max&&/^[\p{L}\p{N}\p{M} .'\u2019-]+$/u.test(x);
 export function pgiExtraDraft(b){const out={};for(const k of PGI_EXTRA_FIELDS){if(!Object.hasOwn(b,k))continue;const v=b[k];if(k==='postal_code'){if(v===null||v==='')out[k]=null;else if(pgiText(v,20))out[k]=v.trim();else throw pgiBad()}
