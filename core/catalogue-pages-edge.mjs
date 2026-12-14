@@ -15,13 +15,13 @@ async function pgiCataloguePage(request,l,base,authBase,headers,engine){
  const html=engine.renderCatalogue(l,request.url,rows,status),u=new URL(request.url),noindex=u.hostname!=='pgi-estate.com'||status!==200||!rows.items.length||u.searchParams.size>0;
  return new Response(request.method==='HEAD'?null:html,{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8','Content-Language':l,'Cache-Control':'public, max-age=0, must-revalidate','X-Robots-Tag':noindex?'noindex, follow':'index, follow, max-image-preview:large','Link':'<https://pgi-estate.com'+engine.cataloguePath(l)+'>; rel=canonical'}});
 }
-async function pgiListingSitemap(request,base,authBase,headers){
+async function pgiListingSitemap(request,base,authBase,headers,engine){
  if(!['GET','HEAD'].includes(request.method))return new Response(null,{status:405});
  const u=new URL(request.url),m=/^\/sitemap-listings(?:-([1-9]\d{0,3}))?\.xml$/.exec(u.pathname);if(!m)return new Response(null,{status:404});
  const page=Number(m[1]||0);if(page>1000)return new Response(null,{status:404});
  try{const token=await pgiAnonymousJwt(authBase,fetch);const res=await pgiRpc(base,token,'pgi_sitemap_public',{p_page:page});if(!res.ok)throw Error('sitemap');const data=await res.json();const head='<?xml version="1.0" encoding="UTF-8"?>',ns='http://www.sitemaps.org/schemas/sitemap/0.9';let xml;
- if(page===0){const count=Number(data.count);if(!Number.isSafeInteger(count)||count<0)throw Error('count');xml=head+'<sitemapindex xmlns="'+ns+'">'+Array.from({length:Math.min(1000,Math.ceil(count/1000))},(_,i)=>'<sitemap><loc>https://pgi-estate.com/sitemap-listings-'+(i+1)+'.xml</loc></sitemap>').join('')+'</sitemapindex>'}
- else{if(!Array.isArray(data.items)||!data.items.length)return new Response(null,{status:404,headers:{'Cache-Control':'public,max-age=60'}});xml=head+'<urlset xmlns="'+ns+'">'+data.items.filter(x=>pgiIdValid(x.id)).map(x=>'<url><loc>https://pgi-estate.com/listing/'+x.id+'/</loc>'+(typeof x.published_at==='string'&&/^\d{4}-\d{2}-\d{2}/.test(x.published_at)?'<lastmod>'+x.published_at.slice(0,10)+'</lastmod>':'')+'</url>').join('')+'</urlset>'}
+ if(page===0){const count=Number(data.count);if(!Number.isSafeInteger(count)||count<0)throw Error('count');xml=head+'<sitemapindex xmlns="'+ns+'"><sitemap><loc>https://pgi-estate.com/sitemap.xml</loc></sitemap>'+Array.from({length:Math.min(1000,Math.ceil(count/1000))},(_,i)=>'<sitemap><loc>https://pgi-estate.com/sitemap-listings-'+(i+1)+'.xml</loc></sitemap>').join('')+'</sitemapindex>'}
+ else{if(!Array.isArray(data.items)||!data.items.length)return new Response(null,{status:404,headers:{'Cache-Control':'public,max-age=60'}});xml=head+'<urlset xmlns="'+ns+'">'+(page===1?engine.cataloguePaths().map(path=>'<url><loc>https://pgi-estate.com'+path+'</loc></url>').join(''):'')+data.items.filter(x=>pgiIdValid(x.id)).map(x=>'<url><loc>https://pgi-estate.com/listing/'+x.id+'/</loc>'+(typeof x.published_at==='string'&&/^\d{4}-\d{2}-\d{2}/.test(x.published_at)?'<lastmod>'+x.published_at.slice(0,10)+'</lastmod>':'')+'</url>').join('')+'</urlset>'}
  return new Response(request.method==='HEAD'?null:xml,{headers:{...headers,'Content-Type':'application/xml; charset=utf-8','Cache-Control':'public,max-age=300'}})
  }catch{return new Response(null,{status:503,headers:{'Cache-Control':'no-store'}})}
 }
