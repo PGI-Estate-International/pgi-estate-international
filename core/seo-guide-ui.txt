@@ -1,0 +1,30 @@
+fr|Conseils immobiliers|À lire également|Les points essentiels|Barème prévisionnel, non commercialisé|Publication ou renouvellement, 30 jours|Remontée d'annonce|Premium, 7 jours|Premium, 30 jours|10 crédits|Offre
+en|Property guides|Related guides|Essential steps|Proposed prices, not commercially active|Publication or renewal, 30 days|Listing bump|Premium, 7 days|Premium, 30 days|10 credits|Plan
+es|Guías inmobiliarias|Otras guías|Puntos esenciales|Tarifas orientativas, no activas|Publicación o renovación, 30 días|Destacar anuncio|Premium, 7 días|Premium, 30 días|10 créditos|Plan
+pt|Guias imobiliários|Outros guias|Pontos essenciais|Preços indicativos, não ativos|Publicação ou renovação, 30 dias|Subida do anúncio|Premium, 7 dias|Premium, 30 dias|10 créditos|Plano
+it|Guide immobiliari|Altre guide|Punti essenziali|Tariffe indicative, non attive|Pubblicazione o rinnovo, 30 giorni|Risalita annuncio|Premium, 7 giorni|Premium, 30 giorni|10 crediti|Piano
+de|Immobilienratgeber|Weitere Ratgeber|Wichtige Schritte|Unverbindliche, nicht aktive Preise|Veröffentlichung oder Verlängerung, 30 Tage|Inserat nach oben setzen|Premium, 7 Tage|Premium, 30 Tage|10 Guthabenpunkte|Tarif
+nl|Vastgoedgidsen|Andere gidsen|Belangrijkste stappen|Indicatieve, niet-actieve tarieven|Publicatie of verlenging, 30 dagen|Advertentie omhoog plaatsen|Premium, 7 dagen|Premium, 30 dagen|10 credits|Pakket
+pl|Poradniki nieruchomości|Powiązane poradniki|Najważniejsze kroki|Ceny orientacyjne, nieaktywne|Publikacja lub przedłużenie, 30 dni|Podbicie ogłoszenia|Premium, 7 dni|Premium, 30 dni|10 kredytów|Pakiet
+el|Οδηγοί ακινήτων|Σχετικοί οδηγοί|Βασικά βήματα|Ενδεικτικές, μη ενεργές τιμές|Δημοσίευση ή ανανέωση, 30 ημέρες|Ανανέωση θέσης αγγελίας|Premium, 7 ημέρες|Premium, 30 ημέρες|10 πιστώσεις|Πρόγραμμα
+he|מדריכי נדל״ן|מדריכים נוספים|צעדים חשובים|מחירים משוערים, טרם הופעלו|פרסום או חידוש, 30 ימים|הקפצת מודעה|Premium, 7 ימים|Premium, 30 ימים|10 קרדיטים|מסלול
+sv|Bostadsguider|Andra guider|Viktiga steg|Preliminära, inaktiva priser|Publicering eller förnyelse, 30 dagar|Lyft annons|Premium, 7 dagar|Premium, 30 dagar|10 krediter|Paket
+ro|Ghiduri imobiliare|Alte ghiduri|Pași esențiali|Tarife orientative, inactive|Publicare sau reînnoire, 30 de zile|Ridicare anunț|Premium, 7 zile|Premium, 30 de zile|10 credite|Plan
+cs|Realitní průvodce|Další průvodci|Důležité kroky|Orientační, neaktivní ceny|Zveřejnění či prodloužení, 30 dní|Posunutí inzerátu nahoru|Premium, 7 dní|Premium, 30 dní|10 kreditů|Balíček
+sk|Realitné príručky|Ďalšie príručky|Dôležité kroky|Orientačné, neaktívne ceny|Zverejnenie alebo predĺženie, 30 dní|Posunutie inzerátu nahor|Premium, 7 dní|Premium, 30 dní|10 kreditov|Balík
+da|Boligguider|Andre guider|Vigtige trin|Vejledende, inaktive priser|Publicering eller fornyelse, 30 dage|Fremhæv annonce|Premium, 7 dage|Premium, 30 dage|10 kreditter|Pakke
+fi|Asunto-oppaat|Muut oppaat|Tärkeimmät vaiheet|Ohjeelliset, ei-aktiiviset hinnat|Julkaisu tai uusiminen, 30 päivää|Ilmoituksen nosto|Premium, 7 päivää|Premium, 30 päivää|10 krediittiä|Paketti
+nb|Boligguider|Andre guider|Viktige trinn|Veiledende, inaktive priser|Publisering eller fornyelse, 30 dager|Løft annonse|Premium, 7 dager|Premium, 30 dager|10 kreditter|Pakke
+is|Fasteignaleiðbeiningar|Aðrar leiðbeiningar|Mikilvæg skref|Leiðbeinandi, óvirk verð|Birting eða endurnýjun, 30 dagar|Færa auglýsingu ofar|Premium, 7 dagar|Premium, 30 dagar|10 inneignir|Pakki
+hu|Ingatlanútmutatók|További útmutatók|Fontos lépések|Tájékoztató, inaktív árak|Közzététel vagy megújítás, 30 nap|Hirdetés előresorolása|Premium, 7 nap|Premium, 30 nap|10 kredit|Csomag
+bg|Ръководства за имоти|Други ръководства|Основни стъпки|Ориентировъчни, неактивни цени|Публикуване или подновяване, 30 дни|Повдигане на обявата|Premium, 7 дни|Premium, 30 дни|10 кредита|План
+hr|Vodiči za nekretnine|Ostali vodiči|Važni koraci|Orijentacijske, neaktivne cijene|Objava ili obnova, 30 dana|Podizanje oglasa|Premium, 7 dana|Premium, 30 dana|10 kredita|Paket
+sl|Nepremičninski vodniki|Drugi vodniki|Pomembni koraki|Okvirne, neaktivne cene|Objava ali podaljšanje, 30 dni|Dvig oglasa|Premium, 7 dni|Premium, 30 dni|10 kreditov|Paket
+et|Kinnisvarajuhendid|Muud juhendid|Olulised sammud|Soovituslikud, mitteaktiivsed hinnad|Avaldamine või pikendamine, 30 päeva|Kuulutuse tõstmine|Premium, 7 päeva|Premium, 30 päeva|10 krediiti|Pakett
+lv|Īpašumu ceļveži|Citi ceļveži|Svarīgi soļi|Orientējošas, neaktīvas cenas|Publicēšana vai atjaunošana, 30 dienas|Sludinājuma pacelšana|Premium, 7 dienas|Premium, 30 dienas|10 kredīti|Plāns
+lt|Nekilnojamojo turto vadovai|Kiti vadovai|Svarbūs žingsniai|Orientacinės, neaktyvios kainos|Paskelbimas arba pratęsimas, 30 dienų|Skelbimo iškėlimas|Premium, 7 dienos|Premium, 30 dienų|10 kreditų|Planas
+ca|Guies immobiliàries|Altres guies|Passos essencials|Preus orientatius, no actius|Publicació o renovació, 30 dies|Pujar anunci|Premium, 7 dies|Premium, 30 dies|10 crèdits|Pla
+mt|Gwidi tal-proprjetà|Gwidi oħra|Passi importanti|Prezzijiet indikattivi, mhux attivi|Pubblikazzjoni jew tiġdid, 30 jum|Tella' r-reklam|Premium, 7 ijiem|Premium, 30 jum|10 krediti|Pjan
+ga|Treoracha réadmhaoine|Treoracha eile|Céimeanna tábhachtacha|Praghsanna táscacha, neamhghníomhacha|Foilsiú nó athnuachan, 30 lá|Fógra a ardú|Premium, 7 lá|Premium, 30 lá|10 gcreidmheas|Plean
+lb|Immobilieguiden|Aner Guiden|Wichteg Schrëtt|Indikativ, net aktiv Präisser|Verëffentlechung oder Verlängerung, 30 Deeg|Annonce no uewen setzen|Premium, 7 Deeg|Premium, 30 Deeg|10 Kreditter|Pak
+rm|Guidas d'immobiglias|Autras guidas|Pass impurtants|Pretschs indicativs, betg activs|Publicaziun u renovaziun, 30 dis|Metter annunzia pli aut|Premium, 7 dis|Premium, 30 dis|10 credits|Pachet
