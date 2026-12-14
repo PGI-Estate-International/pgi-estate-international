@@ -1,0 +1,212 @@
+{
+  "fr": {
+    "property": "Immobilier",
+    "home": "Accueil",
+    "other": "Autres pays",
+    "actions": "Acheter, louer et investir",
+    "defaultCountry": "FR"
+  },
+  "en": {
+    "property": "Real estate",
+    "home": "Home",
+    "other": "Other countries",
+    "actions": "Buy, rent and invest",
+    "defaultCountry": "GB"
+  },
+  "es": {
+    "property": "Inmobiliaria",
+    "home": "Inicio",
+    "other": "Otros países",
+    "actions": "Comprar, alquilar e invertir",
+    "defaultCountry": "ES"
+  },
+  "pt": {
+    "property": "Imobiliário",
+    "home": "Início",
+    "other": "Outros países",
+    "actions": "Comprar, arrendar e investir",
+    "defaultCountry": "PT"
+  },
+  "it": {
+    "property": "Immobiliare",
+    "home": "Home",
+    "other": "Altri paesi",
+    "actions": "Comprare, affittare e investire",
+    "defaultCountry": "IT"
+  },
+  "de": {
+    "property": "Immobilien",
+    "home": "Startseite",
+    "other": "Andere Länder",
+    "actions": "Kaufen, mieten und investieren",
+    "defaultCountry": "DE"
+  },
+  "nl": {
+    "property": "Vastgoed",
+    "home": "Home",
+    "other": "Andere landen",
+    "actions": "Kopen, huren en investeren",
+    "defaultCountry": "NL"
+  },
+  "pl": {
+    "property": "Nieruchomości",
+    "home": "Strona główna",
+    "other": "Inne kraje",
+    "actions": "Kupno, wynajem i inwestycje",
+    "defaultCountry": "PL"
+  },
+  "el": {
+    "property": "Ακίνητα",
+    "home": "Αρχική",
+    "other": "Άλλες χώρες",
+    "actions": "Αγορά, ενοικίαση και επένδυση",
+    "defaultCountry": "GR"
+  },
+  "he": {
+    "property": "נדל״ן",
+    "home": "בית",
+    "other": "מדינות אחרות",
+    "actions": "קנייה, שכירות והשקעה",
+    "defaultCountry": "IL"
+  },
+  "sv": {
+    "property": "Fastigheter",
+    "home": "Hem",
+    "other": "Andra länder",
+    "actions": "Köp, hyr och investera",
+    "defaultCountry": "SE"
+  },
+  "ro": {
+    "property": "Imobiliare",
+    "home": "Acasă",
+    "other": "Alte țări",
+    "actions": "Cumpără, închiriază și investește",
+    "defaultCountry": "RO"
+  },
+  "cs": {
+    "property": "Nemovitosti",
+    "home": "Domů",
+    "other": "Jiné země",
+    "actions": "Koupě, pronájem a investice",
+    "defaultCountry": "CZ"
+  },
+  "sk": {
+    "property": "Nehnuteľnosti",
+    "home": "Domov",
+    "other": "Iné krajiny",
+    "actions": "Kúpa, prenájom a investície",
+    "defaultCountry": "SK"
+  },
+  "da": {
+    "property": "Ejendomme",
+    "home": "Forside",
+    "other": "Andre lande",
+    "actions": "Køb, lej og invester",
+    "defaultCountry": "DK"
+  },
+  "fi": {
+    "property": "Kiinteistöt",
+    "home": "Etusivu",
+    "other": "Muut maat",
+    "actions": "Osta, vuokraa ja sijoita",
+    "defaultCountry": "FI"
+  },
+  "nb": {
+    "property": "Eiendom",
+    "home": "Hjem",
+    "other": "Andre land",
+    "actions": "Kjøp, lei og invester",
+    "defaultCountry": "NO"
+  },
+  "is": {
+    "property": "Fasteignir",
+    "home": "Heim",
+    "other": "Önnur lönd",
+    "actions": "Kaupa, leigja og fjárfesta",
+    "defaultCountry": "IS"
+  },
+  "hu": {
+    "property": "Ingatlan",
+    "home": "Kezdőlap",
+    "other": "Más országok",
+    "actions": "Vásárlás, bérlés és befektetés",
+    "defaultCountry": "HU"
+  },
+  "bg": {
+    "property": "Недвижими имоти",
+    "home": "Начало",
+    "other": "Други държави",
+    "actions": "Купуване, наемане и инвестиране",
+    "defaultCountry": "BG"
+  },
+  "hr": {
+    "property": "Nekretnine",
+    "home": "Početna",
+    "other": "Druge zemlje",
+    "actions": "Kupnja, najam i ulaganje",
+    "defaultCountry": "HR"
+  },
+  "sl": {
+    "property": "Nepremičnine",
+    "home": "Domov",
+    "other": "Druge države",
+    "actions": "Nakup, najem in naložbe",
+    "defaultCountry": "SI"
+  },
+  "et": {
+    "property": "Kinnisvara",
+    "home": "Avaleht",
+    "other": "Teised riigid",
+    "actions": "Osta, üüri ja investeeri",
+    "defaultCountry": "EE"
+  },
+  "lv": {
+    "property": "Nekustamais īpašums",
+    "home": "Sākums",
+    "other": "Citas valstis",
+    "actions": "Pirkšana, noma un investīcijas",
+    "defaultCountry": "LV"
+  },
+  "lt": {
+    "property": "Nekilnojamasis turtas",
+    "home": "Pradžia",
+    "other": "Kitos šalys",
+    "actions": "Pirkimas, nuoma ir investicijos",
+    "defaultCountry": "LT"
+  },
+  "ca": {
+    "property": "Immobiliària",
+    "home": "Inici",
+    "other": "Altres països",
+    "actions": "Compra, lloguer i inversió",
+    "defaultCountry": "AD"
+  },
+  "mt": {
+    "property": "Proprjetà",
+    "home": "Paġna ewlenija",
+    "other": "Pajjiżi oħra",
+    "actions": "Ixtri, ikri u investi",
+    "defaultCountry": "MT"
+  },
+  "ga": {
+    "property": "Eastát réadach",
+    "home": "Baile",
+    "other": "Tíortha eile",
+    "actions": "Ceannaigh, lig ar cíos agus infheistigh",
+    "defaultCountry": "IE"
+  },
+  "lb": {
+    "property": "Immobilien",
+    "home": "Startsäit",
+    "other": "Aner Länner",
+    "actions": "Kafen, lounen an investéieren",
+    "defaultCountry": "LU"
+  },
+  "rm": {
+    "property": "Immobiglias",
+    "home": "Pagina principala",
+    "other": "Auters pajais",
+    "actions": "Cumprar, prender en locaziun ed investir",
+    "defaultCountry": "CH"
+  }
+}
