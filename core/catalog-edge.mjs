@@ -15,7 +15,7 @@ export function pgiPublicQuery(url,base){const q=new URL(url).searchParams,targe
  p.set('select',pgiPublicFields);
  const exact=(key,allowed,column=key)=>{const v=q.get(key);if(!v||v==='all')return '';if(!allowed.includes(v))throw pgiBad();p.set(column,'eq.'+v);return v};
  exact('country',PGI_CATALOG_COUNTRIES);exact('type',PGI_CATALOG_TYPES);exact('transaction',['sale','rent','seasonal','invest'],'transaction_type');
- const cur=exact('currency',PGI_CATALOG_CURRENCIES);for(const [k,col] of [['city','city'],['postal','postal_code']]){const v=q.get(k)?.trim();if(v){if(!pgiText(v,k==='postal'?20:150))throw pgiBad();p.set(col,'ilike.*'+v+'*')}}
+ const cur=exact('currency',PGI_CATALOG_CURRENCIES);for(const [k,col] of [['city','city'],['postal','postal_code']]){const v=q.get(k)?.trim();if(v){if(!pgiText(v,k==='postal'?20:150))throw pgiBad();const column=k==='city'&&!q.get('postal')&&/^[0-9][0-9 -]{2,12}$/.test(v)?'postal_code':col;p.set(column,'ilike.*'+v+'*')}}
  const num=(key,col,op,max,integer=false)=>{const s=q.get(key);if(s===null||s==='')return null;const n=Number(s);if(!Number.isFinite(n)||n<0||n>max||(integer&&!Number.isSafeInteger(n)))throw pgiBad();p.append(col,op+'.'+n);return n};
  const minPrice=num('minPrice','price_minor','gte',1e15,true),maxPrice=num('maxPrice','price_minor','lte',1e15,true);
  const minArea=num('minArea','area_m2','gte',1e10),maxArea=num('maxArea','area_m2','lte',1e10);
