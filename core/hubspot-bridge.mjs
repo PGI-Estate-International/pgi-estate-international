@@ -1,0 +1,102 @@
+// First-party HubSpot connection. All calls use the fixed API host and a Worker secret.
+const PGI_HUB_ID=149997061;
+const PGI_HUB_URL='https://api.hubapi.com';
+const pgiHubError=(code,status=503)=>Object.assign(Error(code),{hubCode:code,status});
+async function pgiHubCall(key,path,method='GET',body){
+ if(!path.startsWith('/')||path.startsWith('//'))throw pgiHubError('invalid_path');
+ let r;
+ try{r=await fetch(PGI_HUB_URL+path,{method,headers:{Authorization:'Bearer '+key,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),redirect:'error',cache:'no-store',signal:AbortSignal.timeout(7000)})}catch{throw pgiHubError('hubspot_unreachable')}
+ if(r.status===404||r.status===409)return {status:r.status,data:null};
+ if(!r.ok)throw pgiHubError(r.status===401||r.status===403?'hubspot_permissions':r.status===429?'hubspot_rate_limit':'hubspot_unavailable',r.status===429?429:503);
+ try{return {status:r.status,data:await r.json()}}catch{throw pgiHubError('hubspot_invalid_response')}
+}
+async function pgiHubVerify(key){
+ if(typeof key!=='string'||key.length<20||key.length>512)throw pgiHubError('hubspot_key_missing');
+ const r=await pgiHubCall(key,'/account-info/v3/details');
+ if(!r.data||Number(r.data.portalId)!==PGI_HUB_ID)throw pgiHubError('hubspot_wrong_account');
+ return {hub_id:PGI_HUB_ID,currency:r.data.companyCurrency||null,timezone:r.data.timeZone||null};
+}
+async function pgiHubContact(key,record){
+ await pgiHubVerify(key);
+ const email=typeof record.email==='string'?record.email.trim().toLowerCase():'';
+ if(!email||email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))throw pgiHubError('invalid_email',400);
+ const incoming={pgi_profile:record.profile,pgi_market:record.market,pgi_language:record.language};
+ if(!/^[a-z_]{2,20}$/.test(incoming.pgi_profile)||!/^[A-Z]{2}$/.test(incoming.pgi_market)||!/^[a-z]{2}$/.test(incoming.pgi_language))throw pgiHubError('invalid_fields',400);
+ const path='/crm/v3/objects/contacts/'+encodeURIComponent(email)+'?idProperty=email&properties=email,pgi_profile,pgi_market,pgi_language';
+ let result=await pgiHubCall(key,path);
+ let created=false;
+ if(result.status===404){
+  result=await pgiHubCall(key,'/crm/v3/objects/contacts','POST',{properties:{email,...incoming}});
+  if(result.status===409)result=await pgiHubCall(key,path);else created=true;
+ }
+ const contact=result.data;
+ if(!contact||!String(contact.id||'').match(/^\d{1,30}$/))throw pgiHubError('hubspot_contact_unconfirmed');
+ // An existing contact is never overwritten, including opt-in, lifecycle, owner and existing qualification.
+ if(!created){
+  const existing=contact.properties;
+  if(!existing||typeof existing!=='object')throw pgiHubError('hubspot_contact_unconfirmed');
+  const fill={};
+  for(const [k,v] of Object.entries(incoming))if(existing[k]===null||existing[k]==='')fill[k]=v;
+  if(Object.keys(fill).length){const patched=await pgiHubCall(key,'/crm/v3/objects/contacts/'+encodeURIComponent(contact.id),'PATCH',{properties:fill});if(!patched.data||String(patched.data.id)!==String(contact.id))throw pgiHubError('hubspot_update_unconfirmed')}
+ }
+ return {id:String(contact.id),created};
+}
+async function pgiHubCounts(key){
+ await pgiHubVerify(key);
+ const f=(propertyName,values)=>[{filters:[{propertyName,operator:'IN',values}]}];
+ const reqs=[['contacts','contacts',[]],['companies','companies',[]],['deals','deals',[]],['tickets','tickets',[]],['tasks','tasks',[]],['qualified','contacts',f('pgi_potential',['medium','high'])],['open_deals','deals',f('dealstage',['6653744333','6653744334','6653744335','6653744336','6653744337'])],['won_deals','deals',f('dealstage',['6653744338'])],['open_tickets','tickets',f('hs_pipeline_stage',['6653754598','6653754599','6653754600'])]];
+ // HubSpot search is rate limited; two batches instead of nine simultaneous requests.
+ const out={};
+ for(let i=0;i<reqs.length;i+=3){
+  const group=await Promise.all(reqs.slice(i,i+3).map(async([name,obj,filterGroups])=>{
+   const r=await pgiHubCall(key,'/crm/v3/objects/'+obj+'/search','POST',{limit:1,properties:['hs_object_id'],filterGroups});
+   if(!Number.isSafeInteger(r.data?.total)||r.data.total<0)throw pgiHubError('hubspot_invalid_count');
+   return [name,r.data.total];
+  }));
+  for(const [k,v] of group)out[k]=v;
+ }
+ return out;
+}
+async function pgiHubOwnerEdge(request,env){
+ const u=new URL(request.url);
+ if(u.origin!==PGI_AUTH_ORIGIN)return pgiSafeError(404);
+ const method=request.method;
+ if(!['GET','POST'].includes(method))return pgiSafeError(405);
+ if(method==='POST'&&(request.headers.get('Origin')!==PGI_AUTH_ORIGIN||request.headers.get('Sec-Fetch-Site')==='cross-site'))return pgiSafeError(403);
+ const s=await pgiSession(request);
+ if(s.failed)return pgiSafeError(503,s.response);
+ if(!s.user)return pgiSafeError(401,s.response);
+ if(s.user.email?.toLowerCase()!=='contact.pgi.estate@gmail.com')return pgiSafeError(403,s.response);
+ if(!s.jwt)return pgiSafeError(503,s.response);
+ try{
+  // SQL checks the actual verified administrator, not just the email claim.
+  const gate=await pgiRpc(PGI_DATA_BASE,s.jwt,'pgi_cockpit',{});
+  if(!gate.ok)return pgiSafeError(gate.status===401||gate.status===403?403:503,s.response);
+  const key=env?.HUBSPOT_SERVICE_KEY;
+  if(u.pathname==='/moderation/crm-status'&&method==='GET'){
+   if(!key)return pgiJson({configured:false,connected:false,code:'hubspot_key_missing'},200,s.response);
+   const account=await pgiHubVerify(key);return pgiJson({configured:true,connected:true,...account},200,s.response);
+  }
+  if(method!=='POST')return pgiSafeError(405,s.response);
+  if(u.pathname==='/moderation/crm-refresh'){
+   const body=await pgiBoundedJson(request,512);if(Object.keys(body).length)return pgiSafeError(400,s.response);
+   const counts=await pgiHubCounts(key);
+   const saved=await pgiRpc(PGI_DATA_BASE,s.jwt,'pgi_crm_snapshot',{p_counts:counts});
+   if(!saved.ok)throw pgiHubError('snapshot_not_saved');
+   return pgiJson({updated:true,snapshot:await saved.json()},200,s.response);
+  }
+  if(u.pathname==='/moderation/crm-sync'){
+   const b=await pgiBoundedJson(request,512);
+   if(Object.keys(b).length!==1||!pgiIdValid(b.id))return pgiSafeError(400,s.response);
+   const item=await pgiRpc(PGI_DATA_BASE,s.jwt,'pgi_crm_sync_item',{p_id:b.id});
+   if(!item.ok)return pgiSafeError(item.status===401||item.status===403?403:400,s.response);
+   const row=await item.json();
+   if(row.crm_contact_id)return pgiJson({synced:true,contact_id:row.crm_contact_id,already_synced:true},200,s.response);
+   const contact=await pgiHubContact(key,row);
+   const saved=await pgiRpc(PGI_DATA_BASE,s.jwt,'pgi_crm_sync_mark',{p_id:b.id,p_contact:contact.id});
+   if(!saved.ok)throw pgiHubError('receipt_not_saved');
+   return pgiJson({synced:true,contact_id:contact.id,created:contact.created},200,s.response);
+  }
+  return pgiSafeError(404,s.response);
+ }catch(e){return pgiJson({code:e.hubCode||'crm_error'},e.status===400?400:e.status===429?429:503,s.response)}
+}
