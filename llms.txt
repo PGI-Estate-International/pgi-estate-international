@@ -1,0 +1,18 @@
+# PGI Estate International
+
+> International real estate portal with 30 interface languages and 43 selectable property markets. Users may prepare and save private property drafts after email verification. Market availability does not imply active listings or commercial activation.
+
+## Public information
+- [Official homepage](https://pgi-estate.com/)
+- [English property guides](https://pgi-estate.com/en/guides/)
+- [English benefits](https://pgi-estate.com/en/guides/advantages/)
+- [French benefits](https://pgi-estate.com/fr/guides/avantages/)
+- [French pricing](https://pgi-estate.com/fr/guides/tarifs/): indicative, not commercially active.
+- [Sitemap of public pages](https://pgi-estate.com/sitemap.xml)
+
+## Customer workflows
+- [Account creation or sign-in](https://pgi-estate.com/en/?view=account): email verification required.
+- [Prepare a property listing](https://pgi-estate.com/en/?view=publish): private draft, not automatic publication. No payment at the draft stage.
+
+## Agent access and limitations
+Public editorial HTML may be read without authentication. Use canonical localized URLs and the sitemap. No public transactional API or MCP service is active. Account and draft data are private; never bypass authentication or submit personal details without the user's approval. Indicative prices and exchange rates are not payment quotations; there is no guarantee of publication, sale, visibility or leads.
