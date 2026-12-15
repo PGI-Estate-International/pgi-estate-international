@@ -479,3 +479,7 @@ body .live-header.pgi-home-header{padding-top:54px}
 .pgi-home-header .pgi-top-tagline{position:absolute;top:6px;left:clamp(12px,3vw,32px);right:calc(clamp(12px,3vw,32px) + 56px);min-height:44px;margin:0;padding:0 10px 0 0;box-sizing:border-box;display:flex;align-items:center;color:#79552e;font:500 clamp(13px,1.55vw,19px)/1.22 Georgia,'Times New Roman',serif;letter-spacing:.015em;text-wrap:balance;overflow-wrap:anywhere;border-bottom:1px solid #d5bd98}
 .pgi-home-header .pgi-drawer-toggle{top:5px}
 @media(max-width:430px){.pgi-home-header .pgi-top-tagline{font-size:13px;letter-spacing:0;padding-right:2px}}
+
+/* Self-hosted Marck Script (SIL OFL 1.1); only the top signature uses this face. */
+@font-face{font-family:"Marck Script";src:url("/assets/marck-script.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.pgi-home-header .pgi-top-tagline{font-family:"Marck Script","Segoe Script","Brush Script MT",cursive;font-weight:400}
