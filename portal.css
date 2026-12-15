@@ -420,3 +420,21 @@ body:has(.pgi-home-header) #pgi-search.pgi-quick-search form.live-form>button.go
 .pgi-referral-login,.pgi-referral-privacy{font-size:12px;color:#f6d9b8;text-decoration:underline;text-underline-offset:2px}
 .pgi-referral-login[hidden]{display:none}
 @media(max-width:820px){.pgi-referral-section{grid-template-columns:1fr;gap:13px;margin:14px 0;padding:19px 16px}.pgi-referral-intro h2{font-size:23px}}
+
+/* Listing photo selection and public galleries. */
+.pgi-photo-picker{min-width:0;padding:16px;border:1px solid #d5bd98;background:#faf6ee;border-radius:10px;display:grid;gap:8px;margin:12px 0}
+.pgi-photo-picker h3,.pgi-photo-picker p{margin:0}.pgi-photo-picker label{display:grid;gap:6px;min-width:0}
+.pgi-photo-picker input[type=file]{max-width:100%;width:100%;font-size:14px}
+.pgi-photo-previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr));gap:10px;min-width:0}
+.pgi-photo-preview{border:1px solid #e6dfd3;border-radius:9px;overflow:hidden;background:#fffdf9;display:grid;gap:4px;padding:5px;min-width:0}
+.pgi-photo-preview img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#f0ebe1;border-radius:6px}
+.pgi-photo-preview button{min-width:0;font-size:12px;min-height:36px}
+.pgi-photo-cost,.pgi-photo-price-note{padding:10px 12px;color:#674731;background:#f2e8d8;border-radius:7px;font-weight:650;font-size:14px}
+.pgi-photo-editor{min-width:0}.pgi-gallery-wrap{min-width:0;max-width:100%;margin:12px 0}
+.pgi-card-gallery,.pgi-listing-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;gap:8px;min-width:0;max-width:100%;scrollbar-width:thin;scrollbar-color:#b28a49 #eee6d9;padding-bottom:5px}
+.pgi-card-gallery .pgi-card-photo{flex:0 0 94%;width:94%;min-width:0;max-width:94%;aspect-ratio:4/3;object-fit:cover;margin:0;scroll-snap-align:start}
+.pgi-listing-gallery img,.pgi-listing-gallery img:first-child{flex:0 0 92%;width:92%;min-width:0;max-width:92%;aspect-ratio:4/3;object-fit:contain;background:#f4f0e9;max-height:520px;scroll-snap-align:start}
+.pgi-card-gallery img:only-child,.pgi-listing-gallery img:only-child{flex-basis:100%;width:100%;max-width:100%}
+.pgi-gallery-caption{font-size:12px;color:#674731;margin:4px 0 0;text-align:center}
+.pgi-card-gallery:focus-visible,.pgi-listing-gallery:focus-visible{outline:2px solid #a78a55;outline-offset:3px}
+@media(min-width:900px){.pgi-listing-gallery img,.pgi-listing-gallery img:first-child{flex-basis:68%;width:68%;max-width:68%}}
