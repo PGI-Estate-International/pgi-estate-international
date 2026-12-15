@@ -202,3 +202,9 @@ body:has(.pgi-home-header) .pgi-listing-bubble{background:#713E24;border-color:#
 body:has(.pgi-home-header) .pgi-listing-bubble:hover{background:#9B542B}
 body:has(.pgi-home-header) .pgi-listing-bubble svg{stroke:#E7C88C}
 body:has(.pgi-home-header) .pgi-home-header a:focus-visible,body:has(.pgi-home-header) .pgi-home-section a:focus-visible{outline-color:#B28A49}
+
+/* Seamless original logo: no recoloring, suppress the ivory-on-ivory multiply tint. */
+body:has(.pgi-home-header){--ivory:#F5F0E7;background:var(--ivory)}
+.live-header.pgi-home-header{background:var(--ivory)}
+.pgi-home-header .brand{background:transparent;isolation:auto}
+.pgi-home-header .brand img{background:transparent;filter:none;mix-blend-mode:darken;mask-image:linear-gradient(to right,transparent 0%,#000 3%,#000 97%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 3%,#000 97%,transparent 100%);mask-composite:intersect}
