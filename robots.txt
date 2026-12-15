@@ -1,0 +1,29 @@
+# PGI Estate International - public content may be crawled.
+# Search and answer engines use the common group; authentication is enforced server-side.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /openapi.json
+Disallow: /mcp
+Disallow: /customer-auth/
+Disallow: /customer-drafts
+Disallow: /customer-submissions
+Disallow: /customer-photos
+Disallow: /customer-agent-keys
+Disallow: /customer-overview
+Disallow: /customer-withdraw
+Disallow: /customer-commercial
+Disallow: /customer-crm/
+Disallow: /customer-referral/
+Disallow: /direction-auth/
+Disallow: /moderation
+Disallow: /agent-keys.html
+Disallow: /agent/drafts
+Disallow: /agent/submissions
+Disallow: /agent/photos
+Disallow: /agent/photo-quote
+Disallow: /cockpit.html
+Sitemap: https://pgi-estate.com/sitemap.xml
+Sitemap: https://pgi-estate.com/sitemap-listings.xml
