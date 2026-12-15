@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PGI Estate International",
-    "version": "2026-12-14.3",
-    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents."
+    "version": "2026-12-15.1",
+    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 per extra, maximum 10; online payment inactive. Unpaid additional photos block review."
   },
   "servers": [
     {
@@ -363,7 +363,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Published results or listing"
+            "description": "Published results or listing; photo_count and photo_slots identify public images at /listing-photo/{listing_id}/{slot}.webp. Up to ten slots."
           },
           "400": {
             "description": "Invalid criteria"
@@ -628,7 +628,8 @@
               "pattern": "^[A-Za-z0-9_.:-]+$"
             }
           }
-        ]
+        ],
+        "description": "Creates a private listing draft. Remote agent keys cannot upload photos or pay; use verified browser session for photo upload."
       }
     },
     "/agent/submissions": {
@@ -692,7 +693,8 @@
               "pattern": "^[A-Za-z0-9_.:-]+$"
             }
           }
-        ]
+        ],
+        "description": "Requires explicit review permission. Unpaid additional photos block review; no automatic publication or payment."
       }
     },
     "/customer-overview": {
@@ -739,6 +741,234 @@
           },
           "403": {
             "description": "Not authorized"
+          }
+        }
+      }
+    },
+    "/customer-photos": {
+      "get": {
+        "operationId": "getOwnDraftPhotos",
+        "summary": "Get private photo summary or one image by slot",
+        "security": [
+          {
+            "verifiedBrowserSession": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "draft_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "slot",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Summary when slot omitted; image or null otherwise",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/PhotoSummary"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "image": {
+                          "type": "string",
+                          "contentEncoding": "base64",
+                          "contentMediaType": "image/webp"
+                        }
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request or unpaid supplement"
+          },
+          "401": {
+            "description": "Verified browser session required"
+          },
+          "403": {
+            "description": "Ownership or origin denied"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      },
+      "post": {
+        "operationId": "saveOwnDraftPhoto",
+        "summary": "Store private WebP photo; never charges or publishes",
+        "security": [
+          {
+            "verifiedBrowserSession": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "draft_id",
+                  "slot",
+                  "image"
+                ],
+                "properties": {
+                  "draft_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "slot": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "image": {
+                    "type": "string",
+                    "contentEncoding": "base64",
+                    "contentMediaType": "image/webp",
+                    "maxLength": 200000
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Photo saved privately"
+          },
+          "400": {
+            "description": "Invalid request or unpaid supplement"
+          },
+          "401": {
+            "description": "Verified browser session required"
+          },
+          "403": {
+            "description": "Ownership or origin denied"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      },
+      "delete": {
+        "operationId": "removeOwnDraftPhoto",
+        "summary": "Remove private photo from editable draft",
+        "security": [
+          {
+            "verifiedBrowserSession": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "draft_id",
+                  "slot"
+                ],
+                "properties": {
+                  "draft_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "slot": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Photo removed"
+          },
+          "400": {
+            "description": "Invalid request or unpaid supplement"
+          },
+          "401": {
+            "description": "Verified browser session required"
+          },
+          "403": {
+            "description": "Ownership or origin denied"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      }
+    },
+    "/listing-photo/{listing_id}/{slot}.webp": {
+      "get": {
+        "operationId": "getPublishedPhoto",
+        "summary": "Retrieve a photograph of an approved and currently public listing",
+        "parameters": [
+          {
+            "name": "listing_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "slot",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Public WebP image",
+            "content": {
+              "image/webp": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Photo unavailable or not public"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
           }
         }
       }
@@ -957,6 +1187,60 @@
             "maxLength": 12000
           }
         }
+      },
+      "PhotoSummary": {
+        "type": "object",
+        "properties": {
+          "slots": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "maxItems": 10
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "free_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2
+          },
+          "extra_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 8
+          },
+          "paid_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "amount_due_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Remaining photo charges in EUR cents; each additional unpaid photo costs 200 cents."
+          },
+          "currency": {
+            "const": "EUR"
+          },
+          "max_count": {
+            "const": 10
+          }
+        },
+        "required": [
+          "slots",
+          "count",
+          "free_count",
+          "extra_count",
+          "paid_count",
+          "amount_due_minor",
+          "currency",
+          "max_count"
+        ]
       }
     }
   }
