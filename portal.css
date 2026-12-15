@@ -489,3 +489,11 @@ body .live-header.pgi-home-header{padding-top:54px}
 .pgi-home-header .pgi-top-tagline{font-family:"Mrs Saint Delafield","Marck Script","Segoe Script",cursive;font-weight:400;font-size:clamp(25px,3.4vw,36px);line-height:1;letter-spacing:.015em}
 @media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(20px,6.2vw,29px);line-height:.91;letter-spacing:.01em}}
 .pgi-home-header .pgi-top-tagline:is(:lang(he),:lang(el),:lang(bg)){font-size:clamp(14px,2.1vw,22px);line-height:1.15}
+
+/* Natural quick pen handwriting, only for the existing header tagline. */
+@font-face{font-family:"La Belle Aurore";src:url("/assets/la-belle-aurore.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.pgi-home-header .pgi-top-tagline{font-family:"La Belle Aurore","Marck Script","Segoe Script",cursive;font-weight:400;font-size:clamp(23px,2.7vw,32px);line-height:1;letter-spacing:.025em;word-spacing:.07em}
+.pgi-home-header .pgi-top-tagline>span{display:inline-block;max-width:89%;transform:scaleX(1.12);transform-origin:left center}
+@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(18px,5.25vw,25px);line-height:1;letter-spacing:.01em}.pgi-home-header .pgi-top-tagline>span{max-width:94%;transform:scaleX(1.06)}}
+.pgi-home-header .pgi-top-tagline:is(:lang(he),:lang(el),:lang(bg)){font-family:"Marck Script",cursive,serif;font-size:clamp(14px,2.1vw,22px);line-height:1.15}
+.pgi-home-header .pgi-top-tagline:lang(he)>span{transform-origin:right center}
