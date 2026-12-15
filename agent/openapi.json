@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PGI Estate International",
-    "version": "2026-12-15.1",
+    "version": "2026-12-15.2",
     "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 per extra, maximum 10; online payment inactive. Unpaid additional photos block review."
   },
   "servers": [
@@ -629,7 +629,7 @@
             }
           }
         ],
-        "description": "Creates a private listing draft. Remote agent keys cannot upload photos or pay; use verified browser session for photo upload."
+        "description": "Creates a private listing draft. To upload photos, obtain a key with explicit photo permission and call /agent/photos. Agents cannot pay."
       }
     },
     "/agent/submissions": {
@@ -972,6 +972,163 @@
           }
         }
       }
+    },
+    "/agent/photos": {
+      "post": {
+        "operationId": "agentSavePhoto",
+        "summary": "Upload a private WebP photo to an authorized editable draft",
+        "description": "Explicit photo scope required. Does not publish or charge. Same idempotency key replays the original result.",
+        "security": [
+          {
+            "agentBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9_.:-]+$"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "draft_id",
+                  "slot",
+                  "image"
+                ],
+                "properties": {
+                  "draft_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "slot": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10
+                  },
+                  "image": {
+                    "type": "string",
+                    "contentEncoding": "base64",
+                    "contentMediaType": "image/webp",
+                    "maxLength": 200000
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Server quote snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentPhotoQuote"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request or quota exceeded"
+          },
+          "401": {
+            "description": "Agent key required"
+          },
+          "403": {
+            "description": "Invalid key, missing photo permission, ownership or draft locked"
+          },
+          "409": {
+            "description": "Idempotency key reused for different content"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      }
+    },
+    "/agent/photo-quote": {
+      "post": {
+        "operationId": "agentGetPhotoQuote",
+        "summary": "Calculate the current draft photo quote and return a private review URL",
+        "description": "Explicit photo scope required. Use a new idempotency key for a fresh quote. Payments are not active. The review URL is not a Stripe checkout.",
+        "security": [
+          {
+            "agentBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 100,
+              "pattern": "^[A-Za-z0-9_.:-]+$"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "draft_id"
+                ],
+                "properties": {
+                  "draft_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Server quote snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentPhotoQuote"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request or quota exceeded"
+          },
+          "401": {
+            "description": "Agent key required"
+          },
+          "403": {
+            "description": "Invalid key, missing photo permission, ownership or draft locked"
+          },
+          "409": {
+            "description": "Idempotency key reused for different content"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1241,6 +1398,83 @@
           "currency",
           "max_count"
         ]
+      },
+      "AgentPhotoQuote": {
+        "type": "object",
+        "properties": {
+          "draft_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "slots": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "maxItems": 10
+          },
+          "photo_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "free_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2
+          },
+          "extra_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 8
+          },
+          "paid_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "amount_due_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "photo_total_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "proposed_publication_minor": {
+            "const": 100
+          },
+          "proposed_total_minor": {
+            "type": "integer",
+            "minimum": 100
+          },
+          "currency": {
+            "const": "EUR"
+          },
+          "payment_available": {
+            "const": false
+          },
+          "payment_status": {
+            "enum": [
+              "payment_required_unavailable",
+              "no_photo_balance_due"
+            ]
+          },
+          "review_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Private first-party account quote; sign-in required. Not a checkout URL."
+          },
+          "saved": {
+            "type": "boolean"
+          },
+          "slot": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          }
+        }
       }
     }
   }
