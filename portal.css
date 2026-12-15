@@ -173,7 +173,6 @@ html[dir=rtl] .pgi-home-price{border-radius:10px 0 0 10px}
 /* Patinated gold and warm copper: public homepage only. Preserve the owner cockpit and other routes. */
 body:has(.pgi-home-header){--ivory:#FAF6EE;--beige:#F1E7D7;--gold:#B28A49;--deep:#9B542B;--text:#674731;--ink:#713E24;--line:#DFCEB0;background:var(--ivory);color:var(--text)}
 .live-header.pgi-home-header{background:#FAF6EE}
-.pgi-home-header .brand img{filter:sepia(1) saturate(1.45) hue-rotate(-8deg)}
 .pgi-home-header .pgi-home-tagline{color:#713E24}
 .pgi-home-header .pgi-home-description{color:#765B43}
 .pgi-home-header .pgi-home-price{background:#F2E8D8;border-color:#CFB58B}
@@ -199,10 +198,6 @@ body:has(.pgi-home-header) .pgi-home-benefits,body:has(.pgi-home-header) .pgi-ow
 body:has(.pgi-home-header) .pgi-owner-section>div+div{border-color:#CFB58B}
 body:has(.pgi-home-header) .pgi-home-benefits .live-card,body:has(.pgi-home-header) .pgi-knowledge-grid article,body:has(.pgi-home-header) .pgi-answer-section{background:#FFFCF6;border-color:#DFCEB0}
 body:has(.pgi-home-header) .pgi-home-benefits strong{color:#9B542B}
-body:has(.pgi-home-header) .pgi-fixed-nav{background:#583421;border-top:1px solid #B28A49;box-shadow:0 -8px 26px #48281926}
-body:has(.pgi-home-header) .pgi-fixed-nav a,body:has(.pgi-home-header) .pgi-fixed-nav button{background:#713E24;color:#FFF6E7;border-color:#B28A4945}
-body:has(.pgi-home-header) .pgi-fixed-nav [data-pgi-nav="publish"]{color:#F0D8A5;border-color:#B28A49}
-body:has(.pgi-home-header) .pgi-fixed-nav a:hover,body:has(.pgi-home-header) .pgi-fixed-nav button:hover,body:has(.pgi-home-header) .pgi-fixed-nav [aria-current=page]{background:#8B4C28;box-shadow:inset 0 2px #D8B56A}
 body:has(.pgi-home-header) .pgi-listing-bubble{background:#713E24;border-color:#B28A49;color:#FFF6E7}
 body:has(.pgi-home-header) .pgi-listing-bubble:hover{background:#9B542B}
 body:has(.pgi-home-header) .pgi-listing-bubble svg{stroke:#E7C88C}
