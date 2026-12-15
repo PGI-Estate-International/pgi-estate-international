@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PGI Estate International",
-    "version": "2026-12-15.2",
-    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 per extra, maximum 10; online payment inactive. Unpaid additional photos block review."
+    "version": "2026-12-15.3",
+    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 per extra, maximum 10; online payment inactive. Unpaid additional photos block review. Transaction types include monthly colocation and nightly short stays. Live public results, not selectable markets, indicate actual availability."
   },
   "servers": [
     {
@@ -95,7 +95,9 @@
                 "sale",
                 "rent",
                 "invest",
-                "seasonal"
+                "seasonal",
+                "colocation",
+                "short_stay"
               ]
             }
           },
@@ -1245,7 +1247,9 @@
               "sale",
               "rent",
               "invest",
-              "seasonal"
+              "seasonal",
+              "colocation",
+              "short_stay"
             ]
           },
           "currency": {
