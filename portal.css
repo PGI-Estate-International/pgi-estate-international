@@ -296,15 +296,41 @@ footer.pgi-copyright{background:#dedede;border-top:1px solid #c6c6c6;color:#4141
 .pgi-static-language-options a:hover,.pgi-static-language-options a[aria-current="true"]{background:#eee0c8;color:#563923}
 @media(max-width:430px){.pgi-home-header>nav>.pgi-static-language{min-height:48px;padding:8px}.pgi-static-language summary{font-size:12px}}
 
-/* Gentle, brief marketing emphasis. No movement, opacity changes or layout shift. */
-@keyframes pgi-listing-gold-pulse{
-  0%,100%{box-shadow:0 10px 28px #21150f40,0 0 0 0 rgba(178,138,73,0)}
-  50%{box-shadow:0 10px 28px #21150f40,0 0 0 5px rgba(178,138,73,.24),0 0 15px rgba(214,176,107,.32)}
+
+/* Native links remain the hit targets; decorative layers never consume a click. */
+.live-header.pgi-home-header{position:relative;z-index:3}
+.pgi-home-header>nav>a,.pgi-home-header .pgi-home-price-link,.pgi-home-header .brand{pointer-events:auto;touch-action:manipulation;cursor:pointer}
+.pgi-home-header>nav>a::before,.pgi-home-header>nav>a::after,.pgi-home-header .brand img,.pgi-destination::after{pointer-events:none}
+.pgi-home-header>nav>.pgi-static-language[open]{z-index:30}
+.pgi-listing-bubble[data-pgi-bubble]{border:2px solid #d5ad66;min-height:54px;padding:12px 20px;box-shadow:0 6px 24px #21150f40,0 0 0 1px #e7c88c40 inset;pointer-events:auto}
+.pgi-listing-bubble .pgi-bubble-labels{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;justify-items:center;pointer-events:none}
+.pgi-listing-bubble .pgi-bubble-labels>span{display:block;position:static;grid-area:1/1;min-width:0;white-space:normal;line-height:1.35;pointer-events:none}
+.pgi-listing-bubble .pgi-bubble-action{opacity:1}
+.pgi-listing-bubble .pgi-bubble-price{opacity:0;color:#ffe4ad;font-size:1.18em;letter-spacing:.025em}
+@keyframes pgi-bubble-border-light{
+  0%,24%,100%{border-color:#d5ad66;box-shadow:0 6px 24px #21150f40,0 0 0 1px #e7c88c40 inset}
+  12%{border-color:#ffe8b6;box-shadow:0 6px 24px #21150f40,0 0 12px 2px #e8ba6e90,0 0 0 2px #ffe4ad55 inset}
+}
+@keyframes pgi-bubble-action-turn{
+  0%,43%,100%{opacity:1}
+  49%,94%{opacity:0}
+}
+@keyframes pgi-bubble-price-turn{
+  0%,43%,100%{opacity:0}
+  49%,94%{opacity:1}
 }
 @media (prefers-reduced-motion:no-preference){
- .pgi-listing-bubble[data-pgi-bubble]{animation:pgi-listing-gold-pulse 2s ease-in-out .7s 2}
+ .pgi-listing-bubble[data-pgi-bubble]{animation:pgi-bubble-border-light 14s ease-in-out infinite}
+ .pgi-listing-bubble .pgi-bubble-action{animation:pgi-bubble-action-turn 12s ease-in-out infinite}
+ .pgi-listing-bubble .pgi-bubble-price{animation:pgi-bubble-price-turn 12s ease-in-out infinite}
  .pgi-listing-bubble[data-pgi-bubble]:is(:hover,:focus-visible,:active,.is-dragging){animation:none}
+ .pgi-listing-bubble:is(:hover,:focus-visible,:active,.is-dragging) .pgi-bubble-action{animation:none;opacity:1}
+ .pgi-listing-bubble:is(:hover,:focus-visible,:active,.is-dragging) .pgi-bubble-price{animation:none;opacity:0}
 }
-@media (prefers-reduced-motion:reduce){
+@media(prefers-reduced-motion:reduce){
  .pgi-listing-bubble[data-pgi-bubble]{animation:none;transition:none}
+ .pgi-listing-bubble .pgi-bubble-labels{grid-template-columns:1fr;gap:2px}
+ .pgi-listing-bubble .pgi-bubble-labels>span{grid-area:auto;animation:none;opacity:1}
+ .pgi-listing-bubble .pgi-bubble-price{font-size:.92em}
 }
+@media(max-width:680px){.pgi-listing-bubble[data-pgi-bubble]{min-height:50px;padding:10px 16px;font-size:13px}}
