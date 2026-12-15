@@ -3,6 +3,26 @@
 (()=>{
  const refreshYear=()=>{for(const node of document.querySelectorAll('[data-pgi-year]'))node.textContent=String(new Date().getFullYear())};
  refreshYear();addEventListener('pageshow',refreshYear);document.addEventListener('visibilitychange',refreshYear);
+
+ /* Referral requests use only the authenticated same-origin endpoint. */
+ for(const form of document.querySelectorAll('form[data-pgi-referral]')){
+  if(form.dataset.referralReady)continue;form.dataset.referralReady='true';
+  const lang=form.dataset.pgiReferral,fr=lang==='fr',status=form.querySelector('.pgi-referral-status'),login=form.querySelector('.pgi-referral-login'),button=form.querySelector('button[type=submit]');
+  form.addEventListener('submit',async ev=>{
+   ev.preventDefault();if(!form.reportValidity()||button.disabled)return;
+   const recipient=form.elements.recipient.value.trim();button.disabled=true;login.hidden=true;status.textContent=fr?'Envoi en cours…':'Sending…';
+   try{
+    const r=await fetch('/customer-referral/send',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({recipient,language:lang,ack:form.elements.ack.checked}),signal:AbortSignal.timeout(18000)});
+    if(r.status===401){status.textContent=form.dataset.login;login.hidden=false;return}
+    if(r.status===429){status.textContent=fr?'Le plafond d’invitations est atteint. Réessayez ultérieurement.':'Invitation limit reached. Please try later.';return}
+    if(!r.ok)throw Error('delivery');
+    const data=await r.json();if(data.status!=='accepted')throw Error('delivery');
+    status.textContent=fr?'Votre demande a été prise en compte. Une seule invitation peut être envoyée à cette adresse.':'Your request has been accepted. Only one invitation may be sent to this address.';form.reset();
+   }catch{status.textContent=fr?'L’envoi n’a pas pu être confirmé. Veuillez réessayer ultérieurement.':'Delivery could not be confirmed. Please try again later.'}
+   finally{button.disabled=false}
+  });
+ }
+
  const link=document.querySelector('[data-pgi-bubble]');
  if(!link||link.dataset.dragReady)return;
  link.dataset.dragReady='true';
