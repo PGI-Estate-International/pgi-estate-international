@@ -483,3 +483,9 @@ body .live-header.pgi-home-header{padding-top:54px}
 /* Self-hosted Marck Script (SIL OFL 1.1); only the top signature uses this face. */
 @font-face{font-family:"Marck Script";src:url("/assets/marck-script.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
 .pgi-home-header .pgi-top-tagline{font-family:"Marck Script","Segoe Script","Brush Script MT",cursive;font-weight:400}
+
+/* Flowing pen-signature face, scoped to the top tagline only. */
+@font-face{font-family:"Mrs Saint Delafield";src:url("/assets/mrs-saint-delafield.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.pgi-home-header .pgi-top-tagline{font-family:"Mrs Saint Delafield","Marck Script","Segoe Script",cursive;font-weight:400;font-size:clamp(25px,3.4vw,36px);line-height:1;letter-spacing:.015em}
+@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(20px,6.2vw,29px);line-height:.91;letter-spacing:.01em}}
+.pgi-home-header .pgi-top-tagline:is(:lang(he),:lang(el),:lang(bg)){font-size:clamp(14px,2.1vw,22px);line-height:1.15}
