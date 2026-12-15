@@ -1,0 +1,314 @@
+{
+  "name": "PGI Estate International",
+  "website": "https://pgi-estate.com/",
+  "description": "International property search and moderated listing platform. Selectable markets do not imply active inventory.",
+  "languages": [
+    {
+      "code": "fr",
+      "name": "Français",
+      "home": "https://pgi-estate.com/fr/",
+      "catalogue": "https://pgi-estate.com/fr/annonces/",
+      "guides": "https://pgi-estate.com/fr/guides/",
+      "relocation": "https://pgi-estate.com/fr/guides/demenager-etranger/"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "home": "https://pgi-estate.com/en/",
+      "catalogue": "https://pgi-estate.com/en/listings/",
+      "guides": "https://pgi-estate.com/en/guides/",
+      "relocation": "https://pgi-estate.com/en/guides/move-abroad/"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "home": "https://pgi-estate.com/it/",
+      "catalogue": "https://pgi-estate.com/it/listings/",
+      "guides": "https://pgi-estate.com/it/guides/",
+      "relocation": "https://pgi-estate.com/it/guides/trasferirsi-estero/"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "home": "https://pgi-estate.com/es/",
+      "catalogue": "https://pgi-estate.com/es/listings/",
+      "guides": "https://pgi-estate.com/es/guides/",
+      "relocation": "https://pgi-estate.com/es/guides/mudarse-extranjero/"
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "home": "https://pgi-estate.com/pt/",
+      "catalogue": "https://pgi-estate.com/pt/listings/",
+      "guides": "https://pgi-estate.com/pt/guides/",
+      "relocation": "https://pgi-estate.com/pt/guides/mudar-estrangeiro/"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "home": "https://pgi-estate.com/de/",
+      "catalogue": "https://pgi-estate.com/de/listings/",
+      "guides": "https://pgi-estate.com/de/guides/",
+      "relocation": "https://pgi-estate.com/de/guides/umzug-ins-ausland/"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "home": "https://pgi-estate.com/nl/",
+      "catalogue": "https://pgi-estate.com/nl/listings/",
+      "guides": "https://pgi-estate.com/nl/guides/",
+      "relocation": "https://pgi-estate.com/nl/guides/verhuizen-buitenland/"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "home": "https://pgi-estate.com/pl/",
+      "catalogue": "https://pgi-estate.com/pl/listings/",
+      "guides": "https://pgi-estate.com/pl/guides/",
+      "relocation": "https://pgi-estate.com/pl/guides/przeprowadzka-za-granice/"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά",
+      "home": "https://pgi-estate.com/el/",
+      "catalogue": "https://pgi-estate.com/el/listings/",
+      "guides": "https://pgi-estate.com/el/guides/",
+      "relocation": "https://pgi-estate.com/el/guides/metakomisi-exoteriko/"
+    },
+    {
+      "code": "he",
+      "name": "עברית",
+      "home": "https://pgi-estate.com/he/",
+      "catalogue": "https://pgi-estate.com/he/listings/",
+      "guides": "https://pgi-estate.com/he/guides/",
+      "relocation": "https://pgi-estate.com/he/guides/moving-abroad/"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska",
+      "home": "https://pgi-estate.com/sv/",
+      "catalogue": "https://pgi-estate.com/sv/listings/",
+      "guides": "https://pgi-estate.com/sv/guides/",
+      "relocation": "https://pgi-estate.com/sv/guides/flytta-utomlands/"
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "home": "https://pgi-estate.com/ro/",
+      "catalogue": "https://pgi-estate.com/ro/listings/",
+      "guides": "https://pgi-estate.com/ro/guides/",
+      "relocation": "https://pgi-estate.com/ro/guides/mutare-strainatate/"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština",
+      "home": "https://pgi-estate.com/cs/",
+      "catalogue": "https://pgi-estate.com/cs/listings/",
+      "guides": "https://pgi-estate.com/cs/guides/",
+      "relocation": "https://pgi-estate.com/cs/guides/stehovani-do-zahranici/"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina",
+      "home": "https://pgi-estate.com/sk/",
+      "catalogue": "https://pgi-estate.com/sk/listings/",
+      "guides": "https://pgi-estate.com/sk/guides/",
+      "relocation": "https://pgi-estate.com/sk/guides/stahovanie-do-zahranicia/"
+    },
+    {
+      "code": "da",
+      "name": "Dansk",
+      "home": "https://pgi-estate.com/da/",
+      "catalogue": "https://pgi-estate.com/da/listings/",
+      "guides": "https://pgi-estate.com/da/guides/",
+      "relocation": "https://pgi-estate.com/da/guides/flytte-til-udlandet/"
+    },
+    {
+      "code": "fi",
+      "name": "Suomi",
+      "home": "https://pgi-estate.com/fi/",
+      "catalogue": "https://pgi-estate.com/fi/listings/",
+      "guides": "https://pgi-estate.com/fi/guides/",
+      "relocation": "https://pgi-estate.com/fi/guides/muutto-ulkomaille/"
+    },
+    {
+      "code": "nb",
+      "name": "Norsk bokmål",
+      "home": "https://pgi-estate.com/nb/",
+      "catalogue": "https://pgi-estate.com/nb/listings/",
+      "guides": "https://pgi-estate.com/nb/guides/",
+      "relocation": "https://pgi-estate.com/nb/guides/flytte-til-utlandet/"
+    },
+    {
+      "code": "is",
+      "name": "Íslenska",
+      "home": "https://pgi-estate.com/is/",
+      "catalogue": "https://pgi-estate.com/is/listings/",
+      "guides": "https://pgi-estate.com/is/guides/",
+      "relocation": "https://pgi-estate.com/is/guides/flytja-til-utlanda/"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar",
+      "home": "https://pgi-estate.com/hu/",
+      "catalogue": "https://pgi-estate.com/hu/listings/",
+      "guides": "https://pgi-estate.com/hu/guides/",
+      "relocation": "https://pgi-estate.com/hu/guides/koltozes-kulfoldre/"
+    },
+    {
+      "code": "bg",
+      "name": "Български",
+      "home": "https://pgi-estate.com/bg/",
+      "catalogue": "https://pgi-estate.com/bg/listings/",
+      "guides": "https://pgi-estate.com/bg/guides/",
+      "relocation": "https://pgi-estate.com/bg/guides/premestvane-v-chuzhbina/"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski",
+      "home": "https://pgi-estate.com/hr/",
+      "catalogue": "https://pgi-estate.com/hr/listings/",
+      "guides": "https://pgi-estate.com/hr/guides/",
+      "relocation": "https://pgi-estate.com/hr/guides/preseljenje-u-inozemstvo/"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina",
+      "home": "https://pgi-estate.com/sl/",
+      "catalogue": "https://pgi-estate.com/sl/listings/",
+      "guides": "https://pgi-estate.com/sl/guides/",
+      "relocation": "https://pgi-estate.com/sl/guides/selitev-v-tujino/"
+    },
+    {
+      "code": "et",
+      "name": "Eesti",
+      "home": "https://pgi-estate.com/et/",
+      "catalogue": "https://pgi-estate.com/et/listings/",
+      "guides": "https://pgi-estate.com/et/guides/",
+      "relocation": "https://pgi-estate.com/et/guides/valismaale-kolimine/"
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu",
+      "home": "https://pgi-estate.com/lv/",
+      "catalogue": "https://pgi-estate.com/lv/listings/",
+      "guides": "https://pgi-estate.com/lv/guides/",
+      "relocation": "https://pgi-estate.com/lv/guides/parcelsanas-uz-arzemem/"
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių",
+      "home": "https://pgi-estate.com/lt/",
+      "catalogue": "https://pgi-estate.com/lt/listings/",
+      "guides": "https://pgi-estate.com/lt/guides/",
+      "relocation": "https://pgi-estate.com/lt/guides/persikelimas-i-uzsieni/"
+    },
+    {
+      "code": "ca",
+      "name": "Català",
+      "home": "https://pgi-estate.com/ca/",
+      "catalogue": "https://pgi-estate.com/ca/listings/",
+      "guides": "https://pgi-estate.com/ca/guides/",
+      "relocation": "https://pgi-estate.com/ca/guides/trasllat-estranger/"
+    },
+    {
+      "code": "mt",
+      "name": "Malti",
+      "home": "https://pgi-estate.com/mt/",
+      "catalogue": "https://pgi-estate.com/mt/listings/",
+      "guides": "https://pgi-estate.com/mt/guides/",
+      "relocation": "https://pgi-estate.com/mt/guides/caghliq-lejn-pajjiz-iehor/"
+    },
+    {
+      "code": "ga",
+      "name": "Gaeilge",
+      "home": "https://pgi-estate.com/ga/",
+      "catalogue": "https://pgi-estate.com/ga/listings/",
+      "guides": "https://pgi-estate.com/ga/guides/",
+      "relocation": "https://pgi-estate.com/ga/guides/bogadh-thar-lear/"
+    },
+    {
+      "code": "lb",
+      "name": "Lëtzebuergesch",
+      "home": "https://pgi-estate.com/lb/",
+      "catalogue": "https://pgi-estate.com/lb/listings/",
+      "guides": "https://pgi-estate.com/lb/guides/",
+      "relocation": "https://pgi-estate.com/lb/guides/an-dausland-plenne-ren/"
+    },
+    {
+      "code": "rm",
+      "name": "Rumantsch",
+      "home": "https://pgi-estate.com/rm/",
+      "catalogue": "https://pgi-estate.com/rm/listings/",
+      "guides": "https://pgi-estate.com/rm/guides/",
+      "relocation": "https://pgi-estate.com/rm/guides/midar-a-letranger/"
+    }
+  ],
+  "markets": [
+    "AD",
+    "AT",
+    "AU",
+    "BE",
+    "BG",
+    "BR",
+    "CA",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "MX",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "US",
+    "VA"
+  ],
+  "transaction_types": [
+    "sale",
+    "rent",
+    "invest",
+    "seasonal",
+    "colocation",
+    "short_stay"
+  ],
+  "price_units": {
+    "colocation": "month",
+    "short_stay": "night",
+    "note": "Amounts returned by the API are minor currency units; confirm the displayed period before comparing other rental types."
+  },
+  "public_access": {
+    "catalogue_api": "https://pgi-estate.com/catalog/listings",
+    "openapi": "https://pgi-estate.com/agent/openapi.json",
+    "mcp": "https://pgi-estate.com/agent/mcp",
+    "documentation": "https://pgi-estate.com/developers.html",
+    "editorial_sitemap": "https://pgi-estate.com/sitemap.xml",
+    "live_listings_sitemap": "https://pgi-estate.com/sitemap-listings.xml"
+  },
+  "usage": "Search live results; cite canonical listing URLs; do not infer availability from an empty or unavailable catalogue. No payment or direct publication by external agents. Writes require owner authorization and the documented authentication flow. Do not query or expose private drafts or accounts."
+}
