@@ -480,20 +480,7 @@ body .live-header.pgi-home-header{padding-top:54px}
 .pgi-home-header .pgi-drawer-toggle{top:5px}
 @media(max-width:430px){.pgi-home-header .pgi-top-tagline{font-size:13px;letter-spacing:0;padding-right:2px}}
 
-/* Self-hosted Marck Script (SIL OFL 1.1); only the top signature uses this face. */
-@font-face{font-family:"Marck Script";src:url("/assets/marck-script.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-.pgi-home-header .pgi-top-tagline{font-family:"Marck Script","Segoe Script","Brush Script MT",cursive;font-weight:400}
-
-/* Flowing pen-signature face, scoped to the top tagline only. */
-@font-face{font-family:"Mrs Saint Delafield";src:url("/assets/mrs-saint-delafield.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-.pgi-home-header .pgi-top-tagline{font-family:"Mrs Saint Delafield","Marck Script","Segoe Script",cursive;font-weight:400;font-size:clamp(25px,3.4vw,36px);line-height:1;letter-spacing:.015em}
-@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(20px,6.2vw,29px);line-height:.91;letter-spacing:.01em}}
-.pgi-home-header .pgi-top-tagline:is(:lang(he),:lang(el),:lang(bg)){font-size:clamp(14px,2.1vw,22px);line-height:1.15}
-
-/* Natural quick pen handwriting, only for the existing header tagline. */
-@font-face{font-family:"La Belle Aurore";src:url("/assets/la-belle-aurore.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-.pgi-home-header .pgi-top-tagline{font-family:"La Belle Aurore","Marck Script","Segoe Script",cursive;font-weight:400;font-size:clamp(23px,2.7vw,32px);line-height:1;letter-spacing:.025em;word-spacing:.07em}
-.pgi-home-header .pgi-top-tagline>span{display:inline-block;max-width:89%;transform:scaleX(1.12);transform-origin:left center}
-@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(18px,5.25vw,25px);line-height:1;letter-spacing:.01em}.pgi-home-header .pgi-top-tagline>span{max-width:94%;transform:scaleX(1.06)}}
-.pgi-home-header .pgi-top-tagline:is(:lang(he),:lang(el),:lang(bg)){font-family:"Marck Script",cursive,serif;font-size:clamp(14px,2.1vw,22px);line-height:1.15}
-.pgi-home-header .pgi-top-tagline:lang(he)>span{transform-origin:right center}
+/* Classic, understated typography for the top tagline only. */
+.pgi-home-header .pgi-top-tagline{font-family:Georgia,"Times New Roman",serif;font-style:normal;font-weight:400;font-size:clamp(16px,1.8vw,22px);line-height:1.2;letter-spacing:.025em;word-spacing:.025em}
+.pgi-home-header .pgi-top-tagline>span{display:inline-block;max-width:100%;transform:none}
+@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(14px,3.8vw,18px);line-height:1.2;letter-spacing:.01em}}
