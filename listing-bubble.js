@@ -1,6 +1,8 @@
 /* Draggable, keyboard-accessible listing link. No dependencies or network. */
 'use strict';
 (()=>{
+ const refreshYear=()=>{for(const node of document.querySelectorAll('[data-pgi-year]'))node.textContent=String(new Date().getFullYear())};
+ refreshYear();addEventListener('pageshow',refreshYear);document.addEventListener('visibilitychange',refreshYear);
  const link=document.querySelector('[data-pgi-bubble]');
  if(!link||link.dataset.dragReady)return;
  link.dataset.dragReady='true';
