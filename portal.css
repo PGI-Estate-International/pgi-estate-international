@@ -484,3 +484,8 @@ body .live-header.pgi-home-header{padding-top:54px}
 .pgi-home-header .pgi-top-tagline{font-family:Georgia,"Times New Roman",serif;font-style:normal;font-weight:400;font-size:clamp(16px,1.8vw,22px);line-height:1.2;letter-spacing:.025em;word-spacing:.025em}
 .pgi-home-header .pgi-top-tagline>span{display:inline-block;max-width:100%;transform:none}
 @media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(14px,3.8vw,18px);line-height:1.2;letter-spacing:.01em}}
+
+/* Professional editorial serif, scoped exclusively to the top tagline. */
+@font-face{font-family:"Crimson Text";src:url("/assets/crimson-text.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.pgi-home-header .pgi-top-tagline{font-family:"Crimson Text",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(18px,2.1vw,25px);line-height:1.15;letter-spacing:.025em}
+@media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(15px,4vw,19px);line-height:1.15;letter-spacing:.01em}}
