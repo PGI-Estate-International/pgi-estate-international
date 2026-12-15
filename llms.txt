@@ -26,3 +26,41 @@ Up to 10 photos per listing: the first two are included; each additional photo c
 
 ## Advanced search
 The public API and read-only MCP support location, property type, transaction, currency, budget, min/max area, min/max rooms and bedrooms, keyword, energy class or maximum energy rating, features, photographs, date window, price per square metre and eight sort orders. Monetary API values use minor currency units. Unit-price comparisons require one currency and transaction. A property page exists only for a currently published listing. Do not invent inventory or use private drafts as public listings.
+
+## Language and market discovery
+- [Machine-readable service directory](https://pgi-estate.com/agent/discovery.json): supported locales, markets, live catalogue, guide links and transaction values.
+- Transaction values: `sale`, `rent`, `invest`, `seasonal`, `colocation` (monthly), `short_stay` (nightly). Use the destination country independently of the language.
+- Supported destination codes: AD, AT, AU, BE, BG, BR, CA, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IL, IS, IT, LI, LT, LU, LV, MC, MT, MX, NL, NO, NZ, PL, PT, RO, SE, SI, SK, SM, US, VA. The actual results may be empty; query the catalogue before making availability or price claims.
+- Prefer canonical listing pages on pgi-estate.com; distinguish original listing currency from any indicative conversion. For voice answers, state the price period, currency, place, type and observed availability explicitly.
+
+## Local-language public resources
+- Français (fr): [home](https://pgi-estate.com/fr/) · [catalogue](https://pgi-estate.com/fr/annonces/) · [guides](https://pgi-estate.com/fr/guides/) · [relocation](https://pgi-estate.com/fr/guides/demenager-etranger/)
+- English (en): [home](https://pgi-estate.com/en/) · [catalogue](https://pgi-estate.com/en/listings/) · [guides](https://pgi-estate.com/en/guides/) · [relocation](https://pgi-estate.com/en/guides/move-abroad/)
+- Italiano (it): [home](https://pgi-estate.com/it/) · [catalogue](https://pgi-estate.com/it/listings/) · [guides](https://pgi-estate.com/it/guides/) · [relocation](https://pgi-estate.com/it/guides/trasferirsi-estero/)
+- Español (es): [home](https://pgi-estate.com/es/) · [catalogue](https://pgi-estate.com/es/listings/) · [guides](https://pgi-estate.com/es/guides/) · [relocation](https://pgi-estate.com/es/guides/mudarse-extranjero/)
+- Português (pt): [home](https://pgi-estate.com/pt/) · [catalogue](https://pgi-estate.com/pt/listings/) · [guides](https://pgi-estate.com/pt/guides/) · [relocation](https://pgi-estate.com/pt/guides/mudar-estrangeiro/)
+- Deutsch (de): [home](https://pgi-estate.com/de/) · [catalogue](https://pgi-estate.com/de/listings/) · [guides](https://pgi-estate.com/de/guides/) · [relocation](https://pgi-estate.com/de/guides/umzug-ins-ausland/)
+- Nederlands (nl): [home](https://pgi-estate.com/nl/) · [catalogue](https://pgi-estate.com/nl/listings/) · [guides](https://pgi-estate.com/nl/guides/) · [relocation](https://pgi-estate.com/nl/guides/verhuizen-buitenland/)
+- Polski (pl): [home](https://pgi-estate.com/pl/) · [catalogue](https://pgi-estate.com/pl/listings/) · [guides](https://pgi-estate.com/pl/guides/) · [relocation](https://pgi-estate.com/pl/guides/przeprowadzka-za-granice/)
+- Ελληνικά (el): [home](https://pgi-estate.com/el/) · [catalogue](https://pgi-estate.com/el/listings/) · [guides](https://pgi-estate.com/el/guides/) · [relocation](https://pgi-estate.com/el/guides/metakomisi-exoteriko/)
+- עברית (he): [home](https://pgi-estate.com/he/) · [catalogue](https://pgi-estate.com/he/listings/) · [guides](https://pgi-estate.com/he/guides/) · [relocation](https://pgi-estate.com/he/guides/moving-abroad/)
+- Svenska (sv): [home](https://pgi-estate.com/sv/) · [catalogue](https://pgi-estate.com/sv/listings/) · [guides](https://pgi-estate.com/sv/guides/) · [relocation](https://pgi-estate.com/sv/guides/flytta-utomlands/)
+- Română (ro): [home](https://pgi-estate.com/ro/) · [catalogue](https://pgi-estate.com/ro/listings/) · [guides](https://pgi-estate.com/ro/guides/) · [relocation](https://pgi-estate.com/ro/guides/mutare-strainatate/)
+- Čeština (cs): [home](https://pgi-estate.com/cs/) · [catalogue](https://pgi-estate.com/cs/listings/) · [guides](https://pgi-estate.com/cs/guides/) · [relocation](https://pgi-estate.com/cs/guides/stehovani-do-zahranici/)
+- Slovenčina (sk): [home](https://pgi-estate.com/sk/) · [catalogue](https://pgi-estate.com/sk/listings/) · [guides](https://pgi-estate.com/sk/guides/) · [relocation](https://pgi-estate.com/sk/guides/stahovanie-do-zahranicia/)
+- Dansk (da): [home](https://pgi-estate.com/da/) · [catalogue](https://pgi-estate.com/da/listings/) · [guides](https://pgi-estate.com/da/guides/) · [relocation](https://pgi-estate.com/da/guides/flytte-til-udlandet/)
+- Suomi (fi): [home](https://pgi-estate.com/fi/) · [catalogue](https://pgi-estate.com/fi/listings/) · [guides](https://pgi-estate.com/fi/guides/) · [relocation](https://pgi-estate.com/fi/guides/muutto-ulkomaille/)
+- Norsk bokmål (nb): [home](https://pgi-estate.com/nb/) · [catalogue](https://pgi-estate.com/nb/listings/) · [guides](https://pgi-estate.com/nb/guides/) · [relocation](https://pgi-estate.com/nb/guides/flytte-til-utlandet/)
+- Íslenska (is): [home](https://pgi-estate.com/is/) · [catalogue](https://pgi-estate.com/is/listings/) · [guides](https://pgi-estate.com/is/guides/) · [relocation](https://pgi-estate.com/is/guides/flytja-til-utlanda/)
+- Magyar (hu): [home](https://pgi-estate.com/hu/) · [catalogue](https://pgi-estate.com/hu/listings/) · [guides](https://pgi-estate.com/hu/guides/) · [relocation](https://pgi-estate.com/hu/guides/koltozes-kulfoldre/)
+- Български (bg): [home](https://pgi-estate.com/bg/) · [catalogue](https://pgi-estate.com/bg/listings/) · [guides](https://pgi-estate.com/bg/guides/) · [relocation](https://pgi-estate.com/bg/guides/premestvane-v-chuzhbina/)
+- Hrvatski (hr): [home](https://pgi-estate.com/hr/) · [catalogue](https://pgi-estate.com/hr/listings/) · [guides](https://pgi-estate.com/hr/guides/) · [relocation](https://pgi-estate.com/hr/guides/preseljenje-u-inozemstvo/)
+- Slovenščina (sl): [home](https://pgi-estate.com/sl/) · [catalogue](https://pgi-estate.com/sl/listings/) · [guides](https://pgi-estate.com/sl/guides/) · [relocation](https://pgi-estate.com/sl/guides/selitev-v-tujino/)
+- Eesti (et): [home](https://pgi-estate.com/et/) · [catalogue](https://pgi-estate.com/et/listings/) · [guides](https://pgi-estate.com/et/guides/) · [relocation](https://pgi-estate.com/et/guides/valismaale-kolimine/)
+- Latviešu (lv): [home](https://pgi-estate.com/lv/) · [catalogue](https://pgi-estate.com/lv/listings/) · [guides](https://pgi-estate.com/lv/guides/) · [relocation](https://pgi-estate.com/lv/guides/parcelsanas-uz-arzemem/)
+- Lietuvių (lt): [home](https://pgi-estate.com/lt/) · [catalogue](https://pgi-estate.com/lt/listings/) · [guides](https://pgi-estate.com/lt/guides/) · [relocation](https://pgi-estate.com/lt/guides/persikelimas-i-uzsieni/)
+- Català (ca): [home](https://pgi-estate.com/ca/) · [catalogue](https://pgi-estate.com/ca/listings/) · [guides](https://pgi-estate.com/ca/guides/) · [relocation](https://pgi-estate.com/ca/guides/trasllat-estranger/)
+- Malti (mt): [home](https://pgi-estate.com/mt/) · [catalogue](https://pgi-estate.com/mt/listings/) · [guides](https://pgi-estate.com/mt/guides/) · [relocation](https://pgi-estate.com/mt/guides/caghliq-lejn-pajjiz-iehor/)
+- Gaeilge (ga): [home](https://pgi-estate.com/ga/) · [catalogue](https://pgi-estate.com/ga/listings/) · [guides](https://pgi-estate.com/ga/guides/) · [relocation](https://pgi-estate.com/ga/guides/bogadh-thar-lear/)
+- Lëtzebuergesch (lb): [home](https://pgi-estate.com/lb/) · [catalogue](https://pgi-estate.com/lb/listings/) · [guides](https://pgi-estate.com/lb/guides/) · [relocation](https://pgi-estate.com/lb/guides/an-dausland-plenne-ren/)
+- Rumantsch (rm): [home](https://pgi-estate.com/rm/) · [catalogue](https://pgi-estate.com/rm/listings/) · [guides](https://pgi-estate.com/rm/guides/) · [relocation](https://pgi-estate.com/rm/guides/midar-a-letranger/)
