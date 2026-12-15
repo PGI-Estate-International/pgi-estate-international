@@ -398,3 +398,7 @@ body .pgi-guide-footer,body:has(.pgi-home-header) .pgi-guide-footer{padding-bloc
 .pgi-home-header>.pgi-home-intro[data-pgi-scene]::before{opacity:.69;mask-image:linear-gradient(to right,transparent 0%,#000 34%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 15%,#000 85%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 34%,#000 80%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 15%,#000 85%,transparent 100%);mask-composite:intersect;image-rendering:auto;filter:none}
 .pgi-home-header>.pgi-home-intro[data-pgi-scene]>.pgi-home-tagline,.pgi-home-header>.pgi-home-intro[data-pgi-scene]>.pgi-home-description{text-shadow:0 1px 3px #f5f0e7,0 0 8px #f5f0e7}
 @media(max-width:430px){.pgi-home-header>.pgi-home-intro[data-pgi-scene]::before{opacity:.64}}
+
+/* Homepage search action: same patinated gold as the subscription buttons. */
+body:has(.pgi-home-header) #pgi-search.pgi-quick-search form.live-form>button.gold[type="submit"]{background:linear-gradient(135deg,#e6cc98,#c5a165);color:#40301d;border-color:#b18b49}
+body:has(.pgi-home-header) #pgi-search.pgi-quick-search form.live-form>button.gold[type="submit"]:is(:hover,:focus-visible){background:#d7b678;color:#40301d;border-color:#98733b}
