@@ -16,10 +16,10 @@
  const restore=()=>{if(!saved)return;const b=bounds();place(gap+saved.x*(b.maxX-gap),gap+saved.y*(b.maxY-gap))};
  restore();
  addEventListener('resize',restore,{passive:true});addEventListener('orientationchange',restore,{passive:true});
- link.addEventListener('pointerdown',ev=>{if(!ev.isPrimary||ev.button!==0)return;const r=link.getBoundingClientRect();drag={id:ev.pointerId,startX:ev.clientX,startY:ev.clientY,left:r.left,top:r.top,moved:false};suppress=false;try{link.setPointerCapture(ev.pointerId)}catch{}});
- link.addEventListener('pointermove',ev=>{if(!drag||drag.id!==ev.pointerId)return;const dx=ev.clientX-drag.startX,dy=ev.clientY-drag.startY;if(!drag.moved&&Math.hypot(dx,dy)<7)return;drag.moved=true;suppress=true;link.classList.add('is-dragging');ev.preventDefault();place(drag.left+dx,drag.top+dy)},{passive:false});
+ link.addEventListener('pointerdown',ev=>{if(!ev.isPrimary||ev.button!==0)return;const r=link.getBoundingClientRect();drag={id:ev.pointerId,startX:ev.clientX,startY:ev.clientY,left:r.left,top:r.top,moved:false};suppress=false;});
+ window.addEventListener('pointermove',ev=>{if(!drag||drag.id!==ev.pointerId)return;const dx=ev.clientX-drag.startX,dy=ev.clientY-drag.startY;if(!drag.moved&&Math.hypot(dx,dy)<7)return;if(!drag.moved){drag.moved=true;suppress=true;try{link.setPointerCapture(ev.pointerId)}catch{}}link.classList.add('is-dragging');ev.preventDefault();place(drag.left+dx,drag.top+dy)},{passive:false});
  const finish=ev=>{if(!drag||drag.id!==ev.pointerId)return;if(drag.moved)store();drag=null;link.classList.remove('is-dragging');try{link.releasePointerCapture(ev.pointerId)}catch{}};
- link.addEventListener('pointerup',finish);link.addEventListener('pointercancel',finish);link.addEventListener('lostpointercapture',finish);
+ window.addEventListener('pointerup',finish);window.addEventListener('pointercancel',finish);link.addEventListener('lostpointercapture',finish);
  link.addEventListener('click',ev=>{if(suppress&&ev.detail!==0){ev.preventDefault();ev.stopImmediatePropagation();suppress=false}},true);
  link.addEventListener('dragstart',ev=>ev.preventDefault());
  link.addEventListener('keydown',ev=>{if(!ev.altKey||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(ev.key))return;ev.preventDefault();const r=link.getBoundingClientRect(),dx=ev.key==='ArrowLeft'?-24:ev.key==='ArrowRight'?24:0,dy=ev.key==='ArrowUp'?-24:ev.key==='ArrowDown'?24:0;place(r.left+dx,r.top+dy);store()});
