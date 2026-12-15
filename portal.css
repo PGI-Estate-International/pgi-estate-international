@@ -489,3 +489,6 @@ body .live-header.pgi-home-header{padding-top:54px}
 @font-face{font-family:"Crimson Text";src:url("/assets/crimson-text.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
 .pgi-home-header .pgi-top-tagline{font-family:"Crimson Text",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(18px,2.1vw,25px);line-height:1.15;letter-spacing:.025em}
 @media(max-width:600px){.pgi-home-header .pgi-top-tagline{font-size:clamp(15px,4vw,19px);line-height:1.15;letter-spacing:.01em}}
+
+/* Center the tagline relative to the header, with equal clearance for the menu. */
+.pgi-home-header .pgi-top-tagline{left:calc(clamp(12px,3vw,32px) + 56px);right:calc(clamp(12px,3vw,32px) + 56px);justify-content:center;text-align:center;padding:0;}
