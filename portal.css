@@ -438,3 +438,6 @@ body:has(.pgi-home-header) #pgi-search.pgi-quick-search form.live-form>button.go
 .pgi-gallery-caption{font-size:12px;color:#674731;margin:4px 0 0;text-align:center}
 .pgi-card-gallery:focus-visible,.pgi-listing-gallery:focus-visible{outline:2px solid #a78a55;outline-offset:3px}
 @media(min-width:900px){.pgi-listing-gallery img,.pgi-listing-gallery img:first-child{flex-basis:68%;width:68%;max-width:68%}}
+
+/* Prominent country selector, only in the home search form. */
+.pgi-quick-search .live-form>.pgi-destination-choice{grid-column:1/-1;display:grid;gap:8px;min-width:0;padding:14px 16px;background:#faf6ee;border:1px solid #d5bd98;border-radius:10px;color:#523d29;font-size:clamp(15px,2vw,18px);font-weight:650;line-height:1.35}.pgi-quick-search .pgi-destination-choice select{width:100%;min-width:0;min-height:48px;margin:0;font-size:16px;background-color:#fffdf9;color:#3e3024;border-color:#bc9c69}.pgi-quick-search .pgi-destination-hint{font-size:12px;font-weight:450;color:#735d48;line-height:1.4}.pgi-quick-search .pgi-destination-choice select:focus-visible{outline:2px solid #a87f43;outline-offset:2px}@media(max-width:600px){.pgi-quick-search .live-form>.pgi-destination-choice{padding:10px 12px}}
