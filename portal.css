@@ -492,3 +492,7 @@ body .live-header.pgi-home-header{padding-top:54px}
 
 /* Center the tagline relative to the header, with equal clearance for the menu. */
 .pgi-home-header .pgi-top-tagline{left:calc(clamp(12px,3vw,32px) + 56px);right:calc(clamp(12px,3vw,32px) + 56px);justify-content:center;text-align:center;padding:0;}
+
+/* Slightly wider professional serif; only the centered tagline changes. */
+@font-face{font-family:"Merriweather";src:url("/assets/merriweather-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+.pgi-home-header .pgi-top-tagline{font-family:"Merriweather","Crimson Text",Georgia,"Times New Roman",serif;font-weight:400;font-style:normal;letter-spacing:.025em}
