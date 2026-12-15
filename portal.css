@@ -169,3 +169,41 @@ html{scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom))}
 @media(max-width:820px){.live-header.pgi-home-header{grid-template-columns:minmax(125px,175px) minmax(0,1fr);gap:10px 15px}.pgi-home-header .brand img{max-width:175px}.pgi-home-intro{padding:3px 0}.pgi-home-tagline{font-size:clamp(20px,3.8vw,29px)}.pgi-home-price{grid-column:1/-1;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:2px 12px;border-inline-start:0;border-top:1px solid #d5c7aa;background:#f3efe3;border-radius:10px;padding:8px 12px}.pgi-home-price-kicker{grid-column:1;grid-row:1}.pgi-home-price-duration{grid-column:1;grid-row:2}.pgi-home-price-value{grid-column:2;grid-row:1/3;font-size:30px}.pgi-home-price-link{grid-column:3;grid-row:1/3}.pgi-home-header>nav{justify-content:flex-start;gap:5px}}
 @media(max-width:430px){.live-header.pgi-home-header{grid-template-columns:112px minmax(0,1fr);gap:8px;padding:10px 12px}.pgi-home-header .brand img{max-width:112px}.pgi-home-tagline{font-size:21px;margin-bottom:5px}.pgi-home-description{font-size:12px;line-height:1.4}.pgi-home-price{gap:2px 8px;padding:8px 10px}.pgi-home-price-value{font-size:27px}.pgi-home-price-link{font-size:12px}.pgi-home-price-duration{font-size:11px}.pgi-home-price-kicker{font-size:10px}.pgi-home-header>nav{gap:3px}}
 html[dir=rtl] .pgi-home-price{border-radius:10px 0 0 10px}
+
+/* Patinated gold and warm copper: public homepage only. Preserve the owner cockpit and other routes. */
+body:has(.pgi-home-header){--ivory:#FAF6EE;--beige:#F1E7D7;--gold:#B28A49;--deep:#9B542B;--text:#674731;--ink:#713E24;--line:#DFCEB0;background:var(--ivory);color:var(--text)}
+.live-header.pgi-home-header{background:#FAF6EE}
+.pgi-home-header .brand img{filter:sepia(1) saturate(1.45) hue-rotate(-8deg)}
+.pgi-home-header .pgi-home-tagline{color:#713E24}
+.pgi-home-header .pgi-home-description{color:#765B43}
+.pgi-home-header .pgi-home-price{background:#F2E8D8;border-color:#CFB58B}
+.pgi-home-header .pgi-home-price-value{color:#A57838}
+.pgi-home-header .pgi-home-price-kicker,.pgi-home-header .pgi-home-price-duration{color:#765B43}
+.pgi-home-header .pgi-home-price-link{color:#80502D}
+.pgi-home-header>nav{border-color:#DFCEB0}
+.pgi-home-header>nav>a.plain:hover{background:#F0E4D2}
+body:has(.pgi-home-header) .gold,body:has(.pgi-home-header) .pgi-home-header>nav .gold{background:#9B542B;border-color:#9B542B;color:#FFF9F0}
+body:has(.pgi-home-header) .outline{border-color:#B28A49;color:#713E24}
+body:has(.pgi-home-header) .pgi-home-hero{background:linear-gradient(90deg,rgba(60,33,19,.88),rgba(83,46,26,.55) 65%,rgba(83,46,26,.15)),url('/assets/hero.webp') center/cover}
+body:has(.pgi-home-header) .pgi-hero-kicker{color:#F0D8A5}
+body:has(.pgi-home-header) .pgi-hero-primary{background:#D8B56A;color:#472917}
+body:has(.pgi-home-header) .pgi-hero-secondary{background:#713E24C9;border-color:#D8B56A;color:#FFF9F0}
+body:has(.pgi-home-header) .pgi-quick-search{border-color:#D7C2A0;background:#FFFCF6;box-shadow:0 12px 36px #713E2412}
+body:has(.pgi-home-header) .pgi-project-tab{background:#FAF6EE;color:#713E24;border-color:#DFCEB0}
+body:has(.pgi-home-header) .pgi-project-tab[aria-current=page],body:has(.pgi-home-header) .pgi-project-tab:hover{background:#9B542B;border-color:#9B542B;color:#FFF9F0}
+body:has(.pgi-home-header) .pgi-home-section h2,body:has(.pgi-home-header) .pgi-owner-section h3,body:has(.pgi-home-header) .pgi-knowledge-grid h3,body:has(.pgi-home-header) .pgi-answer-section summary,body:has(.pgi-home-header) .pgi-category-link,body:has(.pgi-home-header) .pgi-text-link,body:has(.pgi-home-header) .pgi-fx-collapsible summary{color:#713E24}
+body:has(.pgi-home-header) .pgi-category-link{border-color:#DFCEB0;background:#FFFCF6}
+body:has(.pgi-home-header) .pgi-category-link:after{color:#B28A49}
+body:has(.pgi-home-header) .pgi-destination:after{background:linear-gradient(0deg,#482819D9,transparent 70%)}
+body:has(.pgi-home-header) .pgi-home-benefits,body:has(.pgi-home-header) .pgi-owner-section,body:has(.pgi-home-header) .pgi-guide-footer{background:#F2E8D8;border-color:#DFCEB0}
+body:has(.pgi-home-header) .pgi-owner-section>div+div{border-color:#CFB58B}
+body:has(.pgi-home-header) .pgi-home-benefits .live-card,body:has(.pgi-home-header) .pgi-knowledge-grid article,body:has(.pgi-home-header) .pgi-answer-section{background:#FFFCF6;border-color:#DFCEB0}
+body:has(.pgi-home-header) .pgi-home-benefits strong{color:#9B542B}
+body:has(.pgi-home-header) .pgi-fixed-nav{background:#583421;border-top:1px solid #B28A49;box-shadow:0 -8px 26px #48281926}
+body:has(.pgi-home-header) .pgi-fixed-nav a,body:has(.pgi-home-header) .pgi-fixed-nav button{background:#713E24;color:#FFF6E7;border-color:#B28A4945}
+body:has(.pgi-home-header) .pgi-fixed-nav [data-pgi-nav="publish"]{color:#F0D8A5;border-color:#B28A49}
+body:has(.pgi-home-header) .pgi-fixed-nav a:hover,body:has(.pgi-home-header) .pgi-fixed-nav button:hover,body:has(.pgi-home-header) .pgi-fixed-nav [aria-current=page]{background:#8B4C28;box-shadow:inset 0 2px #D8B56A}
+body:has(.pgi-home-header) .pgi-listing-bubble{background:#713E24;border-color:#B28A49;color:#FFF6E7}
+body:has(.pgi-home-header) .pgi-listing-bubble:hover{background:#9B542B}
+body:has(.pgi-home-header) .pgi-listing-bubble svg{stroke:#E7C88C}
+body:has(.pgi-home-header) .pgi-home-header a:focus-visible,body:has(.pgi-home-header) .pgi-home-section a:focus-visible{outline-color:#B28A49}
