@@ -4,11 +4,23 @@ const PGI_HUB_URL='https://api.hubapi.com';
 const pgiHubError=(code,status=503)=>Object.assign(Error(code),{hubCode:code,status});
 async function pgiHubCall(key,path,method='GET',body){
  if(!path.startsWith('/')||path.startsWith('//'))throw pgiHubError('invalid_path');
- let r;
- try{r=await fetch(PGI_HUB_URL+path,{method,headers:{Authorization:'Bearer '+key,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),redirect:'error',cache:'no-store',signal:AbortSignal.timeout(7000)})}catch{throw pgiHubError('hubspot_unreachable')}
- if(r.status===404||r.status===409)return {status:r.status,data:null};
- if(!r.ok)throw pgiHubError(r.status===401||r.status===403?'hubspot_permissions':r.status===429?'hubspot_rate_limit':'hubspot_unavailable',r.status===429?429:503);
- try{return {status:r.status,data:await r.json()}}catch{throw pgiHubError('hubspot_invalid_response')}
+ const token=typeof key==='string'?key.trim():'';
+ if(token.length<20||token.length>512||!/^[\x21-\x7e]+$/.test(token))throw pgiHubError('hubspot_key_invalid');
+ // Workers with older compatibility dates reject redirect:"error" before a network call.
+ // Manual mode plus explicit 3xx rejection never forwards the Bearer token.
+ const readOnly=method==='GET'||(method==='POST'&&/^\/crm\/v3\/objects\/[a-z_]+\/search$/.test(path));
+ for(let attempt=0;attempt<(readOnly?2:1);attempt++){
+  let r;
+  const signal=AbortSignal.timeout(7500);
+  try{r=await fetch(PGI_HUB_URL+path,{method,headers:{Authorization:'Bearer '+token,Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),redirect:'manual',cache:'no-store',signal})}
+  catch{if(readOnly&&attempt===0){await new Promise(resolve=>setTimeout(resolve,300));continue}throw pgiHubError(signal.aborted?'hubspot_timeout':'hubspot_unreachable')}
+  if(r.status>=300&&r.status<400){await r.body?.cancel().catch(()=>{});throw pgiHubError('hubspot_redirect')}
+  if(r.status===404||r.status===409){await r.body?.cancel().catch(()=>{});return {status:r.status,data:null}}
+  if(readOnly&&attempt===0&&[502,503,504].includes(r.status)&&!r.headers.has('Retry-After')){await r.body?.cancel().catch(()=>{});await new Promise(resolve=>setTimeout(resolve,300));continue}
+  if(!r.ok){await r.body?.cancel().catch(()=>{});throw pgiHubError(r.status===401||r.status===403?'hubspot_permissions':r.status===429?'hubspot_rate_limit':'hubspot_unavailable',r.status===429?429:503)}
+  try{return {status:r.status,data:await r.json()}}catch{throw pgiHubError(signal.aborted?'hubspot_timeout':'hubspot_invalid_response')}
+ }
+ throw pgiHubError('hubspot_unreachable');
 }
 async function pgiHubVerify(key){
  if(typeof key!=='string'||key.length<20||key.length>512)throw pgiHubError('hubspot_key_missing');
