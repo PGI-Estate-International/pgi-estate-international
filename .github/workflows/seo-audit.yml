@@ -1,0 +1,46 @@
+name: SEO and agent discovery
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'core/**'
+      - 'scripts/**'
+      - 'agent/**'
+      - 'robots.txt'
+      - 'llms.txt'
+      - 'sitemap.xml'
+      - '.github/workflows/seo-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: seo-audit-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test core/seo-sitemap.test.mjs
+      - run: npm run build
+      - run: node scripts/seo-audit.mjs
+  public-production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/seo-audit.mjs --live
+        if: github.event_name != 'workflow_dispatch'
+      - run: node scripts/seo-audit.mjs --live --all
+        if: github.event_name == 'workflow_dispatch'

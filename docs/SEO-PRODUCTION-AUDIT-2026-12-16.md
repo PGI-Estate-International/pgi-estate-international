@@ -1,0 +1,5 @@
+# SEO production audit — 2026-12-16
+
+No changes to CSS, public UI, payment, account data or analytics. The audit is independent of database regression tests; it reports failures rather than hiding them. On push it validates the generated build and samples the deployed site. A manual workflow dispatch checks every canonical sitemap URL, capped at 1500, with at most three parallel requests. No credentials, scheduled tasks or paid APIs. Production remains separate from the repository build; never deploy an older GitHub bundle over the live Worker without reconciling its changes and passing all relevant checks.
+
+Checks: XML URLs and duplicates, public-only canonical URLs, hreflang reciprocity, HTTP status, canonical and robots directives, title, description, HTML language, JSON-LD syntax, discovery file accessibility. A warning is a review item, not an indexing guarantee. IndexNow remains subject to its own throttling and acceptance. A catalogue with no public inventory is not promoted into the sitemap. No fake listings, AI-generated hidden content or search ranking guarantees.
