@@ -17,7 +17,21 @@ async function pgiHubCall(key,path,method='GET',body){
   if(r.status>=300&&r.status<400){await r.body?.cancel().catch(()=>{});throw pgiHubError('hubspot_redirect')}
   if(r.status===404||r.status===409){await r.body?.cancel().catch(()=>{});return {status:r.status,data:null}}
   if(readOnly&&attempt===0&&[502,503,504].includes(r.status)&&!r.headers.has('Retry-After')){await r.body?.cancel().catch(()=>{});await new Promise(resolve=>setTimeout(resolve,300));continue}
-  if(!r.ok){await r.body?.cancel().catch(()=>{});throw pgiHubError(r.status===401||r.status===403?'hubspot_permissions':r.status===429?'hubspot_rate_limit':'hubspot_unavailable',r.status===429?429:503)}
+  if(!r.ok){
+   if(r.status===401||r.status===403){
+    // Diagnostic strictly allowlisted: never forward provider messages, request URLs, tokens or CRM data.
+    let payload=null;try{payload=await r.json()}catch{}
+    const scopes=new Set();
+    for(const entry of [payload,...(Array.isArray(payload?.errors)?payload.errors.slice(0,20):[])]){
+     for(const field of ['requiredScopes','requiredGranularScopes','missingScopes']){
+      const values=entry?.context?.[field];if(Array.isArray(values))for(const v of values.slice(0,20))if(typeof v==='string'&&/^[a-zA-Z0-9._:-]{1,120}$/.test(v))scopes.add(v);
+     }
+    }
+    const route=path.startsWith('/account-info/')?'account_details':path.match(/^\/crm\/v3\/objects\/(contacts|companies|deals|tickets|tasks)(?:[/?]|$)/)?.[1]||'crm';
+    throw Object.assign(pgiHubError(r.status===401?'hubspot_unauthorized':'hubspot_permissions'),{upstreamStatus:r.status,operation:route,requiredScopes:[...scopes].slice(0,20)});
+   }
+   await r.body?.cancel().catch(()=>{});throw pgiHubError(r.status===429?'hubspot_rate_limit':'hubspot_unavailable',r.status===429?429:503)
+  }
   try{return {status:r.status,data:await r.json()}}catch{throw pgiHubError(signal.aborted?'hubspot_timeout':'hubspot_invalid_response')}
  }
  throw pgiHubError('hubspot_unreachable');
@@ -110,7 +124,7 @@ async function pgiHubOwnerEdge(request,env){
    return pgiJson({synced:true,contact_id:contact.id,created:contact.created},200,s.response);
   }
   return pgiSafeError(404,s.response);
- }catch(e){return pgiJson({code:e.hubCode||'crm_error'},e.status===400?400:e.status===429?429:503,s.response)}
+ }catch(e){return pgiJson({code:e.hubCode||'crm_error',...(e.upstreamStatus===401||e.upstreamStatus===403?{upstream_status:e.upstreamStatus,operation:e.operation,required_scopes:e.requiredScopes||[]}: {})},e.status===400?400:e.status===429?429:503,s.response)}
 }
 
 async function pgiHubVerifiedAccount(key,row){await pgiHubVerify(key);const email=typeof row.email==='string'?row.email.trim().toLowerCase():'';if(!email||email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)||email==='contact.pgi.estate@gmail.com')throw pgiHubError('invalid_email',400);const path='/crm/v3/objects/contacts/'+encodeURIComponent(email)+'?idProperty=email&properties=email';let r=await pgiHubCall(key,path);if(r.status===404){r=await pgiHubCall(key,'/crm/v3/objects/contacts','POST',{properties:{email}});if(r.status===409)r=await pgiHubCall(key,path)}if(!r.data||!/^\d{1,30}$/.test(String(r.data.id||''))||String(r.data.properties?.email||'').toLowerCase()!==email)throw pgiHubError('hubspot_contact_unconfirmed');return String(r.data.id)}
