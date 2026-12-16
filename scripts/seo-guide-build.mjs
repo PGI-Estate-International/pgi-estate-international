@@ -2,6 +2,7 @@
 import {readFile,mkdir,writeFile,readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {pgiParseGuideData,pgiCreateGuideEngine} from '../core/seo-guides.mjs';
+import {localizedSitemap} from '../core/seo-sitemap.mjs';
 const texts=await Promise.all(['west','central','north','east'].map(x=>readFile('core/seo-guides-'+x+'.txt','utf8')));
 const ui=await readFile('core/seo-guide-ui.txt','utf8'),locales=JSON.parse(await readFile('core/public-locales.json','utf8')),market=JSON.parse(await readFile('core/local-market-copy.json','utf8'));
 const engine=pgiCreateGuideEngine(pgiParseGuideData(texts,ui,locales,market));
@@ -14,5 +15,5 @@ for(const entry of await readdir('dist',{withFileTypes:true})){
  const p=join('dist',entry.name,'index.html'),html=await readFile(p,'utf8');await writeFile(p,engine.decorate(html,lang,c?c.toUpperCase():market[lang].defaultCountry,'/'+entry.name+'/'));
 }
 for(const path of engine.allPaths()){const match=engine.match(path);if(!match)throw Error('guide_path_invalid');const folder=join('dist',path.slice(1));await mkdir(folder,{recursive:true});await writeFile(join(folder,'index.html'),engine.render(match.l,match.i));}
-const sitemap=await readFile('dist/sitemap.xml','utf8');await writeFile('dist/sitemap.xml',sitemap.replace('</urlset>',engine.allPaths().map(path=>'<url><loc>https://pgi-estate.com'+path+'</loc></url>').join('')+'</urlset>'));
+await writeFile('dist/sitemap.xml',localizedSitemap({languages:Object.keys(locales),guidePaths:engine.allPaths(),matchGuide:path=>engine.match(path)}));
 console.log('Added '+engine.allPaths().length+' localized editorial URLs and floating listing link.');
