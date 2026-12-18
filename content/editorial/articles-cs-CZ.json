@@ -1,0 +1,954 @@
+[
+  {
+    "id": 1,
+    "slug": "prodej-bytu-bez-realitky",
+    "title": "Jak prodat byt bez realitní kanceláře",
+    "metaTitle": "Prodej bytu bez realitky: příprava a výběr nabídky",
+    "description": "Připravte podklady k bytu, shromážděte písemné nabídky a domluvte podmínky bezpečného předání.",
+    "keywords": [
+      "prodej bytu bez realitky",
+      "prodej od majitele",
+      "příprava prohlídky bytu"
+    ],
+    "intro": "Zájemce o byt v Brně často porovnává více jednotek v jediném domě. Pomůže mu konkrétní odpověď o stavu domu a termínu předání, ne obecný slib, že byt je ihned k dispozici.",
+    "sections": [
+      {
+        "title": "Vyjasněte, co spolu s bytem převádíte",
+        "paragraphs": [
+          "Sepište příslušenství, způsob užívání sklepa nebo parkovacího místa a předměty, které zůstanou v bytě. Rozlišujte vlastnictví od možnosti užívání. Základní údaje o jednotce si porovnejte s katastrem ČÚZK a podklady nechte zkontrolovat."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Před prohlídkou připravte podklady k provozu",
+        "paragraphs": [
+          "Uveďte zálohy, stav domu a práce, které jsou skutečně schválené. Zájemcům vysvětlete, zda je byt prázdný, nebo v něm někdo bydlí. Citlivé dokumenty nedávejte volně do inzerátu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Porovnejte nabídky na stejné předávací datum",
+        "paragraphs": [
+          "Vedle ceny si zapište předpokládanou dobu financování a podmínky, které kupující požaduje. Návrh smlouvy a způsob úschovy si ověřte nezávisle před podpisem."
+        ],
+        "subsections": [
+          {
+            "title": "Pozor na rezervaci bez vysvětlených podmínek",
+            "paragraphs": [
+              "Před jakýmkoli převodem musí být srozumitelné, co rezervace znamená, komu se platí a kdy se peníze vracejí."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Prodat ihned prvnímu zájemci?",
+        "answer": "Nejdřív posuďte, zda jeho časový plán a podmínky skutečně umíte splnit."
+      },
+      {
+        "question": "Stačí veřejný náhled z katastru?",
+        "answer": "Je to počáteční kontrola. Před podpisem si nechte potvrdit, které dokumenty a aktuální výpisy jsou potřebné."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Vložte nabídku k prodeji",
+      "target": "publish"
+    },
+    "sources": [
+      "https://cuzk.gov.cz/Katastr-nemovitosti/Poskytovani-udaju-z-KN/Poskytovani-udaju-z-katastru.aspx"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "rychly-pronajem-bytu",
+    "title": "Jak urychlit pronájem bytu",
+    "metaTitle": "Pronájem bytu: jasné náklady a rychlé předání",
+    "description": "Zkraťte čekání mezi prvním kontaktem, prohlídkou a předáním bytu pomocí úplných podmínek.",
+    "keywords": [
+      "rychlý pronájem bytu",
+      "nájem a zálohy",
+      "prohlídky nájemního bytu"
+    ],
+    "intro": "Dva byty v Ostravě mohou mít stejný nájem, a přesto různé celkové výdaje. Před zveřejněním si napište, které částky má nájemce skutečně porovnat.",
+    "sections": [
+      {
+        "title": "Oddělte pravidelné a jednorázové náklady",
+        "paragraphs": [
+          "Příklad: 13 500 Kč nájem a 3 200 Kč zálohy jsou 16 700 Kč za měsíc, pokud nejsou další výdaje. Zvlášť vypište energie hrazené přímo dodavateli, jistotu a náklady při nastěhování. Nezaměňujte zálohu za konečně vyúčtovanou částku."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Zveřejněte termíny, které dokážete dodržet",
+        "paragraphs": [
+          "V inzerátu uveďte skutečný den volného nastěhování. Nabídněte dvě realistická časová okna pro prohlídky a potvrďte, zda zůstane vybavení. U vybaveného bytu pomůže jednoduchý inventář."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vyhněte se druhé prohlídce jen kvůli nejasnostem",
+        "paragraphs": [
+          "Předem vysvětlete podmínky smlouvy a potřebné dokumenty. Vyhněte se žádostem o osobní doklady ve veřejném kanálu. Při předání zapište stavy měřidel a počet klíčů."
+        ],
+        "subsections": [
+          {
+            "title": "Telefonát může mít jasný výsledek",
+            "paragraphs": [
+              "Na konci potvrďte, kdo a kdy se ozve, místo abyste všem zájemcům slibovali byt zároveň."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Je lepší byt vždy vybavit?",
+        "answer": "Ne. U dlouhodobých zájemců mohou být vlastní věci výhodou. Podívejte se na typické nabídky ve stejné části města."
+      },
+      {
+        "question": "Co zkontrolovat, když nikdo nepíše?",
+        "answer": "Začněte celkovou částkou, termínem nastěhování a hlavní fotkou. Důležité údaje musí být vidět i na telefonu."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Připravte nabídku pronájmu",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 3,
+    "slug": "jak-napsat-inzerat-na-nemovitost",
+    "title": "Jak napsat srozumitelný realitní inzerát",
+    "metaTitle": "Realitní inzerát: co napsat do titulku a popisu",
+    "description": "Popište dispozici, stav a celkovou cenu tak, aby čtenář hned věděl, jestli je nabídka pro něj.",
+    "keywords": [
+      "jak napsat realitní inzerát",
+      "popis bytu 2+kk",
+      "nadpis nemovitosti"
+    ],
+    "intro": "Označení 2+kk má pro českého čtenáře konkrétní význam. V titulku pomáhá víc než „luxusní bydlení“. Přesná dispozice ale musí odpovídat tomu, co návštěvník uvidí.",
+    "sections": [
+      {
+        "title": "Řekněte jednou větou, o co jde",
+        "paragraphs": [
+          "„2+kk v Plzni na Slovanech s lodžií“ přináší typ bytu, lokalitu i jeden důležitý detail. V textu popište, jak je kuchyňský kout řešený a z které místnosti se na lodžii vstupuje."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rozepište údaje, které mění rozpočet",
+        "paragraphs": [
+          "Samostatně uveďte rozměr bytu, rozměr venkovní plochy a cenu případného stání. Vysvětlete, co patří do hlavní částky a co není zahrnuto. Máte-li jen přibližnou informaci, poznamenejte to."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Zkontrolujte popis proti prohlídce",
+        "paragraphs": [
+          "Před zveřejněním si představte, že zákazníka provádíte ode dveří. Ve kterém místě by popis nedával smysl? Doplňte chybějící údaje o průchozím pokoji, schodech nebo stavu koupelny."
+        ],
+        "subsections": [
+          {
+            "title": "První odstavec je orientační mapa",
+            "paragraphs": [
+              "Dejte tam typ nabídky, lokalitu, klíčové omezení a termín. Doplňující přednosti patří za fakta."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Má smysl uvádět přesnou adresu?",
+        "answer": "Záleží na způsobu prodeje a pravidlech webu. Čtvrť a ověřitelný popis okolí mohou být pro první výběr dostačující."
+      },
+      {
+        "question": "Mám napsat vzdálenost „5 minut do centra“?",
+        "answer": "Raději upřesněte způsob cesty a informaci označte za orientační. Pěší čas a jízdní doba nejsou totéž."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Napište realitní inzerát",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "odhad-ceny-bytu-a-domu",
+    "title": "Jak odhadnout cenu bytu nebo domu",
+    "metaTitle": "Odhad ceny nemovitosti: srovnání v českých městech",
+    "description": "Sestavte cenové rozpětí z podobných nabídek a ověřených prodejů bez falešné přesnosti.",
+    "keywords": [
+      "odhad ceny bytu",
+      "cena nemovitosti podle srovnání",
+      "odhad domu"
+    ],
+    "intro": "Cena za metr čtvereční z jednoho inzerátu nepřenese stav domu, vlastnictví ani dostupnost. U bytu v Olomouci může srovnání ve stejném bloku říct víc než průměr za celé město.",
+    "sections": [
+      {
+        "title": "Začněte dobrou skupinou srovnatelných bytů",
+        "paragraphs": [
+          "Najděte blízké byty s podobným typem vlastnictví, stavem a dispozicí. Pokud srovnáváte jednotku ve vlastnictví s družstevním bydlením, zapište odlišnosti a nepoužívejte je jako stejně silné referenční body."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rozlišujte inzerovanou a realizovanou cenu",
+        "paragraphs": [
+          "U každého podkladu označte, zda jde o nabídku nebo ověřený prodej. Když znáte jen požadované ceny, pojmenujte výsledek jako rozpětí nabídek. Odborný odhad je namístě, když je nemovitost neobvyklá nebo podklady slabé."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Upravte rozpětí podle toho, co lze doložit",
+        "paragraphs": [
+          "Do samostatných poznámek zapište výtah, orientaci, rozsah rekonstrukce a zda je součástí transakce parkování. Pracujte s dolní a horní mezí místo čísla přesného na korunu."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrolní otázka po zveřejnění",
+            "paragraphs": [
+              "Dostávají podobné nabídky pozornost? Pokud ano a vaše ne, ověřte cenu, ale také informace a fotografie. Slabá odezva sama o sobě neurčuje hodnotu bytu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Je online kalkulačka posudek?",
+        "answer": "Ne. Výsledek můžete použít jako orientaci, ale nezohlední všechny právní a technické okolnosti."
+      },
+      {
+        "question": "Co když se v okolí skoro neprodává?",
+        "answer": "Rozšiřte oblast opatrně a zachovejte stejné typy nemovitostí. U širšího rozpětí vysvětlete, proč je nejistota vyšší."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Projděte nabídky v okolí",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "fotografie-bytu-pro-inzerat",
+    "title": "Jak fotografovat byt, aby mu zájemce rozuměl",
+    "metaTitle": "Fotografie bytu: ukázat dispozici a věrný stav",
+    "description": "Vyberte snímky v pořadí prohlídky, zachovejte proporce a ukažte důležité detaily.",
+    "keywords": [
+      "fotografie bytu do inzerátu",
+      "hlavní obrázek nemovitosti",
+      "realitní fotografie mobilem"
+    ],
+    "intro": "Když zájemce v Liberci porovnává dvě 1+kk, chce vědět, zda se do jediné obytné místnosti vejde postel a pracovní stůl. Detail polštáře to neukáže; snímek přes dveře nebo z rohu ano.",
+    "sections": [
+      {
+        "title": "Dejte čtenáři mapu bytu bez dalšího plánku",
+        "paragraphs": [
+          "Zvolte pořadí, v jakém při prohlídce procházíte místnostmi. Ukažte dveře na balkon nebo průchod do dalšího pokoje tak, aby šly prostory spojit. Co do bytu nepatří, neprezentujte jako jeho vybavení."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Foťte s rovnými liniemi a přirozeným světlem",
+        "paragraphs": [
+          "Použijte denní světlo a vypněte efekty, které deformují rozměry. Na snímku nemají být osobní doklady, rodinné fotografie ani cizí jmenovky."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Protřiďte snímky podle informace, kterou přidávají",
+        "paragraphs": [
+          "Na telefonu vyberte reprezentativní úvod a doplňte to, co čtenář z první fotky nepozná. Pokud je důležitý sklep nebo garáž, ukažte také jejich přístup a skutečnou podobu."
+        ],
+        "subsections": [
+          {
+            "title": "Neuhýbejte před podstatným nedostatkem",
+            "paragraphs": [
+              "Uveďte známé vady slovně a neodstraňujte je retuší. Zájemce, který o nich ví předem, má menší důvod zrušit prohlídku."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Musím mít profesionální fotoaparát?",
+        "answer": "Pro běžnou nabídku není nutný. Důležitější bývá čistá čočka, denní světlo a čitelnost na mobilu."
+      },
+      {
+        "question": "Co když je jedna místnost opravdu tmavá?",
+        "answer": "Zvolte nejpříznivější denní dobu, ale nesnažte se ukázat jas, kterého v bytě nelze dosáhnout."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Přidejte fotografie do inzerátu",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "koupe-nemovitosti-v-zahranici",
+    "title": "Jak bezpečně koupit nemovitost v zahraničí",
+    "metaTitle": "Koupě v zahraničí: měna, právní ověření a náklady",
+    "description": "Ověřte vlastnický titul a dopočítejte náklady v měně smlouvy, než se zavážete ke koupi.",
+    "keywords": [
+      "koupě nemovitosti v zahraničí",
+      "náklady koupě domu v cizině",
+      "ověření zahraniční nemovitosti"
+    ],
+    "intro": "Pokud vyplácíte mzdu v korunách a kupujete dům v Chorvatsku, nezačínejte porovnáním přepočtů z katalogu. Zjišťujte, jaké částky musíte uhradit, v jaké měně a ve kterých dnech.",
+    "sections": [
+      {
+        "title": "Vytvořte kalendář peněz",
+        "paragraphs": [
+          "Sepište předpokládanou zálohu, zbytek ceny, výdaje na dokumenty, převod a běžný provoz. Přepočítejte si součet i při nevýhodnějším kurzu, než vidíte dnes. Kurz ceníku není garance banky."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Najděte místní nezávislé ověření",
+        "paragraphs": [
+          "Zeptejte se, kdo může získat výpis z příslušného registru a co v něm lze ověřit. Upřesněte, zda nabýváte vlastnictví, podíl nebo jiné právo a zda je plánované užívání možné."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Srovnejte dokumenty s tím, co se skutečně nabízí",
+        "paragraphs": [
+          "Prohlídka na dálku odhalí dispozici, ale nezajistí shodu hranic, příslušenství ani oprávnění podepsat. Nechte překlad a právní význam smlouvy ověřit před platbou."
+        ],
+        "subsections": [
+          {
+            "title": "Hlídejte podmínky vrácení zálohy",
+            "paragraphs": [
+              "Před odesláním vyjasněte, kdy je záloha vratná a jak se dokládá nesplnění sjednané podmínky."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jde vše uzavřít z Prahy?",
+        "answer": "Záleží na zemi a dané transakci. Ověřte formu podpisu či plné moci u místního odborníka."
+      },
+      {
+        "question": "Vztahuje se na koupi stejný postup jako v Česku?",
+        "answer": "Ne nutně. Předpokládejte rozdíl v postupu, dokud vám jej kompetentní osoba nepotvrdí."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Porovnejte zahraniční trhy",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "spolubydleni-podle-rozpoctu",
+    "title": "Jak najít spolubydlení, které unesete finančně",
+    "metaTitle": "Spolubydlení: nájem, služby a pravidla pokoje",
+    "description": "Porovnejte cenu pokoje s pravidelnými výdaji, náklady na začátek a podmínkami spolubydlení.",
+    "keywords": [
+      "spolubydlení podle rozpočtu",
+      "pronájem pokoje",
+      "poplatky při spolubydlení"
+    ],
+    "intro": "Při hledání pokoje v Praze se může levnější nabídka prodražit dojížděním a zimním vyúčtováním. Odhadujte běžný měsíční rozpočet a potřebné peníze v den nastěhování odděleně.",
+    "sections": [
+      {
+        "title": "Rozepište nájem, služby i cestu",
+        "paragraphs": [
+          "U dvou pokojů srovnejte počet přestupů a předpokládané služby. V modelovém příkladu dělá 8 300 Kč nájem plus 1 400 Kč služby 9 700 Kč měsíčně ještě před jízdným. Jistota ovlivní potřebnou hotovost, ne běžný měsíc."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Zjistěte, s kým a na co uzavíráte smlouvu",
+        "paragraphs": [
+          "Zkontrolujte, kdo pokoj nabízí, zda je pronájem či podnájem skutečně oprávněn a jak se řeší odchod spolubydlícího. Smlouva by měla přesně identifikovat pokoj a způsob placení."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vyzkoušejte podmínky pro obyčejný týden",
+        "paragraphs": [
+          "Zeptejte se na přístup do kuchyně, práci z domova, léto i zimu a dobu nočního klidu. Domluvte se na používání společných zásob a skladování kola nebo jiných velkých věcí."
+        ],
+        "subsections": [
+          {
+            "title": "Měsíční částka nemusí být konečná",
+            "paragraphs": [
+              "Zjistěte, podle čeho se služby vyúčtují a kdo doplácí rozdíl. Dopředu si stanovte rezervu na nepravidelné výdaje."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jak ověřím, že uvidím stejný pokoj?",
+        "answer": "Před podpisem porovnejte popis pokoje se skutečností, včetně nábytku a okna."
+      },
+      {
+        "question": "Je běžné poslat peníze před prohlídkou?",
+        "answer": "Neplaťte pod tlakem. Nejdřív ověřte pokoj, osobu a podmínky přijetí platby."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Najděte nabídku spolubydlení",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 8,
+    "slug": "sezonni-pronajem-nebo-soukromy-pobyt",
+    "title": "Sezónní pronájem, nebo krátký pobyt u soukromníka?",
+    "metaTitle": "Sezónní pronájem a soukromý pobyt: praktické rozdíly",
+    "description": "Ujasněte, co se rezervuje, jak se počítá cena a proč označení nabídky nenahrazuje místní pravidla.",
+    "keywords": [
+      "sezónní pronájem",
+      "krátký soukromý pobyt",
+      "dočasné ubytování v Česku"
+    ],
+    "intro": "Chalupa v Krkonoších nabízená na celé týdny a pokoj v obydleném bytě na víkend představují různé zkušenosti. V katalogu může být rozdíl důležitější pro očekávání hosta než samotné označení „krátkodobé“.",
+    "sections": [
+      {
+        "title": "Nejdříve určete prostor a přístup",
+        "paragraphs": [
+          "Napište, zda host získá celý objekt, pokoj nebo sdílené prostory. Uveďte, zda jsou v ceně lůžkoviny, topení nebo úklid a jak se host dostane dovnitř. Pište o reálném stavu, ne o zamýšleném vybavení."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Postavte vedle sebe ceny za stejná data",
+        "paragraphs": [
+          "Vhodnější než samotná cena za noc je celková částka za stejný počet hostů a nocí. Oddělte případnou vratnou jistotu, storno a cenu ubytování od poplatku za vystavení inzerátu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ověřte, pod jakým režimem nabídku provozujete",
+        "paragraphs": [
+          "Kategorii na webu volte podle skutečného užívání. U příležitostného či opakovaného ubytování si u obce nebo příslušného odborníka ověřte, jaké povinnosti platí pro konkrétní adresu a způsob poskytování."
+        ],
+        "subsections": [
+          {
+            "title": "Profil soukromníka není výjimka z pravidel",
+            "paragraphs": [
+              "Ani běžné označení pronajímatele, ani délka samotná nevysvětlují všechny právní povinnosti. Nechte si posoudit svůj konkrétní případ."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Je týdenní rezervace vždy sezónní pronájem?",
+        "answer": "Ne. Záleží na účelu, ujednáních a režimu konkrétní nabídky."
+      },
+      {
+        "question": "Mohu srovnávat akční cenu za noc?",
+        "answer": "Jen při stejných datech a stejném počtu osob. Porovnejte poté celkovou cenu včetně povinných poplatků."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Projděte nabídky krátkých pobytů",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 9,
+    "slug": "bydleni-primo-od-majitele",
+    "title": "Jak najít bydlení přímo od majitele",
+    "metaTitle": "Bez realitky: vyhledávání a ověřování nabídky",
+    "description": "Použijte filtr od majitele, porovnejte stejné náklady a ověřte oprávnění k pronájmu nebo prodeji.",
+    "keywords": [
+      "bydlení přímo od majitele",
+      "byt bez realitky",
+      "jak ověřit inzerát na byt"
+    ],
+    "intro": "Přímý kontakt může zkrátit výměnu zpráv. Zákazníkovi v Hradci Králové ale pořád pomůže stejný postup: nejdřív nabídky sjednotit podle kritérií a potom prověřit, s kým uzavře smlouvu.",
+    "sections": [
+      {
+        "title": "Zúžte výběr ještě před telefonátem",
+        "paragraphs": [
+          "Nesrovnávejte celé město jedním průměrem. Vyberte zóny podle denní cesty, přidejte cenový limit včetně služeb a použijte filtr soukromých inzerentů, pokud je k dispozici."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Začněte otázkou na termín a cenu",
+        "paragraphs": [
+          "Zeptejte se na nejbližší možný termín prohlídky a platby mimo uvedenou cenu. V prvním kontaktu nemusíte posílat výpisy z účtu ani sken dokladu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ověřte místo i oprávnění před platbou",
+        "paragraphs": [
+          "Ve smlouvě musí být byt i smluvní strana skutečně identifikovatelné. Zjistěte, zda osoba jedná sama nebo zastupuje vlastníka. Pokud se podmínky při osobní návštěvě liší, nepokračujte jen kvůli dosavadnímu času."
+        ],
+        "subsections": [
+          {
+            "title": "Varovné signály posuzujte společně",
+            "paragraphs": [
+              "Nízká cena sama o sobě nic nedokazuje. Hrozbou je kombinace tlaku na rychlý převod, nejasné adresy a odmítnutí ověření."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Znamená „bez provize“ bez jakýchkoli nákladů?",
+        "answer": "Ne. Smluvní a platební výdaje mohou existovat i bez zprostředkovatele."
+      },
+      {
+        "question": "Je video dostatečné pro uzavření smlouvy?",
+        "answer": "Napoví o prostoru, ale neprokáže, kdo je oprávněn ho nabídnout. Ověřte také smluvní stranu."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Projděte nabídky od majitelů",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 10,
+    "slug": "bezpecna-realitni-transakce",
+    "title": "Jak zabezpečit realitní transakci",
+    "metaTitle": "Bezpečný převod nemovitosti: údaje, smlouva a platba",
+    "description": "Ověřte údaje o nemovitosti, oprávnění podepsat a platební postup, než uvolníte peníze.",
+    "keywords": [
+      "bezpečný prodej nemovitosti",
+      "ověření katastru",
+      "realitní podvod záloha"
+    ],
+    "intro": "Stejný dům může být na dvou nabídkách s různým rozsahem převodu. Nezaměňujte podobnou fotografii nebo shodné číslo popisné za důkaz, že kupujete přesně to, co jste viděli.",
+    "sections": [
+      {
+        "title": "Pracujte s přesnou identifikací",
+        "paragraphs": [
+          "U bytu v Českých Budějovicích ověřte údaje o jednotce, příslušenství a prodávajícím. Využijte informace ČÚZK a nechte si od účastníka transakce vysvětlit, co se bude dokládat dál. Samostatnou pozornost věnujte zastoupení."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nastavte peněžní postup před výzvou k úhradě",
+        "paragraphs": [
+          "Písemně potvrďte, kdo přijímá peníze, kdy je uvolní a jak se prokáže splnění podmínek. Náhlou změnu účtu potvrďte jinudy než odpovědí na původní zprávu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Omezte počet kopií osobních údajů",
+        "paragraphs": [
+          "Je-li potřeba dokument, zjistěte proč a komu. Posílejte potřebné listiny zabezpečeně a uchovejte historii návrhů. V případě nepřesnosti pozastavte podpis, dokud se nevyjasní."
+        ],
+        "subsections": [
+          {
+            "title": "Při změně účtu použijte dříve ověřený kontakt",
+            "paragraphs": [
+              "Netelefonujte na číslo z podezřelé výzvy. Použijte údaj, který jste bezpečně ověřili v předchozí fázi."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Je snímek bankovní aplikace potvrzením úhrady?",
+        "answer": "Ne. Ověřte připsání nebo jiný doklad sjednaným postupem."
+      },
+      {
+        "question": "Zaplatit pod časovým tlakem, když je cena dobrá?",
+        "answer": "Ne. Odlišná identita, účet nebo předmět převodu vyžadují vysvětlení před platbou."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Projděte realitní katalog",
+      "target": "browse"
+    },
+    "sources": [
+      "https://portal.gov.cz/sluzby-vs/poskytnuti-udaju-zkatastru-nemovitosti-a-drivejsich-pozemkovych-evidenci-S8190"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "prodej-fungujici-provozovny",
+    "title": "Jak připravit prodej fungující provozovny",
+    "metaTitle": "Prodej provozu: zařízení, smlouvy a výnosy",
+    "description": "Seznamte zájemce s tím, co se převádí, co musí sjednat nově a jaké podklady obdrží.",
+    "keywords": [
+      "prodej fungující provozovny",
+      "převod obchodního provozu",
+      "prodej vybavené kavárny"
+    ],
+    "intro": "„Zavedená kavárna na prodej“ může v Česku označovat vybavení a možnost nového nájmu, ale také jinak strukturovaný převod. Rozsah popište, nespoléhejte na společnou představu názvu.",
+    "sections": [
+      {
+        "title": "Připravte tři seznamy: vlastní, pronajaté, nepřenosné",
+        "paragraphs": [
+          "U kavárny v Brně zapište, komu patří kávovar, zda dodavatel povolí převzetí smlouvy a kdo řeší užívání prostoru. Oddělte sklad, značku a vybavení od nemovitosti samotné."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vysvětlete, co se dělo v nejlepších i nejhorších měsících",
+        "paragraphs": [
+          "Porovnávejte stejné sezóny a uveďte náklady, které mimořádně kolísají. Nemíchejte obrat, marži a čistý výsledek. Použijte výpočty, které kupující může nezávisle ověřit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Zveřejněte jen potřebné údaje pro první výběr",
+        "paragraphs": [
+          "Citlivé smlouvy nebo účetnictví dejte k dispozici v omezeném kanálu až po základním prověření zájemce. Podmínky převodu sepište s místním odborníkem dříve, než se zavážete."
+        ],
+        "subsections": [
+          {
+            "title": "Zásoby vyžadují dohodnutý okamžik ocenění",
+            "paragraphs": [
+              "Zapište, zda zásoby zůstanou v ceně, nebo se inventarizují a vyčíslí k určitému dni."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Přejde nájem prostoru automaticky?",
+        "answer": "Nespoléhejte na to. Zkontrolujte ujednání a případný souhlas zapojených stran."
+      },
+      {
+        "question": "Co uvést v prvním inzerátu?",
+        "answer": "Stručný typ provozu, rozsah, město a způsob navazujícího poskytnutí podkladů bez neveřejných čísel."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Vložte nabídku provozu k prodeji",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 12,
+    "slug": "vyber-komercniho-prostoru",
+    "title": "Jak vybrat obchodní prostor pro vlastní činnost",
+    "metaTitle": "Obchodní prostor: využití, přístup a skutečné náklady",
+    "description": "Porovnejte prostory podle povoleného využití, přístupu zákazníků a nákladů po celou dobu nájmu.",
+    "keywords": [
+      "výběr obchodního prostoru",
+      "provozovna k pronájmu",
+      "náklady podnikatelského nájmu"
+    ],
+    "intro": "Při hledání dílny u Zlína může být důležitější vjezd pro dodávku než hlavní třída. Při hledání výdejny je dotyčná ulice výhodou, jen pokud se tam zákazník opravdu snadno dostane.",
+    "sections": [
+      {
+        "title": "Navštivte lokalitu v rozhodujících hodinách",
+        "paragraphs": [
+          "Vyzkoušejte cestu pěšky, autem nebo s dodávkou podle účelu. Zkontrolujte rampu, dveře, schody a obvyklé podmínky zásobování. Nepřičítejte každému kolemjdoucímu stejný obchodní význam."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Sepište technické a provozní podmínky",
+        "paragraphs": [
+          "Udělejte si soupis nezbytného výkonu elektřiny, větrání, prostor pro odpad a sklad. Zeptejte se, co vám dovoluje smlouva a jaké změny potřebují zvláštní souhlas. Účel nové provozovny si potvrďte u odpovědného orgánu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Oceňte úpravy po celou plánovanou dobu",
+        "paragraphs": [
+          "Porovnejte nájem, služby, investice do vybavení a náklady vznikající při odchodu. Není rozhodující pouze nejlevnější první měsíc."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrolujte, co zůstává pronajímateli",
+            "paragraphs": [
+              "Předem sepište, zda můžete odmontovat vlastní vybavení a jestli po skončení najmu musíte prostor uvést do původního stavu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Zaručuje inzerát možnost určitého využití?",
+        "answer": "Ne. Využití ověřte ve smlouvě a podle technických a místních podmínek."
+      },
+      {
+        "question": "Mají vyšší investice vždy smysl na dobré adrese?",
+        "answer": "Ne. Prověřte dobu návratnosti a přiměřeně rozložte jednorázové výdaje před porovnáním."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Hledejte obchodní prostor",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 13,
+    "slug": "jak-ziskat-kupce-na-prohlidku",
+    "title": "Jak získat správné kupce po otevření inzerátu",
+    "metaTitle": "Od otevření nabídky k návštěvě: hledejte správné kupce",
+    "description": "Zjistěte, proč se zájemci neozývají, nechodí na prohlídku nebo nepodají promyšlenou nabídku.",
+    "keywords": [
+      "jak přilákat kupce nemovitosti",
+      "relevantní prohlídky bytu",
+      "zlepšit odezvu inzerátu"
+    ],
+    "intro": "Když má byt v Pardubicích dost otevření, ale žádný domluvený termín, propagace nemusí být řešením. Projděte jednu skutečnou cestu zájemce a zjistěte, na kterém kroku ztrácí jistotu.",
+    "sections": [
+      {
+        "title": "Přidejte informaci tam, kde vzniká pochybnost",
+        "paragraphs": [
+          "Pokud se lidé ptají na kapacitu parkování nebo venkovní hluk, odpovězte konkrétně v popisu či fotografii. Nepoužívejte bez důkazů „bezproblémové parkování“ ani „naprosté ticho“."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Po kontaktu nabídněte jeden srozumitelný krok",
+        "paragraphs": [
+          "Při čitelné odpovědi stačí potvrdit klíčovou informaci a nabídnout dvě konkrétní hodiny. Nesnažte se najednou řešit rezervaci, financování a výběr smlouvy."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Po absolvované prohlídce se učte, nevnucujte se",
+        "paragraphs": [
+          "Zapište si typické, konkrétní výhrady, nikoli podrobnosti o lidech. Zvažte, zda opravit popis, cenu nebo plán prohlídek. Upravujte po jednom parametru."
+        ],
+        "subsections": [
+          {
+            "title": "Sledujte rozdíl mezi termíny a uskutečněnými návštěvami",
+            "paragraphs": [
+              "Při mnoha zrušeních mohou chybět jasné instrukce nebo vhodné časy. Pokud návštěvy probíhají a nabídka nekončí návrhem, podívejte se na nesoulad očekávání a reality."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pomůže vždy nižší cena?",
+        "answer": "Ne. Úzkým místem může být neúplný popis nebo špatně dostupný termín."
+      },
+      {
+        "question": "Co je vážný zájem?",
+        "answer": "Zájem, který odpovídá nabídce a časovým možnostem, nikoli jistota úvěru nebo závazná nabídka."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Představte nemovitost kupujícím",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "hledani-bydleni-v-cesku-ze-zahranici",
+    "title": "Jak hledat bydlení v Česku ze zahraničí",
+    "metaTitle": "Hledání bytu z ciziny: výběr, videoprohlídka a předání",
+    "description": "Vyberte bydlení v Česku na dálku a ověřte byt i smluvní stranu před zasláním peněz.",
+    "keywords": [
+      "hledat byt ze zahraničí",
+      "videoprohlídka bytu",
+      "pronájem v Česku na dálku"
+    ],
+    "intro": "Při návratu z Londýna do Plzně nemusíte v den příjezdu hledat celý trh znovu. Před cestou lze zúžit výběr a prověřit podmínky, aniž byste se zavázali ke smlouvě na základě nahrávky.",
+    "sections": [
+      {
+        "title": "Připravte seznam, který počítá s prvním pracovním týdnem",
+        "paragraphs": [
+          "Vyberte dvě až tři oblasti podle dojíždění a uveďte rozpočet v měně, která bude skutečně požadována. Pokud začínáte práci před předáním bytu, zvažte krátké přechodné ubytování místo nevýhodného termínu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Požádejte o souvislou prohlídku v přímém přenosu",
+        "paragraphs": [
+          "Chcete vidět přístup od vchodu, skutečné uspořádání místností, okna a vybavení. Pokud je to možné, pošlete na místo také důvěryhodnou osobu s krátkým seznamem otázek."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Potvrďte praktické detaily před závazkem",
+        "paragraphs": [
+          "Ověřte, kdo podepisuje a kdo je u předání, jak se vyúčtují služby a kdy je splatná první částka. Podmínky si uchovejte písemně."
+        ],
+        "subsections": [
+          {
+            "title": "Čas uveďte podle místa nemovitosti",
+            "paragraphs": [
+              "Připojte vlastní čas pro srovnání. Rozdílné termíny změn času mohou v meziměsíčním plánování překvapit."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Stačí fotografie v inzerátu?",
+        "answer": "Jsou dobré pro výběr. Neověří samy dostupnost, skutečnou adresu ani oprávnění druhé strany."
+      },
+      {
+        "question": "Musím poslat doklad hned při první zprávě?",
+        "answer": "Ne. Nejdřív ověřte nabídku a zjistěte potřebný rozsah i vhodný kanál."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Hledejte v cílové lokalitě",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "zlepseni-viditelnosti-realitniho-inzeratu",
+    "title": "Jak zlepšit viditelnost realitního inzerátu",
+    "metaTitle": "Viditelnost inzerátu: správné filtry a šíření odkazu",
+    "description": "Zjistěte, zda nabídka odpovídá hledání, kde se zobrazuje a co lze změnit bez duplicit.",
+    "keywords": [
+      "viditelnost realitního inzerátu",
+      "distribuce realitní nabídky",
+      "filtry nemovitostí"
+    ],
+    "intro": "Dobrý popis nepomůže, jestliže se nabídka v Kladně ztratí při použití běžného filtru. Nejdřív zkoumejte, zda se čtenář k nemovitosti vůbec dostane. Přesvědčování po kliknutí je jiný problém.",
+    "sections": [
+      {
+        "title": "Prověřte nabídku jako její budoucí čtenář",
+        "paragraphs": [
+          "Nastavte město, dispozici a horní cenu a sledujte, kdy váš výsledek zmizí. Jestliže políčko plochy obsahuje jinak definovanou hodnotu než hledající očekává, vysvětlete výpočet a vyplňte správné údaje."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Udržujte jeden odkaz se změnami",
+        "paragraphs": [
+          "Sdílejte původní stránku tam, kde je to vítané a povolené. Doplňte údaje do stejného záznamu místo vytvoření dalších verzí, ze kterých později není poznat, která je aktuální."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Sledujte zobrazení a otevření odděleně",
+        "paragraphs": [
+          "Pokles zobrazení vyzývá ke kontrole stavu inzerátu, filtrů a místa sdílení. Mnoho otevření bez zpráv patří do auditu obsahu a podmínek, ne do pouhého zesílení šíření."
+        ],
+        "subsections": [
+          {
+            "title": "Časové porovnání musí být férové",
+            "paragraphs": [
+              "Srovnávejte například podobné dny a stejně dlouhé období. Jeden svátek nebo čerstvá sezónní změna může zkreslit závěr."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pomůže opakovat stejnou českou frázi?",
+        "answer": "Ne. Přirozená terminologie je užitečná, ale neřeší nesprávnou kategorii ani neplatný odkaz."
+      },
+      {
+        "question": "Zaručuje zvýraznění vyšší počet prohlídek?",
+        "answer": "Ne. Rozložení nebo pozice nabídky se může změnit, bez záruky nové poptávky."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Projděte možnosti zveřejnění",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
