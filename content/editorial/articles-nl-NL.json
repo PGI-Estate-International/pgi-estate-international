@@ -1,0 +1,862 @@
+[
+  {
+    "id": 1,
+    "slug": "huis-zelf-verkopen-zonder-makelaar",
+    "title": "Zelf je huis verkopen: van verkoopmap tot sleuteloverdracht",
+    "metaTitle": "Zelf je huis verkopen zonder makelaar in Nederland",
+    "description": "Maak je woning verkoopklaar, vergelijk biedingen op voorwaarden en regel de Nederlandse overdracht met de notaris.",
+    "keywords": [
+      "huis zelf verkopen zonder makelaar",
+      "woning verkopen verkoopmap",
+      "bod met financieringsvoorbehoud"
+    ],
+    "intro": "Wie zelf verkoopt, neemt vooral het voorbereidend werk over. Begin niet met een vraagprijs op een advertentie, maar met de stukken waarmee een koper kan begrijpen wat er bij de woning hoort en wat er straks bij de notaris moet gebeuren.",
+    "sections": [
+      {
+        "title": "Maak een verkoopmap die past bij het type woning",
+        "paragraphs": [
+          "Voeg bij een appartement onder meer de relevante VvE-stukken toe. Bij een rijwoning kunnen maatvoering, energielabel, erfgrenzen, recente werkzaamheden en bekende gebreken belangrijk zijn. Haal persoonsgegevens uit documenten die je openbaar toont."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Leg biedingen naast elkaar op drie punten",
+        "paragraphs": [
+          "Vergelijk het bedrag, de gewenste overdrachtsdatum en voorwaarden zoals financiering of bouwkundige keuring. Een hoger bedrag kan een minder passend bod zijn wanneer de datum of voorwaarden niet aansluiten."
+        ],
+        "subsections": [
+          {
+            "title": "Houd de koop en de levering uit elkaar",
+            "paragraphs": [
+              "Laat de afspraken vastleggen en stem de eigendomsoverdracht met de notaris af. Bereid de eindinspectie en sleuteloverdracht voor zonder ervan uit te gaan dat een mondelinge afspraak alles regelt."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moet ik altijd het hoogste bod kiezen?",
+        "answer": "Nee. Bekijk ook de voorwaarden en zekerheid van de planning. Laat zo nodig beoordelen welke verplichting al is ontstaan."
+      },
+      {
+        "question": "Is er zonder makelaar geen notaris nodig?",
+        "answer": "De makelaar en de notaris hebben verschillende rollen. Voor de levering van een Nederlandse woning ga je naar de notaris."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Verkoopadvertentie plaatsen",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.rijksoverheid.nl/home/vraag-en-antwoord/huis-kopen/checklist-woning-kopen"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "appartement-vlot-verhuren",
+    "title": "Een appartement vlot verhuren zonder de selectie af te raffelen",
+    "metaTitle": "Appartement verhuren: huurprijs en bezichtigingen voorbereiden",
+    "description": "Beperk leegstand met een onderbouwde huurprijs, heldere servicekosten en een planning die past bij de oplevering.",
+    "keywords": [
+      "appartement vlot verhuren",
+      "puntentelling huurwoning",
+      "servicekosten huuradvertentie"
+    ],
+    "intro": "Een week verlies ontstaat soms doordat de oplevering nog onzeker is of kandidaten pas na bezichtiging de totale huur horen. Werk terug vanaf de datum waarop het appartement daadwerkelijk beschikbaar is.",
+    "sections": [
+      {
+        "title": "Begin met contract, punten en toestemming",
+        "paragraphs": [
+          "Controleer de puntentelling en de regels die voor het type woning gelden. Check of toestemming van hypotheekverstrekker of gemeente nodig is. Splits kale huur en servicekosten in de advertentie en vermeld welke uitgaven daarbuiten vallen."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Maak een kort en duidelijk selectietraject",
+        "paragraphs": [
+          "Bied enkele gebundelde bezichtigingsmomenten, leg vooraf objectieve criteria vast en vraag alleen noodzakelijke gegevens op het juiste moment. Gebruik geen groepschat of publiek kanaal voor financiële bewijsstukken."
+        ],
+        "subsections": [
+          {
+            "title": "Laat de kandidaat weten wat volgt",
+            "paragraphs": [
+              "Bevestig de termijn voor terugkoppeling. Maak tijdig een opleverlijst met gebreken, meters en sleutels; handel een toezegging niet vooruitlopend op nog openstaande voorwaarden af."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hoe bepaal ik de maximale huur?",
+        "answer": "Controleer de actuele regels en toepasselijke puntentelling voor jouw type woonruimte; kijk niet alleen naar vraagprijzen in de buurt."
+      },
+      {
+        "question": "Waarom krijg ik alleen losse vragen?",
+        "answer": "Noem de ingangsdatum, totale maandlasten en samenstelling van de servicekosten duidelijker. Controleer ook categorie en eerste foto."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Huuradvertentie opstellen",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/hoeveel-huur-betaal-ik-maximaal-voor-mijn-woning"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "goede-woningadvertentie-schrijven",
+    "title": "Een woningadvertentie schrijven die lezers meteen begrijpen",
+    "metaTitle": "Woningadvertentie schrijven: titel, woonoppervlak en kosten",
+    "description": "Maak woonruimte vindbaar met een concrete titel, complete velden en een korte uitleg van indeling, kosten en beschikbaarheid.",
+    "keywords": [
+      "goede woningadvertentie schrijven",
+      "woonoppervlak woningadvertentie",
+      "huurprijs en servicekosten vermelden"
+    ],
+    "intro": "„Licht en sfeervol” vertelt een woningzoeker weinig. „Driekamerwoning in Nijmegen-Oost, balkon, tweede verdieping zonder lift” maakt meteen duidelijk of een bezichtiging zinvol is.",
+    "sections": [
+      {
+        "title": "Vul de zoekvelden in vóór de beschrijving",
+        "paragraphs": [
+          "Noteer plaats, woningtype, prijs, valuta en oppervlakte in de juiste velden. Benoem in de tekst welke oppervlaktemaat je gebruikt. Tel een externe berging, balkon of gemeenschappelijke binnentuin niet ongemerkt bij de woonruimte op."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Schrijf kosten en gebruik in gewone taal",
+        "paragraphs": [
+          "Beschrijf bij verhuur de kale huur en bijkomende lasten, bij verkoop wat inbegrepen is en wat apart wordt aangeboden. Noem de vroegste beschikbaarheid, de verdieping, eventuele lift, opstelplaats voor de wasmachine en relevante bekende beperkingen."
+        ],
+        "subsections": [
+          {
+            "title": "Controleer energielabel en afstandsclaims",
+            "paragraphs": [
+              "Gebruik alleen een betrouwbaar vastgestelde labelklasse en controleer wat je moet vermelden. Maak onderscheid tussen gemeten loopafstand en geschatte reistijd; een busverbinding is niet hetzelfde als een reistijdgarantie."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moet ik de hele straatnaam publiceren?",
+        "answer": "Dat hangt af van je privacy en de regels van de aanbieder. Geef voldoende locatie-informatie om een zinvolle vergelijking mogelijk te maken."
+      },
+      {
+        "question": "Hoe houd ik de advertentie leesbaar op mobiel?",
+        "answer": "Gebruik één onderwerp per korte alinea en zet de details die de beslissing bepalen bovenaan."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Een woningadvertentie plaatsen",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energielabel-woningen-en-gebouwen/energielabel-woning"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "realistische-woningwaarde-bepalen",
+    "title": "Een realistische woningwaarde bepalen met verkoopreferenties",
+    "metaTitle": "Woningwaarde schatten: vergelijk verkopen in Nederland",
+    "description": "Schat een onderbouwde bandbreedte op basis van vergelijkbare verkopen, energiestaat, VvE en bijvoorbeeld erfpacht.",
+    "keywords": [
+      "woningwaarde schatten Nederland",
+      "koopsommen woning vergelijken",
+      "WOZ versus verkoopprijs"
+    ],
+    "intro": "De WOZ-waarde, de advertentieprijs van de buren en hun getekende koopsom zijn drie verschillende gegevens. Begin bij voorkeur met verifieerbare verkopen en noteer hoe elk pand van jouw woning afwijkt.",
+    "sections": [
+      {
+        "title": "Kies referenties per straat en woningsoort",
+        "paragraphs": [
+          "Vergelijk onder meer bouwperiode, onderhoud, bruikbaar oppervlak, buitenruimte en uitbouw. Zet bij elk bedrag de datum en bron. Sluit een referentie uit die alleen past omdat de woning oppervlakkig op dezelfde foto lijkt."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Maak een afzonderlijke regel voor erfpacht of VvE",
+        "paragraphs": [
+          "Bij vergelijkbare appartementen kunnen geplande onderhoudsbijdragen de maandlasten beïnvloeden. Controleer bij erfpacht de voorwaarden, canon en periode; neem niet aan dat een woning op eigen grond dezelfde uitgangspositie heeft."
+        ],
+        "subsections": [
+          {
+            "title": "Geef een bandbreedte met een reden",
+            "paragraphs": [
+              "Toon een onder- en bovengrens en leg uit welke onzekerheid het zwaarst weegt. Laat een lokale deskundige meekijken wanneer recente en werkelijk passende transacties ontbreken."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is WOZ hetzelfde als marktwaarde vandaag?",
+        "answer": "Niet per definitie. De WOZ berust op zijn eigen peildatum en is geen actuele koopovereenkomst."
+      },
+      {
+        "question": "Is per vierkante meter vergelijken genoeg?",
+        "answer": "Nee. Begin ermee als indicatie, maar controleer verschillen in ligging, staat, rechten en inbegrepen ruimtes."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Woningen op de markt bekijken",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "woningfotografie-voor-advertenties",
+    "title": "Woningfoto’s maken die een bezichtiging goed voorbereiden",
+    "metaTitle": "Woningfoto’s maken: indeling, licht en eerlijke details",
+    "description": "Fotografeer een herkenbare route door de woning en laat daglicht, buitenruimte en eventuele beperkingen zien.",
+    "keywords": [
+      "woningfoto’s maken",
+      "foto’s voor verkoopadvertentie",
+      "woning fotograferen zonder vervorming"
+    ],
+    "intro": "Een foto vanuit de voordeur met zicht op woonkamer en tuin zegt vaak meer dan een perfect gestileerde koffietafel. Maak een reeks die antwoord geeft op de vraag hoe iemand er dagelijks zou wonen.",
+    "sections": [
+      {
+        "title": "Verbind ruimtes met een zichtlijn",
+        "paragraphs": [
+          "Laat bij een smalle tussenwoning de doorgang naar de keuken zien. Maak bij een appartement duidelijk of het balkon vanuit de woonkamer of een slaapkamer bereikbaar is. Fotografeer de gezamenlijke hal niet alsof die privé is."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Toon daglicht eerlijk en verwijder identificeerbare details",
+        "paragraphs": [
+          "Kies het lichtste moment per kamer. Haal post, gezichten en kentekens uit beeld. Corrigeer bijvoorbeeld scheve verticalen, maar vergroot kamers niet met vervormende effecten en verwijder zichtbare gebreken niet digitaal."
+        ],
+        "subsections": [
+          {
+            "title": "Kies één duidelijke openingsfoto",
+            "paragraphs": [
+              "Controleer het voorbeeld op een kleine telefoon. Begin met een kenmerkende kamer of buitenruimte en voeg vervolgens alleen beelden toe die een nieuwe vraag beantwoorden."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moet ik alle kamers vanuit twee hoeken tonen?",
+        "answer": "Nee. Zorg dat de voornaamste vertrekken en nuttige nevenruimtes herkenbaar zijn; herhalingen helpen weinig."
+      },
+      {
+        "question": "Wat als de plattegrond achterhaald is?",
+        "answer": "Gebruik een actuele versie die je mag publiceren. Beschrijf eventuele wijzigingen in de indeling in plaats van een oude situatie als actueel te tonen."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Foto’s aan mijn advertentie toevoegen",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "vastgoed-buitenland-kopen-vanuit-nederland",
+    "title": "Vanuit Nederland een woning in het buitenland kopen",
+    "metaTitle": "Buitenlandse woning kopen: rechten, kosten en financiering",
+    "description": "Onderzoek lokaal eigendom, financieringsmogelijkheden en valutakosten vóór aankoop van buitenlands vastgoed vanuit Nederland.",
+    "keywords": [
+      "buitenlands huis kopen vanuit Nederland",
+      "vastgoed buitenland financiering",
+      "huis buitenland aankoopkosten"
+    ],
+    "intro": "Een appartement in Valencia of een huis in de Ardennen kopen begint niet met dezelfde documenten als in Nederland. Bepaal eerst wie in het land van aankoop toegang heeft tot de juiste registers en wie jouw belangen onafhankelijk kan beoordelen.",
+    "sections": [
+      {
+        "title": "Controleer recht en bestemming ter plaatse",
+        "paragraphs": [
+          "Laat de eigendomstitel, beperkingen en bestaande lasten beoordelen. Vraag of de gekozen woning daadwerkelijk gebruikt mag worden voor je doel, bijvoorbeeld eigen verblijf of verhuur; de advertentietekst geeft die zekerheid niet."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Reken de aankoop en het jaarlijks bezit apart door",
+        "paragraphs": [
+          "Splits koopprijs, lokale heffingen, juridische kosten en overboeking. Als de prijs niet in euro luidt, reken ook met een ongunstiger wisselkoers. Onderzoek daarnaast onderhoud, beheer en reis- of leegstandskosten."
+        ],
+        "subsections": [
+          {
+            "title": "Vraag naar aankoopvoorwaarden vóór een reservering",
+            "paragraphs": [
+              "Bespreek met een lokale deskundige wat een reserveringsbetaling bindend maakt, hoe terugbetaling werkt en welke ondertekende documenten nodig zijn als je niet ter plaatse bent."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan ik bij elke Nederlandse bank lenen voor dit huis?",
+        "answer": "Nee, dat is niet vanzelfsprekend. Vraag vroeg welke onderpanden, regio’s en voorwaarden een financier accepteert."
+      },
+      {
+        "question": "Mag ik de Nederlandse koopregels als uitgangspunt nemen?",
+        "answer": "Gebruik ze niet als vervanging voor lokale controle. De regels van het land waar de woning ligt kunnen wezenlijk verschillen."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Buitenlandse woningmarkten ontdekken",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "kamerzoeken-met-een-wg-budget",
+    "title": "Een betaalbare kamer vinden in een gedeelde woning",
+    "metaTitle": "Kamer zoeken: kale huur, borg en gedeelde kosten",
+    "description": "Vergelijk kamers via werkelijke maandlasten en controleer het contract voor onderhuur, borg en gedeelde ruimtes.",
+    "keywords": [
+      "kamer huren budget",
+      "gedeelde woning Nederlandse kamerhuur",
+      "borg twee maanden kale huur"
+    ],
+    "intro": "Een goedkopere kamer op twintig minuten fietsen kan voordeliger zijn dan een kamer met lagere kale huur waarvoor je dagelijks een treinabonnement nodig hebt. Maak daarom per aanbod twee vergelijkbare bedragen.",
+    "sections": [
+      {
+        "title": "Splits maandelijks budget en kosten bij intrek",
+        "paragraphs": [
+          "Noteer kale huur, servicekosten en eigen uitgaven aan internet, energie en vervoer. Bereken vervolgens los daarvan eerste huur en borg. Volgens de Rijksoverheid is de borg voor huurcontracten gesloten vanaf 1 juli 2023 maximaal twee maanden kale huur."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Lees wie de verhuurder en contractpartij is",
+        "paragraphs": [
+          "Vraag of je rechtstreeks huurt, met huisgenoten een contract deelt of onderhuurt. Controleer wie verantwoordelijk is bij vertrek en hoe afrekening en huisregels werken. Kijk welke ruimtes en meubels in het aanbod zitten."
+        ],
+        "subsections": [
+          {
+            "title": "Controleer het dagelijkse gebruik tijdens de bezichtiging",
+            "paragraphs": [
+              "Test de fietsroute en vraag naar opslag, schoonmaak, gebruik van wasmachine en geluidsoverlast. Controleer of je de kamer huurt die je daadwerkelijk hebt gezien."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Betaal ik extra voor energie als servicekosten vermeld zijn?",
+        "answer": "Niet noodzakelijk. Vraag welke posten precies inbegrepen zijn en hoe vaste kosten en variabele bedragen worden afgerekend."
+      },
+      {
+        "question": "Moet ik betalen voordat ik een kamer mag zien?",
+        "answer": "Betaal niet onder druk. Controleer identiteit, bevoegdheid en huurovereenkomst voordat je geld overmaakt."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Een kamer in gedeelde woonruimte zoeken",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "vakantieverhuur-of-particulier-kortverblijf",
+    "title": "Vakantieverhuur of kort verblijf bij particulieren: wat boek of verhuur je?",
+    "metaTitle": "Vakantieverhuur en particulier kort verblijf in Nederland",
+    "description": "Lees hoe voorziening, gebruik, registratieregels en totaalprijs verschillen bij een korte boeking via particulieren.",
+    "keywords": [
+      "vakantieverhuur of kort verblijf",
+      "particuliere verhuur Amsterdam",
+      "Nederland kort verblijf regels"
+    ],
+    "intro": "Een vakantiewoning voor één huishouden is iets anders dan twee nachten in een kamer bij een particuliere gastheer. Ook het woord short stay kan in gemeentelijke regels een specifieke betekenis hebben, die niet volgt uit de advertentiecategorie.",
+    "sections": [
+      {
+        "title": "Kijk eerst naar het gebruik op dit adres",
+        "paragraphs": [
+          "Beschrijf of het om een hele woning of kamer gaat, wie er verblijft, hoe lang en welke ruimten gedeeld zijn. In Amsterdam onderscheidt de gemeente vakantieverhuur aan toeristen van short stay voor tijdelijk verblijf voor werk; raadpleeg voor beide de actuele pagina over de betreffende vergunning."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Maak financiële voorwaarden vooraf zichtbaar",
+        "paragraphs": [
+          "Noem het bedrag voor alle gevraagde nachten, eventuele schoonmaak, borg en regels bij annulering. Houd het bedrag dat de gast betaalt gescheiden van kosten voor het publiceren van een advertentie."
+        ],
+        "subsections": [
+          {
+            "title": "Stel registratie en lokale regels vóór publicatie vast",
+            "paragraphs": [
+              "Controleer bij de gemeente of een vergunning, melding of registratie vereist is. Regels kunnen per gemeente en soms per gebied verschillen. Controleer ook contractuele beperkingen voordat je een categorie kiest."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Betekent kort verblijf automatisch vakantieverhuur?",
+        "answer": "Nee. Het gebruik en de lokale voorwaarden bepalen welke regels op het aanbod van toepassing kunnen zijn."
+      },
+      {
+        "question": "Mag ik de regels van Amsterdam op elke gemeente toepassen?",
+        "answer": "Nee. Raadpleeg de gemeente waar de woonruimte werkelijk ligt."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Aanbod voor kort verblijf bekijken",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.amsterdam.nl/regels-voor-vakantieverhuur",
+      "https://www.amsterdam.nl/shortstay"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "woning-rechtstreeks-van-eigenaar-vinden",
+    "title": "Een woning rechtstreeks van een eigenaar vinden",
+    "metaTitle": "Woning zonder tussenpersoon zoeken en veilig controleren",
+    "description": "Filter op particuliere aanbieders en controleer totale kosten, verhuurbevoegdheid en woning vóór je toezegt.",
+    "keywords": [
+      "woning rechtstreeks van eigenaar zoeken",
+      "woning zonder tussenpersoon",
+      "particuliere verhuurder controleren"
+    ],
+    "intro": "Zonder tussenpersoon kun je soms rechtstreeks over de woning vragen stellen. Dat is vooral nuttig als je vooraf weet wat je wilt vergelijken en niet blind vertrouwt op een profiel met een foto.",
+    "sections": [
+      {
+        "title": "Scheid je zoekbudget van vrij beschikbare kosten",
+        "paragraphs": [
+          "Filter eerst op plaats, ingangsdatum, woontype en totaalbudget, en zo mogelijk op particuliere aanbieder. Vraag daarna welke servicekosten en energieposten apart zijn. Maak per advertentie één korte vergelijking in plaats van twintig open chats."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vraag wie uiteindelijk tekent",
+        "paragraphs": [
+          "Laat de aanbieder aangeven of die eigenaar, gemachtigde of hoofdhuurder is. Controleer bij onderhuur of de verhuur kan worden aangetoond. Stuur bij het eerste contact geen kopie van je identiteitsbewijs via een openbaar bericht."
+        ],
+        "subsections": [
+          {
+            "title": "Maak pas afspraken na controle en bezichtiging",
+            "paragraphs": [
+              "Een videorondleiding of sleutel toont niet zelfstandig aan wie bevoegd is. Ga bij voorkeur op locatie kijken en beoordeel het contract en de ontvanger van een eventuele betaling onafhankelijk."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Zonder makelaar, betekent dat zonder kosten?",
+        "answer": "Nee. Een borg of andere toegestane kosten kunnen nog gelden. Vraag naar de grondslag en de uitsplitsing."
+      },
+      {
+        "question": "Wat als de prijs uitzonderlijk laag is?",
+        "answer": "Vergelijk met het aanbod in de omgeving. Word je daarbij onder druk gezet om direct te betalen, stop dan en controleer de advertentie."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Aanbod van particulieren bekijken",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 10,
+    "slug": "woningtransactie-veilig-afwikkelen",
+    "title": "Een woningtransactie veilig regelen: van bod tot betaling",
+    "metaTitle": "Woningtransactie Nederland: contract, notaris en betaling",
+    "description": "Controleer bevoegdheid, koopovereenkomst en rekeninggegevens voordat je geld overmaakt of de leveringsakte tekent.",
+    "keywords": [
+      "woningtransactie veilig afwikkelen",
+      "notaris leveringsakte",
+      "rekeningwijziging woningbetaling controleren"
+    ],
+    "intro": "Een woningtransactie heeft meerdere beslismomenten. Een aanvaard bod geeft op zichzelf geen antwoord op vragen over de leveringsakte, betaalinstructies of eventuele verplichtingen die vóór levering moeten zijn vervuld.",
+    "sections": [
+      {
+        "title": "Maak de rollen van koper, verkoper en notaris expliciet",
+        "paragraphs": [
+          "Vraag wie optreedt namens de eigenaar als die niet zelf ondertekent. Lees met de bevoegde adviseur welk object en welke voorwaarden in de koopovereenkomst staan en wat de rol van de notaris is bij betaling en levering."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Bevestig elke afwijkende betaalinstructie onafhankelijk",
+        "paragraphs": [
+          "Ontvang je rond de overdracht een ander rekeningnummer, gebruik dan niet de telefoon of link uit diezelfde boodschap. Bel het notariskantoor op een al bekend of zelfstandig gevonden nummer en vraag bevestiging voordat je betaalt."
+        ],
+        "subsections": [
+          {
+            "title": "Leg de eindinspectie vast",
+            "paragraphs": [
+              "Controleer staat, meterstanden, sleutels en achterblijvende zaken. Noteer wat afwijkt vóór je de levering afrondt en laat afspreken hoe die afwijkingen worden opgelost."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is een schermafbeelding van een overboeking voldoende bewijs?",
+        "answer": "Nee. Verifieer de ontvangst via de afgesproken betaalroute."
+      },
+      {
+        "question": "Is de koopovereenkomst hetzelfde als de leveringsakte?",
+        "answer": "Nee. In Nederland zijn koopafspraken en levering bij de notaris verschillende stappen."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Vastgoedaanbod bekijken",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.rijksoverheid.nl/home/vraag-en-antwoord/huis-kopen/checklist-woning-kopen"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "onderneming-verkopen-bedrijfsoverdracht",
+    "title": "Een zaak verkopen: van koopomvang tot bedrijfsoverdracht",
+    "metaTitle": "Bedrijfsoverdracht voorbereiden: voorraad, huur en cijfers",
+    "description": "Laat zien wat een koper werkelijk kan overnemen en licht lopende contracten, bedrijfsruimte en resultaten apart toe.",
+    "keywords": [
+      "zaak verkopen Nederland",
+      "bedrijfsoverdracht voorraad huurcontract",
+      "onderneming overdragen"
+    ],
+    "intro": "Een buurtwinkel kan goed draaien, maar het huurcontract, het kassasysteem en een deel van de voorraad hoeven niet allemaal mee over te gaan. Voorkom dat koper en verkoper over verschillende bedrijven onderhandelen.",
+    "sections": [
+      {
+        "title": "Bepaal welke onderdelen in de prijs zitten",
+        "paragraphs": [
+          "Maak aparte lijsten voor inventaris, voorraad, handelsnaam en contracten. Leg vast wat eigendom, geleased of gehuurd is. Vraag of de verhuurder bij een eventuele overdracht betrokken moet worden."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verklaar resultaten en afhankelijkheden",
+        "paragraphs": [
+          "Gebruik meerdere boekjaren. Onderscheid omzet, marge, resultaat en inkomen uit eigen arbeid. Leg uit of een grote opdrachtgever of leverancier bepalend is en welke eenmalige kosten in de cijfers zitten."
+        ],
+        "subsections": [
+          {
+            "title": "Laat serieuze kopers gefaseerd inzage krijgen",
+            "paragraphs": [
+              "Publiceer alleen een zakelijk profiel dat geen klantgegevens of vertrouwelijke cijfers blootlegt. Geef nadere stukken gecontroleerd vrij en laat de juridische en fiscale gevolgen van de overdrachtsvorm beoordelen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is het winkelpand inbegrepen bij overname?",
+        "answer": "Niet automatisch. Maak expliciet of het pand wordt verkocht, gehuurd is of opnieuw moet worden gecontracteerd."
+      },
+      {
+        "question": "Hoe reken ik voorraad mee?",
+        "answer": "Spreek af of de voorraad in de prijs zit of volgens een inventaris en peildatum apart wordt afgerekend."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Een bedrijf ter overname aanbieden",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kvk.nl/verkopen-en-overnemen/de-koper-van-je-bedrijf-informeren/"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "bedrijfsruimte-kiezen-omgevingsplan",
+    "title": "Een bedrijfsruimte kiezen waar je ook echt mag ondernemen",
+    "metaTitle": "Bedrijfsruimte kiezen: omgevingsplan, bereik en verbouwing",
+    "description": "Toets de locatie op gebruiksmogelijkheden, klantenroute en totale huur- en verbouwingskosten vóór ondertekening.",
+    "keywords": [
+      "bedrijfsruimte huren Nederland",
+      "omgevingsplan bedrijfsruimte",
+      "winkelpand totale kosten"
+    ],
+    "intro": "Een pand naast het station kan aantrekkelijk lijken, maar een lunchzaak zonder toegestane afzuiging of levering loopt er snel vast. Beoordeel eerst je bedrijfsvoering, daarna de huur per vierkante meter.",
+    "sections": [
+      {
+        "title": "Bezoek de ruimte op een druk en een rustig moment",
+        "paragraphs": [
+          "Test de klantenroute, zichtbaarheid, laadmogelijkheden en bereikbaarheid volgens je echte openingstijden. Voor afhalen kan parkeerruimte belangrijker zijn dan het aantal voetgangers."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Controleer huurcontract én omgevingsplan",
+        "paragraphs": [
+          "Volgens KVK is het verstandig het omgevingsplan te controleren vóór ondertekening. Vraag de gemeente bij twijfel wat is toegestaan, bijvoorbeeld andere openingstijden, reclame, ventilatie of uitbreiding. Controleer bij de verhuurder welke verbouwing contractueel is toegestaan."
+        ],
+        "subsections": [
+          {
+            "title": "Vergelijk kosten op dezelfde exploitatieperiode",
+            "paragraphs": [
+              "Reken huur, servicekosten, verzekering, eventuele heffingen, aanpassing en opleverplichtingen mee. Een lagere huur kan duurder uitvallen als je zelf alles passend moet maken."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mag ik verdergaan omdat de vorige huurder horeca deed?",
+        "answer": "Dat geeft geen garantie dat jouw bedrijfsvoering of verbouwing is toegestaan. Onderzoek de concrete plannen."
+      },
+      {
+        "question": "Wat zegt het geadverteerde vloeroppervlak over bruikbaarheid?",
+        "answer": "Niet alles. Kijk afzonderlijk naar verkoopruimte, opslag, personeel, bereikbaarheid en installaties."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Bedrijfsruimten vergelijken",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.kvk.nl/starten/bedrijfsruimte-huren-hoe-zit-dat/"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "meer-serieuze-kopers-uit-aanvragen-halen",
+    "title": "Meer serieuze kopers uit je bestaande reacties halen",
+    "metaTitle": "Van woningreactie naar serieuze bezichtiging",
+    "description": "Kwalificeer aanvragen met relevante woninginformatie en haal belemmeringen in bezichtigingen en vervolgafspraken weg.",
+    "keywords": [
+      "meer serieuze huizenkopers bereiken",
+      "bezichtigingsaanvraag omzetten",
+      "woningkopers relevante informatie"
+    ],
+    "intro": "Wanneer je woning genoeg wordt bekeken, is extra bereik niet altijd de oplossing. Achterblijvende bezoeken kunnen wijzen op onduidelijke VvE-kosten, een lastig tijdstip of informatie die pas na het eerste bericht wordt gedeeld.",
+    "sections": [
+      {
+        "title": "Kijk waar bestaande interesse wegvalt",
+        "paragraphs": [
+          "Noteer aantallen relevante vragen, geboekte bezichtigingen en daadwerkelijk bezochte afspraken. Is vooral de stap van vraag naar afspraak zwak, probeer dan twee tijdvakken of een kort antwoord op terugkerende kosten- en oplevervragen."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Geef kopers argumenten om te komen",
+        "paragraphs": [
+          "Verklaar bijvoorbeeld erfpacht, geplande onderhoudsbijdragen of een bouwkundige vraag zonder resultaten te beloven. Deel een leesbare plattegrond en vertel welke gegevens je niet weet."
+        ],
+        "subsections": [
+          {
+            "title": "Meet één verbetering tegelijkertijd",
+            "paragraphs": [
+              "Wijzig eerst het antwoord op de frequentste vraag of de keuze uit bezichtigingstijden. Eigenaar en kandidaten houden zo een praktisch traject zonder onnodige gegevensverzameling."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Heeft een lagere vraagprijs altijd effect?",
+        "answer": "Niet noodzakelijk; een lager bedrag lost onduidelijke bezichtiging of documentatie niet op."
+      },
+      {
+        "question": "Is een serieuze reactie hetzelfde als een bod?",
+        "answer": "Nee. Beoordeel intentie, voorwaarden en financiering afzonderlijk."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Woning aan kopers presenteren",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "woningzoeken-vanuit-buitenland-nederland",
+    "title": "Vanuit het buitenland woonruimte in Nederland zoeken",
+    "metaTitle": "Op afstand een woning in Nederland vinden en controleren",
+    "description": "Beperk op afstand je zoekgebied, controleer advertenties en stem sleuteloverdracht af vóór financiële verplichtingen.",
+    "keywords": [
+      "woning zoeken Nederland vanuit buitenland",
+      "verhuizen Nederland huurwoning",
+      "videobezichtiging Nederland"
+    ],
+    "intro": "Begint een baan in Eindhoven voordat je naar Nederland kunt reizen? Maak onderscheid tussen de eerste werkdag, een tussenverblijf en de datum waarop een woning echt vrij is. Daarmee vermijd je overhaast boeken voor een datum die niet zeker is.",
+    "sections": [
+      {
+        "title": "Zoek vanuit je daadwerkelijke reisbewegingen",
+        "paragraphs": [
+          "Selecteer meerdere wijken vanuit dagelijkse fiets- of ov-routes, niet alleen afstand in rechte lijn. Vergelijk huur in euro op totaalbedrag en vraag wat al beschikbaar is bij de startdatum."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vraag een live rondgang én onafhankelijke controle",
+        "paragraphs": [
+          "Laat zien dat de genoemde woning tijdens het gesprek identificeerbaar is en laat een vertrouwd persoon zo mogelijk fysiek kijken. Controleer bevoegdheid en huurovereenkomst los van de videobeelden."
+        ],
+        "subsections": [
+          {
+            "title": "Vraag vooraf naar inschrijving en sleuteloverdracht",
+            "paragraphs": [
+              "Als je de woning als hoofdverblijf nodig hebt, controleer bij de gemeente hoe inschrijving werkt en wat daarvoor nodig is. Spreek een alternatief voor sleuteloverdracht af als je reis wordt verplaatst."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wanneer kan ik veilig mijn documenten sturen?",
+        "answer": "Pas nadat je het aanbod voldoende hebt gecontroleerd; deel noodzakelijke stukken via een geschikt privé-kanaal."
+      },
+      {
+        "question": "Welke tijdzone vermeld ik bij een afspraak?",
+        "answer": "Noem de tijd op de woninglocatie en jouw eigen lokale tijd om vergissingen te voorkomen."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Woningen in Nederland zoeken",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "woningadvertentie-in-zoekresultaten-zichtbaar-maken",
+    "title": "Een woningadvertentie beter vindbaar maken in zoekresultaten",
+    "metaTitle": "Woningadvertentie zichtbaar maken met correcte zoekfilters",
+    "description": "Controleer postcode, transactie, budget en openbare link om je advertentie aan de juiste zoekers te tonen.",
+    "keywords": [
+      "woningadvertentie beter vindbaar",
+      "woning zoekfilter plaats postcode",
+      "zichtbaarheid woningadvertentie Nederland"
+    ],
+    "intro": "Je tussenwoning kan goed geschreven zijn en toch onzichtbaar blijven als zij als appartement of op de verkeerde plaats staat. Controleer de route waarlangs een onbekende zoeker haar zou vinden.",
+    "sections": [
+      {
+        "title": "Test zoekfilters één voor één",
+        "paragraphs": [
+          "Open het openbare aanbod zonder in te loggen. Zoek eerst plaats en koop of huur. Voeg daarna budget, woningtype, woonoppervlak en aanbiedertype per stuk toe. Controleer vooral de gemeente bij gelijknamige dorpen en wanneer je een buurplaats in de titel noemt."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verdeel niet meerdere versies van dezelfde advertentie",
+        "paragraphs": [
+          "Gebruik de ene openbare link in relevante kanalen die dit toelaten. Controleer de link op mobiel en vervang verwijzingen naar een verlopen of interne voorbeeldpagina."
+        ],
+        "subsections": [
+          {
+            "title": "Vergelijk vertoningen en geopende advertentie apart",
+            "paragraphs": [
+              "Weinig vertoningen wijzen eerder op status, velden of verspreiding; genoeg geopende advertenties zonder reactie vragen om een beoordeling van het aanbod zelf. Kies een vergelijkbare meetperiode en trek geen conclusies uit één dag."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Moet ik meerdere plaatsnamen toevoegen voor bereik?",
+        "answer": "Nee. Vul de echte standplaats goed in en geef relevante nabijgelegen locaties alleen als verduidelijking."
+      },
+      {
+        "question": "Garandeert extra zichtbaarheid een bezichtiging?",
+        "answer": "Nee. Een plaatsingsoptie kan veranderen waar een advertentie getoond wordt, niet of iemand wil langskomen."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Publicatiemogelijkheden bekijken",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
