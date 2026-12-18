@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import path from 'node:path';
+const [baseFile,out,expected]=process.argv.slice(2);
+if(!baseFile||!out||!expected||path.resolve(baseFile)===path.resolve(out))throw Error('Use distinct input/output and supply expected SHA-256');
+const input=fs.readFileSync(baseFile,'utf8'),sha=x=>createHash('sha256').update(x).digest('hex');
+if(sha(input)!==expected)throw Error('Candidate base changed');
+const before='const selected=countries.has(c)?c:defaultMarket;const cardsForSelected=';
+if(input.indexOf(before)<0||input.indexOf(before)!==input.lastIndexOf(before))throw Error('Unique market card anchor required');
+const note='<section class="pgi-guide-article" id="pgi-vatican-housing-context" aria-labelledby="pgi-va-title"><h2 id="pgi-va-title">Città del Vaticano: un regime abitativo specifico</h2><p>All’interno dello Stato, gli alloggi sono assegnati dalle amministrazioni competenti. La normativa vaticana prevede un’autorizzazione per dare alloggio a terzi. Per questo qui non trovi una serie di guide alla vendita o all’affitto privato come per gli altri mercati immobiliari.</p><p>Un immobile a Roma indicato come « vicino al Vaticano » non si trova necessariamente nel territorio dello Stato. Prima di considerare un’offerta, accertati dell’indirizzo e della giurisdizione competente.</p><p><a class="outline" href="https://www.vaticanstate.va/phocadownload/leggi-decreti/Leggesullacittadinanzalaresidenzaelaccesso.pdf#page=7">Legge vaticana sulla cittadinanza, la residenza e l’accesso, articoli 14 e 15</a></p></section>';
+const src=input.replace(before,()=>'const selected=countries.has(c)?c:defaultMarket;if(l===\'it\'&&selected===\'VA\')return '+JSON.stringify(note)+';const cardsForSelected=');
+fs.writeFileSync(out,src,{mode:0o600,flag:'wx'});
+console.log(JSON.stringify({base_sha256:expected,candidate_sha256:sha(src)}));
