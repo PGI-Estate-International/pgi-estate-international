@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "slug": "asunnon-myynti-ilman-valittajaa",
+    "title": "Asunnon myynti ilman välittäjää Suomessa",
+    "metaTitle": "Myy asunto itse: asiakirjat, näyttö ja tarjous",
+    "description": "Näin valmistelet asunto-osakkeen asiakirjat, kerrot taloyhtiöstä ja vertaat ostotarjouksia.",
+    "keywords": [
+      "asunnon myynti itse",
+      "asunto-osake ilman välittäjää",
+      "isännöitsijäntodistus myynti"
+    ],
+    "intro": "Tamperelaisen kaksion ostajaa voi kiinnostaa putkiremontin aikataulu enemmän kuin keittiön pintojen ikä. Kun myyt itse, kokoa tiedot ennen ilmoituksen julkaisemista, jotta jokainen ostaja saa yhtenäisen kuvan.",
+    "sections": [
+      {
+        "title": "Kokoa taloyhtiön tiedot",
+        "paragraphs": [
+          "Tarkista isännöitsijäntodistus, vastikkeet, huoneiston yhtiölainaosuus ja korjaustarveselvitys. Erota jo päätetyt hankkeet suunnitelmista."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Kerro tiedossa olevat puutteet",
+        "paragraphs": [
+          "Varmista ilmoituksen pinta-ala ja kerro, mihin se perustuu. Kerro myös tiedossa olevista vioista ja korjauksista; pelkkä maininta hyvästä kunnosta ei korvaa täsmällisiä tietoja."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vertaa tarjouksia kokonaisuutena",
+        "paragraphs": [
+          "Vertaa kauppahintaa, rahoitusehtoa ja hallinnan luovutusta. Pyydä tarvittaessa asiantuntijaa tarkistamaan tarjouksen ja kauppakirjan vaikutukset ennen sitoutumista."
+        ],
+        "subsections": [
+          {
+            "title": "Sovi näytöstä ennen kuvaamista",
+            "paragraphs": [
+              "Jos asunnossa asutaan edelleen, sovi käynnit ja kuvaaminen etukäteen. Älä julkaise kuvissa asukkaan nimeä, valokuvia tai lääkepakkauksia."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Onko velaton hinta sama kuin myyntihinta?",
+        "answer": "Ei, jos asuntoon kohdistuu yhtiölainaa. Kerro molemmat ja tarkista lainaosuuden ajantasaisuus."
+      },
+      {
+        "question": "Tarvitaanko samanlaiset asiakirjat omakotitaloon?",
+        "answer": "Ei välttämättä. Selvitä ensin, myytkö asunto-osakkeita vai kiinteistöä, ja kokoa sen mukainen asiakirjakokonaisuus."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Julkaise myynti-ilmoitus",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-myyminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 2,
+    "slug": "vuokraa-asunto-sujuvasti",
+    "title": "Vuokraa asunto sujuvasti: valmistele näyttö ja vuokrasopimus",
+    "metaTitle": "Asunnon vuokraaminen: kustannukset ja näyttö",
+    "description": "Vähennä turhia yhteydenottoja erittelemällä kustannukset, vapautumispäivä ja asunnon varustelu.",
+    "keywords": [
+      "vuokraa asunto",
+      "vuokra-asunnon ilmoitus",
+      "asunnon näyttö Suomessa"
+    ],
+    "intro": "Turkulaisen yksiön hakija haluaa tietää, mahtuuko työpöytä ja milloin avaimet saa. Vastaa tavallisimpiin kysymyksiin jo ilmoituksessa sen sijaan, että hoidat ne erikseen jokaisen hakijan kanssa.",
+    "sections": [
+      {
+        "title": "Erittele kuukausikulut",
+        "paragraphs": [
+          "Ilmoita vuokra euroina, mahdollinen vesimaksu ja erikseen sovittavat kulut. Tarkenna, mitä vuokraan sisältyy ja onko asunto kalustettu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Sovi näytöt ja muuttopäivä",
+        "paragraphs": [
+          "Tee näyttöaikataulu ja varmista nykyisen asukkaan kanssa käytännöt. Kerro vapautumisesta täsmällisesti tai sano, mikä päivämäärässä on vielä epävarmaa."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Valmistele johdonmukainen valinta",
+        "paragraphs": [
+          "Arvioi hakemukset samoilla asiallisilla perusteilla. Kerro, milloin päätös tehdään, ja pyydä vain käsittelyyn tarvittavat tiedot asianmukaisella tavalla."
+        ],
+        "subsections": [
+          {
+            "title": "Pidä näyttölista ajantasaisena",
+            "paragraphs": [
+              "Kirjaa ilmoitukseen myös tunnistettavat varusteet, kuten astianpesukone tai säilytystila. Jos autopaikkaa ei ole tarjolla, älä jätä asiaa arvailun varaan."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pitääkö vesimaksu sisällyttää ilmoitettuun vuokraan?",
+        "answer": "Selkein tapa on eritellä vuokra ja vesimaksu sekä kertoa, miten vesimaksu määräytyy."
+      },
+      {
+        "question": "Mitä kannattaa kirjoittaa avainten luovutuksesta?",
+        "answer": "Merkitse sovittu päivä ja yhteyshenkilö kirjallisesti ennen muuttoa. Erota aloituspäivä mahdollisesta aiemmasta näyttökäynnistä."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Julkaise vuokra-ilmoitus",
+      "target": "publish"
+    },
+    "sources": [
+      "https://infofinland.fi/fi/housing/rental-home"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 3,
+    "slug": "asuntoilmoituksen-kirjoittaminen",
+    "title": "Hyvä asuntoilmoitus kertoo hinnan, asunnon ja taloyhtiön",
+    "metaTitle": "Asuntoilmoituksen kirjoittaminen: rakenne ja esimerkki",
+    "description": "Kirjoita asuntoilmoitus, joka kertoo lukijalle olennaiset tiedot jo ennen yhteydenottoa.",
+    "keywords": [
+      "asuntoilmoituksen kirjoittaminen",
+      "myynti-ilmoitus asunto",
+      "velaton hinta ilmoituksessa"
+    ],
+    "intro": "”Valoisa koti hyvällä paikalla” voisi kuvata lähes mitä tahansa. Jos kyse on hissitalon kaksiosta ja vuokratontista, näillä tiedoilla ostaja voi jo arvioida, sopiiko kohde hänen hakuunsa.",
+    "sections": [
+      {
+        "title": "Aloita todennettavista tiedoista",
+        "paragraphs": [
+          "Nimeä kunta ja alue sekä asunnon tyyppi, huoneluku ja ilmoitettu pinta-ala. Merkitse velaton hinta ja myyntihinta erikseen, kun ne poikkeavat."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Kuvaa asumisen kannalta olennaiset asiat",
+        "paragraphs": [
+          "Kerro kerros, hissi, parveke ja säilytystilat, jos ne liittyvät kohteeseen. Erota asunnossa tehdyt remontit taloyhtiön remonteista."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tee esittelystä yksi selkeä kokonaisuus",
+        "paragraphs": [
+          "Kirjoita ensimmäiseksi, millainen kohde on, seuraavaksi mitä kulut sisältävät ja lopuksi miten näyttöön pääsee. Pidä lupausten sijasta kuvaus konkreettisena."
+        ],
+        "subsections": [
+          {
+            "title": "Lue ilmoitus ääneen ennen julkaisua",
+            "paragraphs": [
+              "Jos samassa virkkeessä puhutaan sekä yhtiövastikkeesta että kuukausivuokrasta, erittele ne. Ostajan ja vuokraajan kustannuksia ei pidä sekoittaa."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Voinko käyttää vanhan ilmoituksen tietoja?",
+        "answer": "Vain tarkistettuina. Vastikkeet, lainaosuus, korjaukset ja pysäköinnin ehdot ovat saattaneet muuttua."
+      },
+      {
+        "question": "Miten kuvaan tulevan remontin?",
+        "answer": "Kerro, onko hanke päätetty vai vasta selvityksessä. Älä esitä arviota ajankohdasta varmana tietona."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Laadi oma asuntoilmoitus",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-myyminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 4,
+    "slug": "asunnon-hinnan-arviointi",
+    "title": "Asunnon hinnan arviointi Suomessa: vertaa toteutuneita kauppoja",
+    "metaTitle": "Asunnon hinta-arvio ja vertailukelpoiset neliöhinnat",
+    "description": "Erota pyyntihinnat toteutuneista kaupoista ja arvioi yhtiölainan sekä korjausten vaikutus.",
+    "keywords": [
+      "asunnon hinta-arvio",
+      "toteutuneet neliöhinnat",
+      "asuntojen hinnat postinumero"
+    ],
+    "intro": "Helsingin kaksion hintaa ei kannata laskea koko kaupungin keskiarvosta. Talo, tontti ja yhtiön talous voivat muuttaa saman postinumeroalueen asuntojen vertailua tuntuvasti.",
+    "sections": [
+      {
+        "title": "Valitse lähtötasoksi oikea alue",
+        "paragraphs": [
+          "Hae Tilastokeskuksen postinumeroalueen tietoja, tarkista talotyyppi, ajankohta ja kauppojen lukumäärä. Huomaa, ettei tilasto ole yksittäisen asunnon hinta-arvio."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vertaa velattomia hintoja",
+        "paragraphs": [
+          "Huomioi lainaosuus, remontit, tontin omistus ja kerros. Pyyntihinta kertoo myyjän tavoitteesta, ei toteutuneesta kauppahinnasta."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Kirjaa perusteltu vaihteluväli",
+        "paragraphs": [
+          "Esitä arvio vaihteluvälinä ja listaa tärkeimmät epävarmuudet. Jos kauppoja on vähän, ota mukaan lähialueita vasta perustellun vertailun jälkeen."
+        ],
+        "subsections": [
+          {
+            "title": "Kokeile herkkyyttä kahdella vertailuryhmällä",
+            "paragraphs": [
+              "Vertaa ensin vain saman talotyypin ja alueen kohteita. Katso sitten, kuinka paljon arvio muuttuu, jos poistat ryhmän selvästi poikkeavan kohteen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Miksi kahta neliöhintaa ei voi aina verrata?",
+        "answer": "Pinta-ala, hintakäsite, ajankohta ja talotyyppi voivat erota. Yhdenmukaista ne ennen laskemista."
+      },
+      {
+        "question": "Tarvitaanko ulkopuolista arviota?",
+        "answer": "Jos vertailukohteita on vähän tai kohde poikkeaa niistä olennaisesti, pyydä perusteltu arvio paikalliselta asiantuntijalta."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Katso asuntoja Suomessa",
+      "target": "browse"
+    },
+    "sources": [
+      "https://statfin.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ashi/13mt.px/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 5,
+    "slug": "asunnon-kuvaaminen-myyntiin",
+    "title": "Asuntokuvien ottaminen: näin kerrot pohjaratkaisusta",
+    "metaTitle": "Asunnon kuvaaminen myyntiin tai vuokralle",
+    "description": "Valitse kuvat, jotka näyttävät tilojen suhteet, valon ja varusteet ilman harhaanjohtavaa käsittelyä.",
+    "keywords": [
+      "asuntokuvaus",
+      "kuvat asuntoilmoitukseen",
+      "asunnon kuvaaminen myyntiin"
+    ],
+    "intro": "Kuopiolaisen asunnon järvinäkymä voi saada huomion, mutta ostaja haluaa nähdä myös eteisen, keittiön ja makuuhuoneen välisen kulun. Kuvasarjan tehtävä on tehdä tämä yhteys näkyväksi.",
+    "sections": [
+      {
+        "title": "Suunnittele kuvasarja kulkureitin mukaan",
+        "paragraphs": [
+          "Järjestä kuvat päätilasta sivutiloihin ja kuvaa kunkin tilan käyttötarkoitus. Käytä luonnonvaloa ja vältä linssiä, joka venyttää pienen huoneen mittasuhteita."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Merkitse yhteistilat oikein",
+        "paragraphs": [
+          "Jos kuvassa on taloyhtiön sauna tai yhteinen piha, nimeä se yhteistilaksi. Kuvaa parvekkeen näkymä siltä paikalta, jolta asukas sen näkee."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Siivoa kuvasta henkilötiedot",
+        "paragraphs": [
+          "Poista esiltä kirjeet, nimet, avaintunnisteet ja henkilökuvat. Älä kuitenkaan piilota rakennetta tai kuntoa muuttamalla itse kuvaa."
+        ],
+        "subsections": [
+          {
+            "title": "Lisää tilan kokoa havainnollistava kuvakulma",
+            "paragraphs": [
+              "Kuvaa esimerkiksi eteinen ovelta siten, että kulku ja vaatekaappi näkyvät samassa kuvassa. Vältä kuvia, jotka saavat käytävän näyttämään leveämmältä kuin se on."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kannattaako ottaa kuva pohjapiirroksesta?",
+        "answer": "Kyllä, jos kuva on luettava, vastaa nykyistä pohjaa ja sinulla on oikeus käyttää sitä."
+      },
+      {
+        "question": "Voiko kuvia vaalentaa jälkikäteen?",
+        "answer": "Valotuksen korjaus voi helpottaa lukemista. Älä poista todellista näköestettä, muuta seinän paikkaa tai peitä vauriota kuvankäsittelyllä."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Valitse kuvat ilmoitukseen",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-myyminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 6,
+    "slug": "asunnon-ostaminen-suomesta-ulkomailta",
+    "title": "Asunnon ostaminen Suomesta ulkomailta: mitä tarkistat ensin?",
+    "metaTitle": "Osta asunto Suomesta ulkomailta: asiakirjat ja kulut",
+    "description": "Selvitä ostettava kohde, asiakirjat, rahoitus ja kuukausikulut ennen tarjousta.",
+    "keywords": [
+      "asunnon ostaminen Suomesta",
+      "asunto ulkomailta Suomi",
+      "asunto-osakkeen arviointi"
+    ],
+    "intro": "Kun vertailet ulkomailta käsin vaikkapa Espoon kerrostaloasuntoa ja Turun seudun omakotitaloa, tarkista ensin, mitä olet ostamassa. Asunto-osakkeet ja kiinteistö edellyttävät erilaista tarkastusta.",
+    "sections": [
+      {
+        "title": "Selvitä omistuksen muoto",
+        "paragraphs": [
+          "Asunto-osakkeet oikeuttavat huoneiston hallintaan. Pyydä osakekohteen taloyhtiötiedot ja selvitä erikseen, mitä asiakirjoja kiinteistön kohdalla tarvitaan."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Laske kustannukset euroina",
+        "paragraphs": [
+          "Erota kauppahinta, mahdollinen yhtiölainaosuus, kuukausivastikkeet ja kunnostusvaraus. Varmista rahoittajalta maksuaikataulu ja pidä mahdollinen valuuttakurssiarvio erillään varmistetusta hinnasta."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Käytä etänäyttöä päätöksen valmisteluun",
+        "paragraphs": [
+          "Pyydä esittäjää näyttämään kulku, kodin pinnat ja näkymät suorassa lähetyksessä. Jos et pääse paikan päälle, harkitse paikallista riippumatonta tarkastusta."
+        ],
+        "subsections": [
+          {
+            "title": "Kirjaa samojen tietojen eri nimet",
+            "paragraphs": [
+              "Tee dokumenteille lyhyt suomalaiskielinen sanasto. Pyydä virallisten tai sopimukseen vaikuttavien kohtien tulkintaan asiantuntija, jos käännös jää epäselväksi."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Soveltuuko sama menettely kaikkiin ostajiin?",
+        "answer": "Älä tee oletusta. Selvitä kohteen ja oman tilanteesi vaatimukset asianomaiselta viranomaiselta tai asiantuntijalta ennen sitoutumista."
+      },
+      {
+        "question": "Korvaako etänäyttö kunnon tarkastuksen?",
+        "answer": "Ei. Etänäyttö rajaa vaihtoehtoja, mutta ei vahvista kaikkia teknisiä tai asiakirjoihin liittyviä tietoja."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Tutustu Suomen myyntikohteisiin",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-ostaminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 7,
+    "slug": "kimppakampan-etsiminen-budjetilla",
+    "title": "Kimppakämppä Suomessa: vertaa kokoa, sopimusta ja budjettia",
+    "metaTitle": "Kimppakämpän budjetti ja vuokrasopimus",
+    "description": "Tarkista huone, vuokravastuut ja todelliset kuukausikulut ennen yhteisasumiseen sitoutumista.",
+    "keywords": [
+      "kimppakämppä Suomi",
+      "huone kimppakämpässä",
+      "yhteinen vuokrasopimus"
+    ],
+    "intro": "Jyväskylässä kahden huoneen vuokrissa voi olla sama euromäärä, vaikka ensimmäinen sisältää veden ja toisessa yhteiset menot laskutetaan erikseen. Tee vertailu todellisilla kokonaiskuluilla.",
+    "sections": [
+      {
+        "title": "Määrittele oma ja yhteinen tila",
+        "paragraphs": [
+          "Selvitä mikä huone kuuluu sinulle ja mitkä tilat ovat jaettuja. Kysy säilytystilasta, etätyöstä ja siitä, miten yhteiset hankinnat maksetaan."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tarkista miten vastuut on sovittu",
+        "paragraphs": [
+          "Kysy, allekirjoitatko oman sopimuksen vai jaetaanko sopimus. Selvitä kirjallisesti, mitä tapahtuu, jos yksi asukas lähtee kesken sopimuksen."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Testaa työ- tai opiskelumatka",
+        "paragraphs": [
+          "Katso vuorovälit silloin kun oikeasti liikut ja budjetoi matkat. Halpa huone muuttuu kalliimmaksi, jos iltavuorosta pääsee toistuvasti vain taksilla."
+        ],
+        "subsections": [
+          {
+            "title": "Sovi lähtötilanteesta ajoissa",
+            "paragraphs": [
+              "Kirjaa, kenelle avaimet palautetaan ja miten mahdollinen vakuus käsitellään. Näistä on helpompi sopia siinä vaiheessa, kun kaikki ovat vielä muuttamassa sisään."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mitä kannattaa sopia muiden asukkaiden kanssa?",
+        "answer": "Sopikaa ainakin siivouksesta, hiljaisuudesta, vieraista ja yhteisistä kuluista ennen muuttoa."
+      },
+      {
+        "question": "Riittääkö vuokran maksaminen tutulle kämppäkaverille?",
+        "answer": "Varmista, kuka on oikea maksunsaaja ja mihin kirjalliseen sopimukseen maksu perustuu."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Etsi huonetta ja yhteisasumista",
+      "target": "browse"
+    },
+    "sources": [
+      "https://infofinland.fi/fi/housing/rental-home"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 8,
+    "slug": "lomavuokraus-ja-lyhytmajoitus",
+    "title": "Lomavuokraus vai lyhyt majoitus yksityiseltä Suomessa?",
+    "metaTitle": "Lomavuokrauksen ja lyhytmajoituksen erot",
+    "description": "Tarkista hinnan sisältö, varausvahvistus ja majoituskohteeseen sovellettavat ehdot.",
+    "keywords": [
+      "lomavuokraus Suomi",
+      "lyhytmajoitus yksityiseltä",
+      "vuokramökki ehdot"
+    ],
+    "intro": "Lomamökki Kuusamossa ja muutaman yön kaupunkimajoitus Helsingissä voivat näkyä matkahakuna rinnakkain, mutta niiden palvelut, hintarakenne ja ehdot eivät ole automaattisesti samat.",
+    "sections": [
+      {
+        "title": "Lue alustan kategoriat erikseen",
+        "paragraphs": [
+          "PGI Estate International erottaa lomavuokrauksen ja lyhyen oleskelun yksityisten välillä. Jälkimmäisessä kalenteri voi olla esillä; se on saatavuustieto, ei varausvahvistus eikä oikeudellinen määritelmä."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Kysy mitä kokonaishintaan sisältyy",
+        "paragraphs": [
+          "Varmista päivämäärät, siivous, liinavaatteet, mahdollinen vakuus ja peruutusehdot. Mökkikohteessa tarkista myös vuodenajan mukainen kulku ja lämmitys."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Varmista tarjoajan tiedot ennen maksamista",
+        "paragraphs": [
+          "Pyydä kirjallinen vahvistus. Jos julkaiset itse, tarkista aiottu käyttötapa ja kohteeseen sovellettavat säännöt ennen tarjoamista."
+        ],
+        "subsections": [
+          {
+            "title": "Varmista saapuminen ja avainten saanti",
+            "paragraphs": [
+              "Kysy ellet näe ehdoissa, miten majoittaja toimittaa avaimet myöhään illalla. Selvitä myös, kuka vastaa, jos sisäänpääsy ei onnistu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Onko avoin kalenteripäivä varattu minulle?",
+        "answer": "Ei. Odota vahvistusta ja tarkista mitä se kattaa sekä kenelle maksat."
+      },
+      {
+        "question": "Missä näen peruutusehdot?",
+        "answer": "Pyydä juuri sen kohteen kirjalliset ehdot ennen maksua. Älä oleta, että ehdot ovat samat eri majoituksissa."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Selaa majoitusvaihtoehtoja",
+      "target": "browse"
+    },
+    "sources": [
+      "https://infofinland.fi/fi/housing/rental-home"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 9,
+    "slug": "asunto-ilman-valittajaa",
+    "title": "Löydä asunto ilman välittäjää: näin tarkistat suoran tarjouksen",
+    "metaTitle": "Asunto suoraan omistajalta Suomessa",
+    "description": "Etsi suorat tarjoukset, varmista vuokranantajan oikeus ja suojaa asiakirjasi hakuvaiheessa.",
+    "keywords": [
+      "asunto ilman välittäjää",
+      "vuokra suoraan omistajalta",
+      "yksityiset vuokra-asunnot"
+    ],
+    "intro": "Kun omistaja näyttää asunnon itse, saatat saada vastaukset nopeasti. Silti ilmoituksessa oleva yksityinen tunniste ei yksin kerro, että henkilö on oikeutettu vuokraamaan tai myymään kohteen.",
+    "sections": [
+      {
+        "title": "Rajaa haun arki ensin",
+        "paragraphs": [
+          "Valitse kunta, muuttopäivä ja enimmäiskustannus ennen näyttöjä. Vertaa myös kustannuksia ja matkoja, jos harkitset useaa kuntaa samalta työssäkäyntialueelta."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Varmista kenen kanssa asioit",
+        "paragraphs": [
+          "Kysy, missä asemassa tarjoaja toimii ja miten se voidaan varmistaa. Sovi näyttö tai vastaava luotettava tarkastus ennen kuin teet sitoumuksia."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Lähetä vain tarkoitukseen tarvittavat tiedot",
+        "paragraphs": [
+          "Kerro alkuun muuttoajankohta ja asunnon tarpeet. Odota oikean osapuolen ja asian varmistumista ennen arkaluonteisen aineiston lähettämistä."
+        ],
+        "subsections": [
+          {
+            "title": "Vertaa samoilla suodattimilla eri alueita",
+            "paragraphs": [
+              "Jos ilmoitusalue muuttuu laajennettaessa, pidä vuokran yläraja ja muuttopäivä samoina. Näin erot eivät johdu siitä, että muutat kaikkia kriteerejä yhtä aikaa."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Voiko asunnon varata maksamalla ennen näyttöä?",
+        "answer": "Älä maksa epäselvälle taholle näyttöä varten. Varmista kohde, osapuoli ja maksun peruste ensin."
+      },
+      {
+        "question": "Onko ilmoituksen yksityinen merkintä omistustodistus?",
+        "answer": "Ei. Se auttaa suodattamaan ilmoituksia, mutta omistus tai valtuus on tarkistettava erikseen."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Tarkastele yksityisten asuntoilmoituksia",
+      "target": "browse"
+    },
+    "sources": [
+      "https://infofinland.fi/fi/housing/rental-home"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 10,
+    "slug": "turvallinen-asuntokauppa-suomessa",
+    "title": "Turvallinen asuntokauppa Suomessa: tarkista tiedot ennen maksua",
+    "metaTitle": "Asuntokaupan tarkistuslista ja maksuturvallisuus",
+    "description": "Varmista kaupan kohde, osapuolten valtuudet ja maksun oikea reitti ennen sitoutumista.",
+    "keywords": [
+      "turvallinen asuntokauppa",
+      "asuntokaupan huijaus",
+      "asunnon ostajan tarkistuslista"
+    ],
+    "intro": "Jos myyjän tilinumero muuttuu juuri ennen kaupantekoa, älä vahvista muutosta vastaamalla samaan viestiin. Ota yhteys osapuoleen tai pankkiin entuudestaan varmennetulla tavalla.",
+    "sections": [
+      {
+        "title": "Tunnista mitä kauppaan kuuluu",
+        "paragraphs": [
+          "Varmista asiakirjoista huoneisto tai kiinteistö ja selvitä, siirtyvätkö autopaikka tai varasto mukana vai erikseen. Pyydä epäselvistä tiedoista kirjallinen täsmennys."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tarkista sopimuksen vaikutukset",
+        "paragraphs": [
+          "Kirjaa rahoituksen, tarkastuksen, maksamisen ja hallinnan luovutuksen kannalta olennaiset ehdot. Pyydä asiantuntijaa tarkistamaan, mitä niistä seuraa, jos ehto ei täyty."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Varmenna maksutiedot erillisellä kanavalla",
+        "paragraphs": [
+          "Älä luota kiireen perusteella vaihdettuihin tietoihin, kuittikuvaan tai vasta saatuun puhelinnumeroon. Jos jokin ei täsmää, keskeytä ja kysy pankilta neuvoa."
+        ],
+        "subsections": [
+          {
+            "title": "Tarkista myös viimeinen sopimusversio",
+            "paragraphs": [
+              "Varmista, että liitteet sekä numerot ja päivät vastaavat sovittua. Tallenna omat versiot ja tarkista yllättävä muutos ennen hyväksymistä."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Riittävätkö kuva ja sähköpostiosoite todentamaan kaupan?",
+        "answer": "Eivät. Tarvitaan luotettava selvitys osapuolten henkilöllisyydestä, oikeudesta toimia ja kaupan kohteesta."
+      },
+      {
+        "question": "Mitä tehdä, jos saan uuden tilinumeron?",
+        "answer": "Älä maksa ennen riippumatonta vahvistusta. Käytä aiemmin varmistettua yhteystietoa."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Tutustu asuntoihin Suomessa",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-ostaminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 11,
+    "slug": "liiketoiminnan-myyminen-suomessa",
+    "title": "Liiketoiminnan myyminen Suomessa: tee myynnin kohde selväksi",
+    "metaTitle": "Liiketoimintakaupan valmistelu myyjälle",
+    "description": "Erittele mitä siirtyy, valmistele talousaineisto ja rajaa tiedon jakaminen ostajaehdokkaille.",
+    "keywords": [
+      "liiketoiminnan myynti",
+      "liiketoimintakauppa Suomi",
+      "yrityksen myynti"
+    ],
+    "intro": "Pienen kahvilan myynti voi tarkoittaa kalustoa ja toimintaa, tai kokonaisen yhtiön osakkeita. Ostajan on voitava tunnistaa ero jo ennen kuin ryhdytte neuvottelemaan hinnasta.",
+    "sections": [
+      {
+        "title": "Laadi luettelo siirtyvistä asioista",
+        "paragraphs": [
+          "Listaa kalusto, varasto, toimintaa koskevat oikeudet sekä sopimukset, joiden siirrettävyys on erikseen tarkistettava. Kerro mitä asiakasrekisteristä tai henkilöstötiedoista ei jaeta ilmoituksessa."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Selitä tavallinen ja poikkeava myynti",
+        "paragraphs": [
+          "Esitä eri vuodenaikojen vaihtelu ja erottele kertaluonteiset erät. Varaudu kysymykseen siitä, kuinka paljon toiminta nojaa nykyisen omistajan työpanokseen."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rajaa tiedonsaanti ja ehdot",
+        "paragraphs": [
+          "Avaa luottamukselliset aineistot vaiheittain. Ota mukaan kirjanpidon ja sopimusten asiantuntija ennen sitoumusta ja varmista, mitä tilan käytölle tapahtuu kaupassa."
+        ],
+        "subsections": [
+          {
+            "title": "Laadi lista toiminnan riippuvuuksista",
+            "paragraphs": [
+              "Jos yksi työntekijä hallitsee tilausjärjestelmää tai yksi toimittaja vastaa pääraaka-aineesta, kirjaa tämä ostajaehdokkaan arvioitavaksi sopivassa vaiheessa."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Siirtyykö liiketilan vuokra automaattisesti ostajalle?",
+        "answer": "Älä oleta sitä. Tarkista sopimuksen ehdot ja tarvittavat suostumukset aikaisin."
+      },
+      {
+        "question": "Onko liikevaihto sama kuin yrityksen arvo?",
+        "answer": "Ei. Selvitä myös kannattavuus, kestävä kassavirta ja se, mitä kauppa tosiasiallisesti sisältää."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Katso yrityskauppojen ilmoitukset",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.suomi.fi/yritykselle/muutokset-ja-kriisitilanteet/omistajanvaihdokset-ja-yrityskaupat/opas/yrityksen-myyminen/yrityksen-myyntijarjestelyt"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 12,
+    "slug": "liiketilan-etsiminen-suomessa",
+    "title": "Sopiva liiketila Suomessa: testaa työpäivä ennen vuokrausta",
+    "metaTitle": "Liiketilan vuokraus: käyttö, sijainti ja kulut",
+    "description": "Testaa liiketilan käytännön soveltuvuus, kulut, esteettömyys ja tavaratoimitukset.",
+    "keywords": [
+      "liiketilan vuokraus",
+      "toimitila yritykselle",
+      "sopivan liiketilan etsintä"
+    ],
+    "intro": "Oululaisen verkkokaupan noutopiste ja lounasravintola voivat tarvita yhtä paljon neliöitä mutta aivan erilaisen tilan. Kirjoita päivän työvaiheet ennen ensimmäistä näyttöä.",
+    "sections": [
+      {
+        "title": "Käy läpi tavaran ja asiakkaan reitit",
+        "paragraphs": [
+          "Tarkista lastaus, ovien leveys, varasto ja mahdollinen esteetön kulku. Testaa näkyvyys siitä suunnasta, josta asiakas oikeasti tulee."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tarkasta käyttötarkoitus ja välttämättömät muutokset",
+        "paragraphs": [
+          "Selvitä esimerkiksi ilmanvaihto, vesipisteet ja mahdolliseen muutostyöhön tarvittava lupa tai hyväksyntä ennen sopimusta."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rakenna avausbudjetti",
+        "paragraphs": [
+          "Lisää vuokraan tai hintaan ylläpito, muutostyöt, energiakulut ja avaamiseen kuluva aika. Pyydä kirjallinen erittely niistä kustannuksista, jotka jäävät yrityksellesi."
+        ],
+        "subsections": [
+          {
+            "title": "Hahmottele tila kalustekuvalla",
+            "paragraphs": [
+              "Tarkista mitat yhteen kalustesuunnitelmaan. Huomioi asiakkaiden kulkureitti ja henkilöstön työtila yhtä aikaa, ei kahtena erillisenä piirroksena."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Riittääkö hyvä jalankulkuliikenne?",
+        "answer": "Ei, jos tilan tosiasiallinen käyttö tai toimitukset eivät onnistu. Mittaa sekä asiakasvirtaa että toimivuutta."
+      },
+      {
+        "question": "Kuinka vertaan kahden tilan kustannuksia?",
+        "answer": "Laske kummankin kokonaiskulut samalta ajalta ja merkitse erikseen kertaluonteiset muutostyöt."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Tutustu toimitiloihin",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.suomi.fi/yritykselle/yrityksen-perustaminen/yritystoiminnan-kaynnistaminen-suomessa/opas/yrityksen-toimitilat/yrityksen-toimitilojen-hankkiminen"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 13,
+    "slug": "houkuttele-asunnolle-ostajia",
+    "title": "Asunnolle sopivia ostajia: tee näytöstä päätöstä helpottava",
+    "metaTitle": "Houkuttele oikeat ostajat ja valmistele näyttö",
+    "description": "Kerro päätökseen vaikuttavat tiedot etukäteen, jotta oikeat ostajat voivat verrata kohdetta.",
+    "keywords": [
+      "houkuttele asunnon ostajia",
+      "asunnon näyttö",
+      "ostajaehdokkaan kysymykset"
+    ],
+    "intro": "Näyttö omakotitalossa jää usein tuloksettomaksi, jos ostajat saavat vasta paikan päällä kuulla kustannuksesta tai kunnosta, joka muuttaa heidän budjettiaan. Ratkaise se tiedonpuute ennen kuin hankit lisää näkyvyyttä.",
+    "sections": [
+      {
+        "title": "Vastaa olennaiseen ennen näyttöä",
+        "paragraphs": [
+          "Pyydä ostajaa nimeämään kaksi ratkaisuehtoa, esimerkiksi lämmitysmuoto ja työmatka. Kerro dokumentoidut tiedot ja ilmoita mikä vaatii vielä selvitystä."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Suunnittele näyttö vertailtavaksi",
+        "paragraphs": [
+          "Anna ostajalle mahdollisuus tarkastella asunnon käytännön tiloja ja talotekniikkaa, kun se on sovittavissa. Anna kysymyksiin samat tiedot kaikille."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Etsi toistuva syy sille, ettei tarjousta tule",
+        "paragraphs": [
+          "Yhteinen este kertoo, mitä sinun on selvitettävä tai täsmennettävä seuraaville ostajille. Erota ostajan kiinnostus toteutuneesta kaupasta."
+        ],
+        "subsections": [
+          {
+            "title": "Palauta epäselvä kohta asiakirjoihin",
+            "paragraphs": [
+              "Jos kävijät kysyvät yhtä aikaa lämmityksestä, vastikkeesta ja tulevista töistä, laadi lyhyt faktalehti. Vältä epävirallisten oletusten toistamista näyttöpuheessa."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Tarvitaanko mahdollisimman monta näyttöä?",
+        "answer": "Ei. Useampi oikean tiedon perusteella sovittu näyttö on hyödyllisempi kuin suuri määrä sattumanvaraisia käyntejä."
+      },
+      {
+        "question": "Pitääkö hintaa laskea ensimmäisen hiljaisen näytön jälkeen?",
+        "answer": "Ei välttämättä. Tarkista ensin, vastaako tieto kohdetta ja miksi kävijä päätyi toiseen ratkaisuun."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Valmistele ilmoitus ja näyttö",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kkv.fi/kuluttaja-asiat/asuminen/kaytetyt-asunnot/kaytetyn-asunnon-myyminen/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 14,
+    "slug": "asunnon-etsiminen-suomesta-etana",
+    "title": "Asunnon etsiminen Suomesta etänä: kohde, matkat ja sopimus",
+    "metaTitle": "Etsi asunto Suomesta jo ennen muuttoa",
+    "description": "Vertaile paikkakuntia, tarkista oikea vuokranantaja ja sovi etänäyttö ilman kiireistä ennakkomaksua.",
+    "keywords": [
+      "asunnon etsiminen etänä",
+      "muutto Suomeen vuokra-asunto",
+      "etänäyttö Suomi"
+    ],
+    "intro": "Jos työsi alkaa Vantaalla, Helsingin keskustassa oleva asunto ei ole ainoa vaihtoehto. Tee kaksi hakulistaa: nopea yhteys työpaikalle ja asunto, joka sopii kuukausibudjettiisi myös talvella.",
+    "sections": [
+      {
+        "title": "Selvitä matkareitti arjen ajankohtaan",
+        "paragraphs": [
+          "Kokeile reittiä karttapalvelussa oikeana viikonpäivänä. Arvioi myös viimeisen osuuden kävely ja vaihdot silloin, kun kuljet töihin tai opintoihin."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Pyydä etänäyttö ja täsmällinen erittely",
+        "paragraphs": [
+          "Kysy vuokra, erilliset kulut, vapautuminen, käyttöön jäävät kalusteet ja kuka voi allekirjoittaa. Pyydä kierros, joka näyttää sisäänkäynnin, ikkunat ja tilojen suhteet."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Säilytä toimiva väliaikainen vaihtoehto",
+        "paragraphs": [
+          "Aikataulun jousto antaa aikaa varmistaa kohde ja maksunsaaja ennen sopimista. Varmista kirjallisesti myös avainten saanti."
+        ],
+        "subsections": [
+          {
+            "title": "Pyydä osoite ennen reittipäätöstä",
+            "paragraphs": [
+              "Kunnan nimi ei yksin kerro matkaan kuluvaa aikaa. Tarkista lähin pysäkki vasta, kun olet varmistanut ilmoituksen osoitteen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kannattaako maksaa vakuus heti, jos hakijoita on paljon?",
+        "answer": "Ei pelkän kiireen takia. Varmista osapuoli, asunto ja kirjallinen maksun peruste ensin."
+      },
+      {
+        "question": "Miten varmistan ilmoituksen ulkopuoliset kulut?",
+        "answer": "Pyydä erittely veden, sähkön, vakuutuksen ja mahdollisen pysäköinnin järjestelystä."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Etsi asuntoja Suomen markkinalta",
+      "target": "browse"
+    },
+    "sources": [
+      "https://infofinland.fi/fi/housing/rental-home"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  },
+  {
+    "id": 15,
+    "slug": "asuntoilmoituksen-nakyvyys",
+    "title": "Asuntoilmoituksen näkyvyys Suomessa: löydä pullonkaula",
+    "metaTitle": "Paranna asuntoilmoituksen näkyvyyttä vaiheittain",
+    "description": "Testaa suodattimet, otsikko ja kuvat ja erota ilmoituksen näkyvyys yhteydenotoista.",
+    "keywords": [
+      "asuntoilmoituksen näkyvyys",
+      "asuntoilmoituksen klikkaukset",
+      "asuntoilmoituksen parantaminen"
+    ],
+    "intro": "Ilmoitus voi jäädä huomaamatta, vaikka sen teksti olisi hyvä. Jos kohde on merkitty väärään kuntaan tai vuokra-asunto löytyy myyntisuodattimen alta, lukija ei yksinkertaisesti pääse oikealle sivulle.",
+    "sections": [
+      {
+        "title": "Varmista että haku löytää kohteen",
+        "paragraphs": [
+          "Kokeile oikeaa kuntaa, asuntotyyppiä, hintaluokkaa ja tapahtumalajia selaajan tavoin. Oikaise väärä luokittelu ennen kuin lisäät uusia kanavia."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tarkastele havaintoja eri vaiheissa",
+        "paragraphs": [
+          "Erota hakutuloksessa näkyminen, ilmoituksen avautuminen ja yhteydenotto. Heikko avausmäärä voi kertoa epäselvästä otsikosta tai kuvasta, vaikka haku itsessään toimisi."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Muuta yhtä asiaa kerrallaan",
+        "paragraphs": [
+          "Merkitse päivämäärä ja muutos, esimerkiksi ensimmäisen kuvan vaihto. Vertaa samankaltaisia jaksoja, jotta et sekoita vaikutusta esimerkiksi viikonlopun liikenteeseen."
+        ],
+        "subsections": [
+          {
+            "title": "Tarkista ilmoitus myös puhelimella",
+            "paragraphs": [
+              "Katso erottuvatko hinta ja ensimmäinen kuva pienellä näytöllä. Jos hintarivi on epäselvä, korjaa esitystapa ennen lisänäkyvyyden ostamista."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Auttaako paikkakunnan nimen toistaminen?",
+        "answer": "Yleensä selkeä, paikkansapitävä sijainti auttaa enemmän kuin saman sanan toistaminen otsikossa ja tekstissä."
+      },
+      {
+        "question": "Merkitseekö noussut näkyvyys enemmän kauppoja?",
+        "answer": "Ei automaattisesti. Se kertoo tavoittavuudesta; seuraa yhteydenottoja, näyttöjä ja tarjouksia erillään."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Katso ilmoitusvaihtoehdot",
+      "target": "pricing"
+    },
+    "sources": [
+      "https://statfin.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ashi/13mt.px/"
+    ],
+    "market": "FI",
+    "locale": "fi-FI"
+  }
+]
