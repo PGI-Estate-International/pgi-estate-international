@@ -1,0 +1,975 @@
+[
+  {
+    "id": 1,
+    "slug": "vendre-bien-entre-particuliers",
+    "title": "Comment vendre son bien immobilier entre particuliers",
+    "metaTitle": "Vendre entre particuliers : prix, visites et dossier",
+    "description": "Préparez votre prix, votre dossier et vos visites pour vendre sans agence, tout en vérifiant les formalités locales.",
+    "keywords": [
+      "vente immobilière entre particuliers",
+      "vendre sans agence",
+      "préparer une visite"
+    ],
+    "intro": "Vendre sans agence ne dispense pas de préparer le dossier ni de faire vérifier la transaction. L’objectif est de séparer trois décisions : le prix, le choix de l’offre et les conditions de signature.",
+    "sections": [
+      {
+        "title": "Vendre un appartement en copropriété en France",
+        "paragraphs": [
+          "Avant de programmer des visites, rapprochez l’annonce du dernier appel de charges, des travaux votés et des documents de copropriété. Le dossier de diagnostic technique et les informations à remettre varient selon le logement ; demandez à votre notaire de préciser votre liste avant de proposer un calendrier."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparer le dossier avant la première visite",
+        "paragraphs": [
+          "Rassemblez preuve de propriété, plans, informations sur les charges et travaux, et documents localement obligatoires. S’il existe un bail en cours, indiquez-le : les conditions de vente et les droits des occupants varient."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Organiser des visites utiles",
+        "paragraphs": [
+          "Donnez aux candidats les mêmes informations : coût courant, travaux connus et disponibilité. Regroupez les créneaux, notez les questions récurrentes et corrigez l’annonce si une donnée manque."
+        ],
+        "subsections": [
+          {
+            "title": "Comparer les offres sur plus que le prix",
+            "paragraphs": [
+              "Pour chaque offre écrite, comparez le montant net, les délais de financement et les conditions suspensives. Faites vérifier l’engagement par le professionnel compétent avant de signer."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je vendre un logement occupé ?",
+        "answer": "Cela dépend du pays, du bail et du type de vente. Ne promettez pas une remise des clés libre sans vérifier les droits de l’occupant."
+      },
+      {
+        "question": "Une offre au prix suffit-elle ?",
+        "answer": "Le montant n’est qu’un facteur. Vérifiez aussi l’identité, le calendrier, le financement et les clauses avant d’accepter."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Déposer une annonce de vente",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2604"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "louer-appartement-rapidement",
+    "title": "Comment louer rapidement son appartement",
+    "metaTitle": "Louer son appartement : préparer une mise en location efficace",
+    "description": "Calculez le coût total, publiez une annonce claire et préparez les visites pour réduire les allers-retours inutiles.",
+    "keywords": [
+      "louer rapidement son appartement",
+      "mise en location",
+      "coût total du loyer"
+    ],
+    "intro": "Louer plus vite consiste surtout à lever les incertitudes avant le premier contact : prix complet, date d’entrée et pièces nécessaires. Un loyer trop haut ou une information manquante peut ralentir la sélection.",
+    "sections": [
+      {
+        "title": "Location en France : éviter les visites inutiles",
+        "paragraphs": [
+          "Pour un T2 proposé avec provisions sur charges, affichez le loyer hors charges et le total mensuel. Confirmez dès le premier échange le caractère meublé ou non, la date d’entrée et les justificatifs admissibles. Invitez les candidats à protéger leurs pièces plutôt qu’à envoyer des documents bruts à plusieurs interlocuteurs."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comparer des loyers réellement comparables",
+        "paragraphs": [
+          "Comparez des logements disponibles dans le même secteur, avec surface, équipement et charges similaires. Présentez séparément le loyer, les charges et les dépenses non comprises. Vérifiez les règles locales avant de fixer le prix."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparer un calendrier et un dossier cohérents",
+        "paragraphs": [
+          "Annoncez des créneaux groupés et la date d’entrée. Utilisez des critères objectifs et licites. Ne demandez que les justificatifs permis et ne les recevez pas dans un canal public."
+        ],
+        "subsections": [
+          {
+            "title": "Éviter une semaine perdue entre visite et signature",
+            "paragraphs": [
+              "Préparez le contrat applicable et l’inventaire si le logement est meublé. Confirmez à chaque candidat la prochaine étape et ne promettez la réservation que lorsque ses conditions sont remplies."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il meubler pour louer plus vite ?",
+        "answer": "Pas toujours. Comparez la demande locale, le coût d’équipement et les obligations propres aux logements meublés."
+      },
+      {
+        "question": "Pourquoi reçoit-on peu de demandes ?",
+        "answer": "Vérifiez d’abord le prix total, la première photo, la date d’entrée et la catégorie : ce sont des points que le lecteur doit comprendre immédiatement."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Préparer une annonce de location",
+      "target": "publish"
+    },
+    "sources": [
+      "https://aide.dossierfacile.logement.gouv.fr/fr/article/conseils-pour-securiser-ses-donnees-locataires-1dyh1va/"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "rediger-annonce-immobiliere",
+    "title": "Comment rédiger une annonce immobilière efficace",
+    "metaTitle": "Rédiger une annonce immobilière claire : méthode et exemple",
+    "description": "Composez un titre utile, ordonnez les informations et évitez les formulations qui génèrent des demandes mal ciblées.",
+    "keywords": [
+      "rédiger une annonce immobilière",
+      "exemple de titre d’annonce",
+      "descriptif immobilier"
+    ],
+    "intro": "Une bonne annonce permet de répondre vite à trois questions : où est le bien, qu’obtient-on et pour quel coût ? L’adjectif flatteur vient après les faits, s’il est utile.",
+    "sections": [
+      {
+        "title": "Ce qu’un lecteur français doit comprendre avant de cliquer",
+        "paragraphs": [
+          "Remplacez « refait à neuf, proche de tout » par des faits datés : cuisine rénovée en 2025 si vous avez la preuve, distance mesurée jusqu’à un arrêt et étage avec ou sans ascenseur. Renseignez les mentions requises pour votre type de vente, notamment celles liées à l’énergie et, le cas échéant, à la copropriété."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Construire un titre qui informe",
+        "paragraphs": [
+          "Commencez par le type de bien et ses caractéristiques distinctives. Par exemple : « Appartement de deux chambres, balcon, proche du tram ». Gardez le prix et la devise dans leur champ dédié pour faciliter le filtrage."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rédiger du plus important au plus détaillé",
+        "paragraphs": [
+          "Indiquez le secteur, la surface selon la définition locale, la distribution et l’état. Expliquez les charges, les équipements et la disponibilité. Distinguez une distance mesurée d’un temps de trajet approximatif."
+        ],
+        "subsections": [
+          {
+            "title": "Préciser les limites au lieu de les masquer",
+            "paragraphs": [
+              "Signalez les travaux connus, un étage sans ascenseur ou une disponibilité différée. Faites préciser les éléments réglementaires locaux applicables et bannissez les formulations discriminatoires."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quelle longueur pour la description ?",
+        "answer": "La bonne longueur est celle qui répond aux questions décisives sans répétition. Des paragraphes courts aident la lecture sur téléphone."
+      },
+      {
+        "question": "Dois-je afficher l’adresse exacte ?",
+        "answer": "Vérifiez les obligations et paramètres applicables. Un secteur suffisamment précis peut informer sans exposer des données privées inutilement."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Rédiger et déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F32061"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "estimer-prix-bien-immobilier",
+    "title": "Comment estimer le prix de son bien immobilier",
+    "metaTitle": "Estimer le prix d’un bien : comparables et fourchette",
+    "description": "Transformez des ventes comparables en fourchette de prix en tenant compte des différences de surface, d’état et de localisation.",
+    "keywords": [
+      "estimer le prix de son bien",
+      "ventes comparables",
+      "estimation immobilière"
+    ],
+    "intro": "Une estimation est une fourchette argumentée, pas un prix au mètre carré appliqué mécaniquement. Partez de ce que des acheteurs ont payé, puis identifiez les différences qui comptent dans votre secteur.",
+    "sections": [
+      {
+        "title": "En France, partir des ventes signées plutôt que des prix d’annonce",
+        "paragraphs": [
+          "Utilisez la base publique DVF pour chercher des ventes comparables effectivement signées, là où les données sont disponibles. Séparez maisons et appartements et écartez les ventes de plusieurs lots impossibles à comparer. Pour un T3, comparez par exemple trois ventes proches avant d’ajuster pour l’étage, l’ascenseur et les travaux."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Choisir les bonnes transactions",
+        "paragraphs": [
+          "Cherchez des ventes conclues récentes et suffisamment proches, avec usage, surface, étage et état comparables. Les prix affichés donnent la concurrence du moment, pas le montant signé."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Écarter les valeurs trompeuses",
+        "paragraphs": [
+          "Vérifiez si la vente comprend plusieurs lots, un garage ou des dépendances. Une surface habitable et une surface bâtie ne sont pas interchangeables. En France, l’explorateur officiel DVF constitue un point de départ, avec des limites de couverture et d’interprétation."
+        ],
+        "subsections": [
+          {
+            "title": "Présenter une fourchette justifiable",
+            "paragraphs": [
+              "Prenez le milieu des références crédibles, documentez les écarts et conservez une borne haute et basse. Si les comparables sont rares ou atypiques, faites contrôler l’estimation localement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une estimation en ligne engage-t-elle quelqu’un ?",
+        "answer": "Non : elle peut orienter la réflexion, sans remplacer une évaluation adaptée à la situation et à l’état réel du bien."
+      },
+      {
+        "question": "Quand réviser le prix demandé ?",
+        "answer": "Si plusieurs biens proches se vendent alors que des contacts qualifiés restent rares, revérifiez vos comparables, l’annonce et le coût complet."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Voir les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/estimez-la-valeur-dun-bien-immobilier-avec-le-service-demande-de-valeurs-foncieres",
+      "https://explore.data.gouv.fr/fr/immobilier?onglet=faq"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "reussir-photos-immobilieres",
+    "title": "Comment réussir ses photos immobilières",
+    "metaTitle": "Photos immobilières : lumière, cadrage et ordre des images",
+    "description": "Photographiez les bonnes pièces avec un cadrage réaliste et choisissez une première image qui représente fidèlement le bien.",
+    "keywords": [
+      "réussir ses photos immobilières",
+      "photo principale annonce",
+      "photographier un appartement"
+    ],
+    "intro": "Une série utile permet au lecteur de comprendre le bien, pas seulement de l’admirer. La lumière et l’ordre des vues font souvent plus qu’un filtre ou un très grand angle.",
+    "sections": [
+      {
+        "title": "Photographier un deux-pièces sans tromper sur les volumes",
+        "paragraphs": [
+          "Pour un T2 français, commencez par le séjour en lumière naturelle, puis montrez la chambre séparée, la cuisine et la salle d’eau. Si la vue donne sur un vis-à-vis, ne le retirez pas. Évitez les documents, noms sur les boîtes aux lettres et adresses précises visibles derrière les fenêtres."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparer la prise de vue",
+        "paragraphs": [
+          "Rangez les surfaces, ouvrez les rideaux et utilisez une lumière régulière. Retirez les documents, portraits, plaques ou objets qui pourraient identifier quelqu’un. Nettoyez l’objectif et vérifiez l’orientation."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Choisir des angles fidèles",
+        "paragraphs": [
+          "Gardez l’appareil à hauteur raisonnable et redressez les lignes verticales. Montrez comment les pièces communiquent. Évitez les retouches qui agrandissent artificiellement une pièce ou effacent un défaut important."
+        ],
+        "subsections": [
+          {
+            "title": "Organiser les photos pour le téléphone",
+            "paragraphs": [
+              "Commencez par la pièce ou l’extérieur le plus représentatif, puis montrez séjour, cuisine, chambres, sanitaires et dépendances utiles. Vérifiez la lisibilité et le poids des fichiers avant l’envoi."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il photographier toutes les pièces ?",
+        "answer": "Montrez en priorité les espaces que l’acheteur ou le locataire comparera. Une vue utile vaut mieux que trois variantes de la même pièce."
+      },
+      {
+        "question": "Que faire si une pièce est peu lumineuse ?",
+        "answer": "Photographiez-la au moment le plus favorable et corrigez légèrement l’exposition, sans créer une luminosité impossible en réalité."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Ajouter mes photos à une annonce",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "acheter-immobilier-etranger",
+    "title": "Acheter un bien immobilier à l’étranger",
+    "metaTitle": "Acheter à l’étranger : budget et vérifications avant signature",
+    "description": "Comparez le coût complet, les règles d’accès à la propriété et le financement avant de signer un achat immobilier à l’étranger.",
+    "keywords": [
+      "acheter immobilier à l’étranger",
+      "budget achat international",
+      "vérifier le titre de propriété"
+    ],
+    "intro": "Acheter dans un autre pays ajoute trois sujets au prix : le droit d’acheter, le coût des transferts et la capacité à vérifier la vente à distance. Traitez-les avant de verser une somme.",
+    "sections": [
+      {
+        "title": "Acheter depuis la France : chiffrer avant de transférer",
+        "paragraphs": [
+          "Si vous vivez en France et ciblez un bien à l’étranger, tenez trois lignes : prix dans la devise du bien, frais locaux estimés, et coût de change du jour. Dans l’Union européenne, consultez le guide officiel et faites valider les formalités par un professionnel du pays où se trouve le bien. Le parcours et les garanties d’un achat en France ne s’exportent pas automatiquement."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmer l’éligibilité et le droit vendu",
+        "paragraphs": [
+          "Faites vérifier les règles applicables à votre résidence, au type de bien et à son usage. Demandez si vous acquérez une pleine propriété, un bail de longue durée ou un autre droit, et comment le registre local le constate."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Chiffrer dans la devise du contrat",
+        "paragraphs": [
+          "Intégrez frais d’acte, taxes locales, change, envoi des fonds, charges et entretien. Calculez l’effet d’un taux de change défavorable sur votre apport et sur les dépenses récurrentes."
+        ],
+        "subsections": [
+          {
+            "title": "Séparer la visite de la diligence",
+            "paragraphs": [
+              "Une visite vidéo sert à présélectionner. Avant signature, faites vérifier le titre, les charges et les restrictions par un professionnel local indépendant et qualifié ; demandez une traduction fiable si nécessaire."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je signer à distance ?",
+        "answer": "Cela dépend de la procédure et des règles du pays. Vérifiez la signature ou la procuration acceptée avec le professionnel local."
+      },
+      {
+        "question": "Le prix converti est-il celui que je paierai ?",
+        "answer": "Non. Il peut s’agir d’un simple repère. Le contrat, le taux appliqué et les frais de change déterminent le montant payé."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Explorer les marchés immobiliers",
+      "target": "browse"
+    },
+    "sources": [
+      "https://europa.eu/youreurope/citizens/residence/documents-formalities/buying-house/index_fr.htm"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "colocation-adaptee-budget",
+    "title": "Trouver une colocation adaptée à son budget",
+    "metaTitle": "Colocation : calculer le budget et comparer les contrats",
+    "description": "Comparez le coût mensuel et les frais d’entrée d’une chambre, puis vérifiez les responsabilités de chaque colocataire.",
+    "keywords": [
+      "colocation adaptée à son budget",
+      "budget chambre en colocation",
+      "charges colocation"
+    ],
+    "intro": "Le loyer affiché ne représente pas toujours le coût d’une colocation. Comparez le coût mensuel total, mais aussi la somme à avancer avant d’obtenir les clés.",
+    "sections": [
+      {
+        "title": "Colocation en France : comparer le bail autant que la chambre",
+        "paragraphs": [
+          "À loyer égal, deux offres ne comportent pas forcément les mêmes obligations. Demandez si chaque occupant signe un bail individuel ou si tous signent le même contrat. Dans ce dernier cas, lisez la clause de solidarité, si elle existe, avant de calculer ce que vous pourriez devoir lorsqu’un colocataire quitte le logement."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Calculer le coût complet de la chambre",
+        "paragraphs": [
+          "Additionnez loyer, charges non comprises, internet, assurance et déplacements. Pour l’entrée, calculez séparément le dépôt, le premier loyer et les frais éventuellement autorisés. Comparez les offres sur le même nombre de mois."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comprendre la responsabilité de chacun",
+        "paragraphs": [
+          "Vérifiez qui signe, ce qui se passe si un colocataire part et comment le dépôt est rendu. Les effets d’un contrat collectif, d’un contrat individuel ou d’une clause de solidarité varient selon le pays."
+        ],
+        "subsections": [
+          {
+            "title": "Visiter les espaces que vous partagerez",
+            "paragraphs": [
+              "Demandez quel rangement vous revient, quels équipements sont inclus et quelles règles gouvernent bruit, ménage et invités. Vérifiez que la chambre présentée est bien celle qui sera inscrite au contrat."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment savoir si les charges sont comprises ?",
+        "answer": "Demandez une liste écrite des charges incluses et de leur mode de calcul : forfait, provision ou partage des factures."
+      },
+      {
+        "question": "Dois-je payer avant la visite ?",
+        "answer": "Ne payez pas sous pression pour visiter. Vérifiez le logement, l’identité et le droit de le proposer avant tout engagement."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Rechercher une colocation",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F34661"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "location-saisonniere-sejour-particuliers",
+    "title": "Location saisonnière ou séjour entre particuliers : quelles différences ?",
+    "metaTitle": "Location saisonnière ou séjour entre particuliers : choisir la bonne catégorie",
+    "description": "Identifiez le bon format selon l’usage, les dates, les services compris et les règles locales avant de publier ou de réserver.",
+    "keywords": [
+      "location saisonnière ou séjour entre particuliers",
+      "court séjour",
+      "hébergement temporaire"
+    ],
+    "intro": "La location saisonnière décrit un usage de courte durée soumis aux règles du marché local ; le séjour entre particuliers décrit d’abord une relation de réservation entre personnes. Les deux notions peuvent se recouper sans désigner automatiquement le même contrat.",
+    "sections": [
+      {
+        "title": "En France, la catégorie du site ne remplace pas les formalités",
+        "paragraphs": [
+          "Utilisez « Séjour entre particuliers » pour comparer un séjour avec dates d’arrivée, de départ et disponibilités à la nuit. Utilisez « Location saisonnière » lorsque l’offre décrit un logement de vacances proposé pour une période. Une même offre peut relever des règles françaises du meublé de tourisme selon ses caractéristiques. Vérifiez la commune et le règlement de copropriété indépendamment du nom de la rubrique."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Partir de l’usage réel du logement",
+        "paragraphs": [
+          "Indiquez les dates, la capacité, l’existence d’un espace privatif ou partagé et les services compris. Distinguez l’hébergement temporaire d’un logement proposé comme résidence principale."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Afficher les conditions avant la réservation",
+        "paragraphs": [
+          "Expliquez le prix total dans sa devise, les frais éventuels, le dépôt, l’arrivée et l’annulation. Le tarif d’un séjour ne doit pas être confondu avec le prix de publication d’une annonce."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifier la conformité avant de choisir la catégorie",
+            "paragraphs": [
+              "Selon la commune et le pays, l’enregistrement, la durée maximale, les taxes ou la copropriété peuvent modifier ce qu’il est permis d’offrir. Vérifiez auprès de l’autorité locale et choisissez la catégorie du site qui correspond à l’usage décrit."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un séjour entre particuliers est-il nécessairement saisonnier ?",
+        "answer": "Non. Le nom commercial ou le profil de l’hôte ne fixent pas à eux seuls le régime applicable."
+      },
+      {
+        "question": "Un prix par nuit suffit-il ?",
+        "answer": "Non : affichez clairement ce qui est inclus et ce qui s’ajoute selon les conditions de l’offre."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les annonces de séjour",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2045"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "trouver-logement-sans-intermediaire",
+    "title": "Comment trouver un logement sans intermédiaire",
+    "metaTitle": "Trouver un logement sans intermédiaire : comparer et vérifier",
+    "description": "Filtrez les annonces de particuliers, comparez le coût total et vérifiez le droit de louer ou de vendre avant de vous engager.",
+    "keywords": [
+      "trouver logement sans intermédiaire",
+      "annonce de particulier",
+      "chercher un logement sans agence"
+    ],
+    "intro": "Chercher directement auprès d’un propriétaire peut simplifier les échanges, mais ne rend ni l’annonce ni la transaction plus sûres par défaut. L’essentiel est de croiser les informations sans exposer votre dossier trop tôt.",
+    "sections": [
+      {
+        "title": "Rechercher en direct sans multiplier les dossiers envoyés",
+        "paragraphs": [
+          "Dans le catalogue France, filtrez d’abord par particulier, budget et commune. Au premier échange, demandez le loyer total et une visite. Ne donnez pas vos pièces sensibles dans une simple messagerie ; si le dossier devient nécessaire, partagez un dossier protégé avec un interlocuteur identifié."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Filtrer avant de contacter",
+        "paragraphs": [
+          "Choisissez le marché, la ville, le budget total et le filtre Particulier lorsqu’il est disponible. Lisez d’abord disponibilité, charges, équipement et proximité des transports. Gardez une liste courte d’offres comparables."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Premier contact : poser deux questions précises",
+        "paragraphs": [
+          "Confirmez que le bien est libre aux dates voulues et demandez ce qui est inclus dans le montant affiché. N’envoyez aucun justificatif sensible dans un premier message public."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifier le bien et la personne",
+            "paragraphs": [
+              "Organisez une visite sur place ou en vidéo, sans traiter la vidéo comme preuve de propriété. Avant tout paiement, vérifiez l’identité, le droit de proposer le logement et les conditions du contrat."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Sans intermédiaire signifie-t-il sans frais ?",
+        "answer": "Non. Des taxes, frais d’acte ou autres coûts peuvent s’appliquer selon le pays et le contrat."
+      },
+      {
+        "question": "Un prix très bas est-il forcément frauduleux ?",
+        "answer": "Non, mais un prix inhabituel associé à une demande de paiement rapide justifie de suspendre l’échange et de vérifier."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Voir les annonces de particuliers",
+      "target": "browse"
+    },
+    "sources": [
+      "https://aide.dossierfacile.logement.gouv.fr/fr/article/conseils-pour-securiser-ses-donnees-locataires-1dyh1va/"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "securiser-transaction-immobiliere",
+    "title": "Comment sécuriser une transaction immobilière",
+    "metaTitle": "Sécuriser une transaction immobilière : pièces et paiements",
+    "description": "Vérifiez l’identité, le titre et les coordonnées de règlement, et repérez les signaux qui justifient de suspendre la transaction.",
+    "keywords": [
+      "sécuriser une transaction immobilière",
+      "contrôler le titre de propriété",
+      "fraude au virement immobilier"
+    ],
+    "intro": "Une transaction sûre repose sur des preuves indépendantes : personne habilitée, bien identifié, contrat compréhensible et circuit de paiement vérifié. Une messagerie, une photo ou une pièce jointe ne suffit pas.",
+    "sections": [
+      {
+        "title": "Avant un virement pour un achat en France",
+        "paragraphs": [
+          "Faites confirmer le bénéficiaire et les coordonnées de règlement auprès du notaire avec un numéro obtenu séparément, surtout si un courriel annonce un RIB modifié. Pour un lot de copropriété, demandez aussi les documents financiers avant de considérer le dossier comme vérifié."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifier l’identité et le droit de signer",
+        "paragraphs": [
+          "Comparez l’identité du signataire, le titre ou le mandat et l’adresse du bien. S’il s’agit d’une société, vérifiez le pouvoir du représentant par un canal officiel."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmer le circuit de paiement",
+        "paragraphs": [
+          "Utilisez exclusivement le circuit et le bénéficiaire vérifiés pour la transaction locale. Si les coordonnées bancaires changent, arrêtez-vous et rappelez sur un numéro indépendant déjà connu."
+        ],
+        "subsections": [
+          {
+            "title": "Protéger ses données pendant l’échange",
+            "paragraphs": [
+              "Ne transmettez que les pièces nécessaires via un moyen sûr. Conservez une trace datée des documents et de leurs versions. Si un détail diverge, faites-le résoudre avant signature ou transfert."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une capture de virement prouve-t-elle le paiement ?",
+        "answer": "Non : confirmez la réception selon le circuit convenu avec l’organisme ou le professionnel habilité."
+      },
+      {
+        "question": "Que faire si l’on me presse de verser un acompte ?",
+        "answer": "Suspendez le versement et vérifiez le contrat et le bénéficiaire de manière indépendante."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Consulter le catalogue immobilier",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F37190"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "vendre-fonds-de-commerce",
+    "title": "Comment vendre son fonds de commerce",
+    "metaTitle": "Vendre un fonds de commerce : dossier, prix et points à vérifier",
+    "description": "Préparez les éléments cédés, les comptes et les conditions du bail avant de publier une annonce de cession de fonds de commerce.",
+    "keywords": [
+      "vendre fonds de commerce",
+      "dossier cession commerce",
+      "estimer un fonds de commerce"
+    ],
+    "intro": "Céder un fonds ne signifie pas automatiquement vendre les murs ni les titres de la société. Avant d’annoncer un prix, précisez ce qui est vendu et ce que le repreneur devra obtenir séparément.",
+    "sections": [
+      {
+        "title": "En France, distinguer fonds de commerce et murs",
+        "paragraphs": [
+          "Précisez le matériel, les éléments numériques, le sort des stocks et le droit au bail. Les murs ne sont pas inclus dans la seule cession du fonds. Si les deux font partie de votre projet, distinguez les périmètres et les prix au lieu d’annoncer un montant indivisible sans détail."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Définir le périmètre de la cession",
+        "paragraphs": [
+          "Distinguez le nom commercial, le matériel, le stock, le droit d’occupation et les autorisations. Documentez les éléments transmissibles, les clauses du bail et ce qui n’entre pas dans le prix."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Présenter des chiffres comparables et explicables",
+        "paragraphs": [
+          "Préparez des comptes sur plusieurs exercices et expliquez les événements ponctuels, la saisonnalité et la dépendance à un gros client ou fournisseur. Séparez chiffre d’affaires, marge et résultat : ils ne mesurent pas la même chose."
+        ],
+        "subsections": [
+          {
+            "title": "Partager les documents par étapes",
+            "paragraphs": [
+              "Publiez un résumé non confidentiel, puis ouvrez le dossier détaillé aux candidats sérieux par un canal restreint. Faites vérifier les formalités locales et les obligations avant de prendre un engagement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Les murs et le fonds sont-ils toujours vendus ensemble ?",
+        "answer": "Non. Le dossier et le prix doivent indiquer clairement si les murs sont inclus ou si l’activité occupe un local loué."
+      },
+      {
+        "question": "Le stock est-il inclus dans le prix ?",
+        "answer": "Pas nécessairement. Précisez s’il est inclus, valorisé à part ou inventorié à la date retenue."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Déposer une annonce de cession",
+      "target": "publish"
+    },
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F37196"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "choisir-local-commercial",
+    "title": "Trouver un local commercial adapté à son activité",
+    "metaTitle": "Choisir un local commercial : usage, accès et coût total",
+    "description": "Évaluez les usages permis, l’accès et le coût complet d’un local commercial avant de signer un bail.",
+    "keywords": [
+      "trouver local commercial",
+      "choisir un emplacement commercial",
+      "coût total du local"
+    ],
+    "intro": "Un local adapté n’est pas automatiquement celui dont le loyer est le plus bas. Le bon choix combine usage autorisé, accès pour la clientèle et les livraisons, et travaux finançables.",
+    "sections": [
+      {
+        "title": "Avant de visiter un local en France, vérifier la destination du bail",
+        "paragraphs": [
+          "Une boutique à transformer en restauration n’est pas automatiquement adaptée : demandez le libellé de la destination contractuelle, les possibilités d’extraction et les restrictions de copropriété ou d’urbanisme à vérifier. Comparez ensuite le coût réel d’installation, pas seulement le loyer affiché."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Croiser zone de clientèle et contraintes d’activité",
+        "paragraphs": [
+          "Visitez à l’heure où vous comptez ouvrir et observez le passage, les commerces voisins et l’accès réel. Pour une activité sur rendez-vous, la desserte et le stationnement peuvent compter davantage que le flux piéton."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifier l’usage et les équipements",
+        "paragraphs": [
+          "Contrôlez la destination prévue au bail, les règles locales et les aménagements indispensables : extraction, alimentation, accès, stockage ou livraison. Une annonce ne vaut pas autorisation d’exercer."
+        ],
+        "subsections": [
+          {
+            "title": "Construire un budget complet",
+            "paragraphs": [
+              "Ajoutez au loyer les charges, taxes éventuellement refacturées, assurance et travaux. Répartissez les dépenses initiales sur votre horizon d’exploitation et vérifiez la possibilité de céder ou quitter le bail."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le bail autorise-t-il toute activité commerciale ?",
+        "answer": "Non. Demandez les clauses applicables et vérifiez leur compatibilité avec votre activité et les autorisations locales."
+      },
+      {
+        "question": "Comment comparer deux bons emplacements ?",
+        "answer": "Évaluez coût complet, qualité d’accès, travaux et usage autorisé sur la même durée, puis observez chaque lieu aux horaires utiles."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Rechercher un local commercial",
+      "target": "browse"
+    },
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F23927"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "attirer-acheteurs-immobiliers",
+    "title": "Comment attirer davantage d’acheteurs immobiliers",
+    "metaTitle": "Attirer les bons acheteurs : prix, visites et relance utile",
+    "description": "Convertissez les consultations de l’annonce en contacts qualifiés en clarifiant le prix, les preuves et l’organisation des visites.",
+    "keywords": [
+      "attirer acheteurs immobiliers",
+      "obtenir des visites qualifiées",
+      "améliorer la conversion d’une annonce"
+    ],
+    "intro": "Ici, l’objectif n’est pas d’obtenir plus d’affichages. Il est de convaincre les bonnes personnes, déjà exposées à l’offre, de poser une question, de visiter puis de formuler une offre sérieuse.",
+    "sections": [
+      {
+        "title": "Exemple de diagnostic pour un T3 en copropriété",
+        "paragraphs": [
+          "Si les internautes ouvrent la fiche mais ne prennent pas rendez-vous, ajoutez des éléments qui répondent aux objections réelles : niveau des charges, étage, travaux connus, exposition. Suivez les visites réalisées par rapport aux demandes, puis changez une seule chose. Vous mesurez ici la qualité de la réponse à une annonce déjà vue, pas sa diffusion."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Identifier précisément le point de blocage",
+        "paragraphs": [
+          "Si les consultations n’aboutissent à aucun message, examinez le coût total, la première photo et les informations absentes. Si les messages n’aboutissent pas à des visites, vérifiez délais de réponse et créneaux proposés."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Donner des raisons concrètes de visiter",
+        "paragraphs": [
+          "Montrez la distribution, fournissez les frais utilisables pour un budget et répondez honnêtement sur les travaux connus. Proposez deux créneaux et confirmez le rendez-vous sans multiplier les messages."
+        ],
+        "subsections": [
+          {
+            "title": "Mesurer la qualité des demandes",
+            "paragraphs": [
+              "Notez les demandes pertinentes, visites réalisées et objections récurrentes, sans détourner les données personnelles. Changez un élément à la fois pour voir ce qui réduit les hésitations."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Baisser le prix aide-t-il toujours ?",
+        "answer": "Non. Si le prix est cohérent et que les rendez-vous sont difficiles à prendre, améliorez d’abord la réponse et les créneaux."
+      },
+      {
+        "question": "Qu’est-ce qu’une demande qualifiée ?",
+        "answer": "Une prise de contact cohérente avec le prix, le bien et le calendrier. Elle n’est pas une preuve de financement ni une offre ferme."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Présenter mon bien aux acheteurs",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "rechercher-logement-depuis-etranger",
+    "title": "Comment rechercher un logement depuis l’étranger",
+    "metaTitle": "Rechercher un logement à distance : shortlist et visite vidéo",
+    "description": "Organisez une recherche immobilière depuis l’étranger, de la présélection à la vérification à distance, sans précipiter un paiement.",
+    "keywords": [
+      "rechercher logement depuis étranger",
+      "visite immobilière vidéo",
+      "location à distance"
+    ],
+    "intro": "Une recherche à distance réussie ne commence pas par une réservation. Elle commence par un périmètre clair, des critères vérifiables et des contrôles adaptés au décalage horaire ou au déplacement.",
+    "sections": [
+      {
+        "title": "Préparer une arrivée en France depuis l’étranger",
+        "paragraphs": [
+          "Cherchez d’abord selon le trajet domicile-travail ou études, pas seulement le nom de la ville. Pour une arrivée à Lyon, comparez la commune, le temps de trajet aux horaires utiles et le budget charges comprises. Demandez une visite vidéo en direct et évitez d’envoyer des pièces d’identité non protégées à un interlocuteur inconnu."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparer une liste courte dans le bon marché",
+        "paragraphs": [
+          "Choisissez une ville, deux ou trois secteurs, un budget dans la devise du marché et votre date d’arrivée. Comparez les coûts variables et demandez une date réelle de disponibilité plutôt qu’une formule imprécise."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Utiliser la vidéo comme filtre",
+        "paragraphs": [
+          "Demandez une visite en direct avec un trajet cohérent du hall aux pièces et la confirmation des équipements cités. Si possible, faites visiter par un représentant de confiance avant le contrat."
+        ],
+        "subsections": [
+          {
+            "title": "Préparer l’arrivée sans engager de fonds trop tôt",
+            "paragraphs": [
+              "Vérifiez sur écrit les justificatifs, la personne habilitée, les conditions d’annulation et la remise des clés. Si la date reste incertaine, comparez le coût d’un hébergement transitoire et la flexibilité du logement définitif."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel fuseau horaire indiquer au propriétaire ?",
+        "answer": "Proposez des créneaux en heure locale du bien et indiquez votre propre décalage pour éviter un malentendu."
+      },
+      {
+        "question": "Dois-je envoyer mes documents au premier contact ?",
+        "answer": "Non. Demandez quelles pièces sont nécessaires et utilisez un canal approprié après avoir vérifié l’annonce."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Rechercher dans un autre marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://aide.dossierfacile.logement.gouv.fr/fr/article/conseils-pour-securiser-ses-donnees-locataires-1dyh1va/"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "optimiser-visibilite-annonce-immobiliere",
+    "title": "Comment optimiser la visibilité de son annonce immobilière",
+    "metaTitle": "Visibilité d’une annonce immobilière : filtres, diffusion et suivi",
+    "description": "Aidez les bons lecteurs à trouver votre annonce grâce à des champs précis, une diffusion adaptée et un suivi des impressions.",
+    "keywords": [
+      "optimiser visibilité annonce immobilière",
+      "améliorer diffusion de son annonce",
+      "filtres immobiliers"
+    ],
+    "intro": "Une annonce peut être convaincante mais invisible si elle se trouve dans la mauvaise catégorie ou si ses champs ne répondent pas aux filtres. Ce guide porte sur la découverte de l’offre, pas sur la négociation ou les visites.",
+    "sections": [
+      {
+        "title": "Tester la visibilité comme un acheteur en France",
+        "paragraphs": [
+          "Si votre T3 à Nantes n’apparaît pas dans une recherche France, comparez successivement : ville sélectionnée, rayon, prix plafond, nombre de pièces et catégorie vente. Par exemple, une annonce mal classée « location » n’apparaîtra pas sous « achat », même avec un excellent titre. Une mise en avant ne corrige pas un mauvais filtre."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "S’assurer que l’annonce apparaît dans les bons filtres",
+        "paragraphs": [
+          "Vérifiez pays, ville, type de transaction, catégorie, budget, devise, surface et statut de l’annonceur. Testez votre annonce avec les critères qu’un lecteur utiliserait, sans créer de variantes ou doublons."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Diffuser une URL de référence",
+        "paragraphs": [
+          "Partagez le lien d’origine uniquement dans des canaux pertinents où c’est autorisé. Évitez les descriptions copiées à l’identique sur des pages sans rapport et les partages dans des groupes qui ne les acceptent pas."
+        ],
+        "subsections": [
+          {
+            "title": "Interpréter les mesures sans tirer de fausses conclusions",
+            "paragraphs": [
+              "Comparez impressions et consultations sur des périodes similaires. Une baisse d’impressions invite à vérifier catégorie, statut et diffusion ; un bon nombre de consultations sans contact relève surtout de la présentation ou de l’offre."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il réécrire tous les mots-clés ?",
+        "answer": "Non. Renseignez les champs exacts et employez le vocabulaire local naturellement. Les répétitions ne corrigent pas une catégorie erronée."
+      },
+      {
+        "question": "La remontée garantit-elle des visites ?",
+        "answer": "Non. Une option peut modifier la présentation ou le placement selon ses conditions, mais ne garantit ni trafic ni transaction."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Consulter les tarifs et les options de visibilité",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
