@@ -1,0 +1,888 @@
+[
+  {
+    "id": 1,
+    "slug": "vender-inmueble-entre-particulares",
+    "title": "Vender un piso en España sin agencia: el expediente antes del precio",
+    "metaTitle": "Vender entre particulares: precio, visitas y documentos",
+    "description": "Prepare el precio, la documentación y las visitas para vender sin agencia, sin pasar por alto los trámites locales.",
+    "keywords": [
+      "venta inmobiliaria entre particulares",
+      "vender sin agencia",
+      "preparar visitas"
+    ],
+    "intro": "Una venta directa suele atascarse cuando aparece una discrepancia tarde. Si anuncia 85 m² pero sus papeles muestran dos superficies distintas, explique qué mide cada cifra antes de publicar y pida al profesional de la operación que revise el expediente.",
+    "sections": [
+      {
+        "title": "La carpeta que evita renegociaciones",
+        "paragraphs": [
+          "Reúna escritura, información registral y recibos del inmueble. Si hay comunidad, pregunte por cuotas ordinarias, derramas aprobadas y obras previstas. Distinga las que ya se han aprobado de las meras propuestas."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Elegir oferta con un calendario visible",
+        "paragraphs": [
+          "Compare en una misma hoja el importe, la entrada prevista, la fecha límite y la necesidad de financiación. No confunda interés verbal con un compromiso escrito."
+        ],
+        "subsections": [
+          {
+            "title": "Antes de pactar arras",
+            "paragraphs": [
+              "Pida que le expliquen los efectos de esas arras y qué ocurre si la financiación no se concede. Exprese el acuerdo real, sin reutilizar un modelo cuyo supuesto no coincida."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Una nota simple sustituye la revisión jurídica?",
+        "answer": "No; informa sobre datos registrales como titularidad y cargas. Úsela para detectar dudas que deban aclararse antes de comprometerse."
+      },
+      {
+        "question": "¿Cómo comparo dos ofertas con fechas distintas?",
+        "answer": "Anote el precio neto, la fecha de entrega y las condiciones de financiación. No compare solo el importe anunciado."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Publicar un anuncio de venta",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.registradores.org/el-colegio/registro-de-la-propiedad"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 2,
+    "slug": "alquilar-piso-rapidamente",
+    "title": "Alquilar rápido en España sin improvisar el contrato",
+    "metaTitle": "Alquilar un piso: precio, visitas y documentación",
+    "description": "Calcule el coste total, publique un anuncio claro y organice las visitas para evitar intercambios innecesarios.",
+    "keywords": [
+      "alquilar piso rápidamente",
+      "poner vivienda en alquiler",
+      "coste total del alquiler"
+    ],
+    "intro": "Imagine dos inquilinos que preguntan si la fecha de entrada y el precio incluyen suministros. Si necesita contestar lo mismo a todos, esos datos deben estar en el anuncio; resuélvalos antes de abrir la agenda de visitas.",
+    "sections": [
+      {
+        "title": "Haga una prueba con el coste de entrada",
+        "paragraphs": [
+          "Presente renta, cargos y cantidades iniciales que correspondan por separado y por escrito. Compare su planteamiento con otros pisos disponibles del mismo barrio; no copie el importe de uno reformado si el suyo no ofrece las mismas prestaciones."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Diseñe la visita desde la fecha de entrega",
+        "paragraphs": [
+          "Prepare dos bloques de horarios, haga un inventario si se entrega amueblado y compruebe que las condiciones de entrega coinciden con lo anunciado."
+        ],
+        "subsections": [
+          {
+            "title": "Revise el tipo de contrato",
+            "paragraphs": [
+              "Antes de usar un modelo, verifique la LAU y las normas aplicables al lugar y al uso real. No denomine de temporada un contrato solo para simplificar condiciones."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Debo pedir todos los justificantes antes de enseñar el piso?",
+        "answer": "No los acumule por defecto. Empiece por confirmar necesidades básicas y solicite solo documentación pertinente en un canal privado."
+      },
+      {
+        "question": "¿Qué pongo en el anuncio si el piso está disponible después de una fecha?",
+        "answer": "Indique el primer día real de entrada y agrupe las visitas en torno a él. No anuncie disponibilidad inmediata si aún hay ocupantes."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Preparar un anuncio de alquiler",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 3,
+    "slug": "redactar-anuncio-inmobiliario",
+    "title": "Anuncio inmobiliario en España: de los datos al título",
+    "metaTitle": "Redactar un anuncio inmobiliario: método y ejemplo",
+    "description": "Escriba un título útil, ordene la información y evite fórmulas que atraigan consultas poco pertinentes.",
+    "keywords": [
+      "redactar anuncio inmobiliario",
+      "ejemplo de título para vivienda",
+      "descripción inmobiliaria"
+    ],
+    "intro": "Use una prueba sencilla: si el lector ve su anuncio durante diez segundos, ¿sabrá si tiene ascensor, cuántos dormitorios hay y qué coste debe comparar? Empiece por responder a esas preguntas.",
+    "sections": [
+      {
+        "title": "Un caso de título útil",
+        "paragraphs": [
+          "«Piso de dos dormitorios en Delicias, exterior con ascensor» explica más que «Fantástica oportunidad». Use referencias de zona reconocibles sin divulgar el portal de un inmueble ocupado innecesariamente."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Lo que debe quedar en campos, no escondido en el texto",
+        "paragraphs": [
+          "Rellene metros, moneda, gastos y tipo de operación donde el catálogo permita filtrarlos. Describa aparte rasgos como orientación, mejoras o el estado de la finca; no atribuya al inmueble una reforma que solo se imagina."
+        ],
+        "subsections": [
+          {
+            "title": "Antes de publicar una venta o un alquiler",
+            "paragraphs": [
+              "Revise cuándo debe incorporarse la calificación energética a la publicidad conforme a las reglas españolas y sus supuestos. No invente una letra si aún no la ha comprobado."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cómo describo un piso interior?",
+        "answer": "Diga a qué da, cuándo recibe luz si lo ha observado y qué se ve desde las estancias principales; no use «exterior» como reclamo."
+      },
+      {
+        "question": "¿Cómo indico los gastos de comunidad?",
+        "answer": "Diga si se incluyen y especifique el periodo del importe. No mezcle un importe anual con un pago mensual."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Redactar y publicar mi anuncio",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.boe.es/eli/es/rd/2021/06/01/390/con"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 4,
+    "slug": "estimar-precio-inmueble",
+    "title": "Estimar el precio de un piso en España sin mezclar superficies",
+    "metaTitle": "Estimar un inmueble: ventas comparables y rango de valor",
+    "description": "Convierta ventas comparables en un rango de valor considerando superficie, estado y ubicación.",
+    "keywords": [
+      "estimar precio inmueble",
+      "ventas comparables",
+      "valoración inmobiliaria"
+    ],
+    "intro": "Un piso exterior con ascensor y otro interior sin él pueden pertenecer a la misma calle y al mismo periodo, pero no son buenos gemelos. Clasifique las referencias antes de calcular una cifra.",
+    "sections": [
+      {
+        "title": "Escoja comparables del mismo micromercado",
+        "paragraphs": [
+          "Divida el barrio por accesos, tipología y servicios. Busque señales de operaciones cerradas donde existan datos fiables. Use anuncios activos para medir competencia y marque que no son precios de cierre."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Separe superficie y anejos",
+        "paragraphs": [
+          "No mezcle útil con construida, ni compare como si fueran iguales los inmuebles con terraza o garaje incluidos. Anote fecha, estado, ubicación y qué incluye cada importe."
+        ],
+        "subsections": [
+          {
+            "title": "Pruebe la sensibilidad",
+            "paragraphs": [
+              "Retire la referencia más cara y la más barata y observe si la horquilla se desplaza mucho. Si cambia de manera decisiva, hay poca evidencia para defender un único precio."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Puedo partir del valor catastral para negociar?",
+        "answer": "No lo trate como si fuera el precio probable de mercado. Documente la comparación con inmuebles similares y pida una tasación si necesita una con finalidad específica."
+      },
+      {
+        "question": "¿Puedo usar pisos anunciados en barrios cercanos?",
+        "answer": "Úselos como contraste, no como sustituto de comparables cercanos. Explique qué diferencia de transporte, ascensor o conservación obliga a ajustar."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Ver anuncios del mercado",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 5,
+    "slug": "fotografias-inmobiliarias",
+    "title": "Fotografiar un piso en España: recorrido real, no efecto gran angular",
+    "metaTitle": "Fotografías inmobiliarias: luz, encuadre y orden",
+    "description": "Fotografíe los espacios útiles con un encuadre fiel y elija una portada representativa del inmueble.",
+    "keywords": [
+      "fotografías inmobiliarias",
+      "foto principal anuncio",
+      "fotografiar vivienda"
+    ],
+    "intro": "En una finca con patio interior, el orden de las fotos debe explicar por dónde entra la luz y cómo se distribuye el piso, no esconder el patio. Una visita que contradice las fotos cuesta tiempo a las dos partes.",
+    "sections": [
+      {
+        "title": "Comience por una prueba de recorrido",
+        "paragraphs": [
+          "Haga una secuencia desde la estancia principal y compruebe si alguien que no conoce el piso entiende cómo se llega a los dormitorios, al baño y a la cocina."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Muestre diferencias que afectan a la visita",
+        "paragraphs": [
+          "Una terraza estrecha, una habitación interior o un tramo de escalera pueden interesar más que otra toma del salón. Mantenga las verticales rectas y evite perspectivas que distorsionen la anchura."
+        ],
+        "subsections": [
+          {
+            "title": "Limpie la imagen sin borrar información",
+            "paragraphs": [
+              "Quite del encuadre documentos, datos de ascensor comunitario y objetos personales. Revise resolución, nitidez y recorte en un móvil."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Conviene dejar encendidas todas las luces?",
+        "answer": "No necesariamente. Dos temperaturas de luz pueden alterar el color de la habitación. Pruebe primero con luz natural uniforme."
+      },
+      {
+        "question": "¿Qué foto conviene poner primero?",
+        "answer": "Elija una imagen clara de la estancia que mejor explique el piso, con colores y proporciones reales."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Añadir fotos a mi anuncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 6,
+    "slug": "comprar-inmueble-extranjero",
+    "title": "Comprar fuera de España: plan para un comprador que opera en euros",
+    "metaTitle": "Comprar en el extranjero: presupuesto y comprobaciones",
+    "description": "Compare el coste completo, los requisitos de propiedad y la financiación antes de comprar un inmueble en otro país.",
+    "keywords": [
+      "comprar inmueble extranjero",
+      "presupuesto compra internacional",
+      "registro de propiedad"
+    ],
+    "intro": "Si cobra en euros y el inmueble se paga en otra moneda, un pequeño cambio entre la reserva y la escritura puede alterar el dinero que necesita. Presupueste antes de visitar y vuelva a calcular antes de comprometerse.",
+    "sections": [
+      {
+        "title": "Compruebe el derecho que obtendrá",
+        "paragraphs": [
+          "Encargue la verificación a un profesional del país de compra, independiente de quien cobra por cerrar la venta. Pida que explique el título, sus límites, posibles cargas y restricciones aplicables a no residentes."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Prepare un escenario de costes altos",
+        "paragraphs": [
+          "Anote precio en moneda contractual, impuestos locales, gastos de profesionales, transferencia, conversión y mantenimiento a distancia. Compare un escenario de cambio desfavorable, sin contar con el mostrado por un anuncio."
+        ],
+        "subsections": [
+          {
+            "title": "Pruebe la gestión posterior",
+            "paragraphs": [
+              "Antes de decidir, determine quién recibe llaves, paga gastos y atiende averías. Si piensa alquilarlo, confirme por separado si la explotación prevista está permitida."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Una traducción preparada por el vendedor basta?",
+        "answer": "Úsela como orientación, pero haga revisar por su propio profesional las cláusulas que fijan el compromiso o el pago."
+      },
+      {
+        "question": "¿Quién debe revisar los gastos de compra?",
+        "answer": "Pida una estimación desglosada a un profesional del país del inmueble. Separe tributos, registro, financiación y cambio de moneda."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Explorar mercados inmobiliarios",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 7,
+    "slug": "piso-compartido-segun-presupuesto",
+    "title": "Compartir piso en España: cuánto puede gastar de verdad",
+    "metaTitle": "Piso compartido: presupuesto y condiciones del contrato",
+    "description": "Compare el gasto mensual, los pagos de entrada y las responsabilidades de cada compañero de piso.",
+    "keywords": [
+      "piso compartido presupuesto",
+      "habitación en piso compartido",
+      "gastos compartidos"
+    ],
+    "intro": "Una habitación de 430 € con suministros variables y un viaje diario largo puede costar más que otra de 480 € cerca del trabajo. Compare mensualidad y tiempo con supuestos que pueda comprobar.",
+    "sections": [
+      {
+        "title": "Calcule el primer mes y un mes corriente",
+        "paragraphs": [
+          "Haga dos columnas: dinero inicial y gasto mensual. Añada electricidad, agua, internet, transporte y cantidades iniciales que correspondan; pida el detalle en vez de aceptar «gastos aparte»."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compruebe quién firma",
+        "paragraphs": [
+          "Pida identificar si firmará la habitación, la vivienda con otros ocupantes o un acuerdo con alguien que ya reside allí. Verifique la facultad de esa persona antes de entregar dinero."
+        ],
+        "subsections": [
+          {
+            "title": "Pregunte por una salida concreta",
+            "paragraphs": [
+              "Aclare qué pasaría si se marcha en junio o si otro compañero deja de pagar. Pida que el acuerdo escrito recoja las responsabilidades en vez de darlas por supuestas."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Puedo fiarme de la foto de la habitación?",
+        "answer": "Visite la habitación concreta y confirme qué mobiliario, cerradura, luz y uso de zonas comunes se incluyen."
+      },
+      {
+        "question": "¿Cómo comparo dos habitaciones con suministros distintos?",
+        "answer": "Sume al alquiler la parte habitual de suministros y anote depósito y gastos iniciales aparte para comparar tanto el coste mensual como el desembolso al entrar."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Buscar piso compartido",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 8,
+    "slug": "alquiler-vacacional-estancia-particulares",
+    "title": "Alquiler de temporada y estancia entre particulares en España",
+    "metaTitle": "Alquiler vacacional y estancia entre particulares: diferencias",
+    "description": "Identifique el formato adecuado por uso, fechas, servicios y normas locales antes de publicar o reservar.",
+    "keywords": [
+      "alquiler vacacional o estancia entre particulares",
+      "estancias cortas",
+      "alojamiento temporal"
+    ],
+    "intro": "Que dos personas contraten directamente no determina el régimen. Una estancia temporal por estudios, una vivienda habitual y un alojamiento turístico pueden requerir comprobaciones distintas aunque las fotos y el periodo se parezcan.",
+    "sections": [
+      {
+        "title": "Empiece por la finalidad de la estancia",
+        "paragraphs": [
+          "Anote motivo real, fechas, tipo de alojamiento y servicios. La LAU distingue el arrendamiento por temporada del de vivienda habitual; los usos turísticos tienen supuestos y reglas propias. No elija por comodidad un nombre distinto de lo que ofrece."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compruebe municipio, comunidad autónoma y canal de oferta",
+        "paragraphs": [
+          "Consulte las normas de la administración competente y, cuando corresponda, el Registro Único de Arrendamientos. Compruebe por separado las reglas de difusión en línea y los trámites de la actividad concreta."
+        ],
+        "subsections": [
+          {
+            "title": "Evite confusiones en el precio",
+            "paragraphs": [
+              "Separe el precio de alojamiento, los gastos aplicables al huésped y la tarifa de publicación. Explique llegada, cancelación y capacidad por escrito."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Un contrato de dos meses es automáticamente de temporada?",
+        "answer": "No se puede determinar solo por la duración. Revise la finalidad y las condiciones con arreglo a las normas aplicables."
+      },
+      {
+        "question": "¿El calendario disponible sustituye el acuerdo?",
+        "answer": "No. Compruebe fechas, precio total, cancelación y servicios por escrito antes de reservar."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consultar anuncios de estancias",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26931"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 9,
+    "slug": "encontrar-vivienda-sin-intermediarios",
+    "title": "Buscar vivienda de particular a particular en España",
+    "metaTitle": "Buscar vivienda sin intermediarios: filtros y comprobaciones",
+    "description": "Filtre anuncios de particulares, compare costes y compruebe quién está autorizado a vender o alquilar.",
+    "keywords": [
+      "encontrar vivienda sin intermediarios",
+      "anuncios de particulares",
+      "buscar vivienda sin agencia"
+    ],
+    "intro": "Cuando tres anuncios muestran el mismo salón con precios diferentes, no se limite a escribir al más barato. Pida distinguir quién anuncia, quién puede firmar y qué inmueble se está ofreciendo.",
+    "sections": [
+      {
+        "title": "Busque con el filtro adecuado",
+        "paragraphs": [
+          "Use zona, renta o precio total y tipo de anunciante. Compare si el anunciante mantiene la misma información al pasar del portal al chat."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Cruce fecha, distribución y autorización",
+        "paragraphs": [
+          "Formule una pregunta sobre disponibilidad y otra sobre un dato concreto. Antes de enviar documentos o dinero, compruebe el derecho a arrendar o vender, y visite el bien o envíe a alguien de confianza."
+        ],
+        "subsections": [
+          {
+            "title": "No convierta el primer contacto en un envío de datos",
+            "paragraphs": [
+              "No entregue identificaciones en grupos ni canales abiertos. Una vez comprobado el interlocutor, comparta solo los justificantes necesarios."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Pedir información por escrito muestra desconfianza?",
+        "answer": "No; deja claro el precio, los gastos y el plazo que ambas partes están comparando."
+      },
+      {
+        "question": "¿La etiqueta particular demuestra que la persona es propietaria?",
+        "answer": "No. Sirve para filtrar resultados. Verifique la identidad y, si quien enseña actúa por otro, su autorización."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Ver anuncios de particulares",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 10,
+    "slug": "asegurar-operacion-inmobiliaria",
+    "title": "Blindar una compraventa en España: cuatro comprobaciones antes de transferir",
+    "metaTitle": "Operación inmobiliaria segura: documentos y pagos",
+    "description": "Compruebe identidad, título y cuenta de destino, y sepa cuándo detener una operación inmobiliaria.",
+    "keywords": [
+      "operación inmobiliaria segura",
+      "comprobar titularidad inmueble",
+      "fraude en transferencias inmobiliarias"
+    ],
+    "intro": "Una modificación del IBAN en el último mensaje no es una novedad administrativa que deba aceptarse por rutina. Detenga la transferencia hasta confirmar beneficiario y cuenta por una vía independiente.",
+    "sections": [
+      {
+        "title": "Contraste el derecho con lo que se vende",
+        "paragraphs": [
+          "Verifique que titular, finca y cargas corresponden al inmueble. La publicidad registral ayuda a detectar discrepancias; una captura enviada por mensajería no sustituye la comprobación correspondiente."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Entienda lo que firma",
+        "paragraphs": [
+          "Identifique importe, plazo y consecuencias de incumplir. Si la compra depende de financiación, revise antes de firmar qué refleja el escrito sobre ese escenario."
+        ],
+        "subsections": [
+          {
+            "title": "Compruebe el pago por un canal conocido",
+            "paragraphs": [
+              "Verifique los datos con el profesional que interviene usando un número que ya tenga verificado. Guarde versiones fechadas y no trate un justificante de envío como confirmación de abono."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿La urgencia justifica omitir la comprobación?",
+        "answer": "No. Que la cita de firma esté cerca no permite verificar peor el destino de los fondos."
+      },
+      {
+        "question": "¿Qué hago si cambian la cuenta bancaria en el último momento?",
+        "answer": "Detenga el pago y confirme las instrucciones con un contacto obtenido independientemente, no con el remitente del cambio."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Consultar el catálogo inmobiliario",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.registradores.org/el-colegio/registro-de-la-propiedad"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 11,
+    "slug": "vender-negocio-fondo-comercio",
+    "title": "Traspasar un negocio en España: qué se vende y qué se queda fuera",
+    "metaTitle": "Vender un fondo de comercio: documentación y condiciones",
+    "description": "Defina qué se transmite, prepare las cuentas y revise el contrato del local antes de anunciar la venta del negocio.",
+    "keywords": [
+      "vender fondo de comercio",
+      "traspaso de negocio",
+      "valorar negocio en funcionamiento"
+    ],
+    "intro": "Si una cafetería se ofrece como traspaso, el interesado necesita saber si compra maquinaria, existencias y actividad en marcha o solo puede ocupar el local bajo determinadas condiciones. Explíquelo sin confundirlo con vender los muros.",
+    "sections": [
+      {
+        "title": "Prepare un inventario con exclusiones",
+        "paragraphs": [
+          "Distinga maquinaria propia y financiada, existencias, marca, contratos y documentos de actividad. Marque lo que requiere permiso de un tercero o revisión profesional."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Pruebe la continuidad del negocio",
+        "paragraphs": [
+          "Explique si horarios, equipo, clientela o permisos dependen del titular actual. Revise las cláusulas del arrendamiento y formalidades aplicables a la cesión antes de asegurar que seguirá vigente."
+        ],
+        "subsections": [
+          {
+            "title": "Informe bajo condiciones de confidencialidad",
+            "paragraphs": [
+              "Presente cifras resumidas sin exponer identidades de clientes. En una segunda fase entregue ejercicios comparables y separe ingresos de beneficios y gasto del local."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es lo mismo traspasar el local que vender la empresa?",
+        "answer": "No. Precise si se ceden derechos de ocupación y activos, o si se venden participaciones; las comprobaciones y documentos cambian."
+      },
+      {
+        "question": "¿Cómo presento las existencias en un traspaso?",
+        "answer": "Prepare un inventario fechado y aclare si está incluido o se valora aparte. No publique los datos privados de proveedores."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Publicar el anuncio de traspaso",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+    ],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 12,
+    "slug": "elegir-local-comercial",
+    "title": "Local comercial en España: valide actividad y obras antes de alquilar",
+    "metaTitle": "Elegir local comercial: uso, acceso y coste completo",
+    "description": "Evalúe el uso permitido, los accesos y el coste real del local antes de formalizar el alquiler.",
+    "keywords": [
+      "encontrar local comercial",
+      "elegir ubicación comercial",
+      "coste total local"
+    ],
+    "intro": "Para una cafetería, la posibilidad real de extracción puede importar más que una gran fachada. Para una consulta por cita, quizá pesen más la accesibilidad y el transporte. No valore ambos locales con el mismo criterio.",
+    "sections": [
+      {
+        "title": "Haga un mapa de requisitos no negociables",
+        "paragraphs": [
+          "Enumere actividad, accesibilidad, horarios, potencia, extracción, aseos o carga y descarga según proceda. Contraste planos y visitas, y solicite a la administración competente qué trámites corresponden."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Presupueste los meses previos a abrir",
+        "paragraphs": [
+          "Combine renta, seguro, gastos, acondicionamiento y posibles meses sin facturación. Compare ofertas por coste acumulado, no por una mensualidad aislada."
+        ],
+        "subsections": [
+          {
+            "title": "Cruce contrato y viabilidad",
+            "paragraphs": [
+              "Compruebe el uso pactado, el reparto de costes de obra y las condiciones de salida antes de firmar. No suponga que una antigua actividad autoriza automáticamente la suya."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Un precio por metro sirve para elegir?",
+        "answer": "Como punto de partida. La superficie realmente aprovechable y las obras pendientes pueden cambiar qué opción cuesta menos."
+      },
+      {
+        "question": "¿Qué pregunto antes de visitar un local para hostelería?",
+        "answer": "Pregunte por extracción, potencia y uso autorizado; confirme la viabilidad con un técnico y el ayuntamiento antes de firmar."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Buscar local comercial",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 13,
+    "slug": "atraer-compradores-inmobiliarios",
+    "title": "Más compradores cualificados para un piso en España",
+    "metaTitle": "Atraer compradores adecuados: precio, visitas y seguimiento",
+    "description": "Convierta consultas del anuncio en contactos cualificados con información verificable y visitas fáciles de concertar.",
+    "keywords": [
+      "atraer compradores inmobiliarios",
+      "conseguir visitas cualificadas",
+      "convertir consultas del anuncio"
+    ],
+    "intro": "Si veinte personas consultan y los pocos mensajes son sobre si hay ascensor o por qué el precio no cuadra, falta información para convertir el interés en visitas. Añada primero esas respuestas, no publicidad indiscriminada.",
+    "sections": [
+      {
+        "title": "Separe contactos de visitas y ofertas",
+        "paragraphs": [
+          "Siga cómo avanzan los contactos: preguntas útiles, visitas que realmente ocurren y ofertas con condiciones escritas. No confunda interés sin calendario con intención próxima de compra."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Anticipe la objeción que ya ha escuchado",
+        "paragraphs": [
+          "Si tres visitantes preguntan por una derrama, confirme su estado y cuantía antes de recibir al cuarto. Si declinan por horarios, ofrezca dos opciones antes de cambiar el precio."
+        ],
+        "subsections": [
+          {
+            "title": "Presente el coste al comprador sin sobreprometer",
+            "paragraphs": [
+              "Informe de comunidad, obras conocidas y elementos incluidos. Separe los importes comprobados de los que dependen de la operación o del comprador."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cómo sé si el problema no es de visibilidad?",
+        "answer": "Si ya hay consultas suficientes pero se atascan en el mismo paso, corrija ese paso. Aumentar tráfico no resolverá por sí solo esa objeción."
+      },
+      {
+        "question": "¿Cómo sé si mis mensajes atraen visitas útiles?",
+        "answer": "Compare las visitas que realmente se produjeron con las consultas recibidas, y clasifique las objeciones por precio, disponibilidad o datos que faltan."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Presentar mi inmueble a compradores",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 14,
+    "slug": "buscar-vivienda-desde-extranjero",
+    "title": "Buscar vivienda en España antes de llegar: zonas, llaves y visita remota",
+    "metaTitle": "Buscar vivienda a distancia: selección y visita por vídeo",
+    "description": "Organice la búsqueda desde el extranjero, de la primera selección a las comprobaciones, sin pagos precipitados.",
+    "keywords": [
+      "buscar vivienda desde el extranjero",
+      "visita inmobiliaria por vídeo",
+      "alquiler a distancia"
+    ],
+    "intro": "Antes de mudarse, es fácil confundir «bien comunicado» con un trayecto corto a la hora real de trabajo. Verifique rutas con sus horarios previstos y compare una zona de respaldo antes de decidir.",
+    "sections": [
+      {
+        "title": "Construya una búsqueda con fecha de entrada",
+        "paragraphs": [
+          "Seleccione barrios con rutas verificables, presupuesto en euros y una fecha con margen. Compare la alternativa de pasar unos días en alojamiento provisional si el calendario no cuadra."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Haga preguntas que se puedan comprobar",
+        "paragraphs": [
+          "Pida una videollamada con recorrido continuo, confirme elementos concretos como acceso o ascensor y, si cuenta con alguien de confianza, que vea el bien antes de comprometerse."
+        ],
+        "subsections": [
+          {
+            "title": "Aclare cómo se entregarán las llaves",
+            "paragraphs": [
+              "Confirme interlocutor, contrato, método de verificación y entrega; no pague una señal solo para impedir que otra persona visite."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Debo reservar solo porque mi viaje está comprado?",
+        "answer": "No; tener una fecha fija no reduce el riesgo de una oferta sin verificar. Mantenga un alojamiento provisional entre sus alternativas."
+      },
+      {
+        "question": "¿Qué aclaro en una visita por vídeo?",
+        "answer": "Pida un recorrido continuo desde la entrada y contraste distribución, ruidos y luz con la ficha sin solicitar que se muestren datos de terceros."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Buscar en otro mercado",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  },
+  {
+    "id": 15,
+    "slug": "mejorar-visibilidad-anuncio-inmobiliario",
+    "title": "Hacer visible su anuncio inmobiliario en España sin duplicarlo",
+    "metaTitle": "Visibilidad del anuncio: filtros, difusión y medición",
+    "description": "Ayude al público adecuado a encontrar su inmueble con campos exactos, difusión pertinente y seguimiento de impresiones.",
+    "keywords": [
+      "mejorar visibilidad anuncio inmobiliario",
+      "difusión anuncio vivienda",
+      "filtros inmobiliarios"
+    ],
+    "intro": "Si su piso no sale al buscar por la zona y el presupuesto correctos, añadir adjetivos al texto no resolverá el problema. Revise los campos que determinan dónde aparece la ficha y conserve un enlace de referencia.",
+    "sections": [
+      {
+        "title": "Reproduzca una búsqueda del público",
+        "paragraphs": [
+          "Pruebe como comprador real: municipio, barrio si está disponible, filtros por vendedor, operación y presupuesto. Compruebe también si la ficha figura como activa y si es accesible en móvil."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Distribuya con criterio local",
+        "paragraphs": [
+          "Comparta una URL original en espacios que acepten inmuebles de esa zona y modalidad. No multiplique anuncios idénticos ni cree fichas para municipios donde no está el bien."
+        ],
+        "subsections": [
+          {
+            "title": "Mida exposición con periodos comparables",
+            "paragraphs": [
+              "Compare impresiones y clics tras corregir un campo o canal, manteniendo el resto estable. Más clics sin consultas es un problema distinto de no aparecer en búsquedas."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Hay que publicar de nuevo para corregir un dato?",
+        "answer": "Si la plataforma permite editar, conserve la referencia y corrija el dato. Evite duplicar la oferta sin una necesidad real."
+      },
+      {
+        "question": "¿Qué filtro compruebo primero si nadie encuentra mi anuncio?",
+        "answer": "Empiece por la operación y la localidad, luego por el tipo de inmueble. Un error en la categoría impide aparecer en muchas búsquedas."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Consultar los servicios de publicación",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "ES",
+    "locale": "es-ES"
+  }
+]
