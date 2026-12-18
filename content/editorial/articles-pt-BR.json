@@ -1,0 +1,883 @@
+[
+  {
+    "id": 1,
+    "slug": "vender-casa-sem-corretor-brasil",
+    "title": "Vender imóvel direto com o proprietário no Brasil",
+    "metaTitle": "Vender imóvel direto com o proprietário no Brasil",
+    "description": "Organize matrícula, condomínio e prazo para responder a propostas sem improvisar a venda direta.",
+    "keywords": [
+      "vender imóvel sem corretor",
+      "venda direta no Brasil",
+      "matrícula do imóvel"
+    ],
+    "intro": "No anúncio, «uma vaga» pode significar unidade autônoma, vaga vinculada ou uso de área comum. A venda entre particulares fica mais clara quando esse tipo de diferença aparece antes da primeira visita.",
+    "sections": [
+      {
+        "title": "Monte a pasta da venda",
+        "paragraphs": [
+          "Localize matrícula e documentos do imóvel. Separe as informações de IPTU e condomínio, confirme quais bens ficam e aconselhe-se com quem vai formalizar a operação."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compare custo e condições, não só a proposta",
+        "paragraphs": [
+          "Registre entrada, financiamento, prazo e itens incluídos. Confira, no banco ou pelo canal autorizado, em que etapa está a aprovação que o interessado menciona."
+        ],
+        "subsections": [
+          {
+            "title": "Evite entregar as chaves com etapa pendente",
+            "paragraphs": [
+              "Defina por escrito o evento que autoriza a entrega e os encargos até lá. Valide o destinatário de transferências por canal independente."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "IPTU no meu nome prova propriedade?",
+        "answer": "Não use o cadastro fiscal como substituto da verificação registral."
+      },
+      {
+        "question": "Devo aceitar sinal por mensagem?",
+        "answer": "Entenda antes os efeitos do que será assinado, inclusive a hipótese de financiamento não aprovado."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 2,
+    "slug": "alugar-apartamento-mais-rapido",
+    "title": "Como alugar um apartamento com menos idas e vindas",
+    "metaTitle": "Como alugar um apartamento com menos idas e vindas",
+    "description": "Monte o valor completo da locação, agrupe visitas e deixe prontos a vistoria e o processo de entrega.",
+    "keywords": [
+      "alugar apartamento rápido",
+      "aluguel e condomínio",
+      "vistoria de entrada"
+    ],
+    "intro": "Se os interessados perguntam repetidamente quanto custa condomínio ou se a portaria permite mudança no sábado, complete a informação antes de abrir mais horários.",
+    "sections": [
+      {
+        "title": "Divida o custo fixo e o variável",
+        "paragraphs": [
+          "Informe aluguel, condomínio, IPTU se aplicável e contas que dependem do consumo. Compare imóveis de padrão próximo e evite aplicar ao seu o preço de um prédio com facilidades que ele não tem."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Planeje visita e entrega juntas",
+        "paragraphs": [
+          "Confirme regras de acesso, disponibilidade e situação do mobiliário. Use critérios pertinentes e não solicite documentos sensíveis em links ou grupos abertos."
+        ],
+        "subsections": [
+          {
+            "title": "Faça uma vistoria legível",
+            "paragraphs": [
+              "Liste equipamentos e danos pré-existentes. Consulte a Lei do Inquilinato e as condições aplicáveis antes de prometer garantias e valores iniciais."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "O condomínio costuma ficar implícito no preço?",
+        "answer": "Não conte com isso. Diga de forma clara se está incluído e como varia."
+      },
+      {
+        "question": "O que fazer quando só perguntam e não visitam?",
+        "answer": "Revise primeiro custo total, fotos fiéis e disponibilidade em vez de republicar várias vezes."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm"
+    ],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 3,
+    "slug": "escrever-anuncio-imobiliario-brasil",
+    "title": "Como escrever um anúncio imobiliário que evita dúvidas",
+    "metaTitle": "Como escrever um anúncio imobiliário que evita dúvidas",
+    "description": "Inclua bairro, área privativa, vagas, condomínio e as condições verificadas em uma ficha fácil de ler.",
+    "keywords": [
+      "escrever anúncio imobiliário",
+      "exemplo anúncio apartamento",
+      "descritivo de imóvel"
+    ],
+    "intro": "«Apartamento de dois quartos, varanda e uma vaga no Cambuí» é mais útil que «excelente oportunidade». Confira se o leitor consegue saber o que está comprando sem depender de um primeiro telefonema.",
+    "sections": [
+      {
+        "title": "Aproveite os campos pesquisáveis",
+        "paragraphs": [
+          "Preencha cidade, bairro, operação, moeda, área, dormitórios e vagas. No texto, explique o que não cabe no filtro, como reforma parcial ou vaga sujeita a regras."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Separe áreas e custos",
+        "paragraphs": [
+          "Não some varanda, garagem e área privativa como se fossem sempre equivalentes. Especifique aluguel ou preço, condomínio e outros custos que possam se aplicar."
+        ],
+        "subsections": [
+          {
+            "title": "Dê fatos e contexto sem exagero",
+            "paragraphs": [
+              "Em vez de «colado no metrô», informe distância de percurso que tenha verificado. Evite «sol da manhã» se não conferiu em quais ambientes."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Posso anunciar uma imagem de projeto?",
+        "answer": "Se for legítima para a oferta, identifique claramente que é projeção e não fotografia do imóvel existente."
+      },
+      {
+        "question": "Devo expor o apartamento e a unidade ocupada?",
+        "answer": "Dê uma localização útil sem divulgar informações de ocupantes desnecessariamente."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 4,
+    "slug": "estimar-preco-imovel-brasil",
+    "title": "Estimar o preço de um imóvel no Brasil",
+    "metaTitle": "Estimar o preço de um imóvel no Brasil",
+    "description": "Construa uma faixa em reais com referências do mesmo micromercado, distinguindo área privativa, condomínio e preço publicado.",
+    "keywords": [
+      "estimar preço imóvel Brasil",
+      "valor do metro quadrado",
+      "comparáveis de venda"
+    ],
+    "intro": "Duas coberturas de 100 m² no mesmo bairro podem ter áreas medidas de forma diferente, mais ou menos vagas e custo de manutenção desigual. Resolva essas diferenças antes de fazer média.",
+    "sections": [
+      {
+        "title": "Separe anúncios de negócios fechados",
+        "paragraphs": [
+          "Use ofertas ativas para mapear concorrência, não como prova de preço pago. Anote procedência e data das referências e compare quando a cobertura permite."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Use os atributos que mudam a decisão",
+        "paragraphs": [
+          "Compare elevador, posição solar, estado, condomínio, vaga e restrições da unidade. Separe metragem privativa, total e terraço quando necessário."
+        ],
+        "subsections": [
+          {
+            "title": "Teste a faixa sem o caso mais caro",
+            "paragraphs": [
+              "Se tirar uma cobertura excepcional muda toda a faixa, alargue a incerteza e procure outro comparável. Consulte avaliação adequada para a finalidade que precisa atender."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Valor do IPTU equivale ao valor de mercado?",
+        "answer": "Não deve ser tratado como equivalente; o cadastro e a comparação têm objetivos distintos."
+      },
+      {
+        "question": "Posso usar bairros vizinhos?",
+        "answer": "Pode ampliar a busca, mas explique o que muda em mobilidade, padrão e demanda."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 5,
+    "slug": "fotografar-imovel-para-anuncio-brasil",
+    "title": "Fotografar imóvel para venda ou locação no Brasil",
+    "metaTitle": "Fotografar imóvel para venda ou locação no Brasil",
+    "description": "Mostre a planta na prática, a iluminação real e as áreas de serviço com fotos honestas.",
+    "keywords": [
+      "fotografar imóvel Brasil",
+      "foto de apartamento",
+      "imagem de anúncio imobiliário"
+    ],
+    "intro": "Quando a cozinha e a lavanderia ocupam um espaço compacto, uma foto ampla e fiel tira mais dúvidas que um detalhe decorativo. Planeje a sequência pela utilidade.",
+    "sections": [
+      {
+        "title": "Comece por uma imagem que represente o imóvel",
+        "paragraphs": [
+          "Escolha sala, varanda ou fachada autorizada se explicarem a oferta. Depois organize dormitórios, cozinha, banheiros e lavanderia, dando contexto para circulação."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Evite deformar o tamanho da unidade",
+        "paragraphs": [
+          "Mantenha linhas verticais retas e altura consistente. Se a vaga fica atrás de outra, mostre-a de modo a explicar o acesso, sem divulgar placas."
+        ],
+        "subsections": [
+          {
+            "title": "Faça a revisão como quem usa celular",
+            "paragraphs": [
+              "Confira legibilidade das miniaturas, peso, cortes e sequência. Retire contas, nomes em interfone, fotos pessoais e documentos."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Fotografo o condomínio todo?",
+        "answer": "Mostre só itens que o usuário realmente pode usar e confirme as regras de imagem."
+      },
+      {
+        "question": "Posso clarear uma foto?",
+        "answer": "Pode corrigir exposição com moderação, sem fingir luminosidade nem esconder problemas."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 6,
+    "slug": "comprar-imovel-exterior-desde-brasil",
+    "title": "Comprar imóvel no exterior com renda ou patrimônio no Brasil",
+    "metaTitle": "Comprar imóvel no exterior com renda ou patrimônio no Brasil",
+    "description": "Calcule o custo completo, o câmbio e a verificação do imóvel no país de destino antes de transferir recursos.",
+    "keywords": [
+      "comprar imóvel no exterior desde Brasil",
+      "orçamento em reais",
+      "câmbio para compra imobiliária"
+    ],
+    "intro": "Se o sinal será pago em uma moeda e a renda que o financia está em reais, faça duas contas antes da visita: quanto sai do seu bolso hoje e o que acontece se o câmbio piorar até o fechamento.",
+    "sections": [
+      {
+        "title": "Identifique o direito adquirido",
+        "paragraphs": [
+          "Peça a um profissional independente do país de compra que confira registro, ônus, titularidade e possibilidade de uso. Não suponha que escritura ou certidão estrangeira tenha o mesmo efeito da brasileira."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Consulte como o dinheiro será transferido",
+        "paragraphs": [
+          "Confirme documentação, destinatário, custo bancário, câmbio e prazos com prestadores habilitados. Planeje as remessas antes de dar um sinal."
+        ],
+        "subsections": [
+          {
+            "title": "Inclua a vida depois da compra",
+            "paragraphs": [
+              "Pense em quem recebe chaves, assume manutenção e paga encargos. Se pretende alugar, verifique a atividade e o tratamento fiscal pertinentes com profissionais qualificados."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "O preço convertido no catálogo é firme?",
+        "answer": "Não, salvo se o contrato e seu prestador de câmbio o confirmarem expressamente."
+      },
+      {
+        "question": "Basta falar com o corretor do vendedor?",
+        "answer": "Não para verificação independente. Tenha aconselhamento próprio quando o risco justificar."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 7,
+    "slug": "dividir-apartamento-dentro-orcamento",
+    "title": "Dividir apartamento no Brasil sem estourar o orçamento",
+    "metaTitle": "Dividir apartamento no Brasil sem estourar o orçamento",
+    "description": "Compare aluguel de quarto, transporte e gastos da república ou do apartamento compartilhado.",
+    "keywords": [
+      "dividir apartamento Brasil",
+      "alugar quarto",
+      "orçamento república"
+    ],
+    "intro": "Um quarto mais barato a dois ônibus de distância pode custar mais do que outro atendido por metrô. Faça o orçamento a partir do trajeto real, não só da localização no mapa.",
+    "sections": [
+      {
+        "title": "Compare o custo de entrar e o de ficar",
+        "paragraphs": [
+          "Some aluguel, condomínio se separado, luz, internet, gás e transporte. Anote o custo inicial e como se divide uma conta que não é fixa."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirme com quem você vai contratar",
+        "paragraphs": [
+          "Esclareça se a pessoa é proprietária, representante ou moradora que já aluga a unidade. Não pague para segurar quarto antes de conferir autorização e condições."
+        ],
+        "subsections": [
+          {
+            "title": "Pergunte sobre a rotina, não apenas o mobiliário",
+            "paragraphs": [
+              "Confira quem compra itens comuns, horários, limpeza, uso de máquina de lavar e regras de entrada e saída. Identifique exatamente o quarto no acordo."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Posso somar um valor médio de contas?",
+        "answer": "Pode como cenário, mas peça o método de rateio e considere meses caros."
+      },
+      {
+        "question": "O pedido de Pix urgente indica o quê?",
+        "answer": "Não prova fraude isoladamente, mas é razão para pausar até verificar o imóvel e a pessoa."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 8,
+    "slug": "temporada-ou-estadia-entre-particulares-brasil",
+    "title": "Aluguel por temporada ou estadia entre particulares no Brasil?",
+    "metaTitle": "Aluguel por temporada ou estadia entre particulares no Brasil?",
+    "description": "Distinga a modalidade contratual da forma de contato e confira as regras do prédio e da localidade.",
+    "keywords": [
+      "aluguel por temporada Brasil",
+      "estadia entre particulares",
+      "hospedagem temporária"
+    ],
+    "intro": "Reservar diretamente com um anfitrião não esclarece se a oferta é locação por temporada ou outra prestação. Descreva o uso real e compare as cláusulas, não só a duração exibida.",
+    "sections": [
+      {
+        "title": "Identifique atividade e serviço contratado",
+        "paragraphs": [
+          "A Lei do Inquilinato descreve a locação para temporada em termos de finalidade de residência temporária. Verifique se o seu caso cabe nesse regime, sem aplicá-lo automaticamente a qualquer hospedagem."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confira regras do local e do prédio",
+        "paragraphs": [
+          "Verifique condomínio, destinação do imóvel e exigências locais com quem é competente. Um anúncio ativo ou uma permissão em outro prédio não confirma a situação do seu."
+        ],
+        "subsections": [
+          {
+            "title": "Declare o preço efetivo da estadia",
+            "paragraphs": [
+              "Especifique moeda, limpeza, cancelamento e entrega de chaves. A tarifa que o proprietário paga para publicar não é a mesma coisa que o valor devido pelo hóspede."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Toda diária é uma locação por temporada?",
+        "answer": "Não. Confira a natureza do contrato e os serviços oferecidos no caso real."
+      },
+      {
+        "question": "Qual é o documento mais útil antes de transferir?",
+        "answer": "Leia as condições escritas do serviço e verifique a identidade de quem receberá o pagamento."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm"
+    ],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 9,
+    "slug": "buscar-moradia-trato-direto-brasil",
+    "title": "Como encontrar moradia de particular para particular no Brasil",
+    "metaTitle": "Como encontrar moradia de particular para particular no Brasil",
+    "description": "Use filtros, verifique o custo e confirme a legitimidade do anúncio sem pagar para ver o imóvel.",
+    "keywords": [
+      "moradia sem intermediário Brasil",
+      "aluguel direto proprietário",
+      "anúncio particular"
+    ],
+    "intro": "Encontrar o anúncio em grupos e no portal não significa que as duas versões sejam legítimas. Se há diferença de telefone ou preço, confirme quem pode de fato negociar antes de responder à urgência.",
+    "sections": [
+      {
+        "title": "Comece pela despesa total",
+        "paragraphs": [
+          "Compare aluguel, condomínio, tributos cobrados e transporte. Use os filtros de particular e verifique se a unidade e a data de entrada fazem sentido."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Combine visita da unidade exata",
+        "paragraphs": [
+          "Confirme endereço por canal seguro, sem transferir para obter a localização. Verifique qual é a autorização do anunciante, mesmo que ele consiga entrar no prédio."
+        ],
+        "subsections": [
+          {
+            "title": "Proteja o primeiro contato",
+            "paragraphs": [
+              "Pergunte sobre a data e os custos sem entregar CPF, comprovantes ou documentos bancários num grupo. Só envie o mínimo necessário quando o processo estiver verificado."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Alugar sem imobiliária elimina despesas?",
+        "answer": "Não. Faça a conta com as regras e encargos da proposta concreta."
+      },
+      {
+        "question": "Uma foto repetida demonstra golpe?",
+        "answer": "Não prova sozinha; copie os dados úteis para comparação e confira a origem antes de pagar."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 10,
+    "slug": "seguranca-compra-venda-imovel-brasil",
+    "title": "Proteger a compra ou venda de um imóvel no Brasil",
+    "metaTitle": "Proteger a compra ou venda de um imóvel no Brasil",
+    "description": "Confira matrícula, poderes para assinar e conta de pagamento antes de fazer sinal ou transferência.",
+    "keywords": [
+      "segurança compravenda imóvel Brasil",
+      "verificar matrícula imóvel",
+      "fraude Pix sinal"
+    ],
+    "intro": "Um pedido de Pix urgente pode aparecer no mesmo momento em que você combina uma visita. Não transfira até confirmar a identidade, o destino e as condições por canais independentes.",
+    "sections": [
+      {
+        "title": "Cruze a identificação com a documentação",
+        "paragraphs": [
+          "Peça análise da matrícula, da titularidade e das restrições com apoio qualificado. Identifique se vaga, terraço ou área comum são realmente direitos que passam na operação."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Cheque o compromisso escrito",
+        "paragraphs": [
+          "Diferencie proposta, promessa, financiamento e título que formaliza a transferência. Confirme se devolução, prazo e destino do sinal correspondem ao acordo."
+        ],
+        "subsections": [
+          {
+            "title": "Mude de canal se a conta mudar",
+            "paragraphs": [
+              "Use telefone previamente verificado para confirmar beneficiário e alteração. Guarde versões e comprovantes em local privado; não use imagem de transferência como única confirmação."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Posso pagar ao portador da chave?",
+        "answer": "Ter acesso ao imóvel não prova poderes para receber o pagamento."
+      },
+      {
+        "question": "O cadastro do condomínio substitui a matrícula?",
+        "answer": "Não trate cadastros administrativos como substitutos da verificação registral."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 11,
+    "slug": "trespasse-ponto-comercial-brasil",
+    "title": "Preparar o trespasse ou a venda de um ponto comercial no Brasil",
+    "metaTitle": "Preparar o trespasse ou a venda de um ponto comercial no Brasil",
+    "description": "Diferencie o estabelecimento, o ponto, os bens e o contrato do espaço antes de apresentar o negócio.",
+    "keywords": [
+      "trespasse Brasil",
+      "vender ponto comercial",
+      "venda estabelecimento empresarial"
+    ],
+    "intro": "Uma cafeteria anunciada «com operação completa» pode usar uma máquina em comodato, um contrato de espaço vedado à cessão e uma marca que o vendedor não detém. Faça a triagem antes de divulgar preço.",
+    "sections": [
+      {
+        "title": "Inventarie aquilo que será negociado",
+        "paragraphs": [
+          "Separe bens próprios, emprestados, estoque, marca, carteira autorizada e contratos cujo uso dependa de consentimento. Não inclua o imóvel por omissão."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Examine as condições de continuidade",
+        "paragraphs": [
+          "Confirme contrato de locação, atividade no endereço e trâmites aplicáveis. Consulte o Código Civil e assessoramento próprio para o trespasse em vez de prometer que tudo se transfere sem formalidades."
+        ],
+        "subsections": [
+          {
+            "title": "Mostre números que o comprador possa entender",
+            "paragraphs": [
+              "Separe vendas, margem, aluguel e sazonalidade. Use um ambiente restrito para comprovantes e não publique dados de clientes."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vender o ponto vende os muros?",
+        "answer": "Não, a menos que a propriedade também esteja expressamente no objeto."
+      },
+      {
+        "question": "Como tratar estoque que muda diariamente?",
+        "answer": "Defina data de inventário e método de ajuste no preço."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    ],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 12,
+    "slug": "escolher-loja-ou-sala-comercial-brasil",
+    "title": "Escolher loja ou sala comercial para sua atividade no Brasil",
+    "metaTitle": "Escolher loja ou sala comercial para sua atividade no Brasil",
+    "description": "Compare viabilidade do endereço, condições técnicas, fluxo e meses de adaptação antes de alugar.",
+    "keywords": [
+      "local comercial Brasil",
+      "ponto comercial",
+      "viabilidade do endereço"
+    ],
+    "intro": "Uma clínica atende com hora marcada; uma padaria precisa fluxo de manhã e infraestrutura de preparo. Não compare apenas a metragem nem confunda movimento da rua com público disponível.",
+    "sections": [
+      {
+        "title": "Passe pelo local em hora de operação",
+        "paragraphs": [
+          "Observe ponto de ônibus, vaga rápida, acessibilidade e entregas. Confira instalações, carga elétrica, ventilação e o funcionamento dos acessos."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirme a possibilidade de usar o endereço",
+        "paragraphs": [
+          "Verifique com o município e no processo aplicável da REDESIM a viabilidade da atividade. Não presuma que o alvará ou atividade do ocupante anterior cobre a sua."
+        ],
+        "subsections": [
+          {
+            "title": "Calcule a despesa até abrir",
+            "paragraphs": [
+              "Inclua aluguel, condomínio, obras, seguros e meses sem receita. Revise se o imóvel deverá ser devolvido sem suas adaptações."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A melhor esquina sempre vende mais?",
+        "answer": "Não. Compare o público útil e o custo de operar, não só a circulação."
+      },
+      {
+        "question": "Posso abrir assim que assinar?",
+        "answer": "A assinatura não resolve autorizações, infraestrutura ou requisitos do giro."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [
+      "https://antigo.redesim.gov.br/passo-a-passo"
+    ],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 13,
+    "slug": "atrair-compradores-imovel-qualificados-brasil",
+    "title": "Atrair compradores que realmente podem avançar no Brasil",
+    "metaTitle": "Atrair compradores que realmente podem avançar no Brasil",
+    "description": "Transforme visualizações em visitas qualificadas esclarecendo condomínio, vagas, obras e prazos.",
+    "keywords": [
+      "atrair compradores imóvel Brasil",
+      "visita qualificada",
+      "converter consulta imóvel"
+    ],
+    "intro": "Se o primeiro contato para ao descobrir que o condomínio é alto ou que a vaga é rotativa, o anúncio já chegou às pessoas. Agora é preciso reduzir a surpresa, não inflar o alcance.",
+    "sections": [
+      {
+        "title": "Veja onde termina cada conversa",
+        "paragraphs": [
+          "Separe visualizações, consultas coerentes, visitas feitas e propostas. Perguntas repetidas apontam para dados faltantes. Só chame de proposta aquilo que inclui condições concretas."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Mostre o que é comprovável",
+        "paragraphs": [
+          "Dê a despesa mensal informada e o estado de obra, se conhecido; não prometa aprovação de financiamento. Organize horários em que se entenda luz, acesso e uso da vaga."
+        ],
+        "subsections": [
+          {
+            "title": "Teste um ajuste por vez",
+            "paragraphs": [
+              "Se melhorar fotos, preço e horários juntos, não saberá qual mudança funcionou. Comece pela objeção repetida e acompanhe visitas úteis."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Diminuir preço sempre resolve?",
+        "answer": "Não. Se o entrave for agenda ou falta de informação, corrija esses pontos primeiro."
+      },
+      {
+        "question": "Como identificar interesse sério?",
+        "answer": "Verifique compatibilidade de custo, características e calendário; isso ainda não confirma crédito."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 14,
+    "slug": "buscar-imovel-brasil-do-exterior",
+    "title": "Buscar moradia no Brasil antes de voltar ou se mudar",
+    "metaTitle": "Buscar moradia no Brasil antes de voltar ou se mudar",
+    "description": "Compare bairros, horários e data de entrada à distância, sem pagar antes de verificar a unidade.",
+    "keywords": [
+      "buscar moradia Brasil desde exterior",
+      "visita virtual apartamento",
+      "aluguel a distância Brasil"
+    ],
+    "intro": "Quem chega com data de trabalho definida pode encurtar a busca de forma arriscada. Reserve tempo para checar o endereço, o trajeto e quem pode realmente entregar as chaves.",
+    "sections": [
+      {
+        "title": "Organize bairros pela rotina e não pela fama",
+        "paragraphs": [
+          "Teste o trajeto até trabalho ou escola nos horários de pico. Calcule custo em reais, condomínio e um plano provisório se a entrada não estiver confirmada."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Peça um roteiro contínuo por vídeo",
+        "paragraphs": [
+          "Confira acesso, elevador, vaga e a unidade específica. Se possível, envie alguém de confiança. A filmagem ajuda a filtrar, mas não prova legitimidade."
+        ],
+        "subsections": [
+          {
+            "title": "Confirme requisitos e entrega por escrito",
+            "paragraphs": [
+              "Combine quem assina, data, moeda e como são pagos caução ou outros valores aplicáveis. Desconfie de cobrança para agendar a visita."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Como marco a chamada com diferença de fuso?",
+        "answer": "Indique cidade e horário local; o Brasil abrange mais de um fuso."
+      },
+      {
+        "question": "Chego em dois dias. Pago para reservar?",
+        "answer": "Não sem verificar imóvel, pessoa e condições. Um plano transitório pode ser preferível."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Ver imóveis anunciados",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 15,
+    "slug": "aumentar-visibilidade-anuncio-imobiliario-brasil",
+    "title": "Aumentar a visibilidade de um anúncio imobiliário no Brasil",
+    "metaTitle": "Aumentar a visibilidade de um anúncio imobiliário no Brasil",
+    "description": "Apareça nas buscas certas com cidade, bairro, preço e vaga corretos e meça as impressões separadamente.",
+    "keywords": [
+      "visibilidade anúncio imóvel Brasil",
+      "divulgação imobiliária",
+      "filtros bairro e preço"
+    ],
+    "intro": "Um endereço perto da divisa entre municípios pode ficar fora da busca se você marcar a cidade popular em vez da cidade certa. Corrija a descoberta antes de impulsionar.",
+    "sections": [
+      {
+        "title": "Reproduza três buscas de usuário",
+        "paragraphs": [
+          "Teste localização, operação e orçamento em reais; depois confira dormitório, vaga e status. Revise a visualização no celular e confirme que sua ficha abre."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Use a mesma referência nos canais adequados",
+        "paragraphs": [
+          "Compartilhe o link em grupos ou listas que autorizam divulgação imobiliária. Mantenha preço e disponibilidade atualizados em uma ficha em vez de espalhar cópias."
+        ],
+        "subsections": [
+          {
+            "title": "Compare alcance e leitura sem misturar vendas",
+            "paragraphs": [
+              "Impressões e aberturas ajudam a detectar a descoberta. Se as aberturas estão boas e a consulta não avança, examine descrição, condições e atendimento."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Repetir palavras faz o imóvel aparecer?",
+        "answer": "Não resolve um filtro incorreto. Use termos locais naturais e dados estruturados nos campos."
+      },
+      {
+        "question": "Destaque garante contatos?",
+        "answer": "Não. Confirme o que muda na exposição e compare períodos semelhantes sem prometer visitas."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Publicar meu anúncio",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BR",
+    "locale": "pt-BR"
+  }
+]
