@@ -1,0 +1,896 @@
+[
+  {
+    "id": 1,
+    "slug": "vendre-logement-sans-agence-luxembourg",
+    "title": "Vendre un logement entre particuliers au Luxembourg",
+    "metaTitle": "Vendre un logement entre particuliers au Luxembourg",
+    "description": "Préparez les pièces de vente, l’Energiepass, les visites et les conditions du compromis pour votre bien au Luxembourg.",
+    "keywords": [
+      "vente entre particuliers Luxembourg",
+      "vendre sans agence",
+      "compromis de vente Luxembourg"
+    ],
+    "intro": "Un appartement peut être vendu avec une cave, un emplacement intérieur ou les deux. Faites correspondre ces éléments aux documents avant de publier, afin d’éviter de négocier sur une offre qui change au dernier moment.",
+    "sections": [
+      {
+        "title": "Montez un dossier avant d’accepter une proposition",
+        "paragraphs": [
+          "Identifiez le logement et les annexes, rassemblez l’Energiepass et présentez les charges, travaux et documents de copropriété que vous avez vérifiés."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comparez des offres au même périmètre",
+        "paragraphs": [
+          "Notez prix en euros, conditions de financement, date souhaitée et biens inclus. Faites confirmer la portée d’un message ou d’un document avant d’écrire que vous acceptez."
+        ],
+        "subsections": [
+          {
+            "title": "N’utilisez pas le compromis comme simple réservation",
+            "paragraphs": [
+              "Consultez le Guichet sur sa valeur juridique et faites relire notamment les conditions suspensives et délais avant de signer."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je céder uniquement l’appartement sans l’emplacement ?",
+        "answer": "Ne le promettez pas sans vérifier les titres et la possibilité de dissocier les lots."
+      },
+      {
+        "question": "Est-ce grave de ne pas connaître le calendrier du syndic ?",
+        "answer": "Demandez l’information et dites ce qui reste à confirmer plutôt que de présenter un projet de travaux comme certain."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/acquisition/aspects-contractuels/compromis-vente.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 2,
+    "slug": "louer-appartement-rapidement-luxembourg",
+    "title": "Louer un appartement au Luxembourg sans perdre du temps",
+    "metaTitle": "Louer un appartement au Luxembourg sans perdre du temps",
+    "description": "Clarifiez loyer, charges, mobilité et date d’entrée avant de fixer visites et conditions du bail.",
+    "keywords": [
+      "louer appartement Luxembourg",
+      "charges locatives",
+      "mise en location"
+    ],
+    "intro": "Une annonce proche d’une gare ou d’un tram gagne à préciser l’accès à pied et la date d’entrée réelle. Si des candidats doivent téléphoner pour découvrir le coût du chauffage, le calendrier des visites se remplit de demandes peu adaptées.",
+    "sections": [
+      {
+        "title": "Affichez le coût d’un mois normal",
+        "paragraphs": [
+          "Séparez loyer, avances sur charges, emplacement et consommations non comprises. Comparez quartier, accès, état et équipements au lieu de prendre le prix le plus élevé comme référence."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Organisez l’accès et la remise des clés",
+        "paragraphs": [
+          "Tenez compte du syndic ou de l’occupant actuel et vérifiez que le bien montré est celui qui sera livré. Préparez l’état des lieux et les relevés utiles."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez le bail avant les promesses",
+            "paragraphs": [
+              "Consultez le Guichet pour connaître les règles à contrôler selon votre bail. Demandez les justificatifs proportionnés via un canal privé, pas dans un formulaire public."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je dire « charges comprises » si elles sont régularisées ?",
+        "answer": "Expliquez ce qui est inclus, le mode de régularisation et les dépenses hors charges."
+      },
+      {
+        "question": "Faut-il meubler pour accélérer ?",
+        "answer": "Pas nécessairement. Vérifiez la demande réelle et la différence de coût et de gestion."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 3,
+    "slug": "rediger-annonce-immobiliere-luxembourg",
+    "title": "Écrire une annonce immobilière claire au Luxembourg",
+    "metaTitle": "Écrire une annonce immobilière claire au Luxembourg",
+    "description": "Précisez commune, surface, emplacement de stationnement et données énergétiques utiles sans exagérer les temps de trajet.",
+    "keywords": [
+      "rédiger annonce immobilière Luxembourg",
+      "Energiepass annonce",
+      "surface nette et parking"
+    ],
+    "intro": "Un titre comme « Appartement deux chambres à Strassen, emplacement intérieur » est plus utile qu’un superlatif. Le titre n’a toutefois pas à porter tout le prix ni toutes les conditions : les champs de la fiche doivent rester complets.",
+    "sections": [
+      {
+        "title": "Nommez correctement commune et quartier",
+        "paragraphs": [
+          "Le quartier peut aider à se repérer, mais ne choisissez pas la commune voisine pour obtenir plus de clics. Vérifiez la distance et le mode de déplacement si vous mentionnez un accès à une gare ou un bus."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Distinguez les surfaces qui n’ont pas le même rôle",
+        "paragraphs": [
+          "Expliquez la surface pertinente pour l’habitation et décrivez séparément terrasse, cave et emplacement. N’additionnez pas des dimensions hétérogènes sans préciser la méthode."
+        ],
+        "subsections": [
+          {
+            "title": "Référez-vous à la pièce énergétique",
+            "paragraphs": [
+              "Consultez le guide Energiepass et déclarez les informations vérifiées pertinentes pour la publicité. Ne déduisez pas le montant de la facture annuelle d’une seule classe énergétique."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment annoncer un emplacement de parking ?",
+        "answer": "Précisez s’il est inclus, disponible en supplément ou seulement accessible sous conditions."
+      },
+      {
+        "question": "Que faire si la disponibilité dépend d’un départ ?",
+        "answer": "Présentez-la comme prévisionnelle et confirmez une date dès qu’elle est réellement fixée."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/acquisition/performances-energie/demande-passeport-energetique.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 4,
+    "slug": "estimer-prix-logement-luxembourg",
+    "title": "Estimer le prix d’un logement au Luxembourg",
+    "metaTitle": "Estimer le prix d’un logement au Luxembourg",
+    "description": "Construisez une fourchette locale en combinant prix observés, commune, état, charges et annexes.",
+    "keywords": [
+      "estimer prix Luxembourg",
+      "Observatoire Habitat ventes",
+      "prix par commune"
+    ],
+    "intro": "Deux appartements du même prix au mètre carré peuvent offrir une exposition, un emplacement de parking et des charges très différents. Les chiffres par commune sont un point de départ, pas une estimation du lot.",
+    "sections": [
+      {
+        "title": "Ouvrez d’abord les séries adaptées",
+        "paragraphs": [
+          "L’Observatoire de l’habitat publie des prix de vente par commune. Vérifiez la période, le type d’appartement ou de bien et la portée de l’indicateur avant de reprendre une valeur."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Construisez un ensemble de comparables cohérent",
+        "paragraphs": [
+          "Séparez neuf et existant, vérifiez l’aire comparée, l’état, l’accès et les annexes. Distinguez les offres visibles en ligne des transactions effectivement prises en compte."
+        ],
+        "subsections": [
+          {
+            "title": "Faites varier les hypothèses clairement",
+            "paragraphs": [
+              "Documentez ce qui justifie la borne basse et la borne haute. Si la présence d’une terrasse ou d’un emplacement change fortement le résultat, ne les noyez pas dans une moyenne."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je transposer le prix d’une commune voisine ?",
+        "answer": "Oui comme repère secondaire, à condition d’expliquer ce qui diffère en accès, parc immobilier et demande."
+      },
+      {
+        "question": "Le simulateur remplace-t-il une évaluation indépendante ?",
+        "answer": "Non. Il aide à raisonner, sans constater l’état ou les particularités juridiques de l’objet précis."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://logement.public.lu/fr/observatoire-habitat/prix-de-vente/prix-de-vente-des-logements.html",
+      "https://logement.public.lu/fr/observatoire-habitat/prix-de-vente/simulateur.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 5,
+    "slug": "reussir-photos-appartement-luxembourg",
+    "title": "Réussir les photos d’un logement au Luxembourg",
+    "metaTitle": "Réussir les photos d’un logement au Luxembourg",
+    "description": "Montrez la distribution, les équipements et l’accès sans gonfler les volumes ni exposer les occupants.",
+    "keywords": [
+      "photos annonce Luxembourg",
+      "photographier appartement",
+      "emplacement intérieur photo"
+    ],
+    "intro": "Une série peut montrer un bel appartement mais laisser le lecteur incapable de comprendre l’accès à la cave, au local vélo ou à l’emplacement intérieur. Photographiez ce qui change la décision de visite.",
+    "sections": [
+      {
+        "title": "Faites lire l’espace dans le bon ordre",
+        "paragraphs": [
+          "Placez d’abord la pièce la plus représentative, puis les transitions, la cuisine, les chambres et les annexes utiles. Si l’espace est traversant, montrez les deux côtés sans laisser croire qu’il y a deux pièces distinctes."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Montrez la lumière réelle",
+        "paragraphs": [
+          "Choisissez l’heure à laquelle l’orientation se voit le mieux et tenez l’appareil droit. Évitez les retouches qui effacent les vis-à-vis, grossissent la terrasse ou changent le bâti."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez le rendu au format mobile",
+            "paragraphs": [
+              "Contrôlez cadrage, taille et lisibilité des miniatures. Retirez badges d’accès, plaques, noms d’interphones et papiers du cadrage."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il photographier toutes les zones communes ?",
+        "answer": "Seulement les zones qui servent à comprendre l’offre et que vous pouvez photographier légitimement."
+      },
+      {
+        "question": "Que faire d’un emplacement étroit ?",
+        "answer": "Illustrez l’accès et donnez des mesures confirmées si elles sont utiles, sans promettre que tout véhicule pourra y entrer."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 6,
+    "slug": "acheter-immobilier-etranger-depuis-luxembourg",
+    "title": "Acheter à l’étranger en étant basé au Luxembourg",
+    "metaTitle": "Acheter à l’étranger en étant basé au Luxembourg",
+    "description": "Comparez contraintes locales, coûts en euros ou en devise contractuelle et gestion après l’achat.",
+    "keywords": [
+      "acheter à l’étranger depuis Luxembourg",
+      "achat immobilier international",
+      "budget transfrontalier"
+    ],
+    "intro": "Le fait de résider au Luxembourg ou de financer en euros ne détermine pas les formalités applicables dans le pays d’achat. Évaluez les implications locales avant de confirmer l’acompte.",
+    "sections": [
+      {
+        "title": "Faites préciser le droit que vous achetez",
+        "paragraphs": [
+          "Demandez à un professionnel du pays du bien, indépendant de la vente, de vérifier titre, restrictions et usage autorisé. Une habitude notariale connue au Luxembourg ne suffit pas à valider un contrat étranger."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comparez le coût en deux horizons",
+        "paragraphs": [
+          "Calculez l’entrée et la première année : frais, taxes à vérifier, travaux, déplacements et gestion. Si une devise diffère, simulez un taux défavorable entre l’accord et la date de paiement."
+        ],
+        "subsections": [
+          {
+            "title": "Organisez un suivi après la signature",
+            "paragraphs": [
+              "Prévoyez réception des clés, service en cas de panne et suivi des charges. Si l’achat sert à louer, confirmez les conditions du pays et de l’adresse avant d’inscrire un revenu au budget."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Acheter tout près de la frontière rend-il les démarches identiques ?",
+        "answer": "Non. Vérifiez l’adresse, la procédure et le régime réellement applicables."
+      },
+      {
+        "question": "Puis-je utiliser la traduction du vendeur ?",
+        "answer": "Comme aide à la lecture, mais faites vérifier par votre conseil les clauses opposables."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 7,
+    "slug": "colocation-luxembourg-budget",
+    "title": "Trouver une colocation au Luxembourg avec un budget maîtrisé",
+    "metaTitle": "Trouver une colocation au Luxembourg avec un budget maîtrisé",
+    "description": "Comparez loyer, charges et déplacements avant de signer, et clarifiez qui est engagé quand un colocataire part.",
+    "keywords": [
+      "colocation Luxembourg budget",
+      "chambre à louer Luxembourg",
+      "charges colocation"
+    ],
+    "intro": "Une chambre moins chère peut perdre son avantage si elle exige un trajet long à vos horaires. Regardez la ligne de bus, le train et le dernier retour plutôt que la seule durée théorique.",
+    "sections": [
+      {
+        "title": "Établissez un budget d’entrée et mensuel",
+        "paragraphs": [
+          "Incluez loyer, chauffage, internet, achats partagés et déplacements, puis identifiez à part les montants d’entrée. Faites préciser si les charges sont fixes ou justifiées par les factures."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Demandez quel document vous engage",
+        "paragraphs": [
+          "Identifiez la personne avec qui vous concluez, la chambre attribuée et les conditions en cas de départ. Le guide de bail du Guichet constitue un point de départ, sans trancher chaque montage partagé."
+        ],
+        "subsections": [
+          {
+            "title": "Visitez aussi les espaces communs",
+            "paragraphs": [
+              "Vérifiez rangement, buanderie, rythme du ménage et accès. Le coût affiché n’a de sens que si les conditions réelles vous conviennent."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment vérifier les charges de chauffage ?",
+        "answer": "Demandez qui fournit le décompte et selon quelle clé il est réparti."
+      },
+      {
+        "question": "Un colocataire peut-il promettre une chambre au nom du propriétaire ?",
+        "answer": "Vérifiez ses pouvoirs au lieu de le supposer avant de verser une somme."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 8,
+    "slug": "sejour-particuliers-location-saisonniere-luxembourg",
+    "title": "Location saisonnière ou séjour entre particuliers au Luxembourg ?",
+    "metaTitle": "Location saisonnière ou séjour entre particuliers au Luxembourg ?",
+    "description": "Identifiez l’usage, les prestations et les démarches applicables avant de proposer ou réserver un séjour.",
+    "keywords": [
+      "location saisonnière Luxembourg",
+      "séjour entre particuliers",
+      "hébergement Luxembourg"
+    ],
+    "intro": "Un séjour pour quelques nuits et un logement occupé le temps d’une mission peuvent être présentés sur les mêmes canaux, sans offrir le même contrat. Le fait de parler à un particulier ne suffit pas à qualifier l’activité.",
+    "sections": [
+      {
+        "title": "Faites décrire les conditions de l’offre",
+        "paragraphs": [
+          "Précisez capacité, espaces privatifs, dates, services, remise des clés et modalité d’annulation. Le prix de la nuit doit rester distinct du coût de publication."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifiez le régime qui correspond à l’activité réelle",
+        "paragraphs": [
+          "Pour une exploitation d’établissement d’hébergement, consultez la fiche du Guichet et vérifiez auprès des autorités compétentes les points applicables au projet. Ne transcrivez pas les obligations d’une activité sur toutes les autres."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez aussi l’usage de l’immeuble",
+            "paragraphs": [
+              "Consultez les règles de la commune ou de l’immeuble lorsque leur application doit être clarifiée. N’annoncez pas une activité comme autorisée si vous ne pouvez pas le confirmer."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un séjour entre particuliers est-il forcément touristique ?",
+        "answer": "Non. Comprenez le service réel et vérifiez le régime local pertinent."
+      },
+      {
+        "question": "Un prix par nuit suffit-il ?",
+        "answer": "Non, expliquez nettoyage, éventuels frais, devise et annulation avant la réservation."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/entreprises/creation-developpement/autorisation-etablissement/commerce/etablissement-hebergement.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 9,
+    "slug": "trouver-logement-sans-agence-luxembourg",
+    "title": "Trouver un logement sans agence au Luxembourg",
+    "metaTitle": "Trouver un logement sans agence au Luxembourg",
+    "description": "Filtrez les offres de particuliers, calculez le coût complet et vérifiez le droit d’offrir le bien avant de payer.",
+    "keywords": [
+      "logement sans agence Luxembourg",
+      "location directe particulier",
+      "chercher appartement Luxembourg"
+    ],
+    "intro": "Entre deux annonces de même loyer, une place de stationnement en option et des avances différentes changent le budget. Contactez moins de personnes, mais vérifiez mieux les annonces retenues.",
+    "sections": [
+      {
+        "title": "Filtrez d’abord selon votre semaine réelle",
+        "paragraphs": [
+          "Comparez commune, horaires de mobilité, coût et date de disponibilité. Ne confondez pas la distance sur le plan avec un déplacement simple à vos heures."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmez le logement et la partie au contrat",
+        "paragraphs": [
+          "Visitez l’unité exacte et vérifiez la personne ou son pouvoir d’agir. Ne considérez pas un lien très bien présenté comme preuve du droit de louer ou de vendre."
+        ],
+        "subsections": [
+          {
+            "title": "Ne donnez pas votre dossier au premier contact",
+            "paragraphs": [
+              "Demandez d’abord coût complet et date. Partagez ensuite uniquement les pièces nécessaires par un moyen sûr quand l’offre est vérifiée."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une annonce de particulier supprime-t-elle les dépenses annexes ?",
+        "answer": "Non. Le coût total dépend du logement, des charges et des conditions contractuelles."
+      },
+      {
+        "question": "Le trajet annoncé inclut-il plusieurs correspondances ?",
+        "answer": "Vérifiez aux heures qui vous concernent. Une durée estimée en dehors des heures de pointe peut induire en erreur."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 10,
+    "slug": "securiser-transaction-immobiliere-luxembourg",
+    "title": "Sécuriser une transaction immobilière au Luxembourg",
+    "metaTitle": "Sécuriser une transaction immobilière au Luxembourg",
+    "description": "Vérifiez l’objet de vente, les pouvoirs du signataire, le compromis et la destination des paiements.",
+    "keywords": [
+      "transaction immobilière sûre Luxembourg",
+      "compromis et virement",
+      "vérifier bénéficiaire immobilier"
+    ],
+    "intro": "Un document de compromis et un courriel de virement qui a l’air habituel peuvent engager des choses très différentes. Établissez deux contrôles indépendants : ce que vous signez et où vous versez.",
+    "sections": [
+      {
+        "title": "Vérifiez d’abord ce qui fait partie de la vente",
+        "paragraphs": [
+          "Confirmez l’objet, les annexes, le titulaire et les pouvoirs de signature. Faites relever tout point incertain, notamment si l’emplacement ou la cave figurent sur une pièce séparée."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Relisez les conditions avant de signer",
+        "paragraphs": [
+          "Le guide du Guichet explique la portée du compromis. Faites vérifier les conditions suspensives, le montant demandé, les conséquences si la banque refuse et la date d’exécution."
+        ],
+        "subsections": [
+          {
+            "title": "Toute modification de compte exige une pause",
+            "paragraphs": [
+              "Confirmez le changement avec un contact déjà vérifié, hors du canal où il est annoncé. Ne transmettez pas de pièces privées ni d’argent via une adresse inconnue."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je accepter un document en attendant de clarifier l’annexe ?",
+        "answer": "Évitez de vous engager sur un objet incertain et faites clarifier l’annexe avant toute acceptation écrite."
+      },
+      {
+        "question": "Le reçu de virement suffit-il à prouver que le bénéficiaire a reçu ?",
+        "answer": "Vérifiez le crédit bancaire effectif selon le circuit convenu, pas la seule capture."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/acquisition/aspects-contractuels/compromis-vente.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 11,
+    "slug": "ceder-fonds-commerce-luxembourg",
+    "title": "Préparer une cession de fonds de commerce au Luxembourg",
+    "metaTitle": "Préparer une cession de fonds de commerce au Luxembourg",
+    "description": "Distinguez le fonds, les locaux, les biens et les conditions du repreneur avant d’annoncer un montant.",
+    "keywords": [
+      "cession fonds de commerce Luxembourg",
+      "reprise commerce",
+      "cession équipement et stock"
+    ],
+    "intro": "« Commerce prêt à reprendre » peut recouvrir un bail, du matériel, une enseigne et des autorisations qui n’ont pas tous le même sort. Le prix ne suffit pas à définir ce qui est transmis.",
+    "sections": [
+      {
+        "title": "Inventoriez biens, stock et droits",
+        "paragraphs": [
+          "Distinguez matériel détenu et matériel loué. Listez le stock selon une date et identifiez les contrats, marques ou dossiers dont il faut définir l’usage et les conditions de transfert."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Contrôlez les démarches liées à la reprise",
+        "paragraphs": [
+          "Faites examiner le bail et consultez les ressources du Guichet sur l’autorisation d’établissement. Ne présumez pas que le repreneur a les mêmes droits ou le même périmètre d’activité."
+        ],
+        "subsections": [
+          {
+            "title": "Présentez les chiffres sans révéler des tiers",
+            "paragraphs": [
+              "Distinguez chiffre d’affaires, charges du local, masse salariale et résultat. Expliquez les écarts saisonniers et partagez les preuves détaillées sous contrôle."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le fonds inclut-il automatiquement l’immeuble ?",
+        "answer": "Non. Indiquez séparément la situation des murs et du bail."
+      },
+      {
+        "question": "Le prix de vente fixe-t-il la valeur du stock futur ?",
+        "answer": "Non. Convenez d’une date et d’une méthode d’ajustement si le stock varie."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/entreprises/creation-developpement/autorisation-etablissement/autorisation-honorabilite/autorisation-etablissement.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 12,
+    "slug": "choisir-local-commercial-luxembourg",
+    "title": "Choisir un local commercial adapté au Luxembourg",
+    "metaTitle": "Choisir un local commercial adapté au Luxembourg",
+    "description": "Comparez usage, accès des clients, livraisons, équipements et coût des travaux avant de prendre un local.",
+    "keywords": [
+      "local commercial Luxembourg",
+      "autorisation établissement commerce",
+      "choix d’un emplacement"
+    ],
+    "intro": "La meilleure rue pour une sandwicherie dépend de la fréquentation de midi ; pour un service sur rendez-vous, l’accès depuis le tram ou le stationnement peut davantage compter. Examinez le lieu pendant vos périodes d’exploitation.",
+    "sections": [
+      {
+        "title": "Vérifiez la faisabilité à l’adresse exacte",
+        "paragraphs": [
+          "Consultez la fiche du Guichet sur votre activité et interrogez les services compétents sur démarches, usage et aménagement du local. Ne présumez pas la réutilisation des autorisations de l’exploitant précédent."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Testez accès et équipement concret",
+        "paragraphs": [
+          "Regardez la livraison, le stockage, l’accès des clients, la ventilation et l’alimentation nécessaires. Chiffrez ce qui manque avant de compter sur le prix du bail."
+        ],
+        "subsections": [
+          {
+            "title": "Regardez le coût jusqu’à l’ouverture",
+            "paragraphs": [
+              "Additionnez loyer, charges, travaux et semaines sans ventes. Vérifiez qui finance les adaptations et les obligations à la sortie."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "L’ancien exploitant servait de la nourriture. Est-ce une garantie ?",
+        "answer": "Non. Faites confirmer le projet actuel, le titre et les conditions applicables."
+      },
+      {
+        "question": "Comment choisir entre deux bons locaux ?",
+        "answer": "Comparez coût complet, date réaliste d’ouverture et clientèle effectivement accessible."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/entreprises/creation-developpement/autorisation-etablissement/commerce/commerce.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 13,
+    "slug": "attirer-acheteurs-logement-luxembourg",
+    "title": "Attirer les bons acheteurs pour un bien au Luxembourg",
+    "metaTitle": "Attirer les bons acheteurs pour un bien au Luxembourg",
+    "description": "Réduisez les hésitations entre consultation, visite et offre en clarifiant annexes, charges et calendrier.",
+    "keywords": [
+      "attirer acheteurs Luxembourg",
+      "visites qualifiées",
+      "conversion annonce logement"
+    ],
+    "intro": "Si l’annonce est souvent ouverte et que la première question reste « la place est-elle comprise ? », il ne manque pas nécessairement des lecteurs. Donnez-leur la preuve ou la condition qui permet d’avancer.",
+    "sections": [
+      {
+        "title": "Identifiez où l’intérêt se bloque",
+        "paragraphs": [
+          "Notez consultations, demandes qualifiées, visites réellement faites et offres écrites. Examinez quelle objection revient : coût d’une annexe, charges ou créneaux impraticables."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparez des réponses concrètes à montrer",
+        "paragraphs": [
+          "Distinguez dépenses récurrentes et travaux vérifiés, accès aux transports et disponibilité de l’emplacement. Adaptez les créneaux à la lumière et à l’accès que vous décrivez."
+        ],
+        "subsections": [
+          {
+            "title": "Évaluez une seule correction à la fois",
+            "paragraphs": [
+              "Testez une réponse améliorée ou un créneau supplémentaire et regardez le passage de contact à visite. Ne confondez pas ces mesures avec le classement de l’annonce."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il baisser avant de corriger un manque d’information ?",
+        "answer": "Non. Comparez au marché, mais testez d’abord la correction qui répond exactement au blocage observé."
+      },
+      {
+        "question": "Quand une demande devient-elle une offre ?",
+        "answer": "Quand la personne formule des conditions concrètes, sans présumer pour autant du financement ou de l’acte définitif."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 14,
+    "slug": "chercher-logement-luxembourg-depuis-etranger",
+    "title": "Rechercher un logement au Luxembourg avant son arrivée",
+    "metaTitle": "Rechercher un logement au Luxembourg avant son arrivée",
+    "description": "Préparez la recherche par commune, mobilité et date d’entrée, avec visite vérifiée avant tout paiement.",
+    "keywords": [
+      "chercher logement Luxembourg depuis étranger",
+      "visite à distance Luxembourg",
+      "location avant arrivée"
+    ],
+    "intro": "Un appartement apparemment proche du bureau peut demander des correspondances à l’heure où vous commencez. Fixez d’abord votre journée type avant de décider où concentrer les visites.",
+    "sections": [
+      {
+        "title": "Vérifiez des itinéraires aux vrais horaires",
+        "paragraphs": [
+          "Comparez deux ou trois communes avec leurs trajets, le coût des charges et la date d’entrée. Conservez une solution de transition si les pièces de la location ne sont pas prêtes."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Demandez une visite ciblée en vidéo",
+        "paragraphs": [
+          "Établissez un parcours de l’entrée au bien et demandez ce qui a été annoncé. Envoyez une personne de confiance si possible, sans traiter la vidéo comme preuve de la qualité du bailleur."
+        ],
+        "subsections": [
+          {
+            "title": "Faites confirmer bail, accès et remise des clés",
+            "paragraphs": [
+              "Demandez un écrit sur coût, date, identité et pièces nécessaires. Ne payez pas pour éviter de perdre une visite tant que la personne n’est pas vérifiée."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment choisir une commune à distance ?",
+        "answer": "Comparez trajets porte à porte, accès du soir et services, pas uniquement la distance moyenne."
+      },
+      {
+        "question": "Puis-je envoyer un dossier complet à toutes les annonces ?",
+        "answer": "Mieux vaut restreindre les pièces aux seules offres vérifiées et au stade approprié."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Voir les biens du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html"
+    ],
+    "market": "LU",
+    "locale": "fr-LU"
+  },
+  {
+    "id": 15,
+    "slug": "visibilite-annonce-immobiliere-luxembourg",
+    "title": "Améliorer la visibilité d’une annonce au Luxembourg",
+    "metaTitle": "Améliorer la visibilité d’une annonce au Luxembourg",
+    "description": "Faites entrer le bien dans les recherches pertinentes et mesurez sa diffusion avant de payer pour sa mise en avant.",
+    "keywords": [
+      "visibilité annonce immobilier Luxembourg",
+      "diffusion logement",
+      "filtres communes Luxembourg"
+    ],
+    "intro": "Si l’offre est classée en vente à Luxembourg-Ville alors qu’elle concerne un loyer dans une autre commune, elle ne peut pas toucher le bon public à travers les filtres. Corrigez la découverte avant d’optimiser les photos.",
+    "sections": [
+      {
+        "title": "Testez plusieurs recherches ciblées",
+        "paragraphs": [
+          "Essayez commune, type d’opération, surface, plafond en euros et disponibilité. Assurez-vous que la cave ou l’emplacement est présenté sans fausser le prix filtré."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Diffusez une référence stable",
+        "paragraphs": [
+          "Actualisez le lien d’origine et partagez-le dans les espaces qui acceptent des biens de cette zone. Évitez les doublons en plusieurs langues si la plateforme regroupe déjà les versions."
+        ],
+        "subsections": [
+          {
+            "title": "Séparez affichages et réactions",
+            "paragraphs": [
+              "Comparez impressions et ouvertures à période équivalente. Si les ouvertures sont nombreuses mais sans contact, examinez les conditions et le contenu avant de relancer la diffusion."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je utiliser Luxembourg-Ville comme synonyme du pays ?",
+        "answer": "Non dans les attributs ou le titre : dites s’il s’agit de la ville, d’une autre commune ou du marché national."
+      },
+      {
+        "question": "Une option payante assure-t-elle que le bien intéressera plus d’acheteurs ?",
+        "answer": "Non. Vérifiez son effet sur la présentation et la visibilité, sans en déduire une conversion garantie."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "LU",
+    "locale": "fr-LU"
+  }
+]
