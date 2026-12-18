@@ -1,0 +1,28 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import path from 'node:path';
+const [live,out,expected]=process.argv.slice(2);
+if(!live||!out||!expected||path.resolve(live)===path.resolve(out))throw Error('Usage: isolate-market active-worker candidate live-sha256');
+const sha=x=>createHash('sha256').update(x).digest('hex');
+let code=fs.readFileSync(live,'utf8');
+if(sha(code)!==expected)throw Error('Current production must be verified before touching the market selector');
+const replace=(a,b)=>{if(code.indexOf(a)<0||code.indexOf(a)!==code.lastIndexOf(a))throw Error('Nonunique guide anchor: '+a.slice(0,100)); code=code.replace(a,()=>b)};
+const old=code.match(/^ const regionalCards=\(\)=>\{const editionGroups=.*\};$/m);
+if(!old)throw Error('Unexpected published market selector');
+replace(old[0],` const regionalCards=()=>{const editionGroups=Object.entries(Object.groupBy(pgiPublishedEditions.filter(x=>x.l===l),x=>x.market));const defaultMarket=marketCopy[l].defaultCountry;const selected=countries.has(c)?c:defaultMarket;const cardsForSelected=editionGroups.find(([country])=>country===selected)?.[1]||[];let names;try{names=new Intl.DisplayNames([l],{type:'region'})}catch{}const countryName=x=>names?.of(x)||x;const selector=editionGroups.length>1||(!cardsForSelected.length&&editionGroups.length===1)?'<nav class="pgi-guide-actions pgi-guide-market-selector" aria-label="'+e(landingWords[l].country)+'">'+editionGroups.map(([country])=>'<a class="outline" href="'+e(path(l,i)+(country===defaultMarket?'':'?country='+country))+'"'+(country===selected?' aria-current="true"':'')+'>'+e(countryName(country))+'</a>').join('')+'</nav>':'';return selector+(cardsForSelected.length?'<section class="pgi-guide-market" data-guide-market="'+e(selected)+'" aria-label="'+e(countryName(selected))+'"><h3>'+e(countryName(selected))+'</h3>'+printCards(cardsForSelected.map(x=>({path:x.path,title:x.a[2],description:x.a[4]})))+'</section>':'')};`);
+const currentMenu='function menu(l,c){return ';
+replace(currentMenu,'function menu(l,c){const marketSuffix=countries.has(c)&&c!==marketCopy[l].defaultCountry?"?country="+c:"";return ');
+replace(`e(path(l,8))+'">'+e(data[l][8][1])+'</a><a data-pgi-info="pricing"`,`e(path(l,8)+marketSuffix)+'">'+e(data[l][8][1])+'</a><a data-pgi-info="pricing"`);
+replace(`class="plain pgi-blog-link" href="'+e(path(l))+'">`,`class="plain pgi-blog-link" href="'+e(path(l)+marketSuffix)+'">`);
+
+replace("function footerLinks(l){const d=locales[l],v=ui[l],c=marketCopy[l].defaultCountry;", "function footerLinks(l,market){const d=locales[l],v=ui[l],c=marketCopy[l].defaultCountry,marketSuffix=countries.has(market)&&market!==c?'?country='+market:'';");
+const footer=code.match(/^ function footerLinks\(l,market\)\{[^\r\n]+$/m);
+if(!footer)throw Error('Missing footer');
+replace(footer[0],footer[0].replaceAll("link(path(l,8),data[l][8][1])","link(path(l,8)+marketSuffix,data[l][8][1])").replaceAll("link(path(l),v[0])","link(path(l)+marketSuffix,v[0])"));
+replace("()=>footerLinks(l)+copyright(l)","()=>footerLinks(l,c)+copyright(l)");
+replace("'+footerLinks(l)+copyright(l)+fixedNav(l,x.country)","'+footerLinks(l,x.country)+copyright(l)+fixedNav(l,x.country)");
+replace("'+footerLinks(l)+copyright(l)+fixedNav(l,c)","'+footerLinks(l,c)+copyright(l)+fixedNav(l,c)");
+replace("const articlePrimary=editorial?.[10]==='pricing'?path(l,0):","const articleMarketSuffix=countries.has(c)&&c!==marketCopy[l].defaultCountry?'?country='+c:'';\n const articlePrimary=editorial?.[10]==='pricing'?path(l,0)+articleMarketSuffix:");
+replace("e(path(l,editorial[10]==='publish'?0:editorial[10]==='pricing'?1:8))","e(path(l,editorial[10]==='publish'?0:editorial[10]==='pricing'?1:8)+articleMarketSuffix)");
+fs.writeFileSync(out,code,{mode:0o600,flag:'wx'});
+console.log(JSON.stringify({base_sha256:expected,candidate_sha256:sha(code)}));
