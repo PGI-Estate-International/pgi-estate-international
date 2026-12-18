@@ -1,0 +1,892 @@
+[
+  {
+    "id": 1,
+    "slug": "salja-bostad-utan-maklare-sverige",
+    "title": "Sälja bostad utan mäklare i Sverige",
+    "metaTitle": "Sälja bostad privat: handlingar, bud och tillträde",
+    "description": "Planera en privat bostadsförsäljning i Sverige med ordning på underlagen, en tydlig budlista och ett tryggt tillträde.",
+    "keywords": [
+      "sälja bostad privat",
+      "sälja hus utan mäklare",
+      "handlingar vid tillträde"
+    ],
+    "intro": "Ett radhus kan se likadant ut som grannens och ändå vara en annan sorts köp. Börja därför med upplåtelseformen, inte med annonsen: ett äganderättsradhus och ett bostadsrättsradhus kräver olika underlag.",
+    "sections": [
+      {
+        "title": "Gör ett underlag som köparen kan granska",
+        "paragraphs": [
+          "För en fastighet: samla fastighetsbeteckning, kända servitut och underlag för större ombyggnader. För en bostadsrätt: lägg fram avgiften, föreningens senaste årsredovisning och uppgifter om planerade arbeten. Skriv uttryckligen vilka uppgifter som ännu inte är bekräftade."
+        ],
+        "subsections": [
+          {
+            "title": "Få ordning på buden",
+            "paragraphs": [
+              "Notera belopp, datum, tänkt tillträde och eventuella villkor. Två lika höga bud kan skilja sig mycket om det ena förutsätter att köparen säljer en annan bostad först."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Planera kontrakt och tillträde före visningarna",
+        "paragraphs": [
+          "Boka i förväg en kvalificerad svensk rådgivare för att granska rätt handlingar och stäm av med banken hur lån och betalning ska hanteras. Vid ett fastighetsköp behöver köparen söka lagfart hos Lantmäteriet."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ska jag lova bostaden när ett bud kommer?",
+        "answer": "Lämna inget förhastat löfte. Be om budets villkor skriftligt och låt rådgivaren klargöra när just den överlåtelsen blir bindande."
+      },
+      {
+        "question": "Vem hanterar lagfarten vid en privat försäljning?",
+        "answer": "Det är köparens ansvar att ansöka om lagfart för fastigheten, även om en bank eller en annan rådgivare hjälper till."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      13
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/ansok-om-lagfart"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "hyra-ut-lagenhet-andra-hand-sverige",
+    "title": "Hyr ut lägenheten i andra hand utan onödiga väntetider",
+    "metaTitle": "Andrahandsuthyrning: från tillstånd till inflyttning",
+    "description": "Förbered tillstånd, hyresvillkor och en samlad visning så att en svensk andrahandsuthyrning inte försenas av oklara uppgifter.",
+    "keywords": [
+      "hyra ut lägenhet i andra hand",
+      "uthyrning av bostadsrätt",
+      "inflyttningsprotokoll"
+    ],
+    "intro": "Om du vet när du ska flytta tillbaka från en tillfällig arbetsort är just det datumet ofta mer värdefullt för sökanden än ett extra fotografi. En uthyrning går lättare när båda kan bedöma perioden redan i annonsen.",
+    "sections": [
+      {
+        "title": "Skilj mellan tillstånd och marknadsföring",
+        "paragraphs": [
+          "Kontrollera om du behöver godkännande från hyresvärden eller bostadsrättsföreningen. Sveriges Domstolar beskriver när hyresnämnden kan pröva frågan. Ett ännu inte godkänt datum ska inte presenteras som säkert."
+        ],
+        "subsections": [
+          {
+            "title": "Bygg en komplett faktaruta",
+            "paragraphs": [
+              "Skriv exakta datum, om bostaden är möblerad, vad hyran omfattar och om internet, el eller parkering tillkommer. Undvik att samla in mer personuppgifter än du behöver för att bedöma ansökningarna."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Samla visning och överlämning",
+        "paragraphs": [
+          "Ge kandidaterna samma underlag, lägg visningar nära varandra och skicka avtalsutkast i god tid. Skicka inte ut nycklar förrän parterna har enats skriftligen; dokumentera möbler och befintligt slitage tillsammans vid inflyttning."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jag skriva avtal före föreningens besked?",
+        "answer": "Sveriges Domstolar rekommenderar att ett avtal som skrivs i förväg uttryckligen villkoras av att du får tillstånd."
+      },
+      {
+        "question": "Hur visar jag vad som ingår i hyran?",
+        "answer": "Gör en tydlig rad per kostnad i annonsen och upprepa den i avtalet. Ange inte ett totalbelopp om elen i själva verket beräknas separat."
+      }
+    ],
+    "related": [
+      3,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/bostadsratt/hyra-ut-bostadsratt-i-andra-hand/",
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad-och-lokal/hyra-i-andra-hand/hyra-ut-bostad-i-andra-hand/"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "skriva-bostadsannons-sverige",
+    "title": "Skriv en bostadsannons som svarar på köparens frågor",
+    "metaTitle": "Skriva bostadsannons: rubrik, avgift och bostadsfakta",
+    "description": "Skriv en konkret svensk bostadsannons med rätt upplåtelseform, ytkälla och en tydlig skillnad mellan avgift, drift och tillval.",
+    "keywords": [
+      "skriva bostadsannons",
+      "annons för bostadsrätt",
+      "boarea och månadsavgift"
+    ],
+    "intro": "”Tvåa med soligt läge” säger lite om varför två nästan likadana annonser får olika respons. Gör annonsen självständig: läsaren ska förstå boendeform, kostnad och viktigaste begränsning utan att behöva öppna en bilaga.",
+    "sections": [
+      {
+        "title": "Skriv rubriken som en sakuppgift",
+        "paragraphs": [
+          "Kombinera bostadstyp, stadsdel och en egenskap du kan belägga. Lägg våningsplan, hiss, balkong och förråd på egna rader. Berätta om arean kommer från en mätning eller från äldre uppgifter."
+        ],
+        "subsections": [
+          {
+            "title": "Gör skillnad på boarea och utrymmen",
+            "paragraphs": [
+              "Redovisa inte biyta eller inglasad balkong som vanlig boyta. För en villa kan du ange källan och vad som faktiskt är uppvärmt; för en lägenhet, vad som disponeras och vad föreningen äger gemensamt."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Förklara återkommande kostnader",
+        "paragraphs": [
+          "Skriv vad som ingår i föreningens avgift, vad som tillkommer och vilken period driftuppgifterna bygger på. Avsluta med hur läsaren bokar visning och vilka handlingar som går att begära."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Måste pris och avgift stå på samma rad?",
+        "answer": "De behöver inte stå på samma rad för att vara tydliga. Visa dem nära varandra med olika etiketter, så att köparen inte blandar ihop köpeskilling och månadsavgift."
+      },
+      {
+        "question": "Vad gör jag om två handlingar anger olika ytor?",
+        "answer": "Redovisa skillnaden och källorna. Utgå inte från den större siffran utan att först utreda vad båda uppgifterna omfattar."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "vardera-bostad-slutpriser-sverige",
+    "title": "Värdera din bostad med jämförbara slutpriser",
+    "metaTitle": "Värdera bostaden: läge, skick och jämförbara slutpriser",
+    "description": "Skatta ett prisintervall för bostaden genom att jämföra faktiska försäljningar, avgift, läge och arbeten som återstår.",
+    "keywords": [
+      "värdera bostad",
+      "slutpris i området",
+      "prisintervall för bostad"
+    ],
+    "intro": "Två lägenheter i samma kvarter kan ligga långt ifrån varandra i värde om den ena har föreningsavgift som inkluderar mer eller väntar på ett större underhåll. Ett genomsnitt per kvadratmeter är en början, inte ett svar.",
+    "sections": [
+      {
+        "title": "Välj avslutade och jämförbara köp",
+        "paragraphs": [
+          "Utgå från så färska slutpriser som möjligt och jämför samma upplåtelseform och storleksklass. Notera våning, insyn och om avgift, hiss eller markförhållanden förklarar ett avvikande pris."
+        ],
+        "subsections": [
+          {
+            "title": "Normalisera skillnader innan du räknar",
+            "paragraphs": [
+              "Om jämförelseobjektet har nyrenoverat badrum men ditt har okänd fuktstatus, tilldela inte en exakt prisdifferens utan underlag. Använd hellre ett intervall och notera vilken kontroll som kan göra det smalare."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sätt en arbetsnivå och en reservplan",
+        "paragraphs": [
+          "Lägg fram ett nedre scenario, ett troligt intervall och en högre nivå som kräver tydligt stöd. Följ upp seriösa visningsförfrågningar innan du justerar priset. Annonspriser är bara säljares utgångspunkter."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ska jag använda taxeringsvärdet som utgångspris?",
+        "answer": "Nej, det har ett annat syfte än en aktuell individuell marknadsbedömning. Prioritera färska, lokalt jämförbara överlåtelser."
+      },
+      {
+        "question": "Vilken jämförelse är mest användbar?",
+        "answer": "En nylig affär i samma byggnad är ofta stark, men kontrollera att avgift, planlösning, skick och läge i huset faktiskt är lika."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "fotografera-bostad-mobil-sverige",
+    "title": "Fotografera bostaden så att planlösning och dagsljus framgår",
+    "metaTitle": "Bostadsfotografering med mobil: ljus, ordning och vinklar",
+    "description": "Planera en serie bostadsbilder där den första bilden lockar rätt läsare och resten visar lägenhetens eller husets faktiska planlösning.",
+    "keywords": [
+      "fotografera bostad med mobil",
+      "bilder till bostadsannons",
+      "bostadsfoto i vinterljus"
+    ],
+    "intro": "När det börjar skymma tidigt i Göteborg hjälper det mer att börja i rummets ljusaste timme än att förstärka himlen efteråt. En bildserie fungerar bäst när betraktaren kan följa vägen genom bostaden.",
+    "sections": [
+      {
+        "title": "Låt första bilden ge ett ärligt helhetsintryck",
+        "paragraphs": [
+          "Välj det motiv som visar bostadens mest användbara kvaliteter, till exempel vardagsrum mot balkong. Håll telefonen rakt och undvik att använda extrema vidvinklar för att få ett mindre rum att se större ut."
+        ],
+        "subsections": [
+          {
+            "title": "Fortsätt i den ordning man går",
+            "paragraphs": [
+              "Ta en översiktsbild mot kök, följ med sovrum, badrum och eventuella biutrymmen. Visa om en passage är smal eller om snedtak begränsar möbleringen; det minskar överraskningar på visningen."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ta bort personliga detaljer, inte byggnadens brister",
+        "paragraphs": [
+          "Flytta familjefoton, post, nycklar och larmuppgifter ur bilden. Justera vitbalansen, men dölj inte sprickor eller missfärgningar. Ange om en utsiktsbild är tagen från ett annat plan än bostaden."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ska jag ha med en bild på förrådet?",
+        "answer": "Ja om det faktiskt ingår och storleken påverkar köpet. Placera den längre ner i serien och märk ut om förrådet finns i ett annat hus."
+      },
+      {
+        "question": "Hur många bilder räcker?",
+        "answer": "Tillräckligt för att visa funktion och samband. Tre vinklar av samma rum hjälper mindre än en bild på entrén, en på badrummet och en tydlig planritning."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "kopa-bostad-utomlands-svensk-kopare",
+    "title": "Köpa bostad utomlands när din ekonomi finns i Sverige",
+    "metaTitle": "Bostadsköp utomlands: SEK-budget och lokal juridik",
+    "description": "Räkna köpet i lokal valuta, pröva din budget i svenska kronor och kontrollera inskrivning och betalningsvillkor i destinationslandet.",
+    "keywords": [
+      "köpa bostad utomlands från Sverige",
+      "valutarisk bostad",
+      "utländska köpkostnader"
+    ],
+    "intro": "En bostad som ryms i budgeten i euro i dag kan bli för dyr i kronor innan tillträdet. Det gäller även om köpeskillingen står kvar. Behandla därför valutan och själva bostaden som två separata beslut.",
+    "sections": [
+      {
+        "title": "Räkna både på köp och löpande ägande",
+        "paragraphs": [
+          "Gör en kalkyl i bostadens valuta och en i svenska kronor. Lägg in ett försiktigt valutascenario och en reserv för juridiskt biträde, försäkring, underhåll och lokala avgifter. Be banken klargöra om ett svenskt lånelöfte alls kan användas för den tänkta affären."
+        ],
+        "subsections": [
+          {
+            "title": "Fråga vad registreringen faktiskt bevisar",
+            "paragraphs": [
+              "En svensk lagfartsprocess är ingen mall för ett annat land. Be ett oberoende lokalt ombud förklara hur äganderätt, belastningar och rätten att använda eller hyra ut bostaden kontrolleras."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sätt betalningssteg innan du reserverar",
+        "paragraphs": [
+          "Kräv att eventuellt reservationsbelopp, återbetalningsvillkor och betalningsmottagare är tydliga på ett språk du förstår. Kontrollera instruktioner via en oberoende kontaktväg före överföring."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan en växelkurs i annonsen ses som bindande?",
+        "answer": "Nej. Använd den som en uppskattning om den är daterad; begär den verkliga kursen och samtliga avgifter där du gör betalningen."
+      },
+      {
+        "question": "Hur undviker jag en osäker översättning av avtalet?",
+        "answer": "Be om en begriplig version och få juridiska nyckelord förklarade av ett lokalt ombud. Fråga vilken språkversion som gäller vid skillnader."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/ansok-om-lagfart"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "hitta-kollektiv-inneboende-budget",
+    "title": "Delat boende i Sverige: hitta ett rum som ryms i budgeten",
+    "metaTitle": "Kollektiv eller inneboende: räkna på hela boendekostnaden",
+    "description": "Jämför rumshyra, pendling, delade kostnader och avtalsform innan du bokar ett rum i ett svenskt delat boende.",
+    "keywords": [
+      "rum i kollektiv",
+      "inneboende kontrakt",
+      "delat boende budget"
+    ],
+    "intro": "Ett billigare rum utanför campus behöver inte bli billigare totalt. Lägg till pendlingen, eventuella kostnader för el och en deposition som du behöver kunna ligga ute med.",
+    "sections": [
+      {
+        "title": "Beräkna kostnaden för en vanlig månad",
+        "paragraphs": [
+          "Skriv upp rumshyra, el, nät, förbrukningsvaror och resor för varje alternativ. Notera också om det går att nå jobbet eller universitetet när du faktiskt börjar och slutar."
+        ],
+        "subsections": [
+          {
+            "title": "Skilj ditt rum från bostaden som helhet",
+            "paragraphs": [
+              "Fråga vilka utrymmen du disponerar, vem som bor kvar och vem som står på avtalet. Sveriges Domstolar förklarar att självständigt bruk kan påverka om upplåtelsen ska behandlas som andrahandsuthyrning."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Använd visningen för att pröva vardagen",
+        "paragraphs": [
+          "Fråga om kökstider, tvätt, övernattande gäster och hur gemensamma inköp delas. Ta en verklig kvällspendling om det är relevant. Skriv in det som rör din hyra och din uppsägning i avtalet."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vad gör jag om elen delas men inget tak anges?",
+        "answer": "Be om exempel från tidigare månader och hur beloppet räknas fram. Skaffa en ordning för hur kostnaden dokumenteras."
+      },
+      {
+        "question": "Är ett eget kontrakt alltid samma sak som ett förstahandskontrakt?",
+        "answer": "Nej. Ta reda på vem som faktiskt upplåter rummet och vilken rätt den personen har att göra det."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      14
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad-och-lokal/hyra-i-andra-hand/hyra-ut-bostad-i-andra-hand/"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "sasongsuthyrning-eller-kortvistelse-sverige",
+    "title": "Säsongsuthyrning och kortvistelse i Sverige: vad skiljer dem åt?",
+    "metaTitle": "Hyra en säsong eller några nätter: jämför villkoren",
+    "description": "Jämför en säsongsbostad med kortvistelse mellan privatpersoner, från prismodell till villkor och svenska regler att kontrollera.",
+    "keywords": [
+      "säsongsuthyrning Sverige",
+      "kortvistelse mellan privatpersoner",
+      "hyra stuga per natt"
+    ],
+    "intro": "En stuga i Åre kan förekomma både som boende för en avgränsad skidsäsong och som vistelse under några nätter. Börja med vilken period du faktiskt behöver, inte med vilket kategorinamn som låter billigast.",
+    "sections": [
+      {
+        "title": "Jämför samma antal nätter eller månader",
+        "paragraphs": [
+          "För en säsongsperiod, fråga om exakt start och slut, hur el avräknas och vilka rättigheter du har till parkering eller förråd. För en kortvistelse, jämför hela totalsumman med städning, sänglinne och eventuella avgifter."
+        ],
+        "subsections": [
+          {
+            "title": "Läs avbokningsvillkoren separat",
+            "paragraphs": [
+              "En låg nattkostnad kan bli i praktiken dyrare om du måste ändra resdatum. För en säsong är det lika viktigt att veta vem som ansvarar för nycklar, snöröjning och eventuella skador."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kontrollera vad som gäller för just bostaden",
+        "paragraphs": [
+          "Kategorierna beskriver erbjudandet på PGI Estate International, inte ett rättsligt avgörande. Kontrollera rätt att hyra ut, avtal och eventuell beskattning. En bostadsrättsförening kan behöva ta ställning till det enskilda upplägget."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Går det att jämföra genom att multiplicera nattpriset?",
+        "answer": "Bara om totalsumman också innehåller varje engångsavgift och villkoren medger samma antal nätter. En lång vistelse kan också kräva annan budget för drift."
+      },
+      {
+        "question": "Vad ska stå i en annons för en säsong?",
+        "answer": "Exakta datum, vad som ingår i nyttjandet och vilken betalningsperiod som avses. Ange om boendet inte kan hyras per natt."
+      }
+    ],
+    "related": [
+      2,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.skatteverket.se/privat/skatter/arbeteochinkomst/inkomster/hyrautbostadbilochsaker/hyrautprivatbostad.106.1c68351d170ce554527ef5.html",
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/bostadsratt/hyra-ut-bostadsratt-i-andra-hand/"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "hitta-bostad-direkt-privat-sverige",
+    "title": "Hitta bostad direkt från en privat annonsör",
+    "metaTitle": "Söka bostad utan mellanhand: urval, visning och behörighet",
+    "description": "Sök bostad direkt hos en privat annonsör och kontrollera upplåtelseform, identitet och villkor innan du skickar handlingar.",
+    "keywords": [
+      "hitta bostad utan mellanhand",
+      "privat hyresvärd",
+      "direkt bostadsannons"
+    ],
+    "intro": "När en annons har svarat på alla dina frågor om läget men nästan inget om vem som hyr ut, är nästa steg inte att skicka identitetshandlingar. Det är att kontrollera vem som står bakom erbjudandet.",
+    "sections": [
+      {
+        "title": "Börja där kriterierna är tydliga",
+        "paragraphs": [
+          "Filtrera bostadstyp, upplåtelseform, pris och pendlingsmöjligheter. Håll en sparad lista över intressanta annonser med datum och villkor så att snabb kommunikation inte gör att två bostäder blandas ihop."
+        ],
+        "subsections": [
+          {
+            "title": "Bekräfta vem som får upplåta bostaden",
+            "paragraphs": [
+              "Be om underlag som stämmer överens med namnet i avtalet. Fråga vilken rätt annonsören har och om hyresvärden eller föreningen har lämnat ett eventuellt tillstånd."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jämför innan du lämnar information",
+        "paragraphs": [
+          "Diskutera visning och kontrakt genom kontaktuppgifter som går att kontrollera. Om annonsören stressar fram en överföring utan tydliga villkor, pausa. Dela inte fullständiga dokument förrän du vet varför de behövs och vem som får dem."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Är en privat annons i sig ett problem?",
+        "answer": "Nej. Det är den obesvarade frågan om behörighet eller avtalsvillkor som gör ett erbjudande osäkert."
+      },
+      {
+        "question": "Vad säger jag när någon vill ha pengar före visning?",
+        "answer": "Be om skriftligt underlag för betalningen och kontrollera säljaren eller uthyraren oberoende. Avstå om identitet eller befogenhet inte kan verifieras."
+      }
+    ],
+    "related": [
+      7,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad-och-lokal/hyra-i-andra-hand/hyra-ut-bostad-i-andra-hand/"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "trygg-bostadsaffar-fastighet-bostadsratt",
+    "title": "Trygg bostadsaffär: kontrollera rätt bostad och rätt mottagare",
+    "metaTitle": "Kontroll före svensk bostadsaffär: ägare, rättigheter och betalning",
+    "description": "Så kontrollerar du fastighetsuppgifter, föreningshandlingar och betalningsinstruktioner innan pengar byter ägare i en svensk bostadsaffär.",
+    "keywords": [
+      "trygg bostadsaffär",
+      "fastighetsregister och servitut",
+      "kontroll av handpenning"
+    ],
+    "intro": "Om detaljer om en bostad stämmer men betalningsinstruktionen plötsligt ändras, är det inte en liten administrativ detalj. Behandla nya kontouppgifter som en separat kontrollpunkt innan du överför något.",
+    "sections": [
+      {
+        "title": "Kontrollera befogenhet och vad som överlåts",
+        "paragraphs": [
+          "För en fastighet, identifiera beteckning och registrerad ägare och be om information om rättigheter eller belastningar. För en bostadsrätt, granska uppgifter från föreningen med hjälp av rådgivaren. Ett annonsfoto bevisar inte äganderätt."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrollera betalningskedjan med en ny kontaktväg",
+            "paragraphs": [
+              "Stäm av betalningsmottagaren via banken, mäklaren eller rådgivaren genom kontaktuppgifter du har hämtat separat. Klicka inte på en länk i ett mejl som meddelar ett kontobyte."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dokumentera överenskommelser före tillträde",
+        "paragraphs": [
+          "Förvara signerade handlingar, bilagor och kvittenser tillsammans. Var precis med förbehåll och vilka kontroller som återstår. Bekräfta vem som hjälper köparen med lagfartsansökan när en fastighet överlåts."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ska jag godta muntliga ändringar i sista minuten?",
+        "answer": "Nej, skriv ner ändringen och kontrollera den med rådgivaren innan något undertecknas eller betalas."
+      },
+      {
+        "question": "Vad ska jag kontrollera om bostaden har en separat parkeringsplats?",
+        "answer": "Klargör om parkeringen följer med köpet eller bygger på ett separat avtal eller en föreningskö. Be om skriftlig bekräftelse."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/ansok-om-lagfart"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "salja-rorelse-inkram-lokal-sverige",
+    "title": "Sälja en rörelse i Sverige: välj vad som faktiskt överlåts",
+    "metaTitle": "Sälja inkråm eller bolag: inventarier, lokal och avtal",
+    "description": "Förbered försäljningen av en svensk rörelse genom att skilja på aktier, inkråm, hyrd lokal, avtal och andra rättigheter.",
+    "keywords": [
+      "sälja rörelse Sverige",
+      "inkråmsförsäljning",
+      "överlåtelse av hyreslokal"
+    ],
+    "intro": "Om ett café annonseras ut kan köparen tro att hyresavtal, kaffemaskin och varumärke automatiskt följer med. Säljaren kan mena att bara inventarierna ingår. Skriv vad affären omfattar redan innan intressenter begär siffror.",
+    "sections": [
+      {
+        "title": "Gör en lista över vad köparen faktiskt får",
+        "paragraphs": [
+          "Dela upp utrustning, lager, varumärken och avtal. Märk sådant som leasas eller behöver tredje parts godkännande. Be rådgivaren jämföra en aktieöverlåtelse med ett köp av utvalda tillgångar innan villkor låses."
+        ],
+        "subsections": [
+          {
+            "title": "Skilj lokalens tillträde från försäljningen",
+            "paragraphs": [
+              "Kontrollera hyresavtalet och dialogen med fastighetsägaren. Presentera inte en överlåtelse av lokalen som färdig om den i praktiken är beroende av godkännande eller ett nytt kontrakt."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Bygg en enkel ordning för granskningen",
+        "paragraphs": [
+          "Publicera anonymiserade branschuppgifter och försäljningsobjektets omfattning. Lämna detaljerade kund- och personaluppgifter först när det finns grund och skydd för delningen. Låt ekonomisk och juridisk rådgivare kontrollera avtal, ansvar och skatter."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan inventarier som leasas säljas med rörelsen?",
+        "answer": "Utgå inte från det. Ta fram leasingavtalet och fråga avtalsparten vad som kan överlåtas och på vilka villkor."
+      },
+      {
+        "question": "Vad ska jag lägga ut offentligt om omsättningen?",
+        "answer": "Ange period och vad siffran mäter. Håll kundidentifierande information utanför annonsen och undvik påståenden som saknar verifierbart underlag."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  },
+  {
+    "id": 12,
+    "slug": "hitta-verksamhetslokal-sverige",
+    "title": "Hitta rätt verksamhetslokal: från användning till total hyra",
+    "metaTitle": "Verksamhetslokal i Sverige: ventilation, hyra och avtal",
+    "description": "Bedöm en svensk lokal efter tillåten användning, kundflöde, tekniska krav och verklig lokalkostnad, inte bara kvadratmeterhyra.",
+    "keywords": [
+      "hitta verksamhetslokal",
+      "hyra butikslokal",
+      "ändrad användning lokal"
+    ],
+    "intro": "En ledig butiksyta i Malmö kan fungera utmärkt för en frisör men ändå vara fel för ett kök. Kontrollera verksamhetens behov och lokalens tillåtna användning innan du fastnar för en adress.",
+    "sections": [
+      {
+        "title": "Gör en kravlista före första visningen",
+        "paragraphs": [
+          "Rangordna ventilation, lastning, tillgänglighet, öppettider och skyltning. Be förvaltaren visa faktiska uppgifter om system och service. En yta i annonsen säger inte att lokalen klarar det du tänker göra."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrollera ändrad användning tidigt",
+            "paragraphs": [
+              "Boverket beskriver när ett väsentligt ändrat ändamål kan kräva bygglov. Be kommunen och fastighetsägaren klargöra om ditt upplägg behöver lov, anmälan eller andra kontroller innan du binder dig."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Räkna in kostnader som inte syns i grundhyran",
+        "paragraphs": [
+          "Sätt upp en kalkyl med drift, index, ombyggnad och eventuellt återställande. Förhandla om vem som ansvarar när nödvändiga tekniska åtgärder inte blir färdiga till inflyttningen."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jag räkna med att en tidigare verksamhets tillstånd gäller mig?",
+        "answer": "Nej. Be kommunen kontrollera användningen och fråga behörig instans vilka verksamhetstillstånd du själv behöver."
+      },
+      {
+        "question": "Vad ska jag kontrollera när hyresvärden erbjuder en hyresfri period?",
+        "answer": "Jämför hela kontraktstiden: från vilken hyra index beräknas, när kostnader börjar och vilka arbeten som blir ditt ansvar."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.boverket.se/sv/PBL-kunskapsbanken/lov--byggande/anmalningsplikt/byggnader/andrad_anvandning/"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "fa-fler-seriosa-kopare-till-visning",
+    "title": "Få fler seriösa köpare till visningen",
+    "metaTitle": "Från förfrågan till visning: locka rätt bostadsköpare",
+    "description": "Förbättra andelen seriösa besök och bud genom att ge svar på konkreta köphinder och ordna visningen efter vad köpare behöver veta.",
+    "keywords": [
+      "få fler spekulanter på visning",
+      "seriösa bostadsköpare",
+      "från visning till bud"
+    ],
+    "intro": "Många meddelanden men få bokade visningar tyder ofta på ett hinder efter första kontakten. Räkna därför var i processen människor faller bort i stället för att börja med att köpa större räckvidd.",
+    "sections": [
+      {
+        "title": "Fånga upp återkommande osäkerhet",
+        "paragraphs": [
+          "Samla anonymt vilka frågor som stoppar nästa steg: förvaring, månadsavgift, renovering eller tänkt tillträde. Svara med samma fakta till alla och gör det enkelt att läsa relevanta bilagor."
+        ],
+        "subsections": [
+          {
+            "title": "Ge två tydliga möjligheter att se bostaden",
+            "paragraphs": [
+              "Genomför en ordinarie visning och ett alternativ för den som inte kan komma. Om balkong eller närmiljö är viktiga, välj åtminstone en tid då besökaren själv kan bedöma dagsljus och ljudnivå."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mät kvaliteten, inte bara antalet svar",
+        "paragraphs": [
+          "Följ kedjan förfrågningar, bokade visningar och välgrundade bud. Om många kommer men ingen går vidare, fråga sakligt vad de saknade och se över pris eller underlag. Blanda inte ihop intresse med ett bindande åtagande."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ska jag ringa alla som har frågat om bostaden?",
+        "answer": "Följ upp de som bett om svar eller nästa steg. Respektera dem som avstår och använd inte privata användaruppgifter för oombedda utskick."
+      },
+      {
+        "question": "Vad förbättrar jag först när få lägger bud?",
+        "answer": "Identifiera den vanligaste osäkerheten efter visningen och bemöt den med dokumentation. Se sedan om samma mönster består."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5
+    ],
+    "cta": {
+      "label": "Skapa en fastighetsannons",
+      "target": "publish"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "soka-bostad-i-sverige-fran-utlandet",
+    "title": "Så söker du bostad i Sverige när du bor utomlands",
+    "metaTitle": "Söka svensk bostad från utlandet: digital visning och inflyttning",
+    "description": "Planera svensk bostadssökning på distans med realistisk resväg, digital visning, avtalskontroll och en reserv för inflyttningen.",
+    "keywords": [
+      "söka bostad i Sverige från utlandet",
+      "digital bostadsvisning",
+      "hyra före flytt till Sverige"
+    ],
+    "intro": "För den som börjar arbeta i Uppsala kan resan från en mindre ort vara rimlig på kartan men svår med sena pass. Sök från adressen du ska till och vid den tid du ska resa, inte bara från ett citynamn.",
+    "sections": [
+      {
+        "title": "Gör en första lista utan att låsa dig vid språk",
+        "paragraphs": [
+          "Välj Sverige som marknad och använd svenska termer för boendeform där det behövs: andrahandskontrakt, inneboende eller bostadsrätt. Spara objekt med rimlig total kostnad och kontrollera om visningsspråket fungerar."
+        ],
+        "subsections": [
+          {
+            "title": "Kräv en direktsänd visning när det går",
+            "paragraphs": [
+              "Be om en vandring från entré till bostad, inte enbart en förinspelad film. Fråga samma saker som vid ett besök: ljud, tvätt, värme och om det finns säsongsberoende problem."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ha en plan B för första veckan",
+        "paragraphs": [
+          "Vänta med oåterkalleliga betalningar tills annonsör, rätt att hyra ut och villkor är kontrollerade. Ett tillfälligt boende med klara avbokningsregler kan ge tid att göra en fysisk kontroll."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Måste jag förstå varje svenskt avtalsord själv?",
+        "answer": "Nej, men få innebörden förklarad innan du skriver under. Be särskilt om en begriplig förklaring av hyresperiod, uppsägning och säkerheter."
+      },
+      {
+        "question": "Är distansvisning samma sak som en besiktning?",
+        "answer": "Nej, den är ett urvalssteg. Ta hjälp av en person på plats eller en kvalificerad besiktningsperson när du behöver granska skick eller avtalsrisk."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Utforska fastighetsannonserna",
+      "target": "browse"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": [
+      "https://www.domstol.se/amnen/hyra-bostadsratt-och-arrende/hyra-av-bostad-och-lokal/hyra-i-andra-hand/hyra-ut-bostad-i-andra-hand/"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "gora-bostadsannons-synlig-sverige",
+    "title": "Gör bostadsannonsen lättare att hitta i rätt sökning",
+    "metaTitle": "Bostadsannonsens synlighet: kategori, filter och första bild",
+    "description": "Öka chansen att annonsen hamnar i rätt svenska bostadssökning med korrekta filter, en tydlig titel och mätbara ändringar.",
+    "keywords": [
+      "öka bostadsannonsens synlighet",
+      "filter för bostadsannonser",
+      "annonsrubrik och klick"
+    ],
+    "intro": "Om ett fritidshus inte hittas i rätt kommunfilter hjälper det inte att ändra betoningen i beskrivningen. Den här guiden handlar om hur annonsen blir hittad före första kontakten, inte om att få en spekulant att lägga bud.",
+    "sections": [
+      {
+        "title": "Rätta uppgifter som styr sökresultatet",
+        "paragraphs": [
+          "Kontrollera kommun, bostadstyp, affärstyp och pris som separata fält. Ett fritidshus, en säsongsuthyrning och en kortvistelse behöver inte synas för samma sökande. Prova sökningen utan att vara inloggad."
+        ],
+        "subsections": [
+          {
+            "title": "Låt rubrik och första bild bekräfta samma sak",
+            "paragraphs": [
+              "Sätt den mest relevanta faktauppgiften tidigt i rubriken och använd en första bild som hör till just det objektet. Lägg inte in stadsdelar eller nyckelord som inte beskriver adressen."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ändra en sak i taget",
+        "paragraphs": [
+          "Notera när du bytte huvudbild eller rättade filtret. Jämför visningar och klick när du har tillräckligt med data. Kontrollera villkoren för synlighetsalternativ separat; betald placering ersätter inte en felaktig kategori."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Vad skiljer synlighet från försäljningsintresse?",
+        "answer": "Synlighet betyder att annonsen visas för rätt sökning. Visningar, bokningar och bud säger något annat om hur besökaren går vidare."
+      },
+      {
+        "question": "Ska jag publicera dubbletter med olika rubriker?",
+        "answer": "Undvik dubbletter. De splittrar kontakterna och kan skapa motstridiga uppgifter. Förbättra den befintliga annonsen i stället."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Se publiceringsalternativen",
+      "target": "pricing"
+    },
+    "faqHeading": "Vanliga frågor",
+    "sourcesHeading": "Officiella källor",
+    "sources": []
+  }
+]
