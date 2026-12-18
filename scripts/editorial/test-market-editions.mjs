@@ -95,7 +95,7 @@ for(const [tag, items] of locales){
       assert.ok(groupByURL.get(url).includes('hreflang="'+alt+'" href="'+expected+'"'));
       assert.ok(urls.has(expected));
     }
-    const fallback=hreflang.get(hreflang.has('en')?'en':hreflang.has('fr')?'fr':peers.sort(([x],[y])=>x.localeCompare(y))[0][0]);
+    const fallback=hreflang.get(['fr-FR','en','fr','en-GB'].find(x=>hreflang.has(x))||peers.sort(([x],[y])=>x.localeCompare(y))[0][0]);
     assert.equal(hreflang.get('x-default'),fallback);
     assert.ok(groupByURL.get(url).includes('hreflang="x-default" href="'+fallback+'"'));
     const analyticsTags=Array.from(html.matchAll(/<script[^>]+data-pgi-analytics="1"[^>]+>/g),m=>m[0]);
