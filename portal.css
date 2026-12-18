@@ -496,3 +496,7 @@ body .live-header.pgi-home-header{padding-top:54px}
 /* Slightly wider professional serif; only the centered tagline changes. */
 @font-face{font-family:"Merriweather";src:url("/assets/merriweather-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 .pgi-home-header .pgi-top-tagline{font-family:"Merriweather","Crimson Text",Georgia,"Times New Roman",serif;font-weight:400;font-style:normal;letter-spacing:.025em}
+
+/* Homepage promotion: lighter brown, existing gold outline unchanged. */
+.pgi-listing-bubble.pgi-home-promo{background:#A4784E}
+.pgi-listing-bubble.pgi-home-promo:hover{background:#986B43}
