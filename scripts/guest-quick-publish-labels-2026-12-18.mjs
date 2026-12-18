@@ -1,0 +1,10 @@
+export const portalReplacements=[
+  [
+    "const city=field(f,'city',t('city'),'text',d.city||'');",
+    "const city=field(f,'city',fr?'Ville':t('city'),'text',d.city||'');"
+  ],
+  [
+    "const transactions=['sale','rent','colocation','short_stay','seasonal','invest'];const tx=field(f,'transaction_type',t('transaction'),'select',transactions.includes(d.transaction_type)?d.transaction_type:transactions.includes(query.transaction)?query.transaction:'',[['',t('choose')||'—'],...transactions.map(k=>[k,t(k)])]);",
+    "const transactions=['sale','rent','colocation','short_stay','seasonal','invest'];const offerLabels={fr:['Vendre','Mettre en location','Proposer une colocation','Proposer un court séjour','Proposer une location saisonnière','Proposer un investissement'],en:['Sell','Let a property','Offer a shared rental','Offer a short stay','Offer a seasonal rental','Offer an investment'],it:['Vendere','Affittare','Offrire una condivisione','Offrire un soggiorno breve','Offrire un affitto stagionale','Offrire un investimento'],es:['Vender','Alquilar','Ofrecer alojamiento compartido','Ofrecer estancia corta','Ofrecer alquiler de temporada','Ofrecer una inversión'],pt:['Vender','Arrendar','Oferecer alojamento partilhado','Oferecer estadia curta','Oferecer arrendamento sazonal','Oferecer investimento'],de:['Verkaufen','Vermieten','Wohngemeinschaft anbieten','Kurzaufenthalt anbieten','Saisonvermietung anbieten','Investition anbieten'],nl:['Verkopen','Verhuren','Gedeeld wonen aanbieden','Kort verblijf aanbieden','Seizoensverhuur aanbieden','Investering aanbieden'],pl:['Sprzedać','Wynająć','Oferować współdzielenie','Oferować krótki pobyt','Oferować wynajem sezonowy','Oferować inwestycję']};const o=offerLabels[lang]||offerLabels.en;const tx=field(f,'transaction_type',fr?'Je souhaite':t('transaction'),'select',transactions.includes(d.transaction_type)?d.transaction_type:transactions.includes(query.transaction)?query.transaction:'',[['',t('choose')||'—'],...transactions.map((k,i)=>[k,o[i]])]);"
+  ]
+];
