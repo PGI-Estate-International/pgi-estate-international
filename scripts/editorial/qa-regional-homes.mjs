@@ -17,7 +17,8 @@ for(const [tag,currency] of codes){
  const selected=advantages?new URL(advantages,'https://pgi-estate.com').searchParams.get('country'):null;
  const details=advantages?await get(advantages):null;
  const guided=details?await details.text():'';
- const series=[...guided.matchAll(/data-guide-market="([A-Z]{2})"/g)].map(x=>x[1]);
- visited.push({tag,country,status:r.status,...(redir?{redir}:{}),...(advantages?{advantages,selected}:{}),...(series.length?{series}:{})});
+ const paths=[...new Set([...guided.matchAll(/href="(\/[a-z]{2}\/guides\/[a-z]{2}\/[a-z0-9-]+\/)"/g)].map(x=>x[1]))];
+ const series=[...new Set(paths.map(x=>x.split('/')[3].toUpperCase()))];
+ visited.push({tag,country,status:r.status,...(redir?{redir}:{}),...(advantages?{advantages,selected}:{}),...(series.length?{series,count:paths.length}:{})});
 }
 console.log(JSON.stringify({total:visited.length,homes:visited.filter(x=>x.status===200).length,paths:visited},null,2));
