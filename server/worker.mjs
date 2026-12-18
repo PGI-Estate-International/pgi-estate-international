@@ -20,7 +20,7 @@ const all=async(env,sql,...params)=>(await statement(env,sql,...params).all()).r
 const run=(env,sql,...params)=>statement(env,sql,...params).run();
 const batch=(env,rows)=>env.DB.batch(rows.map(([sql,...args])=>statement(env,sql,...args)));
 const affected=r=>Number(r.meta?.changes||0);
-const baseHeaders={'Cache-Control':'no-store','Content-Type':'application/json; charset=utf-8','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Robots-Tag':'noindex, nofollow','Cross-Origin-Resource-Policy':'same-origin'};
+const baseHeaders={'Cache-Control':'no-store','Content-Type':'application/json; charset=utf-8','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Robots-Tag':'noindex, nofollow','Cross-Origin-Resource-Policy':'same-origin','X-Frame-Options':'DENY','Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"};
 const json=(value,status=200,extra={})=>new Response(JSON.stringify(value),{status,headers:{...baseHeaders,...extra}});
 const enabled=env=>env.COMMERCIAL_ENABLED==='true';
 const origin=env=>new URL(env.APP_ORIGIN||'https://pgi-estate.com').origin;
