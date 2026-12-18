@@ -1,0 +1,878 @@
+[
+  {
+    "id": 1,
+    "slug": "vendre-maison-sans-courtier-quebec",
+    "title": "Vendre sa propriété sans courtier au Québec",
+    "metaTitle": "Vente sans courtier au Québec : visite, promesse et acte",
+    "description": "Préparez vos documents, organisez les visites et comparez les conditions des promesses d’achat avant de signer.",
+    "keywords": [
+      "vendre sans courtier Québec",
+      "promesse d’achat vente privée",
+      "préparer la vente d’une maison"
+    ],
+    "intro": "Quand vous vendez vous-même, c’est vous qui répondez aux visiteurs et rassemblez les pièces. Le calendrier du déménagement, les obligations en cours et la situation réelle de l’immeuble comptent autant que la mise en marché.",
+    "sections": [
+      {
+        "title": "Faites le tour du dossier avant les photos",
+        "paragraphs": [
+          "Pour un duplex occupé à Trois-Rivières, réunissez les informations sur les baux en vigueur, les travaux et les dépenses de l’immeuble. Pour un condo, cherchez les documents du syndicat et identifiez les espaces privatifs, communs ou à usage restreint. Faites vérifier ce que vous devez fournir dans votre situation."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Mettez en évidence les différences entre les offres",
+        "paragraphs": [
+          "Notez le montant, l’échéance de financement, l’inspection prévue, les inclusions et la date d’occupation. Une offre qui cadre mal avec votre déménagement peut vous coûter du temps même si son prix est plus élevé."
+        ],
+        "subsections": [
+          {
+            "title": "Ne confondez pas la promesse et l’acte de vente",
+            "paragraphs": [
+              "Demandez à un notaire québécois de vous expliquer les effets de chaque engagement et les documents à préparer. Évitez de promettre une date ferme ou la libération d’un logement si un droit ou une condition reste à vérifier."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel document aide à repérer un problème de limite ou de construction?",
+        "answer": "Le certificat de localisation peut fournir des renseignements utiles. Demandez au notaire s’il est suffisamment récent pour la situation et quels autres documents sont nécessaires."
+      },
+      {
+        "question": "Un acheteur annonçant un financement déjà approuvé peut-il encore avoir des conditions?",
+        "answer": "Oui. Lisez ce qui est réellement prévu à la promesse, au lieu de confondre une préapprobation et le financement de cet immeuble."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Publier une propriété à vendre",
+      "target": "publish"
+    },
+    "sources": [
+      {
+        "label": "OACIQ : se préparer à vendre",
+        "url": "https://www.oaciq.com/fr/grand-public/vendre/guide-vendeur/vendeur-avant-comment-bien-vous-preparer/"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "louer-un-logement-rapidement-au-quebec",
+    "title": "Comment louer efficacement un logement au Québec",
+    "metaTitle": "Location au Québec : préparer l’annonce, la visite et le bail",
+    "description": "Indiquez le loyer mensuel, les services inclus et la bonne date. Préparez des visites utiles et vérifiez les démarches auprès du TAL.",
+    "keywords": [
+      "louer logement Québec",
+      "annonce de logement chauffage inclus",
+      "préparer le bail Québec"
+    ],
+    "intro": "Sur une annonce de location, deux dates peuvent s’opposer : le logement se libère le 1er juillet, mais les travaux ne seront pas finis ce jour-là. Résolvez ce genre d’incertitude avant de recevoir les demandes.",
+    "sections": [
+      {
+        "title": "Écrivez un coût mensuel que l’on peut vérifier",
+        "paragraphs": [
+          "Pour un 4½ à Sherbrooke, indiquez séparément le loyer, ce qui est fourni pour le chauffage, l’électricité, l’eau chaude et le stationnement. Précisez l’étage, la buanderie et la date où le logement sera réellement habitable."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Préparez la visite de l’unité disponible",
+        "paragraphs": [
+          "Ne montrez pas un logement rénové si celui que vous louez ne l’est pas. Proposez quelques plages, appliquez des critères licites et cohérents et ne recueillez pas des preuves d’identité dans une conversation publique."
+        ],
+        "subsections": [
+          {
+            "title": "Préparez adéquatement le formulaire de bail",
+            "paragraphs": [
+              "Vérifiez sur le site du Tribunal administratif du logement le formulaire applicable et les renseignements à remplir. Décrivez clairement les services et inclusions avant de solliciter un engagement ou un versement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Que veut dire « semi-meublé »?",
+        "answer": "Le terme ne suffit pas. Faites la liste des appareils et meubles réellement inclus et distinguez ceux que le locataire doit apporter."
+      },
+      {
+        "question": "Faut-il ajouter « disponible dès maintenant » pour accélérer la location?",
+        "answer": "Seulement si le logement est prêt. Mieux vaut une date précise et exacte qu’une visite inutile ou la promesse d’une remise de clés impossible."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Préparer une annonce de location",
+      "target": "publish"
+    },
+    "sources": [
+      {
+        "label": "Tribunal administratif du logement : qu’est-ce qu’un bail?",
+        "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/qu-est-ce-qu-un-bail"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "rediger-une-annonce-immobiliere-au-quebec",
+    "title": "Comment rédiger une annonce immobilière utile au Québec",
+    "metaTitle": "Annonce immobilière au Québec : titre, pièces et inclusions",
+    "description": "Présentez les pièces, les inclusions, l’étage et les limites dans un ordre qui aide le lecteur à choisir s’il veut visiter.",
+    "keywords": [
+      "rédiger annonce immobilière Québec",
+      "exemple annonce 4½",
+      "décrire un condo à vendre"
+    ],
+    "intro": "Un lecteur peut connaître l’appellation 4½ sans savoir si la deuxième chambre est fermée, si le logement est au sous-sol ou si les électroménagers appartiennent au locataire. C’est à l’annonce de trancher ces questions concrètes.",
+    "sections": [
+      {
+        "title": "Utilisez le titre pour mettre un fait en évidence",
+        "paragraphs": [
+          "« 4½ avec deux chambres fermées et balcon à Limoilou » informe mieux que « coup de cœur assuré ». Utilisez le champ prévu pour saisir le prix en dollars canadiens et n’appelez pas « centre-ville » un secteur éloigné."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nommez les données qui aident à comparer",
+        "paragraphs": [
+          "Indiquez l’étage, le nombre de chambres et la source des mesures. Précisez s’il y a un espace de stationnement et si celui-ci est réservé, loué ou vendu à part. Ajoutez les charges connues et la date de la donnée."
+        ],
+        "subsections": [
+          {
+            "title": "Expliquez les limites avec le même soin",
+            "paragraphs": [
+              "Une deuxième chambre sans porte, une cage d’escalier commune ou un stationnement hivernal restreint peuvent compter. Décrivez les faits plutôt que de présenter un usage ou une autorisation que vous n’avez pas vérifiés."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je appeler « quatre saisons » un chalet chauffé en hiver?",
+        "answer": "Vérifiez l’ensemble des faits, notamment l’approvisionnement en eau et l’accès en hiver, avant de l’affirmer. Décrivez ce que vous savez réellement."
+      },
+      {
+        "question": "L’annonce doit-elle mettre l’adresse complète dans le texte?",
+        "answer": "Suivez les paramètres du service et les obligations applicables. Il est souvent plus utile de donner un secteur exact que d’ajouter des données personnelles au descriptif."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Rédiger mon annonce",
+      "target": "publish"
+    }
+  },
+  {
+    "id": 4,
+    "slug": "estimer-le-prix-d-une-propriete-au-quebec",
+    "title": "Estimer la valeur d’une propriété au Québec",
+    "metaTitle": "Évaluation immobilière au Québec : comparables et fourchette",
+    "description": "Comparez les ventes pertinentes et distinguez l’évaluation municipale, le prix demandé et le prix payé.",
+    "keywords": [
+      "estimer maison Québec",
+      "évaluation municipale et prix de vente",
+      "comparables condo Québec"
+    ],
+    "intro": "Un montant au rôle d’évaluation n’est pas le prix auquel un acheteur acceptera de signer. Faites une courte grille de transactions comparables et donnez plus de poids à celles qui partagent les mêmes caractéristiques.",
+    "sections": [
+      {
+        "title": "Commencez par le type d’immeuble et le quartier",
+        "paragraphs": [
+          "Un plex avec un logement libre et un autre entièrement loué peut intéresser des acheteurs différents. Pour un condo, comparez le stationnement, les charges et l’état du bâtiment, pas uniquement la superficie."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Évitez de traiter les données non vérifiées comme des ventes",
+        "paragraphs": [
+          "Le prix affiché d’un bungalow à Longueuil renseigne sur vos concurrents, pas sur le montant final. Cherchez des prix conclus dont vous pouvez confirmer la date et ce qu’ils comprennent, ou demandez l’aide d’un professionnel qualifié."
+        ],
+        "subsections": [
+          {
+            "title": "Expliquez d’où vient votre fourchette",
+            "paragraphs": [
+              "Si les meilleures comparaisons ont un garage ou un sous-sol aménagé, indiquez les différences et ne les intégrez pas à votre propre évaluation comme si elles étaient présentes. Une fourchette est utile quand les données ne justifient pas un montant précis."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "La moyenne de ma municipalité est-elle un bon prix pour ma maison?",
+        "answer": "Non. Elle mélange des propriétés qui ne se disputent pas forcément les mêmes acheteurs."
+      },
+      {
+        "question": "À quel moment devrais-je refaire mon estimation?",
+        "answer": "Lorsque de nouveaux comparables crédibles paraissent ou que vous apprenez un élément important sur votre propriété. Une semaine calme ne justifie pas à elle seule une révision."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    }
+  },
+  {
+    "id": 5,
+    "slug": "photographier-un-logement-au-quebec",
+    "title": "Réussir les photos d’une propriété au Québec",
+    "metaTitle": "Photos immobilières au Québec : accès, pièces et lumière",
+    "description": "Montrez les caractéristiques que l’on doit comprendre avant une visite, de l’entrée en hiver au balcon ou à la cour.",
+    "keywords": [
+      "photos annonce immobilière Québec",
+      "photographier un condo",
+      "photos d’un plex"
+    ],
+    "intro": "Les photos d’un immeuble servent à situer l’entrée, les pièces et les espaces extérieurs en peu de temps. Dans un plex, il importe aussi de montrer le bon logement, pas celui qui vient d’être rénové à l’étage.",
+    "sections": [
+      {
+        "title": "Suivez le parcours que fera le visiteur",
+        "paragraphs": [
+          "Pour un rez-de-chaussée avec cour dans Rosemont, montrez la porte, le lien entre la cuisine et l’extérieur puis l’espace de rangement. Donnez une photo du stationnement ou de l’allée réelle s’ils sont inclus."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Photographiez la lumière et la saison honnêtement",
+        "paragraphs": [
+          "Évitez de surexposer une chambre au demi-sous-sol pour la faire paraître aussi claire que le séjour. Si une ancienne photo d’été illustre la cour, indiquez-le et présentez aussi son état actuel. Retirez les documents personnels et les renseignements visibles."
+        ],
+        "subsections": [
+          {
+            "title": "Préparez la première image pour un aperçu sur téléphone",
+            "paragraphs": [
+              "Choisissez la pièce ou la façade qui représente le logement. Placez les détails ensuite, par exemple la buanderie, le balcon accessible et le rangement. Ne répétez pas la même vue au détriment d’une pièce importante."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dois-je montrer toutes les chambres?",
+        "answer": "Présentez celles qui permettent de confirmer leur configuration. Évitez d’inclure une pièce comparable d’un autre logement sans le préciser."
+      },
+      {
+        "question": "Une mise en scène virtuelle peut-elle remplacer les vraies images?",
+        "answer": "Elle doit être clairement distinguée de l’état actuel et ne pas masquer une limitation ou ajouter un élément fixe absent."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Ajouter des photos à mon annonce",
+      "target": "publish"
+    }
+  },
+  {
+    "id": 6,
+    "slug": "acheter-a-l-etranger-depuis-le-quebec",
+    "title": "Acheter une propriété à l’étranger depuis le Québec",
+    "metaTitle": "Achat à l’étranger depuis le Québec : droits et budget en CAD",
+    "description": "Vérifiez le titre local, les conditions de réservation et le coût en dollars canadiens avant de transférer des fonds.",
+    "keywords": [
+      "acheter à l’étranger depuis Québec",
+      "achat immobilier avec fonds en CAD",
+      "vérifier le titre outre-mer"
+    ],
+    "intro": "Une personne qui épargne à Québec mais achète hors du Canada doit gérer deux sujets distincts : le droit conféré par la vente et l’argent qu’il faudra convertir. Une annonce ou un prix converti ne répond pas à ces questions.",
+    "sections": [
+      {
+        "title": "Identifiez le droit que vous achetez",
+        "paragraphs": [
+          "Selon le pays et le bien, la pleine propriété, un bail de longue durée ou des droits de copropriété peuvent donner des possibilités différentes. Demandez à un professionnel local indépendant comment le droit est inscrit et si votre statut change les démarches."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Faites un scénario de change défavorable",
+        "paragraphs": [
+          "Exemple : à 1,47 dollar canadien pour un euro, 160 000 € représentent 235 200 $ CA; à 1,57, ils représentent 251 200 $ CA, avant frais. Comparez les coûts du contrat, de l’envoi des fonds et des dépenses récurrentes."
+        ],
+        "subsections": [
+          {
+            "title": "Séparez la visite, la diligence et la réservation",
+            "paragraphs": [
+              "Utilisez la vidéo pour sélectionner des biens. Avant de payer, vérifiez l’autorité du signataire, le bénéficiaire, les conditions de remboursement et les obligations au Canada et dans le pays concerné lorsque pertinentes."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "La préapprobation hypothécaire au Québec vaut-elle pour le bien à l’étranger?",
+        "answer": "Ne la présumez pas. Demandez à votre prêteur ce que son offre couvre réellement et confirmez le financement disponible pour la transaction envisagée."
+      },
+      {
+        "question": "Puis-je signer un document que je comprends seulement en partie?",
+        "answer": "Il vaut mieux obtenir une traduction fiable et faire expliquer les engagements par le professionnel compétent avant de signer."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Explorer les marchés étrangers",
+      "target": "browse"
+    }
+  },
+  {
+    "id": 7,
+    "slug": "choisir-une-colocation-au-quebec",
+    "title": "Trouver une colocation adaptée à son budget au Québec",
+    "metaTitle": "Colocation au Québec : calculer le budget et lire le bail",
+    "description": "Comparez le coût mensuel des chambres et vérifiez le partage du loyer, des services et des obligations au logement.",
+    "keywords": [
+      "budget colocation Québec",
+      "chambre à louer Montréal charges",
+      "colocataire bail Québec"
+    ],
+    "intro": "Une chambre accessible à pied depuis un cégep peut revenir moins cher qu’une chambre au même loyer à deux autobus de distance. Le budget n’est toutefois utile que s’il tient compte des responsabilités écrites.",
+    "sections": [
+      {
+        "title": "Additionnez loyer, chauffage et déplacements",
+        "paragraphs": [
+          "Une chambre à 660 $ CA plus 45 $ de services et 70 $ de transport coûte 775 $ par mois. Une autre à 720 $ incluant les services, à 25 $ de déplacements, coûte 745 $. Il s’agit d’exemples; tenez compte des coûts propres à l’hiver."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifiez quelle entente fait de vous un colocataire",
+        "paragraphs": [
+          "Repérez qui signe le bail, comment le loyer est réparti et qui supporte un départ ou un retard. Lisez l’entente entre occupants et les informations du Tribunal administratif du logement avant de vous fier à une promesse orale."
+        ],
+        "subsections": [
+          {
+            "title": "Posez des questions sur les espaces partagés",
+            "paragraphs": [
+              "Regardez qui utilise la cuisine, la salle de bain, le rangement de vélos ou le réfrigérateur et à quels horaires. Demandez si le logement contient une seule chambre offerte ou plusieurs."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il demander comment se sépareront les appareils et meubles?",
+        "answer": "Oui. Consignez ce qui est à chacun, ce qui est commun et ce qui restera si quelqu’un déménage."
+      },
+      {
+        "question": "Dois-je payer pour bloquer la chambre avant une visite?",
+        "answer": "Ne payez pas sous pression. Confirmez d’abord la chambre, l’autorité de la personne et la procédure applicable."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Rechercher une colocation au Québec",
+      "target": "browse"
+    },
+    "sources": [
+      {
+        "label": "Tribunal administratif du logement : colocation",
+        "url": "https://www.tal.gouv.qc.ca/fr/signature-d-un-bail/colocation"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "chalet-saisonnier-ou-court-sejour-au-quebec",
+    "title": "Chalet saisonnier ou court séjour chez un particulier au Québec?",
+    "metaTitle": "Chalet, séjour chez un particulier et hébergement touristique",
+    "description": "Vérifiez le type de séjour, le coût total et les démarches applicables à l’adresse au Québec.",
+    "keywords": [
+      "location chalet Québec",
+      "court séjour chez particulier Québec",
+      "hébergement touristique Québec"
+    ],
+    "intro": "Un chalet réservé pour quelques jours dans les Laurentides et une chambre offerte chez l’habitant ne se décrivent pas de la même façon. L’offre affichée sert à renseigner le voyageur, pas à décider du régime applicable.",
+    "sections": [
+      {
+        "title": "Dites comment le lieu sera utilisé",
+        "paragraphs": [
+          "Pour un chalet, précisez l’accès hivernal, la literie, l’eau potable, le chauffage ou l’accès au lac. Pour une chambre, indiquez clairement les espaces privés et communs, ainsi que l’heure d’arrivée et la capacité réelle."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comparez les coûts pour les mêmes dates",
+        "paragraphs": [
+          "Demandez le montant total en dollars canadiens pour le nombre de voyageurs et les dates souhaitées. Vérifiez le ménage, les extras et l’annulation avant toute réservation. Distinguez le montant payé pour le séjour du prix de publication payé par l’annonceur."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez le type d’établissement avant de publier",
+            "paragraphs": [
+              "Consultez les exigences d’enregistrement au Québec et les règles de la municipalité pour l’adresse, puis vérifiez le bail ou les règles de copropriété lorsque pertinents. N’inférez pas que la catégorie de la plateforme autorise l’activité."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "L’enregistrement touristique remplace-t-il l’accord de la copropriété ?",
+        "answer": "Non. Vérifiez les obligations auprès des parties compétentes plutôt que de traiter un document comme une autorisation générale."
+      },
+      {
+        "question": "Est-ce qu’une résidence principale échappe toujours aux règles touristiques?",
+        "answer": "Non. Vérifiez les règles à jour et les critères qui s’appliquent à l’adresse et à l’offre."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les séjours au Québec",
+      "target": "browse"
+    },
+    "sources": [
+      {
+        "label": "Gouvernement du Québec : enregistrement d’un établissement touristique",
+        "url": "https://www.quebec.ca/tourisme-loisirs-sport/hebergement-touristique/enregistrement"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "trouver-un-logement-sans-courtier-au-quebec",
+    "title": "Trouver un logement sans intermédiaire au Québec",
+    "metaTitle": "Logement de particulier à particulier : trouver et vérifier",
+    "description": "Cherchez des propriétaires ou annonceurs privés, filtrez le coût complet et vérifiez l’offre avant tout versement.",
+    "keywords": [
+      "logement sans intermédiaire Québec",
+      "annonces de particuliers Québec",
+      "vérifier propriétaire logement"
+    ],
+    "intro": "Les annonces de particuliers peuvent faciliter les échanges, mais ne garantissent pas la disponibilité ni l’autorité de la personne qui répond. Faites une courte liste et écartez les dossiers dont les renseignements refusent d’être confirmés.",
+    "sections": [
+      {
+        "title": "Précisez le secteur et le vrai coût",
+        "paragraphs": [
+          "Pour une recherche à Laval, comparez le temps de porte à porte jusqu’au métro plutôt que la seule mention « près du métro ». Indiquez la date réelle de déménagement et vérifiez le loyer, le chauffage et les autres dépenses séparément."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmez l’identité et le numéro du logement",
+        "paragraphs": [
+          "Faites visiter l’unité qui figure sur l’annonce. Si un proche ou un locataire actuel répond au lieu du propriétaire, demandez des éléments qui permettent de vérifier son droit d’offrir le bien. Un nom trouvé sur un réseau social ne suffit pas."
+        ],
+        "subsections": [
+          {
+            "title": "Prenez le temps de relire ce qui sera signé",
+            "paragraphs": [
+              "Vérifiez les données du bail et ce qui est inclus, puis identifiez le bon destinataire avant de transmettre des pièces ou de l’argent. Pour un achat privé, faites vérifier la documentation et les conditions par un notaire."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Sans courtier signifie-t-il sans frais de transaction?",
+        "answer": "Non. Il peut rester des frais ou coûts liés au type de transaction et au professionnel qui y intervient."
+      },
+      {
+        "question": "Que faire si la même photo apparaît avec un autre prix?",
+        "answer": "Vérifiez l’adresse, l’offre réelle et la personne qui a le droit de la proposer avant toute autre démarche."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Voir les annonces de particuliers",
+      "target": "browse"
+    },
+    "sources": [
+      {
+        "label": "OACIQ : acheter d’un vendeur non représenté",
+        "url": "https://www.oaciq.com/fr/grand-public/acheter/acheter-dun-vendeur-non-represente-par-un-courtier/"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "securiser-une-transaction-immobiliere-au-quebec",
+    "title": "Sécuriser une transaction immobilière au Québec",
+    "metaTitle": "Transaction sécuritaire : notaire, pièces et coordonnées de paiement",
+    "description": "Contrôlez le droit de signer, les versions des documents et les instructions de paiement avant de conclure une transaction.",
+    "keywords": [
+      "fraude immobilière Québec",
+      "notaire et virement",
+      "valider une transaction immobilière"
+    ],
+    "intro": "Les dernières heures avant une transaction sont un mauvais moment pour improviser la vérification d’un compte bancaire. Convenez du canal fiable à l’avance et ne laissez pas un courriel pressant modifier cette entente.",
+    "sections": [
+      {
+        "title": "Faites vérifier l’immeuble et les signataires",
+        "paragraphs": [
+          "Discutez avec le notaire du titre, du certificat de localisation, des charges et de l’autorité des personnes qui signent. Un acte, un bail ou un pouvoir de représentation doivent correspondre à la transaction et non seulement au nom annoncé."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Contrôlez les changements en dehors du fil de messages",
+        "paragraphs": [
+          "Si les instructions changent, utilisez un numéro déjà vérifié auprès de l’étude concernée, jamais celui présenté dans le nouvel avis. Confirmez le montant, le destinataire et la référence avant tout transfert."
+        ],
+        "subsections": [
+          {
+            "title": "Protégez les documents et les dates importantes",
+            "paragraphs": [
+              "Gardez une version datée de ce qui a été approuvé. Utilisez un moyen approprié pour transmettre les pièces d’identité et soulevez toute discordance avant de signer ou de payer."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un avis de virement prouve-t-il que les fonds sont au bon endroit?",
+        "answer": "Non. Demandez confirmation par le canal convenu avec la personne autorisée."
+      },
+      {
+        "question": "Pourquoi éviter de répondre au message qui annonce un changement bancaire?",
+        "answer": "L’adresse de l’expéditeur peut être imitée ou le fil compromis. Revenez à un contact connu et vérifié."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Parcourir les annonces immobilières",
+      "target": "browse"
+    },
+    "sources": [
+      {
+        "label": "OACIQ : la promesse d’achat",
+        "url": "https://www.oaciq.com/fr/grand-public/acheter/guide-acheteur/acheteur-pendant-une-propriete-vous-interesse/acheteur-la-promesse-dachat/"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "vendre-un-commerce-au-quebec",
+    "title": "Vendre un commerce au Québec : ce que le repreneur achète",
+    "metaTitle": "Vente de commerce au Québec : actifs, inventaire et bail",
+    "description": "Séparez les actifs, les locaux et les permissions, puis préparez un dossier chiffré sans diffuser de renseignements confidentiels.",
+    "keywords": [
+      "vendre un commerce Québec",
+      "vente actifs entreprise Québec",
+      "cession bail commercial Québec"
+    ],
+    "intro": "Mettre au marché une entreprise en activité n’est pas la même décision que vendre son local. Le repreneur doit comprendre quels droits, actifs, obligations et autorisations font réellement partie de l’accord.",
+    "sections": [
+      {
+        "title": "Faites l’inventaire par nature plutôt que par pièce",
+        "paragraphs": [
+          "Pour une boulangerie à Québec, précisez quels fours appartiennent à l’entreprise, lesquels sont financés et quel stock est inclus. Séparez le nom commercial, les équipements, l’immeuble et le droit d’occuper le local."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Donnez des chiffres qui expliquent le rythme des ventes",
+        "paragraphs": [
+          "Présentez plusieurs périodes et distinguez revenus, marge, rémunération du propriétaire et charges du local. Indiquez les événements exceptionnels. Ne publiez ni liste de membres du personnel ni renseignements permettant d’identifier la clientèle."
+        ],
+        "subsections": [
+          {
+            "title": "Décrivez les autorisations qui restent à obtenir",
+            "paragraphs": [
+              "Vérifiez les clauses du bail, les contrats et la démarche applicable aux permis. Demandez à des conseillers locaux de réviser la structure et les conséquences fiscales avant de promettre un traitement ou un transfert."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Les machines et le stock font-ils partie du même prix?",
+        "answer": "Seulement si le dossier le précise. Dites ce qui sera valorisé séparément et à quelle date l’inventaire sera arrêté."
+      },
+      {
+        "question": "Le propriétaire du local doit-il nécessairement accepter l’acheteur?",
+        "answer": "Ne faites pas cette promesse. Les conditions du bail et les consentements applicables doivent être vérifiés."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Déposer une annonce de commerce à vendre",
+      "target": "publish"
+    },
+    "sources": [
+      {
+        "label": "Agence du revenu du Canada : vendre une entreprise",
+        "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/inscription-entreprise/gerer-entreprise/vendre-entreprise.html"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "choisir-un-local-commercial-au-quebec",
+    "title": "Trouver un local commercial adapté au Québec",
+    "metaTitle": "Local commercial : zonage, aménagement et coût complet",
+    "description": "Comparez l’usage permis, les besoins de l’activité et les coûts réels avant de signer ou de lancer des travaux.",
+    "keywords": [
+      "local commercial Québec",
+      "choisir un espace commercial Montréal",
+      "loyer net et charges"
+    ],
+    "intro": "Le local le moins cher par pied carré peut devenir coûteux si vous devez y installer une ventilation, si les livraisons sont impossibles ou si l’usage n’est pas autorisé. Examinez ces points avant de comparer le loyer.",
+    "sections": [
+      {
+        "title": "Vérifiez la compatibilité avec votre activité",
+        "paragraphs": [
+          "Pour un atelier de réparation à Longueuil, examinez l’accès, les heures de livraison, la puissance électrique et le bruit possible. Vérifiez auprès de la municipalité l’usage permis à l’adresse, puis confirmez distinctement ce que le bail autorise."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Convertissez les montants à la même période",
+        "paragraphs": [
+          "Exemple : 28 $ CA par pied carré par an pour 1 000 pieds carrés représente 28 000 $ de loyer de base annuel. Ajoutez les frais additionnels, assurances, travaux et autres dépenses avant la comparaison. Demandez ce que comprend chaque poste."
+        ],
+        "subsections": [
+          {
+            "title": "Chiffrez aussi l’ouverture et la sortie",
+            "paragraphs": [
+              "Estimez le délai avant de pouvoir recevoir des clients et identifiez qui finance les adaptations. Demandez comment les réparations, la cession et la remise en état sont traitées dans le bail."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le commerce précédent suffit-il pour confirmer le zonage?",
+        "answer": "Non. Faites confirmer le type d’activité que vous voulez exercer et les démarches qui s’appliquent."
+      },
+      {
+        "question": "Pourquoi demander le détail des charges si le loyer est déjà négocié?",
+        "answer": "Une partie importante du coût peut se trouver dans les frais additionnels. Comparez le total estimé pour chaque local."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Rechercher un local commercial",
+      "target": "browse"
+    },
+    "sources": [
+      {
+        "label": "Gouvernement du Québec : règlement de zonage",
+        "url": "https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/guide-prise-decision-urbanisme/reglementation/reglement-zonage"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "attirer-des-acheteurs-serieux-au-quebec",
+    "title": "Comment obtenir des visites d’acheteurs sérieux au Québec",
+    "metaTitle": "Transformer l’intérêt pour une propriété en visites utiles",
+    "description": "Donnez aux acheteurs qui ont déjà vu l’annonce les renseignements, preuves et plages de visite qui les aident à avancer.",
+    "keywords": [
+      "attirer des acheteurs sérieux Québec",
+      "visite qualifiée maison",
+      "optimiser passage de l’annonce à la visite"
+    ],
+    "intro": "Si la fiche est lue mais que personne ne réserve, augmenter la diffusion risque d’envoyer davantage de lecteurs vers le même problème. Repérez plutôt la décision que les acheteurs n’arrivent pas à prendre.",
+    "sections": [
+      {
+        "title": "Mettez en évidence les questions qui reviennent",
+        "paragraphs": [
+          "Pour un condo, est-ce le stationnement, les frais communs ou le règlement qui bloque? Pour une maison, les acheteurs veulent-ils savoir si le sous-sol est fini ou si la cour est mitoyenne? Clarifiez les faits vérifiés et distinguez les vérifications à faire."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Proposez des visites que les personnes peuvent honorer",
+        "paragraphs": [
+          "Quand les demandes sont bonnes mais que les rendez-vous s’annulent, testez deux plages différentes. Précisez les indications utiles à l’arrivée après confirmation, sans exposer de renseignements sur les occupants."
+        ],
+        "subsections": [
+          {
+            "title": "Analysez l’étape qui progresse",
+            "paragraphs": [
+              "Suivez les demandes utiles, les visites confirmées, les visites effectuées et les promesses écrites séparément. Si plus de gens visitent après une correction, notez-la sans conclure que tout problème de prix est résolu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une demande sur le prix suffit-elle à qualifier un acheteur?",
+        "answer": "Non. Regardez si ses besoins, son échéancier et les caractéristiques du bien correspondent. Cela ne garantit pas sa capacité de financement."
+      },
+      {
+        "question": "Que faire si les visites se passent bien mais qu’aucune promesse n’arrive?",
+        "answer": "Comparez les objections et les coûts avec vos alternatives du marché. Corrigez un point à la fois pour éviter de perdre la trace de ce qui produit un effet."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Présenter ma propriété aux acheteurs",
+      "target": "publish"
+    }
+  },
+  {
+    "id": 14,
+    "slug": "rechercher-un-logement-au-quebec-depuis-l-etranger",
+    "title": "Chercher un logement au Québec depuis l’étranger",
+    "metaTitle": "Recherche à distance au Québec : quartiers, visite et documents",
+    "description": "Préparez une liste de logements avec budget en dollars canadiens, visites à distance et vérifications avant de réserver.",
+    "keywords": [
+      "chercher logement Québec depuis étranger",
+      "visite logement Montréal à distance",
+      "arrivée au Québec location"
+    ],
+    "intro": "Une recherche depuis l’étranger doit vous éviter de signer sur la seule foi d’une adresse et de quelques photos. Fixez la date réelle d’arrivée, votre trajet régulier et le montant tout compris avant d’envoyer des documents.",
+    "sections": [
+      {
+        "title": "Testez le quartier à l’heure qui vous concerne",
+        "paragraphs": [
+          "Pour un déménagement à Montréal, simulez la marche et les correspondances au moment où vous devrez être au travail. Vérifiez le chauffage, ce qui est fourni et la date d’entrée plutôt que d’assumer qu’un loyer plus bas suffit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Demandez une visite en direct de la bonne unité",
+        "paragraphs": [
+          "Demandez à voir l’accès depuis la porte, l’étage, les fenêtres, les électroménagers qui resteront et le chauffage. Si vous avez une personne de confiance sur place, invitez-la à vérifier l’unité avant tout paiement."
+        ],
+        "subsections": [
+          {
+            "title": "Conservez une solution de repli",
+            "paragraphs": [
+              "Comparez un séjour temporaire avec une date de bail réaliste si votre voyage peut changer. Confirmez l’autorité de l’annonceur, utilisez un canal approprié pour les documents et vérifiez les termes en vigueur avant de vous engager."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment éviter une erreur de fuseau horaire?",
+        "answer": "Écrivez la date, l’heure locale du Québec pour le lieu concerné et votre heure locale. Vérifiez les changements d’heure saisonniers."
+      },
+      {
+        "question": "Dois-je envoyer mes preuves de revenus avant de connaître l’adresse exacte?",
+        "answer": "Non. Vérifiez d’abord le logement, l’annonceur et les exigences explicites de la procédure."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Rechercher un logement au Québec",
+      "target": "browse"
+    }
+  },
+  {
+    "id": 15,
+    "slug": "ameliorer-la-visibilite-d-une-annonce-au-quebec",
+    "title": "Améliorer la visibilité d’une annonce immobilière au Québec",
+    "metaTitle": "Visibilité d’une annonce au Québec : catégorie, filtres et diffusion",
+    "description": "Aidez les lecteurs à trouver la bonne offre avec une localisation, un prix et une catégorie fiables, puis mesurez la diffusion.",
+    "keywords": [
+      "visibilité annonce immobilière Québec",
+      "filtres immobiliers Québec",
+      "diffuser annonce de particulier"
+    ],
+    "intro": "La visibilité explique si des lecteurs peuvent découvrir l’annonce, pas s’ils prendront rendez-vous. Avant d’ajouter des mots-clés ou de payer pour diffuser, testez les filtres normalement utilisés sur votre marché.",
+    "sections": [
+      {
+        "title": "Essayez les critères avec lesquels un lecteur chercherait",
+        "paragraphs": [
+          "Si l’offre est un 3½ à Verdun, indiquez le bon arrondissement, le type d’unité, le montant en dollars canadiens et la catégorie exacte. N’utilisez pas les noms de secteurs voisins pour simuler une autre adresse."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Diffusez le lien de référence plutôt que plusieurs copies",
+        "paragraphs": [
+          "Partagez le lien seulement dans les espaces où l’offre est pertinente et permise. Corrigez sur la page d’origine toute nouvelle date, prix ou disponibilité afin que les lecteurs retrouvent les mêmes renseignements."
+        ],
+        "subsections": [
+          {
+            "title": "Interprétez les impressions avant de juger les contacts",
+            "paragraphs": [
+              "Comparez des semaines semblables et notez toute modification de statut ou de catégorie. Si personne ne trouve la fiche, vérifiez la recherche et la diffusion. Si la fiche est lue mais sans contact, examinez le prix, les inclusions et l’organisation des visites."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Est-il utile de répéter « condo Québec » dans tous les paragraphes?",
+        "answer": "Non. Un mot répété ne corrige ni une localisation erronée ni des champs vides. Préférez un texte lisible et des critères exacts."
+      },
+      {
+        "question": "Une annonce mise en avant garantit-elle des visites?",
+        "answer": "Non. Elle peut être plus visible selon les conditions du service sans garantir une demande ni une transaction."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Voir les options de publication",
+      "target": "pricing"
+    }
+  }
+]
