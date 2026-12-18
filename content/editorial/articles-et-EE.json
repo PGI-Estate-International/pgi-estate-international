@@ -1,0 +1,882 @@
+[
+  {
+    "id": 1,
+    "slug": "muu-kodu-ilma-maaklerita-eestis",
+    "title": "Kodu müük ilma maaklerita Eestis: kuulutusest notarini",
+    "metaTitle": "Kodu müük omanikult: dokumendid ja notariaeg",
+    "description": "Valmista Eestis kodu iseseisev müük ette: erista omand, ühistu teave, ostja tingimused ja notariaalne tehing.",
+    "keywords": [
+      "kodu müük ilma maaklerita",
+      "omanikult kinnisvara müük",
+      "notariaalne ostu-müügileping"
+    ],
+    "intro": "Tartu korteri müügil võib hinnast olulisemaks osutuda teave kavandatud katuseremondi kohta. Kogu andmed enne kuulutuse avaldamist. Hea müügiinfo annab ostjale põhjuse küsida järgmise sammu, mitte otsida puuduvaid põhiandmeid.",
+    "sections": [
+      {
+        "title": "Koosta kontrollitav müügikaust",
+        "paragraphs": [
+          "Märgi aadress ja korteriomand, pindala allikas ning parkimiskoha ja panipaiga kasutamise alus. Korteri puhul küsi ühistult viimaseid teadaolevaid otsuseid; maja puhul kogu dokumendid olulisemate ümberehituste kohta."
+        ],
+        "subsections": [
+          {
+            "title": "Erista pakkumise hind ja tingimused",
+            "paragraphs": [
+              "Tee iga tõsise pakkumise kohta märge hinna, finantseerimise tingimuste ja võtmete üleandmise kuupäevaga. Kui ühel ostjal on kõigepealt vaja oma kodu müüa, ei ole tema pakkumine teisega otseselt võrreldav."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Planeeri aeg ja arveldamine notariga",
+        "paragraphs": [
+          "Riigiportaal selgitab notariaalse ostu-müügilepingu rolli. Anna notarile ja vajaduse korral pangale aeg kontrollida osapooli ja tasumise tingimusi. Pane kirja ka see, millal ja millises seisus kodu üle antakse."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas kuulutuse hind on juba müügikokkulepe?",
+        "answer": "Kuulutus esitab müügipakkumise tingimused avalikkusele, kuid ei asenda asjaomast notariaalset lepingut ega kinnistusraamatu toimingut."
+      },
+      {
+        "question": "Mida teha, kui ühistu tööde maksumus pole teada?",
+        "answer": "Ütle, milline otsus ja kuupäev on teada ning milline summa pole kinnitatud. Ära esita esialgset kalkulatsiooni lõpliku kuluna."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      13
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": [
+      "https://www.eesti.ee/et/artikkel/eluase/elukoha-soetamine/ostmine"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "korteri-uurile-andmine-ettevalmistus",
+    "title": "Kuidas anda korter üürile ilma tarbetu ooteajata",
+    "metaTitle": "Korteri üürile andmine: hind, näitamine ja võtmed",
+    "description": "Korralda Eesti korteri üürileandmine nii, et kandidaat teaks enne kohtumist üüriperioodi, kogukulu ja sissekolimise tingimusi.",
+    "keywords": [
+      "korteri üürile andmine",
+      "üürikuulutuse tingimused",
+      "üleandmisakt üürimisel"
+    ],
+    "intro": "Kui korter vabaneb 1. juunil, kuid koristus lõpeb järgmisel päeval, pane kuulutusse tegelik sissekolimise aeg. Väike täpsustus hoiab ära rohkem viivitusi kui iga päringu peale eraldi kiirustamine.",
+    "sections": [
+      {
+        "title": "Too välja igakuised ja ühekordsed kulud",
+        "paragraphs": [
+          "Kirjuta eraldi kuutasu, võimaliku tagatise tingimused ja kõrvalkulud. Kui teed arvete põhjal suve ja talve näite, märgi periood ja ütle, et tulevasi summasid ei garanteerita."
+        ],
+        "subsections": [
+          {
+            "title": "Vali vaatamiseks kaks realistlikku aega",
+            "paragraphs": [
+              "Paku üht tööpäeva õhtut ja muud sobivat aega. Jaga kõigile sama kontrollitud lühikirjeldus. Ära küsi avalikus vestluses tarbetuid isikuandmeid."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Valmista leping ja üleandmisakt eraldi",
+        "paragraphs": [
+          "Lepingus täpsusta tähtajad, maksete alused ja ligipääs. Üleandmisel lugege koos näidud, märkige võtmete arv ja fikseerige olemasolev kulumine. Küsimuste korral kontrolli lepingu sobivust asjatundjaga."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas mööbli nimekiri on vajalik ka väikese korteri puhul?",
+        "answer": "See on praktiline: märkige, mis jääb korterisse ja mis seisukorras see on. Nii eristate hiljem üürniku vara omaniku omast."
+      },
+      {
+        "question": "Kuidas teha kõrvalkulude näide arusaadavaks?",
+        "answer": "Kasuta näiteks ühe talvekuu tegelikke arveridu ja selgita, millised teenused on tarbimispõhised ning millised tavaliselt püsivad."
+      }
+    ],
+    "related": [
+      3,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 3,
+    "slug": "kirjuta-kinnisvarakuulutus-eestis",
+    "title": "Kirjuta kinnisvarakuulutus, mis vastab ostja küsimustele",
+    "metaTitle": "Kinnisvarakuulutuse tekst: pind, kulud ja kasutusõigus",
+    "description": "Koosta täpne Eesti kinnisvarakuulutus, eristades pindala allikat, kulusid, parkimise tingimusi ja kontrollimata väiteid.",
+    "keywords": [
+      "kinnisvarakuulutuse kirjutamine",
+      "korteri müügikuulutus",
+      "korteri kõrvalkulud"
+    ],
+    "intro": "„Väga hea asukoht“ ei aita, kui lugeja ei saa aru, kas parkimiskoht kuulub korteri juurde või on tänaval vaba koha leidmise küsimus. Sõnasta kuulutus selle järgi, mida saad kontrollida.",
+    "sections": [
+      {
+        "title": "Pane esimesena kirja võrreldavad faktid",
+        "paragraphs": [
+          "Alusta objektist ja asukohast. Lisa toad, pindala ja selle allikas, korrus, kütteliik ning ligipääs. Anna eraldi teada, kas rõdu, panipaik või parkimine on hinnas, kasutuskorras või eraldi lepinguga."
+        ],
+        "subsections": [
+          {
+            "title": "Erista ametlikku ja kasutatavat pinda",
+            "paragraphs": [
+              "Kui pööning on töönurgaks sisustatud, ent selle andmed on dokumentides ebaselged, anna sellest teada. Ära lisa seda eluruumi ruutmeetrite hulka üksnes seetõttu, et sinna mahub laud."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kirjelda kulu ja järgmine samm",
+        "paragraphs": [
+          "Avalda teadaolevate arvete ajaline alus ning erista ühekordseid töid tavakuludest. Lõpus ütle, kuidas huviline saab vaatamise kokku leppida ja milliseid dokumente on võimalik küsida."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas peaksin lisama kõik lähikonna märksõnad?",
+        "answer": "Ei. Kasuta asukoha ja objekti kohta üksnes asjakohast sõnavara. Õige linnaosa on kasulikum kui terve nimekiri populaarseid märksõnu."
+      },
+      {
+        "question": "Mida teha eri allikates erineva pindalaga?",
+        "answer": "Tuvasta mõlema näidu allikas ja see, mida mõõdeti. Kui erinevus jääb lahendamata, ava see kuulutuses, mitte ära vali suuremat arvu."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "hinda-kodu-tehinguhindade-jargi",
+    "title": "Kodu väärtuse hindamine Eesti tehinguandmete põhjal",
+    "metaTitle": "Hinda kodu: tehinguhinnad, seisukord ja hinnavahemik",
+    "description": "Kasuta Eesti tehingustatistikat koos võrreldavate objektide, seisukorra ja kuludega, et jõuda põhjendatud hinnavahemikuni.",
+    "keywords": [
+      "kodu väärtuse hindamine",
+      "Eesti kinnisvaratehingute statistika",
+      "korteri müügihind"
+    ],
+    "intro": "Kaks sama suurt korterit Mustamäel võivad erineda lifti, ühistu laenu ja remondiseisu poolest. Ära võta piirkonna ruutmeetrihinda üksiku korteri hinnasildina. See on võrdluse lähtekoht.",
+    "sections": [
+      {
+        "title": "Alusta tegelike tehingute statistikast",
+        "paragraphs": [
+          "Maa- ja Ruumiamet kirjeldab kinnisvaratehingute andmebaasi ja avalikke päringuid. Kasuta sobiva perioodi ja piirkonna koondandmeid. Vaata eraldi, kas väikesel turul oli valim küllaldane."
+        ],
+        "subsections": [
+          {
+            "title": "Märgi erinevused, mida keskmine ei näita",
+            "paragraphs": [
+              "Koosta võrdlustabel korruse, lifti, kütte, seisukorra ning erikasutuses olevate pindade kohta. Kui eelseisva remondi kulu pole teada, too see hinnavahemikus välja, mitte ära arva kindlat summat maha."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Määra hinnavahemik, mitte sentideni number",
+        "paragraphs": [
+          "Koosta rahulik, tõenäoline ja optimistlik stsenaarium. Võrdle pärast avaldamist põhjendatud vaatamispäringuid ja ostjate küsimusi. Vajadusel telli eraldi hindamine pangale või konkreetse tehingu jaoks."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas müügikuulutuste keskmine näitab tegelikku turuhinda?",
+        "answer": "See näitab küsitud hindu. Võimaluse korral kõrvuta neid tehtud tehingute statistikaga ja märgi, millise perioodi andmeid kasutad."
+      },
+      {
+        "question": "Miks võib saare piirkonna hinnapäring kõikuda?",
+        "answer": "Kui võrreldavaid tehinguid on vähe, võib üks erineva seisukorraga objekt keskmist palju nihutada. Vaata valimi suurust ja vajaduse korral laienda ajavahemikku."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": [
+      "https://geoportaal.maaruum.ee/est/Andmed-ja-kaardid/Tehingute-andmebaas-ja-hindamine-p81.html"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "pildista-kodu-kuulutuse-jaoks",
+    "title": "Kodu pildistamine: näita tegelikku planeeringut",
+    "metaTitle": "Kinnisvarafotod: valgus, ruumide järjestus ja aus vaade",
+    "description": "Pildista Eesti kodu nii, et avapilt ei liialda avarusega ning fotode järjekord aitab mõista tegelikku planeeringut.",
+    "keywords": [
+      "kinnisvarafotod telefoniga",
+      "kodu pildistamine",
+      "korteri kuulutuse avapilt"
+    ],
+    "intro": "Novembris ei pruugi sama tuba hommikul ja pärastlõunal ühtemoodi välja näha. Vali aeg, mil korteri loomulik valgus on nähtav, ning pildista vaadet sellest kohast, kust elanik seda päriselt näeb.",
+    "sections": [
+      {
+        "title": "Alusta fotoga, mis esindab kodu",
+        "paragraphs": [
+          "Pildista selget ruumivaadet tavalise objektiiviga. Hoia telefon loodis. Kui elutoast pääseb rõdule, saab üks aus nurk näidata mõlemat ilma seinu väljavenitamata."
+        ],
+        "subsections": [
+          {
+            "title": "Näita, kuidas ruumid kokku jooksevad",
+            "paragraphs": [
+              "Pildista esik, köök ja liikumine teistesse tubadesse. Kaldlae, läbikäidava toa või kitsa ukseava juures näita kasutust piiravat detaili, mitte ainult kõige ilusamat seina."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Eemalda pildilt isiklikud andmed",
+        "paragraphs": [
+          "Tõsta kõrvale kirjad, arvete andmed ja laste fotod. Paranda valguse tasakaalu, kuid ära kaota töötlemisega niiskuslaiku ega asenda vaadet. Ühiskasutuses olevad ruumid märgi sellisena."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas panipaika on mõtet pildistada?",
+        "answer": "Jah, kui ostja või üürnik saab seda kasutada. Ütle, kas see kuulub objektiga kokku või on kasutus eraldi kokku lepitud."
+      },
+      {
+        "question": "Kas plaan asendab fotosid?",
+        "answer": "Ei. Plaan näitab ruumide ühendust, fotod jäädvustavad valgust, viimistlust ja tegelikku kasutust. Mõlemad täiendavad teineteist."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "osta-kinnisvara-valismaal-eestist",
+    "title": "Kinnisvara ost välismaal: Eesti ostja kontrollnimekiri",
+    "metaTitle": "Kinnisvara välismaal: valuuta, rahastus ja omandi kontroll",
+    "description": "Koosta välismaa kinnisvaraostu eelarve, kontrolli rahastamist ja saa kohaliku õiguse ning ostu etappide kohta sõltumatu selgitus.",
+    "keywords": [
+      "kinnisvara ost välismaal",
+      "Eesti ostja välismaa kodu",
+      "välismaa kinnisvara kulud"
+    ],
+    "intro": "Isegi euroalal ei ole korteri ostuprotsess ühesugune. Võrdle kõigepealt seda, mille omanikuks sa saad ja millised püsikulud tekivad, alles siis sarnaste kuulutuste hinda.",
+    "sections": [
+      {
+        "title": "Erista ostukulud igakuistest kuludest",
+        "paragraphs": [
+          "Pane kirja hind, vormistamine, maksud, sõltumatu nõustamine ja remondireserv. Arvesta teises valuutas makstava hinna puhul ka kurss ja ülekandekulu. Küsi Eesti pangalt, kas rahastus kehtib just selle objekti puhul."
+        ],
+        "subsections": [
+          {
+            "title": "Selgita välja kohaliku registri tähendus",
+            "paragraphs": [
+              "Eesti kinnistusraamatu tööpõhimõte aitab küsimusi esitada, kuid ei tõenda välismaa tehingu õiguslikku tulemust. Palu kohalikul nõustajal kontrollida omanikku, koormatisi ja eluruumi kasutamise tingimusi."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kirjelda maksete järjekord enne broneerimist",
+        "paragraphs": [
+          "Lepi kokku, mida tagatis või broneerimistasu katab, millal see tagastatakse ja kelle kontole makse läheb. Kontrolli, milline lepingukeel on siduv ja kuidas lahendatakse versioonide erinevused."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas eurohind tähendab, et Eesti pangalaen on kindel?",
+        "answer": "Ei. Pank võib hinnata tagatist, asukohta ja väljamakse viisi eraldi. Küsi kirjalikku kinnitust enne kohustuse võtmist."
+      },
+      {
+        "question": "Kas kuulutuse tõlge asendab tõlgitud lepingut?",
+        "answer": "Ei. Lase olulised poolte õigused ja kohustused arusaadavas keeles üle selgitada ning säilita nii kehtiv tekst kui tõlge."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": [
+      "https://www.eesti.ee/et/artikkel/eluase/elukoha-soetamine/ostmine"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "leia-kaasuuriline-ja-sobiv-tuba",
+    "title": "Tuba ühiskorteris: võrdle kulusid ja vastutust",
+    "metaTitle": "Ühiskorter Eestis: toa üür, arved ja kokkulepped",
+    "description": "Võrdle ühiskorteri või toa tegelikku kuukulu, ligipääsu, lepingu osapooli ja ühise elamise reegleid.",
+    "keywords": [
+      "tuba ühiskorteris",
+      "kaasüüriline",
+      "toa üürikulu"
+    ],
+    "intro": "Kui odavam tuba eeldab iga päev teist bussipiletit ja suuremaid talvekulusid, võib vahe kaduda. Pane võrdlusse raha, ajakulu ja tingimused, millega pead igapäevaselt arvestama.",
+    "sections": [
+      {
+        "title": "Arvuta ühe päris kuu kogukulu",
+        "paragraphs": [
+          "Märgi toa eest küsitud summa, jagatavad arved, internet ja sõidukulud. Küsi varasemate arvete näidist ning lepi kokku, kas arved jagatakse elanike arvu või mõne muu reegli järgi."
+        ],
+        "subsections": [
+          {
+            "title": "Vaata, kelle nimel on leping",
+            "paragraphs": [
+              "Küsi, kas sinu leping on omanikuga, kõigi üürnikega ühiselt või olemasoleva üürnikuga. Ära eelda, et võimaliku võla või lahkumise tagajärjed on kõigis mudelites samad."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Katseta korteri igapäevast toimimist",
+        "paragraphs": [
+          "Kontrolli, kas tuba lukustub, kus saab asju hoida ning kas töötamine, õppimine või hiline kojujõudmine sobib teiste elanike graafikuga. Pange kirja privaatsust ja kulude jagamist puudutavad kokkulepped."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mida küsida, kui kolin kellegi asemele?",
+        "answer": "Selgita, kes kinnitab vahetuse, kas leping uuendatakse ja kes dokumenteerib toa seisukorra uueks sissekolimiseks."
+      },
+      {
+        "question": "Kas tasub võrrelda ainult märgitud toa hinda?",
+        "answer": "Ei. Sama hinnaga toad võivad erineda kõrvalkulude, transpordi ja lepingu lõpetamise tingimuste poolest."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      14
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 8,
+    "slug": "hooajaline-uur-voi-luhiajaline-majutus",
+    "title": "Hooajaline üür või lühike peatumine: kuidas võrrelda?",
+    "metaTitle": "Hooajaline üür ja lühimajutus: aeg, kogukulu ja kasutus",
+    "description": "Erista hooajaks pakutud elamispind lühikesest peatumisest ja kontrolli perioodi, teenuseid ning kogukulu võrreldaval alusel.",
+    "keywords": [
+      "hooajaline üür Eestis",
+      "lühiajaline majutus eraisikult",
+      "suvekodu hooajaks"
+    ],
+    "intro": "Perel, kes tahab olla Pärnus kogu suve, ja reisijal, kes vajab kaht ööd, pole sama eelarve ega vajadused. Sama aadress võib ilmuda kahe pakkumisena, kuid tingimused tuleb võrrelda eraldi.",
+    "sections": [
+      {
+        "title": "Loe läbi, mis ajaks pind päriselt antakse",
+        "paragraphs": [
+          "Hooajalise üüri puhul küsi täpseid algus- ja lõppkuupäevi, kõrvalkulusid ja panipaiga kasutust. Lühikese peatumise korral kontrolli sissepääsu kellaaega, koristust, pesu ja tühistamist."
+        ],
+        "subsections": [
+          {
+            "title": "Mõõda kogukulu sobival perioodil",
+            "paragraphs": [
+              "Korda arvutust kogu viibimise ajaks. Ööhind üksi ei sisalda tingimata ühekordseid kulusid ja hooaja koguhind ei tähenda, et mõni valitud nädal eraldi saadaval on."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Küsi, milline kord sellele pakkumisele kehtib",
+        "paragraphs": [
+          "PGI Estate Internationali kategooriad kirjeldavad pakkumise otstarvet. Need ei määra lepingu õiguslikku liiki. Kontrolli konkreetse pinna õigust, kokkuleppe sisu ja vajaduse korral kohalduvaid nõudeid enne makset."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Millal ei ole ööhind hea võrdlus?",
+        "answer": "Kui teenused ja tühistamistingimused erinevad või kui vajad pikemat perioodi. Võrdle kindlate kuupäevade kogukulu."
+      },
+      {
+        "question": "Mida peaksin küsima hooajalise kodu kõrvalkulude kohta?",
+        "answer": "Küsi, mis on hinnas ja kuidas arvestatakse elektrit, vett või kütet. Lase kulude arvestusviis kirjalikult kinnitada."
+      }
+    ],
+    "related": [
+      2,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 9,
+    "slug": "leia-kodu-otse-omanikult-eestis",
+    "title": "Eluaseme leidmine otse omanikult: mida kontrollida?",
+    "metaTitle": "Otsi eluaset otse omanikult ja kontrolli õigust",
+    "description": "Tee omaniku kuulutuste seas selge valik ja kontrolli pakkumist, esindusõigust ning lepingu tingimusi enne andmete saatmist.",
+    "keywords": [
+      "eluase otse omanikult",
+      "eraisiku üürikuulutus",
+      "omaniku kontrollimine"
+    ],
+    "intro": "Otse omanikuga suhtlemine võib anda hea võimaluse küsida maja ja naabrite kohta. See ei vabasta sind vajadusest aru saada, kes tegutseb omaniku nimel ja millised tingimused on tegelikult kinnitatud.",
+    "sections": [
+      {
+        "title": "Tee nimekiri sobivatest pakkumistest",
+        "paragraphs": [
+          "Filtreeri piirkond, kuukulu ja sissekolimise aeg. Salvesta aadress ja põhiandmed koos kuupäevaga. Kui sama objekti kohta tuleb eri inimestelt vastukäivaid andmeid, uuri põhjus välja."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrolli, kellel on õigus tehing teha",
+            "paragraphs": [
+              "Küsi kirjalikult, kas kuulutaja on omanik või esindaja. Ostu korral aitab notar kontrollida tehingu andmeid; üürides küsi tõendust, et isikul on õigus pind välja anda."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jäta kahtlase surve puhul samm vahele",
+        "paragraphs": [
+          "Kui nõutakse kiiret makset enne vaatamist või lepingu nägemist, ära kiirusta. Ära saada isikut tõendava dokumendi täielikku koopiat enne, kui mõistad, kes seda küsib ja miks."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas otse omanikult tähendab, et vahendustasu puudub?",
+        "answer": "Kontrolli kõiki küsitud summasid kirjalikust pakkumisest. Kuulutuse sõnastus ei asenda tegelike tasude ja lepingu aluse kontrolli."
+      },
+      {
+        "question": "Kas näidatud võtmed tõendavad omandiõigust?",
+        "answer": "Ei. Võtmete olemasolu ei näita, kellele eluruum kuulub ega kes võib seda müüa või üürile anda."
+      }
+    ],
+    "related": [
+      7,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": [
+      "https://www.eesti.ee/et/artikkel/eluase/elukoha-soetamine/ostmine"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "turvaline-kinnisvaratehing-eestis",
+    "title": "Turvaline kinnisvaratehing Eestis: registrist maksekorralduseni",
+    "metaTitle": "Kinnisvaratehingu kontroll: omanik, koormatised ja makse",
+    "description": "Kontrolli Eestis kinnisvara ostes notariga omandi andmeid ja maksetingimusi ning talleta üleandmise tegelik seis.",
+    "keywords": [
+      "turvaline kinnisvaratehing",
+      "kinnistusraamatu kontroll",
+      "notari deposiit"
+    ],
+    "intro": "Kui pärast kokkulepet saabub e-kiri uue kontonumbriga, ära kontrolli seda sama kirja vastusena. Kasuta varem teada olnud kanalit, et selgitada välja, kas muudatus on tõeline.",
+    "sections": [
+      {
+        "title": "Tuvasta omanik ja õigused asjaomases registris",
+        "paragraphs": [
+          "Aadress üksi ei määratle, milline osa hoonest või maast üle antakse. Kooskõlasta notariga, kuidas kinnistusraamatu ja teiste dokumentide andmed kokku viia ning millised õigused või koormatised jäävad kehtima."
+        ],
+        "subsections": [
+          {
+            "title": "Vii maksetingimused selgelt lepingusse",
+            "paragraphs": [
+              "Küsi notarilt ja pangalt, milline arveldusviis sobib, kuidas seotakse makse ja omandi üleminek ning mida kontrollida enne raha saatmist. Ära lähtu üksnes sõnumist saadud juhisest."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fikseeri üleandmise päev eraldi",
+        "paragraphs": [
+          "Märkige näidud, üle antud asjad ja võimalikud puudused kirjalikult. Hoidke leping, lisad ja makse tõendid ühes kohas; need ei pea olema nähtavad avalikus kuulutuses."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas registrikanne näitab ka korteri tehnilist seisukorda?",
+        "answer": "Ei. Omandi andmed ja tehniline seisukord on eri küsimused. Uuri dokumente ja lase vajadusel ehitis üle vaadata."
+      },
+      {
+        "question": "Kuidas käituda, kui üleandmisel on korter veel asju täis?",
+        "answer": "Kirjuta konkreetne olukord ja edasise lahenduse tähtaeg akti. Enne lõplikku kinnitamist küsi nõu, kui kokkulepe mõjutab makset või muid tingimusi."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": [
+      "https://www.eesti.ee/et/artikkel/eluase/elukoha-soetamine/ostmine"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "ettevotte-voi-tegevuse-muuk-eestis",
+    "title": "Ettevõtte või tegevuse müük Eestis: pane üleantav täpselt kirja",
+    "metaTitle": "Ettevõtte müük: osalus, vara ja lepingud",
+    "description": "Valmista Eesti äritegevuse müük ette nii, et osalus, seadmed, kaubamärk, rendipind ja lepingud ei läheks kuulutuses segamini.",
+    "keywords": [
+      "ettevõtte müük Eestis",
+      "äritegevuse müük",
+      "äripinna lepingu üleandmine"
+    ],
+    "intro": "Väikese pagarikoja puhul võib ostja soovida ahju ja brändi, mitte äriühingu kohustusi. Mis kuulub pakkumisse, tuleb selgeks teha enne pealkirja „müüa toimiv äri“ avaldamist.",
+    "sections": [
+      {
+        "title": "Märgi tehingu liik ja vara kuuluvus",
+        "paragraphs": [
+          "Koosta nimekiri: osalus, varud, seadmed, domeen, kaubamärk ja lepingud. Märgi liisitud või panditud vara eraldi ja küsi asjatundjalt, millise tehingu ülesehitusega neid tegelikult üle anda saab."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrolli äripinna jätkumist",
+            "paragraphs": [
+              "Küsi, kas olemasolev leping saab muutumatult jätkuda või tuleb omanikuga läbi rääkida. Ära esita tegevuskohta ostjale kindlana, kui tulevase kasutamise tingimused on veel lahtised."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jaga andmeid etappide kaupa",
+        "paragraphs": [
+          "Avalikus kuulutuses erista kontrollitavad andmed hinnangutest ja märgi majandusnäitajate periood. Täpsemad kliendi- või tööandmed jäta kaitstud kontrolliks, kooskõlastades juristiga jagamise aluse."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas ettevõtte ülevõtmisel jäävad kõik lepingud samaks?",
+        "answer": "Seda ei saa järeldada kuulutusest. Kontrolli lepingu osapooli, võimalikke kooskõlastusi ja müügivormi koos nõustajaga."
+      },
+      {
+        "question": "Mida peaks ostja enne seadmete hinda kontrollima?",
+        "answer": "Selgita omand, tehniline seisukord ja võimalikud kohustused. Liisinguvara ära käsitle vabalt üleantava varana."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 12,
+    "slug": "leia-sobiv-aripind-eestis",
+    "title": "Sobiva äripinna leidmine: kasutus, kõrvalkulud ja ligipääs",
+    "metaTitle": "Äripinna valik Eestis: tehnilised nõuded ja kogukulu",
+    "description": "Vali Eesti äripind tegeliku tegevuse järgi, kontrollides kasutusotstarvet, ligipääsu ja remondi- või taastamiskohustusi.",
+    "keywords": [
+      "sobiv äripind Eestis",
+      "äriruumide üür",
+      "äripinna kasutusotstarve"
+    ],
+    "intro": "Telliskivi tänava ruum võib sobida vaikseks stuudioks, kuid olla vale pinnaks tootmisele, mis nõuab laadimisala ja eriventilatsiooni. Vaata kõigepealt toiminguid, mis peavad ruumis päriselt mahtuma.",
+    "sections": [
+      {
+        "title": "Vii vaatamisele konkreetne tegevuskava",
+        "paragraphs": [
+          "Kontrolli klientide ligipääsu, tarneid, ventilatsiooni, elektrivõimsust ja lahtiolekuaegu. Kui tehniline näit mõjutab tegevuse alustamist, palu seda dokumenteerida, mitte kinnitada hinnanguga „peaks sobima“."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrolli ruumi kasutusandmed",
+            "paragraphs": [
+              "Küsi ehitisregistri ja omaniku dokumente. Kui tahad näiteks lao muuta toitlustuskohaks, konsulteeri kohaliku omavalitsusega ning selgita enne lepingu sõlmimist konkreetsed load ja nõuded."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Arvuta ruumide kulu kogu lepinguks",
+        "paragraphs": [
+          "Lisaks üürile arvesta kõrvalkulud, võimalik indekseerimine, tehnilised tööd, tagatis ning lepingu lõpus taastatav seis. Tee selgeks, kes tasub investeeringu korral, kui ruum pole kokkulepitud ajal kasutatav."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas eelmise rentniku tegevus lubab mul automaatselt sama teha?",
+        "answer": "Ära eelda seda. Kontrolli ruumi kasutusotstarvet ja konkreetse tegevuse tingimusi eraldi."
+      },
+      {
+        "question": "Mida küsida remondi eest tasumise puhul?",
+        "answer": "Kirjuta üles tööde ulatus, vastutaja, tähtaeg ja mis saab siis, kui saadud luba või ruumi tehniline seis ei vasta eeldusele."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 13,
+    "slug": "leia-rohkem-tosiseid-koduostjaid",
+    "title": "Kuidas tuua vaatamisele rohkem tõsiseid koduostjaid?",
+    "metaTitle": "Kuulutusest pakkumiseni: rohkem sisulisi ostuhuvilisi",
+    "description": "Selgita välja, miks inimesed vestluse või vaatamise järel loobuvad, ning paranda dokumente, vastuseid või kohtumise korraldust.",
+    "keywords": [
+      "tõsised koduostjad",
+      "kodu vaatamise korraldamine",
+      "ostupakkumiste võrdlus"
+    ],
+    "intro": "Kui Viljandi maja kohta küsitakse korduvalt kaevuvee dokumente, ei lahenda probleemi rohkem kuulutuse avamisi. Lahendab vastus küsimusele, mis seisab huvilise ja järgmise sammu vahel.",
+    "sections": [
+      {
+        "title": "Kogu korduvad küsimused, mitte isikuandmeid",
+        "paragraphs": [
+          "Pea nimekirja takistustest: ühistu plaanid, küte, laenu tingimused või ebamugav vaatamisaeg. Vastates eelista dokumenti, mõõtu või selgelt märgitud puuduvat infot."
+        ],
+        "subsections": [
+          {
+            "title": "Anna huvilisele võimalus kodu ise hinnata",
+            "paragraphs": [
+              "Paku sobiv aeg ja ruumide rahulik läbikäik. Näita, kus saab kontrollida parkimist, panipaika või tänavamüra. Ära ürita kasulikke küsimusi kiire müügijutuga kõrvale tõrjuda."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jälgi liikumist päringust pakkumiseni",
+        "paragraphs": [
+          "Erista sisulised päringud, toimunud kohtumised ja tingimustega pakkumised. Kui inimesed käivad vaatamas, kuid edasi ei liigu, uuri hinnalt või dokumentidelt tagasisidet. Ära käsitle küsimust ostulubadusena."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas iga päringu peale tuleks mitu korda uuesti kirjutada?",
+        "answer": "Ei. Vasta küsimusele ja paku sobiv järgmine samm. Huvilise vaikimise puhul austa tema otsust."
+      },
+      {
+        "question": "Millal aitavad lisafotod vähem kui dokumendid?",
+        "answer": "Kui huvi on olemas, kuid takistuseks on kulud või õiguslik kasutus. Sel juhul aitab kontrollitav info rohkem kui järjekordne ilus nurk."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5
+    ],
+    "cta": {
+      "label": "Koosta kinnisvarakuulutus",
+      "target": "publish"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "otsi-kodu-eestis-valismaalt",
+    "title": "Kuidas otsida Eestis eluaset välismaalt?",
+    "metaTitle": "Eestisse kolimine: kaugvaatamine, leping ja varuplaan",
+    "description": "Koosta kaugelt Eesti eluasemeotsing, võrdle tegelikke teekondi ning kontrolli kuulutajat ja lepingut enne makset.",
+    "keywords": [
+      "eluaseme otsimine Eestisse kolides",
+      "kaugvaatamine Eestis",
+      "üür välismaalt"
+    ],
+    "intro": "Kui töökoht on Ülemiste kandis, vaata liikumisaega töö alguse ja lõpu järgi. Üksnes kesklinna kaugus või kaardil sirge vahemaa ei vasta küsimusele, milline piirkond sulle igapäevaselt sobib.",
+    "sections": [
+      {
+        "title": "Tee esmavalik kohalike otsingusõnadega",
+        "paragraphs": [
+          "Kasuta vajaduse järgi sõnu „korter“, „tuba“, „kaasüüriline“ ja „kõrvalkulud“. Salvesta pakkumised koos tegeliku eelarve ja andmetega selle kohta, kas pind on soovitud kuupäeval vaba."
+        ],
+        "subsections": [
+          {
+            "title": "Küsi reaalajas kaugvaatamist",
+            "paragraphs": [
+              "Palu näidata teekonda välisuksest eluruumi, panipaika ning piirkonna tõenäolisi puudusi. Kontrolli, kuidas toimib küte ja millised kuud on kõrvalkulude näidises. Kaugvaatamine ei asenda ehituse tehnilist kontrolli."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jäta esimesteks päevadeks varu",
+        "paragraphs": [
+          "Lepi kokku üleandmine ja veendu, et mõistad lepingu keelt ning maksetingimusi. Kui olulised asjaolud pole selged, vali vajaduse korral ajutine peatumine ja tee kohapeal uus otsus."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kas digiallkirjastatud lepingut ei pea enam sisuliselt lugema?",
+        "answer": "Allkiri kinnitab allkirjastamist, mitte tingimuste sobivust. Kontrolli poolte andmed, üür, periood ja lõpetamise tingimused."
+      },
+      {
+        "question": "Kuidas võrrelda elektrikulu välismaalt?",
+        "answer": "Küsi päris näidet lepingule vastavast kvartalist või kuust. Vaata eraldi kütet, elektrit ja seda, kuidas kulu korterite vahel arvestatakse."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Tutvu kinnisvarakuulutustega",
+      "target": "browse"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "paranda-kinnisvarakuulutuse-nahtavust",
+    "title": "Paranda kinnisvarakuulutuse nähtavust õiges otsingus",
+    "metaTitle": "Kinnisvarakuulutuse nähtavus: kategooria, filtrid ja avapilt",
+    "description": "Tee Eesti kinnisvarakuulutus leitavaks õigesse kategooriasse, parandades otsinguvälju, asukoha andmeid ja avapildi selgust.",
+    "keywords": [
+      "kinnisvarakuulutuse nähtavus",
+      "kuulutuse otsingufiltrid",
+      "avapildi mõju klikkidele"
+    ],
+    "intro": "Kui suvekodu ilmub korterite püsiva üüri seas või on seotud vale vallaga, ei paranda täiendav tekst selle nähtavust õigete inimeste jaoks. Alusta sellest, kuidas pakkumine otsingus leitakse.",
+    "sections": [
+      {
+        "title": "Testi kuulutust sobiva ostja filtritega",
+        "paragraphs": [
+          "Kontrolli objekti liik, tehingu liik, hind ja piirkond. Ava otsing ilma oma kontota ning proovi seda ka mobiilivaates. Tee kindlaks, et tulemuses on just sinu pakkumise asjakohased andmed."
+        ],
+        "subsections": [
+          {
+            "title": "Seosta pealkiri ja avapilt sama faktiga",
+            "paragraphs": [
+              "Kui pealkirjas on eraldi sissepääs, võiks esimene pilt seda kas näidata või anda selge ülevaate objektist. Ära lisa märksõnu piirkondade kohta, kuhu objekt tegelikult ei kuulu."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tee üks mõõdetav muudatus korraga",
+        "paragraphs": [
+          "Märgi paranduse kuupäev ja vaata võimalusel kuvamisi ning avamisi. Esiletõstmist kaalu siis, kui kategooria ja andmed on korras. Vaated ei tähenda, et keegi oleks juba vaatamise broneerinud."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kuidas eristada nähtavust ja müügihuvi?",
+        "answer": "Nähtavus näitab, kas kuulutus jõuab õigetesse otsingutulemustesse. Sisuline huvi selgub kontaktidest, vaatamistest ja põhjendatud pakkumistest."
+      },
+      {
+        "question": "Kas sama objekti dubleerimine võib aidata?",
+        "answer": "Väldi dubleerimist. Üks selge ja ajakohane kuulutus teeb ostja järgmise sammu lihtsamaks ega jaga andmeid mitme versiooni vahel."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Vaata avaldamise võimalusi",
+      "target": "pricing"
+    },
+    "faqHeading": "Korduma kippuvad küsimused",
+    "sourcesHeading": "Ametlikud allikad",
+    "sources": []
+  }
+]
