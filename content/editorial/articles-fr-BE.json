@@ -1,0 +1,897 @@
+[
+  {
+    "id": 1,
+    "slug": "vendre-logement-sans-agence-belgique",
+    "title": "Vendre entre particuliers en Wallonie ou à Bruxelles",
+    "metaTitle": "Vendre entre particuliers en Wallonie ou à Bruxelles",
+    "description": "Préparez les pièces régionales, les charges de copropriété et la remise des clés avant de vendre sans agence.",
+    "keywords": [
+      "vendre entre particuliers Belgique",
+      "vente sans agence Wallonie",
+      "vendre un appartement Bruxelles"
+    ],
+    "intro": "Deux propriétaires qui vendent le même jour à Namur et à Bruxelles ne doivent pas partir de la même liste de formalités. Ouvrez votre dossier sur la base de l’adresse du bien, puis organisez les visites.",
+    "sections": [
+      {
+        "title": "Vérifiez par Région avant d’afficher",
+        "paragraphs": [
+          "Relevez les caractéristiques cadastrales et rassemblez les pièces connues. Consultez le parcours de la Région concernée, notamment pour le PEB, et demandez à votre notaire quels éléments manquent au dossier."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rendez les charges compréhensibles avant la visite",
+        "paragraphs": [
+          "En copropriété, demandez au syndic les renseignements utiles et distinguez les frais réguliers des travaux annoncés ou décidés. Indiquez précisément ce qui compose le prix, cave ou garage compris si applicable."
+        ],
+        "subsections": [
+          {
+            "title": "Notez la forme et les délais de chaque proposition",
+            "paragraphs": [
+              "Une proposition avec financement à confirmer et une autre sans cette condition ne s’apprécient pas de la même façon. Faites vérifier leur portée avant d’écrire que vous acceptez."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dois-je partir d’un modèle trouvé pour une autre Région ?",
+        "answer": "Non. Comparez les conditions du bien et l’information officielle applicable à sa localisation."
+      },
+      {
+        "question": "Puis-je promettre une date de remise des clés ?",
+        "answer": "Seulement si les conditions réelles de la vente, les occupants et le calendrier de formalisation le permettent."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://be.brussels/fr/logement/achat-vente-propriete/achat-vente/vendre-un-bien",
+      "https://www.wallonie.be/fr/demarches/vendreacheterlouer-obtenir-un-certificat-peb"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 2,
+    "slug": "louer-appartement-wallonie-bruxelles",
+    "title": "Louer un appartement à Bruxelles ou en Wallonie sans perdre de temps",
+    "metaTitle": "Louer un appartement à Bruxelles ou en Wallonie sans perdre de temps",
+    "description": "Clarifiez loyer, provisions, date d’entrée et visites avant de choisir le bail adapté à la Région.",
+    "keywords": [
+      "louer appartement Wallonie",
+      "mettre en location Bruxelles",
+      "provisions pour charges"
+    ],
+    "intro": "Le candidat doit pouvoir calculer un mois normal avant de téléphoner. Dans une annonce à Bruxelles ou en Wallonie, séparez loyer, charges communes et consommations qui restent à payer.",
+    "sections": [
+      {
+        "title": "Publiez la fiche qui manque le moins d’informations",
+        "paragraphs": [
+          "Précisez la date de disponibilité, chauffage individuel ou commun si vérifié, ascenseur, local vélo et type de compteurs. Cela évite de découvrir pendant la visite que le coût réel ou l’accès ne correspond pas au besoin."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Regroupez les visites sans bâcler le choix",
+        "paragraphs": [
+          "Proposez des créneaux réalistes et la même information à chaque personne. N’exigez pas de justificatifs inutiles ni de données sensibles dans un espace public."
+        ],
+        "subsections": [
+          {
+            "title": "Adaptez l’entrée au régime régional",
+            "paragraphs": [
+              "Repérez le modèle approprié pour le bien, vérifiez l’information PEB et préparez un état des lieux. Distinguez ce que le contrat prévoit des promesses faites au téléphone."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Les charges incluent-elles toujours le chauffage ?",
+        "answer": "Non. Demandez ou donnez une ventilation par poste et la manière dont les montants sont ajustés."
+      },
+      {
+        "question": "Les documents de bail bruxellois valent-ils en Wallonie ?",
+        "answer": "Ne les utilisez pas indifféremment : consultez les ressources de la Région du logement."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://be.brussels/fr/logement/location/les-differentes-etapes-de-la-location",
+      "https://logement.wallonie.be/fr/bail/bail-droit-commun"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 3,
+    "slug": "rediger-annonce-immobiliere-belgique",
+    "title": "Écrire une annonce immobilière claire en Belgique francophone",
+    "metaTitle": "Écrire une annonce immobilière claire en Belgique francophone",
+    "description": "Annoncez le quartier, les surfaces, les charges et les données PEB applicables sans confondre faits et promesses.",
+    "keywords": [
+      "rédiger annonce immobilière Belgique",
+      "mentions PEB annonce",
+      "exemple annonce Bruxelles"
+    ],
+    "intro": "« Deux chambres, balcon et cave à Schaerbeek » renseigne davantage que « à saisir ». Le lecteur doit comprendre ce que recouvre chaque chiffre avant de se demander si le quartier lui convient.",
+    "sections": [
+      {
+        "title": "Mettez quartier, type et élément rare dans le titre",
+        "paragraphs": [
+          "Ne dites pas seulement « tout près du tram » : précisez l’arrêt ou une distance vérifiée. Le nom de la commune peut rester dans le champ dédié si la fiche l’affiche immédiatement."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifiez les surfaces et les mentions énergétiques",
+        "paragraphs": [
+          "Distinguez l’aire du logement des annexes, et déclarez les données du certificat selon les règles de la Région. La Wallonie dispose d’une page officielle sur les mentions dans les publicités ; Bruxelles a ses propres ressources."
+        ],
+        "subsections": [
+          {
+            "title": "Faites le test du coût total",
+            "paragraphs": [
+              "Lisez la fiche comme un candidat qui ne vous connaît pas. Voyez si loyer, charges, dépôt éventuel selon le cadre applicable et disponibilité sont identifiables sans fouiller les notes."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dois-je recopier une consommation annoncée par l’ancien propriétaire ?",
+        "answer": "Non. Renvoyez aux pièces vérifiées et ne présentez pas un chiffre indicatif comme votre facture réelle."
+      },
+      {
+        "question": "Puis-je dire « double vitrage » sans savoir dans quelles pièces ?",
+        "answer": "Décrivez les fenêtres réellement vérifiées et signalez les pièces qui n’ont pas été contrôlées."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://energie.wallonie.be/home/performance-energetique-des-batiments/batiments-residentiels/achat-vente-location/obligations/mention-dans-les-publicites/vente--location--mentions-dans-les-publicites.html"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 4,
+    "slug": "estimer-prix-logement-belgique",
+    "title": "Estimer le prix d’une maison ou d’un appartement en Belgique",
+    "metaTitle": "Estimer le prix d’une maison ou d’un appartement en Belgique",
+    "description": "Utilisez les ventes observées comme repères et ajustez la fourchette selon le quartier, les charges et l’état du bien.",
+    "keywords": [
+      "estimation logement Belgique",
+      "prix médian Statbel",
+      "prix immobilier par commune"
+    ],
+    "intro": "Deux maisons mitoyennes de la même commune peuvent attirer des acheteurs différents si l’une exige de gros travaux et si l’autre offre un accès simple à la gare. Une médiane communale ne règle pas cet écart.",
+    "sections": [
+      {
+        "title": "Commencez par les ventes plutôt que les prix d’affichage",
+        "paragraphs": [
+          "Consultez la statistique des prix de l’immobilier de Statbel pour situer le marché. Identifiez la période, le type de bien et le niveau géographique au lieu de reprendre un chiffre isolé."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Séparez rénovations, PEB et frais récurrents",
+        "paragraphs": [
+          "Comparez le coût visible de l’entretien, le chauffage, la copropriété le cas échéant et les travaux probables. Si le quartier est contrasté, resserrez les références autour de la mobilité et des services utiles pour le public cible."
+        ],
+        "subsections": [
+          {
+            "title": "Présentez une fourchette qui tient sans référence exceptionnelle",
+            "paragraphs": [
+              "Retirez le comparable le plus atypique et regardez l’effet sur le résultat. Si la fourchette bouge trop, conservez plusieurs scénarios plutôt que d’annoncer un prix artificiellement précis."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le prix moyen suffit-il pour fixer mon prix ?",
+        "answer": "Non. Vérifiez la catégorie et expliquez les écarts du bien par rapport aux références."
+      },
+      {
+        "question": "Une hausse de la commune prouve-t-elle une hausse de mon bien ?",
+        "answer": "Non : la composition des ventes et l’état de votre logement peuvent changer la comparaison."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://statbel.fgov.be/fr/themes/construction-logement/prix-de-limmobilier"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 5,
+    "slug": "photos-logement-annonce-belgique",
+    "title": "Photographier une maison ou un appartement pour une annonce belge",
+    "metaTitle": "Photographier une maison ou un appartement pour une annonce belge",
+    "description": "Montrez la disposition réelle, la luminosité et les dépendances sans transformer le volume des pièces.",
+    "keywords": [
+      "photos immobilier Belgique",
+      "photographier maison mitoyenne",
+      "photos annonce appartement"
+    ],
+    "intro": "Un séjour en enfilade laisse souvent découvrir ses volumes en avançant. Une photo prise à chaque embrasure enseigne plus sur la maison qu’une vue grand angle qui fait paraître toutes les pièces identiques.",
+    "sections": [
+      {
+        "title": "Commencez par une vue qui représente le bien",
+        "paragraphs": [
+          "Ouvrez sur la pièce qui aide le plus à comprendre l’usage. Si une cour bruxelloise, un jardin en pente ou un passage latéral est décisif, montrez-le sous un angle qui permet d’en lire les limites."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Faites entrer la lumière sans la fabriquer",
+        "paragraphs": [
+          "Attendez le meilleur moment de lumière naturelle et gardez les verticales droites. Montrez aussi ce qui change l’usage : escalier étroit, mansarde, soupirail ou hauteur sous plafond."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez les détails privés et mobiles",
+            "paragraphs": [
+              "Écartez les noms de boîtes aux lettres, portraits et documents visibles. Réduisez le poids sans rendre la photo floue dans le carrousel."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une photo de facade mitoyenne suffit-elle pour délimiter le bien ?",
+        "answer": "Non. Décrivez clairement les parties incluses, sans faire passer la façade voisine pour votre propriété."
+      },
+      {
+        "question": "Faut-il mettre le plan dans les photos ?",
+        "answer": "Si vous disposez d’un document communicable et exact, il peut aider. Indiquez s’il est indicatif et ne remplace pas un relevé."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 6,
+    "slug": "acheter-immobilier-etranger-depuis-belgique",
+    "title": "Acheter à l’étranger depuis la Belgique : garanties et budget",
+    "metaTitle": "Acheter à l’étranger depuis la Belgique : garanties et budget",
+    "description": "Comparez le coût complet, le droit acquis et la gestion du bien hors de Belgique avant de vous engager.",
+    "keywords": [
+      "acheter à l’étranger depuis Belgique",
+      "budget achat immobilier international",
+      "vérifications immobilières"
+    ],
+    "intro": "La proximité avec un pays voisin ne rend pas les formalités identiques. Une maison à une heure de route peut dépendre de procédures, d’autorisations et de taxes différentes de celles que vous connaissez en Belgique.",
+    "sections": [
+      {
+        "title": "Demandez quelle protection locale est disponible",
+        "paragraphs": [
+          "Confiez la vérification à un professionnel indépendant de la vente dans le pays concerné. Posez des questions sur titre, servitudes, charges et usage autorisé, même si les termes du contrat semblent familiers."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Séparez coûts immédiats et récurrents",
+        "paragraphs": [
+          "Notez prix contractuel, frais, impôts, assurance, gestion et change si applicable. Faites vérifier le traitement fiscal pertinent au lieu de reprendre automatiquement un calcul belge."
+        ],
+        "subsections": [
+          {
+            "title": "Préparez une visite et l’après-signature",
+            "paragraphs": [
+              "Comparez les trajets réels et déterminez qui gère accès, sinistres ou travaux une fois rentré. Si le bien est destiné à générer un loyer, vérifiez les règles avant de compter cette recette."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un achat en euros élimine-t-il tous les risques de budget ?",
+        "answer": "Non : il réduit un risque de change entre les parties mais pas les taxes, travaux et services."
+      },
+      {
+        "question": "Un professionnel belge suffit-il ?",
+        "answer": "Un conseil belge peut aider sur les conséquences en Belgique. Faites vérifier l’opération dans le pays du bien."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 7,
+    "slug": "colocation-pacte-et-budget-belgique",
+    "title": "Colocation en Belgique francophone : budget et pacte",
+    "metaTitle": "Colocation en Belgique francophone : budget et pacte",
+    "description": "Comparez charges, mobilité et responsabilités des colocataires, puis vérifiez les règles de leur Région.",
+    "keywords": [
+      "colocation Wallonie budget",
+      "colocation Bruxelles",
+      "charges colocataires"
+    ],
+    "intro": "Un kot étudiant, une chambre avec bail spécifique et une colocation ordinaire peuvent répondre à des besoins différents. Regardez la forme précise de ce qu’on vous propose au lieu de vous fier à l’étiquette.",
+    "sections": [
+      {
+        "title": "Faites le calcul jusqu’à la fin de l’année",
+        "paragraphs": [
+          "Séparez loyer, chauffage, internet, garantie si applicable et transport. Ajoutez le coût d’un trajet tardif si les services diminuent le soir."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Identifiez le bail et les engagements",
+        "paragraphs": [
+          "Vérifiez qui signe et comment un départ ou un remplacement se gère. La Wallonie fournit un parcours sur le bail de colocation et le pacte ; consultez les documents de Bruxelles si le logement s’y trouve."
+        ],
+        "subsections": [
+          {
+            "title": "Décidez ensemble des usages avant d’emménager",
+            "paragraphs": [
+              "Vérifiez la chambre exacte, les espaces en commun, les règles de ménage et le partage des achats. Demandez comment les charges seront justifiées et réglées."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une chambre moins chère implique-t-elle moins de dépenses ?",
+        "answer": "Non. Vérifiez chauffage, transports, durée et frais de sortie ou de remplacement selon le contrat."
+      },
+      {
+        "question": "Le pacte remplace-t-il le bail ?",
+        "answer": "Ne l’utilisez pas pour effacer les clauses du bail. Relisez le rôle de chaque document avec le régime applicable."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://logement.wallonie.be/fr/bail/colocation",
+      "https://be.brussels/fr/logement/location/bail-dhabitation/contrat-de-bail-modeles-et-annexe"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 8,
+    "slug": "location-saisonniere-sejour-particuliers-belgique",
+    "title": "Séjour entre particuliers ou hébergement touristique en Belgique ?",
+    "metaTitle": "Séjour entre particuliers ou hébergement touristique en Belgique ?",
+    "description": "Identifiez le régime local avant de proposer un séjour ou de réserver, à Bruxelles comme en Wallonie.",
+    "keywords": [
+      "hébergement touristique Bruxelles",
+      "location saisonnière Wallonie",
+      "séjour entre particuliers Belgique"
+    ],
+    "intro": "Une chambre exploitée pour des séjours de tourisme et une mise à disposition temporaire ne sont pas interchangeables. Le fait de passer directement par un particulier ne suffit pas à définir le régime.",
+    "sections": [
+      {
+        "title": "Décrivez la prestation avant de choisir sa catégorie",
+        "paragraphs": [
+          "Dites à qui s’adresse le séjour, quelles dates et quels services sont inclus, si l’espace est partagé et quelle est la capacité réelle. Distinguez le montant payé par le voyageur du coût de publication de l’annonce."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Interrogez la bonne administration",
+        "paragraphs": [
+          "Bruxelles et Wallonie ont des ressources distinctes pour les hébergements touristiques. Vérifiez les conditions d’enregistrement, d’usage et de sécurité de votre cas sans transposer une réponse d’une Région à l’autre."
+        ],
+        "subsections": [
+          {
+            "title": "Affichez les conditions qui changent la réservation",
+            "paragraphs": [
+              "Indiquez le total vérifié, la devise, le ménage, l’arrivée et l’annulation avant tout paiement. Ne laissez pas entendre que tous les frais sont inclus s’ils ne le sont pas."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Louer à un particulier supprime-t-il les démarches ?",
+        "answer": "Non. Ce sont l’activité et les règles locales qui déterminent les vérifications."
+      },
+      {
+        "question": "Une autorisation ancienne couvre-t-elle tous les usages ?",
+        "answer": "Ne le supposez pas : contrôlez l’obligation actuelle et la correspondance avec l’adresse, la capacité et la prestation."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.wallonie.be/fr/demarches/creer-et-gerer-un-hebergement-touristique",
+      "https://be.brussels/fr/entreprendre-innover/entreprendre-bruxelles/licences-autorisations-et-acces-la-profession/enregistrer-un-hebergement-touristique"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 9,
+    "slug": "trouver-logement-direct-proprietaire-belgique",
+    "title": "Trouver un logement en Belgique sans passer par une agence",
+    "metaTitle": "Trouver un logement en Belgique sans passer par une agence",
+    "description": "Repérez les annonces de particuliers, comparez les charges et vérifiez qui peut conclure le bail avant tout paiement.",
+    "keywords": [
+      "logement sans intermédiaire Belgique",
+      "louer propriétaire direct Bruxelles",
+      "location particulier Wallonie"
+    ],
+    "intro": "Chercher directement peut raccourcir les échanges, à condition de vérifier l’identité du bailleur et le coût complet. Un profil de propriétaire affiché sur un site n’est pas une preuve.",
+    "sections": [
+      {
+        "title": "Commencez par les coûts et le trajet",
+        "paragraphs": [
+          "Comparez loyer, provisions, compteurs, transport et éventuels frais explicités. Testez le trajet réel en soirée si vous avez des horaires décalés."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Validez la personne et la bonne unité",
+        "paragraphs": [
+          "Visitez le logement annoncé, identifiez qui propose le bail et demandez sur quelle base la personne peut le faire. Un double de clé ou une visite virtuelle ne répond pas à cette question."
+        ],
+        "subsections": [
+          {
+            "title": "Retardez le dossier sensible jusqu’au bon stade",
+            "paragraphs": [
+              "Au premier contact, confirmez disponibilité et prix. Pour les justificatifs, utilisez un canal adapté après avoir vérifié l’offre et les pièces nécessaires."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Sans agence, les frais disparaissent-ils ?",
+        "answer": "Non. Comparez les coûts du contrat et de l’occupation selon votre situation."
+      },
+      {
+        "question": "Une chambre est moins chère si elle est sous-louée ?",
+        "answer": "Pas nécessairement. Vérifiez d’abord si la sous-location est possible et quelle personne vous engage."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://be.brussels/fr/logement/location/bail-dhabitation/sous-location"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 10,
+    "slug": "securiser-paiement-transaction-immobiliere-belgique",
+    "title": "Sécuriser une transaction immobilière en Belgique francophone",
+    "metaTitle": "Sécuriser une transaction immobilière en Belgique francophone",
+    "description": "Contrôlez le bien, le pouvoir de signer et le circuit des paiements avant toute signature ou transmission d’argent.",
+    "keywords": [
+      "sécuriser achat immobilier Belgique",
+      "vérifier notaire et paiement",
+      "fraude au changement IBAN"
+    ],
+    "intro": "Un courriel qui annonce de nouvelles coordonnées bancaires la veille d’un versement est un motif de pause. Confirmez le bénéficiaire auprès d’un contact indépendant déjà connu.",
+    "sections": [
+      {
+        "title": "Faites correspondre bien, description et parties",
+        "paragraphs": [
+          "Contrôlez l’adresse, la parcelle ou la description, les annexes et les documents disponibles. En présence d’un mandataire ou d’une société, vérifiez qui est habilité à engager la partie."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Relisez les conditions avant de signer",
+        "paragraphs": [
+          "Clarifiez financement, échéances, occupation et conséquence d’un écart. Obtenez une lecture qualifiée si vous ne comprenez pas une clause figurant sur une proposition ou un compromis."
+        ],
+        "subsections": [
+          {
+            "title": "Validez les échanges de données et de fonds",
+            "paragraphs": [
+              "Choisissez un canal privé pour les pièces et ne versez que selon le circuit confirmé. Conservez un historique daté des versions sans diffuser publiquement de pièces d’identité."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un appel sur le numéro indiqué dans le courriel suffit-il ?",
+        "answer": "Non, si le courriel est douteux. Retrouvez le numéro par une source officielle indépendante."
+      },
+      {
+        "question": "Un nouveau destinataire de paiement peut-il être confirmé par la même adresse courriel ?",
+        "answer": "Ne vous contentez pas de cette réponse ; recoupez par un canal distinct et authentifié."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 11,
+    "slug": "ceder-fonds-commerce-wallonie-bruxelles",
+    "title": "Préparer la vente d’un fonds de commerce à Bruxelles ou en Wallonie",
+    "metaTitle": "Préparer la vente d’un fonds de commerce à Bruxelles ou en Wallonie",
+    "description": "Distinguez le fonds, le local, les équipements et les stocks avant de présenter une cession à un repreneur.",
+    "keywords": [
+      "vendre fonds de commerce Belgique",
+      "cession commerce Bruxelles",
+      "reprise fonds Wallonie"
+    ],
+    "intro": "Un snack peut dépendre d’une friteuse en location, du bail et d’un aménagement autorisé sous certaines conditions. Expliquez quels éléments seront réellement cédés avant de mettre un prix global.",
+    "sections": [
+      {
+        "title": "Séparez ce qui appartient au vendeur",
+        "paragraphs": [
+          "Dressez l’inventaire des équipements, du stock et des droits d’usage concernés. Identifiez les contrats et autorisations dont la continuité dépend d’un tiers ou d’une décision."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifiez le local et le fonctionnement",
+        "paragraphs": [
+          "Ayez une copie du bail applicable et consultez les personnes compétentes quant à la cession et aux travaux. N’annoncez pas qu’un agrément ancien sera automatiquement utilisable par le repreneur."
+        ],
+        "subsections": [
+          {
+            "title": "Expliquez les chiffres qui éclairent la reprise",
+            "paragraphs": [
+              "Séparez recettes, charges régulières et résultat. Présentez les éléments confidentiels à des candidats sérieux dans un canal restreint, sans inventer une activité future."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le prix de cession inclut-il les murs ?",
+        "answer": "Uniquement si la vente du bien fait partie de l’offre et que le vendeur en a la faculté."
+      },
+      {
+        "question": "D’où vient la valeur du stock au transfert ?",
+        "answer": "D’un inventaire daté et d’une méthode convenue, pas d’une estimation orale non documentée."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 12,
+    "slug": "choisir-local-commercial-bruxelles-wallonie",
+    "title": "Choisir un local commercial à Bruxelles ou en Wallonie",
+    "metaTitle": "Choisir un local commercial à Bruxelles ou en Wallonie",
+    "description": "Comparez la clientèle, l’usage autorisé, les travaux et les charges avant de signer pour un commerce.",
+    "keywords": [
+      "local commercial Bruxelles",
+      "local commercial Wallonie",
+      "usage commerce permis urbanisme"
+    ],
+    "intro": "La rue la plus passante n’est pas toujours la meilleure pour une activité qui fonctionne sur rendez-vous. Faites vérifier ce que vous pourrez exploiter avant de comparer les loyers au mètre carré.",
+    "sections": [
+      {
+        "title": "Cartographiez vos besoins à l’heure d’ouverture",
+        "paragraphs": [
+          "Comptez les passages aux heures utiles et vérifiez livraison, transports, signalétique ou places accessibles. Décrivez l’usage réel, par exemple restauration avec cuisson ou vente à emporter sans cuisson."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmez l’affectation ou les démarches",
+        "paragraphs": [
+          "À Bruxelles, consultez la page du permis d’urbanisme et interrogez les services compétents sur le projet. En Wallonie, demandez la procédure locale appropriée. Les usages voisins ne font pas preuve."
+        ],
+        "subsections": [
+          {
+            "title": "Établissez un budget pendant l’attente",
+            "paragraphs": [
+              "Ajoutez charges, travaux et semaines sans recettes. Faites préciser qui paie les aménagements, qui doit rendre le local dans quel état et ce qui se passe si une autorisation ne vient pas."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le précédent commerçant exerçait la même activité. Est-ce suffisant ?",
+        "answer": "Non. Vérifiez l’usage, l’aménagement et les autorisations du projet actuel."
+      },
+      {
+        "question": "Comment comparer deux rues commerciales ?",
+        "answer": "Regardez les horaires, le flux correspondant à votre clientèle, l’accès et le coût de fonctionner, pas seulement la visibilité de la vitrine."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://be.brussels/fr/entreprendre-innover/batiments-terrains-urbanisme/permis-durbanisme"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 13,
+    "slug": "convaincre-acheteurs-logement-belgique",
+    "title": "Attirer les bons acheteurs pour un bien en Belgique",
+    "metaTitle": "Attirer les bons acheteurs pour un bien en Belgique",
+    "description": "Transformez des consultations existantes en visites qualifiées en clarifiant travaux, charges et calendrier.",
+    "keywords": [
+      "attirer acheteurs immobiliers Belgique",
+      "visites qualifiées",
+      "conversion annonce immobilière"
+    ],
+    "intro": "Une annonce peut attirer beaucoup d’attention et peu de visites parce que la copropriété prépare des travaux que le texte ne situe pas. Ciblez d’abord la réticence réelle, sans générer du trafic pour rien.",
+    "sections": [
+      {
+        "title": "Repérez la rupture du parcours",
+        "paragraphs": [
+          "Comptez séparément les demandes pertinentes, visites réalisées et offres écrites. Quand tout le monde pose la même question avant de se désister, cherchez la preuve utile au lieu de changer toutes les photos."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Donnez un dossier lisible et un choix de visite",
+        "paragraphs": [
+          "Présentez les charges vérifiées, ce qui est connu des travaux et les annexes incluses. Proposez deux créneaux, par exemple pour lire la lumière à des moments différents, et respectez les occupants."
+        ],
+        "subsections": [
+          {
+            "title": "Traitez les retours comme des observations",
+            "paragraphs": [
+              "Si deux visiteurs rencontrent un accès mal expliqué, améliorez le descriptif. Si les comparables montrent une différence de prix, revoyez le positionnement. Ne mélangez pas les deux changements."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un message est-il un acheteur qualifié ?",
+        "answer": "Pas automatiquement. Vérifiez le besoin, le calendrier et l’ordre de grandeur du budget sans collecter des données privées inutilement."
+      },
+      {
+        "question": "Une promotion résout-elle l’absence de visites ?",
+        "answer": "Pas si le blocage arrive après que la personne a déjà lu la fiche. Corrigez la cause à cette étape."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 14,
+    "slug": "rechercher-logement-belgique-depuis-etranger",
+    "title": "Chercher un logement en Belgique avant d’arriver",
+    "metaTitle": "Chercher un logement en Belgique avant d’arriver",
+    "description": "Présélectionnez une commune, testez la mobilité et vérifiez l’offre avant un paiement ou un départ depuis l’étranger.",
+    "keywords": [
+      "rechercher logement Belgique depuis étranger",
+      "visite à distance Wallonie",
+      "location Bruxelles depuis étranger"
+    ],
+    "intro": "Avant de réserver à distance, testez le trajet réel entre le logement et la gare, l’emploi ou l’école. La durée sur la carte ne suffit pas si le dernier bus est tôt ou si la correspondance est longue.",
+    "sections": [
+      {
+        "title": "Comparez deux zones et une solution provisoire",
+        "paragraphs": [
+          "Fixez le budget total en euros et les horaires pertinents. Demandez une date d’entrée précise et prévoyez un hébergement de transition si la vérification d’un bail doit attendre."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Utilisez la vidéo pour comprendre, pas pour garantir",
+        "paragraphs": [
+          "Demandez un parcours continu qui montre l’entrée, les pièces, les compteurs si utiles et la cave annoncée. Si possible, faites visiter à une personne de confiance."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifiez qui peut signer avant de transmettre des pièces",
+            "paragraphs": [
+              "Procédez à l’identification du bailleur, demandez les conditions écrites et contrôlez les ressources officielles de la Région. Confirmez le mode de remise des clés avant de programmer l’arrivée."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment proposer une visite depuis un autre fuseau ?",
+        "answer": "Donnez l’heure locale du bien et votre décalage. Confirmez la commune et le rendez-vous par écrit."
+      },
+      {
+        "question": "Est-ce utile de payer pour découvrir l’adresse exacte ?",
+        "answer": "Ne payez pas sous pression pour une information qui ne vérifie pas l’offre ni le droit d’en disposer."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Consulter les annonces du marché",
+      "target": "browse"
+    },
+    "sources": [
+      "https://be.brussels/fr/logement/location/les-differentes-etapes-de-la-location"
+    ],
+    "market": "BE",
+    "locale": "fr-BE"
+  },
+  {
+    "id": 15,
+    "slug": "augmenter-visibilite-annonce-immobiliere-belgique",
+    "title": "Améliorer la visibilité d’une annonce immobilière belge",
+    "metaTitle": "Améliorer la visibilité d’une annonce immobilière belge",
+    "description": "Aidez les lecteurs à trouver le bien via les filtres locaux, une diffusion adaptée et des mesures comparables.",
+    "keywords": [
+      "visibilité annonce immobilier Belgique",
+      "diffuser annonce Wallonie",
+      "filtres communes Bruxelles"
+    ],
+    "intro": "Si un logement est classé Bruxelles-ville alors qu’il se trouve à Etterbeek, les bons lecteurs peuvent ne jamais l’ouvrir. Avant de le promouvoir, vérifiez comment il apparaît réellement dans une recherche.",
+    "sections": [
+      {
+        "title": "Refaites la recherche d’un candidat",
+        "paragraphs": [
+          "Testez commune, type d’opération, budget en euros et nombre de chambres. Passez de l’ordinateur au téléphone : l’information essentielle et le bon statut doivent être visibles partout."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Diffusez une référence claire",
+        "paragraphs": [
+          "Partagez la même URL dans les espaces locaux qui autorisent l’offre. Ajoutez une raison simple de consulter la fiche, et ne créez pas de fiches en double pour viser d’autres communes."
+        ],
+        "subsections": [
+          {
+            "title": "Mesurez la découverte indépendamment des offres",
+            "paragraphs": [
+              "Comparez affichages et ouvertures sur des périodes similaires. Une visibilité en hausse sans appels invite à vérifier l’annonce, pas à publier davantage automatiquement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Faut-il citer les quartiers limitrophes dans le titre ?",
+        "answer": "Seulement s’ils éclairent honnêtement la localisation. Ne renseignez pas une commune voisine comme adresse du bien."
+      },
+      {
+        "question": "Peut-on promettre un nombre de visites supplémentaires ?",
+        "answer": "Non. Donnez uniquement des résultats mesurés et distinguez impressions, contacts et ventes."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Déposer mon annonce",
+      "target": "publish"
+    },
+    "sources": [],
+    "market": "BE",
+    "locale": "fr-BE"
+  }
+]
