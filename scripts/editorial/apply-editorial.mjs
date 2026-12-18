@@ -65,6 +65,7 @@ for(const [l, rows] of Object.entries({...editorial,...editions}))for(const row 
 const date=process.env.PGI_PUBLICATION_DATE||new Date().toISOString().slice(0,10);
 if(!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw Error('Use ISO publication date');
 const payload=JSON.stringify(editorial).replace(/</g,'\\u003c'),marketPayload=JSON.stringify(editions).replace(/</g,'\\u003c');
+const revision='20261218-editorial-v13-'+createHash('sha256').update(payload+marketPayload).digest('hex').slice(0,12);
 let code=base;
 const replace=(a,b)=>{if(code.indexOf(a)<0 || code.indexOf(a)!==code.lastIndexOf(a)) throw Error('Nonunique production anchor: '+a.slice(0,120));code=code.replace(a,()=>b)};
 replace(" const topics=[...PGI_GUIDE_TOPICS", ` const pgiAuthorGuides=${payload},pgiMarketAuthorGuides=${marketPayload};
@@ -89,7 +90,7 @@ replace(" const topics=[...PGI_GUIDE_TOPICS", ` const pgiAuthorGuides=${payload}
    ...langs.filter(l=>pgiAuthorArticle(l,pgiAuthorIndex(id))).map(lang=>({lang,path:path(lang,pgiAuthorIndex(id))})),
    ...pgiPublishedEditions.filter(ed=>ed.a[0]===id).map(ed=>({lang:ed.tag,path:ed.path}))
  ];
- const pgiEditionDefault=alts=>alts.find(x=>x.lang==='en')||alts.find(x=>x.lang==='fr')||alts[0];
+ const pgiEditionDefault=alts=>alts.find(x=>x.lang==='fr-FR')||alts.find(x=>x.lang==='en')||alts.find(x=>x.lang==='fr')||alts.find(x=>x.lang==='en-GB')||alts[0];
  const pgiArticleLinks=(l,edition,k)=>{
    const regional=edition&&pgiEditionFor(edition.tag,k),idx=pgiAuthorIndex(k);
    return regional?{title:regional[2],description:regional[4],path:pgiEditionPath(edition.tag,regional)}:
@@ -105,7 +106,7 @@ replace("base+path('en',i)+'\">';","base+path(i<0||data.en[i]?'en':'fr',i)+'\">'
 replace("datePublished:i>=9?'2026-12-15':'2026-12-14',dateModified:(i===0||i===8||i>=9)?'2026-12-15':'2026-12-14',articleSection:v[0]","datePublished:editorial?pgiAuthorGuideDate:i>=9?'2026-12-15':'2026-12-14',dateModified:editorial?pgiAuthorGuideDate:(i===0||i===8||i>=9)?'2026-12-15':'2026-12-14',articleSection:v[0],...(editorial?{keywords:editorial[11],image:[base+'/assets/logo-display.webp'],...(editorial[13].length?{citation:editorial[13].map(x=>x[0])}:{})}:{} )");
 replace(" const links=langs.filter(x=>i<0||data[x][i]).map", ` const links=authorAlts?authorAlts.map(x=>'<a lang="'+x.lang+'" hreflang="'+x.lang+'" href="'+x.path+'"'+(base+x.path===url?' aria-current="page"':'')+'>'+e(locales[x.lang.slice(0,2)].name+(x.lang.includes('-')?' · '+new Intl.DisplayNames([l],{type:'region'}).of(x.lang.slice(3)):''))+'</a>').join(''):langs.filter(x=>i<0||data[x][i]).map`);
 replace(" const main=i===0?",` const printCards=entries=>'<div class="pgi-guide-cards">'+entries.map(x=>'<article><h3><a href="'+e(x.path)+'">'+e(x.title)+'</a></h3><p>'+e(x.description)+'</p></article>').join('')+'</div>';
- const regionalCards=()=>printCards(pgiPublishedEditions.filter(x=>x.l===l).map(x=>({path:x.path,title:x.a[2],description:x.a[4]})));
+ const regionalCards=()=>{const editionGroups=Object.entries(Object.groupBy(pgiPublishedEditions.filter(x=>x.l===l),x=>x.market));const preferred=editionGroups.some(([code])=>code===c)?c:marketCopy[l].defaultCountry;const sorted=editionGroups.sort(([a],[b])=>Number(b===preferred)-Number(a===preferred));let labels;try{labels=new Intl.DisplayNames([l],{type:'region'})}catch{}return sorted.map(([code,items],j)=>'<details class="pgi-guide-market"'+(j===0?' open':'')+'><summary class="outline">'+e(labels?.of(code)||code)+'</summary>'+printCards(items.map(x=>({path:x.path,title:x.a[2],description:x.a[4]})))+'</details>').join('')};
  const printParas=ps=>ps.map(p=>'<p>'+e(p)+'</p>').join('');
  const printedSections=editorial?editorial[6].map(([heading,ps,sub])=>'<section><h2>'+e(heading)+'</h2>'+printParas(ps)+sub.map(([h,p])=>'<h3>'+e(h)+'</h3>'+printParas(p)).join('')+'</section>').join(''):'';
  const printedFaq=editorial?'<section class="pgi-guide-faq"><h2>'+e(editorial[12])+'</h2>'+editorial[7].map(([q,a])=>'<h3>'+e(q)+'</h3><p>'+e(a)+'</p>').join('')+'</section>':'';
@@ -119,7 +120,7 @@ replace("html lang=\"'+l+'\" dir=\"'+(l==='he'?'rtl':'ltr')+'\"><head><meta char
 replace("<title>'+e(title)+' | PGI Estate</title><meta name=\"description\" content=\"'+e(description)+'\">'+canonical+alt", "<title>'+e(editorial?editorial[3]:title)+' | PGI Estate</title><meta name=\"description\" content=\"'+e(description)+'\">'+canonical+alt");
 replace("function match(p){let m=/^", "function match(p){const ed=pgiEditionsByRoute.get(p.endsWith('/')?p:p+'/');if(ed)return {l:ed.l,i:pgiAuthorIndex(ed.a[0]),canonical:ed.path,edition:ed};let m=/^");
 replace("data[l].findIndex(x=>x[0]===m[2])","data[l].findIndex(x=>x?.[0]===m[2])");
-replace("return {path,render,match,neutral,preferred,","return {path,render,match,neutral,preferred,guidePaths:l=>[path(l),...data[l].flatMap((_,i)=>[path(l,i)]),...pgiPublishedEditions.filter(ed=>ed.l===l).map(ed=>ed.path)],");
+replace("return {path,render,match,neutral,preferred,","return {path,render,match,neutral,preferred,editorialPaths:()=>pgiPublishedEditions.map(ed=>ed.path),guidePaths:l=>[path(l),...data[l].flatMap((_,i)=>[path(l,i)]),...pgiPublishedEditions.filter(ed=>ed.l===l).map(ed=>ed.path)],");
 replace("guides:data[l].map((r,i)=>({url:base+path(l,i),title:r[1],description:r[2]}))","guides:[...data[l].flatMap((r,i)=>[{url:base+path(l,i),title:r[1],description:r[2]}]),...pgiPublishedEditions.filter(ed=>ed.l===l).map(ed=>({url:base+ed.path,title:ed.a[2],description:ed.a[4],market:ed.market,hreflang:ed.tag}))]");
 replace("...Array.from({length:Math.max(...langs.map(l=>data[l].length))+1}", "...Array.from({length:15},(_,j)=>{const a=pgiAuthorAlternates(j+1),f=pgiEditionDefault(a);return f?[...a,{lang:'x-default',path:f.path}]:[]}),...Array.from({length:pgiEditorStart+1}");
 replace("||group.find(x=>x.lang==='en');const alts", "||group.find(x=>x.lang==='en')||group.find(x=>x.lang==='fr'&&x.path.startsWith('/fr/guides/'));const alts");
@@ -128,6 +129,12 @@ replace("if(u.origin!=='https://pgi-estate.com')return null;for(const k of u.sea
 replace("market:Object.hasOwn(GEO_COUNTRIES,c)?c:region?", "market:editorialMarket||(Object.hasOwn(GEO_COUNTRIES,c)?c:region?");
 replace("region.split('-')[1].toUpperCase():''}}", "region.split('-')[1].toUpperCase():'')}}");
 replace("for(let i=-1;i<30;i++){try{const p=pgiGuideEngine.path(l,i);if(typeof p==='string'&&p.startsWith('/'+l+'/guides/'))paths.push(p)}catch{}}", "paths.push(...pgiGuideEngine.guidePaths(l));");
-replace("const PGI_METRIC_REV='20261218-full-funnel-v10';","const PGI_METRIC_REV='20261218-full-funnel-v11-editorial';");
+replace("const PGI_METRIC_REV='20261218-full-funnel-v10';", "const PGI_METRIC_REV="+JSON.stringify(revision)+";");
+replace("function market(){const a=", "function market(){if(S.countries.has(m.market)&&m.path?.startsWith('/'+m.language+'/guides/'+m.market.toLowerCase()+'/'))return m.market;const a=");
+replace("const t=target(x);if(z==='language_selector'", "const t=target(x);if(x.getAttribute('data-pgi-info')==='pricing'&&C.publishGuidePaths.includes(t.target_route))return void emit('navigation_click',{...p,...t,action:'publish_help'});if(z==='language_selector'");
+replace("actions=S('publish create_account", "actions=S('publish publish_help create_account");
+replace("paths:[...new Set(paths)],countries:Object.keys(GEO_COUNTRIES)", "paths:[...new Set(paths)],publishGuidePaths:languages.map(l=>pgiGuideEngine.path(l,1)),countries:Object.keys(GEO_COUNTRIES)");
+replace("const paths=new Set();if(state.revision!==PGI_SEO_REVISION)", "const paths=new Set();const editorialPaths=pgiGuideEngine.editorialPaths();const priorEditorial=new Set(Array.isArray(prior.editorial)?prior.editorial:[]);for(const route of editorialPaths)if(!priorEditorial.has(route))paths.add(route);if(state.revision!==PGI_SEO_REVISION)");
+replace("JSON.stringify({listings:next,catalogue:active}),now", "JSON.stringify({listings:next,catalogue:active,editorial:editorialPaths}),now");
 fs.writeFileSync(output,code,{mode:0o600,flag:'wx'});
 console.log(JSON.stringify({base_sha256:sha,publication_date:date,languages:Object.keys(editorial),marketEditions:Object.keys(editions),pages:Object.keys(editorial).length*15+Object.values(editions).reduce((n,a)=>n+a.length,0),candidate_sha256:createHash('sha256').update(code).digest('hex')}));
