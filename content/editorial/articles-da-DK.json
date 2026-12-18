@@ -1,0 +1,864 @@
+[
+  {
+    "id": 1,
+    "slug": "saelg-ejerbolig-uden-maegler",
+    "title": "Sælg din ejerbolig selv: fra dokumentmappe til nøgler",
+    "metaTitle": "Sælg bolig uden mægler: dokumenter og overdragelse",
+    "description": "Gør et privatsalg i Danmark klar med relevante dokumenter, realistiske vilkår og en aftalt overtagelsesdag.",
+    "keywords": [
+      "sælg bolig uden mægler",
+      "privat salg af ejerbolig",
+      "dokumenter til boligsalg"
+    ],
+    "intro": "Det første skridt i et selvsalg er ikke at lægge boligen på nettet. Find først ud af, hvad køber overtager, hvad der kan dokumenteres, og hvornår huset kan afleveres.",
+    "sections": [
+      {
+        "title": "Saml papirerne der passer til boligen",
+        "paragraphs": [
+          "Begynd med BBR-oplysninger og de dokumenter, din rådgiver peger på. Afklar relevante rapporter, energimærke, eventuel huseftersynsordning og fællesudgifter, alt efter om det er et hus eller en ejerlejlighed."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Sammenlign købstilbud på flere vilkår",
+        "paragraphs": [
+          "Se på beløb i kroner, finansieringsforbehold, tidsfrister og overtagelsesdag. Før du binder dig, så få købsaftalen gennemgået. En interesseret sms er ikke en erstatning for sikker dokumentation af det aftalte."
+        ],
+        "subsections": [
+          {
+            "title": "Hold overtagelse, betaling og tinglysning fra hinanden",
+            "paragraphs": [
+              "Planlæg hvem der håndterer skøde og tinglysning, og skriv ned hvordan og hvornår nøgler, målere og eventuelt inventar afleveres."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er det højeste beløb altid det bedste tilbud?",
+        "answer": "Nej. Overtagelsesdag, forbehold og hvor sikkert tilbuddet kan gennemføres, tæller også."
+      },
+      {
+        "question": "Kan jeg springe papirerne over uden mægler?",
+        "answer": "Nej. Et selvsalg ændrer ikke behovet for korrekte dokumenter og en forsvarlig juridisk berigtigelse."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Opret en salgsannonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.borger.dk/bolig-og-flytning/ejerbolig/bolighandel/salg-af-ejerbolig"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "lejlighed-udlejes-med-klar-tidsplan",
+    "title": "Udlej din lejlighed uden en unødig tomgangsperiode",
+    "metaTitle": "Udlej lejlighed: husleje, fremvisning og indflytning",
+    "description": "Forbered husleje, forbrug, fremvisning og kontrakt, så en dansk lejer kan vurdere boligen hurtigt.",
+    "keywords": [
+      "udleje lejlighed hurtigt",
+      "husleje og forbrug i annonce",
+      "planlæg indflytning"
+    ],
+    "intro": "Hvis nøglerne ikke kan afleveres på den dato der står i annoncen, hjælper mange fremvisninger ikke. Regn baglæns fra den første sikre indflytningsdag.",
+    "sections": [
+      {
+        "title": "Opgør de rigtige betalinger",
+        "paragraphs": [
+          "Skeln mellem husleje, acontoforbrug, depositum og eventuel forudbetalt leje. Undersøg hvilke vilkår og huslejeregler der gælder for boligen; prisen fra en tilsvarende annonce er ikke i sig selv en lovlig reference."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Aftal rækkefølgen før den første fremvisning",
+        "paragraphs": [
+          "Saml besøg, offentliggør en realistisk dato, og sig hvornår ansøgerne får svar. Brug saglige kriterier og bed kun om nødvendige dokumenter via en forsvarlig kanal."
+        ],
+        "subsections": [
+          {
+            "title": "Gør en indflytningsoversigt klar",
+            "paragraphs": [
+              "Beskriv inventar og kendte forhold, forbered nøgler og eventuelle måleraflæsninger, og afklar dine pligter ved indflytning."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skal depositum beskrives som en månedsudgift?",
+        "answer": "Nej. Vis engangsbeløb adskilt fra løbende husleje og forbrug."
+      },
+      {
+        "question": "Hvordan undgår jeg aftaler på forkert grundlag?",
+        "answer": "Kontrollér dato, kontrakt, pris og betalinger, før du lover en bestemt ansøger boligen."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Annoncér en bolig til leje",
+      "target": "publish"
+    },
+    "sources": [
+      "https://lifeindenmark.borger.dk/housing-and-moving/rental-property/renting-a-home"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "skriv-boligannonce-med-fakta",
+    "title": "Skriv en boligannonce der kan læses og sammenlignes hurtigt",
+    "metaTitle": "Boligannonce: faktuel overskrift, areal og pris",
+    "description": "Forklar boligtype, areal, indretning, pris og tilgængelighed, så din annonce fungerer på en telefon.",
+    "keywords": [
+      "skriv god boligannonce",
+      "boligbeskrivelse til salg",
+      "korrekt boligareal i boligannonce"
+    ],
+    "intro": "»Lys og charmerende« kan passe på hundrede boliger. »To værelser i Odense C med altan« hjælper først læseren, når pris, boligareal og vilkår er tydelige samme sted.",
+    "sections": [
+      {
+        "title": "Start med felterne som søgningen bruger",
+        "paragraphs": [
+          "Udfyld kommune, type, antal værelser, areal, pris og valuta dér hvor platformen beder om det. Forklar arealangivelsen, og skriv ikke en fælles kælder, altan eller et skur ind i boligarealet uden at forklare."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Beskriv indretningen som en gåtur",
+        "paragraphs": [
+          "Angiv niveau, adgang, elevator og hvordan køkken og opholdsrum hænger sammen. Ved leje skal forbrug og indflytningsbetingelser fremgå. Ved salg er kendte forhold og forventet overtagelse nyttigere end flere rosende tillægsord."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrollér energimærke og afstande",
+            "paragraphs": [
+              "Undersøg om annoncen skal vise energimærket og brug kun den dokumenterede oplysning. Skriv om transporttiden er en målt gåtur eller skøn under almindelige forhold."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skal jeg offentliggøre alle oplysninger om adressen?",
+        "answer": "Giv en placering som gør det muligt at vurdere beliggenheden, men undlad private oplysninger uden relevant grund."
+      },
+      {
+        "question": "Kan en annonce være for lang?",
+        "answer": "Ja. Brug korte afsnit og prioritér forhold der kan ændre læserens beslutning."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Opret en boligannonce",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.borger.dk/miljoe-og-energi/energi/maerkning-af-boliger-og-hvidevarer"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "beregn-boligvaerdi-med-referencehandler",
+    "title": "Sådan skønner du værdien af en dansk bolig",
+    "metaTitle": "Boligværdi: sammenlign handler og beregn et prisinterval",
+    "description": "Skeln udbudspriser fra afsluttede handler og vurder betydningen af stand, areal og ejerudgifter.",
+    "keywords": [
+      "skøn boligværdi Danmark",
+      "udbudspris og salgspris",
+      "prisinterval for ejerbolig"
+    ],
+    "intro": "To villaer på samme vej kan have forskellig kælder, varmeform og renoveringsbehov. Kvadratmeterprisen kan pege i en retning, men den forklarer ikke alene hvorfor køberne betaler forskelligt.",
+    "sections": [
+      {
+        "title": "Find de bedst matchede handler",
+        "paragraphs": [
+          "Notér adresseområde, dato, boligtype, areal, stand og hvad der fulgte med. Brug kendte salgspriser hvis de er pålidelige. Sæt boliger til salg i en anden kolonne; deres priser er ikke endelige handler."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Sammenlign ejerudgifter og vedligehold",
+        "paragraphs": [
+          "Kontrollér om parkering, fælles forbedringer eller anden brug følger med. Se på ejerudgifter, opvarmning og planlagte arbejder. En kælder eller udestue er ikke uden videre det samme som registreret boligareal."
+        ],
+        "subsections": [
+          {
+            "title": "Fastsæt intervallet ud fra usikkerheden",
+            "paragraphs": [
+              "Afslut med en øvre og nedre pris i DKK og skriv hvilken usikkerhed der flytter mest, eksempelvis tagets levetid. Få lokalt fagligt input hvis der mangler direkte handler."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er den offentlige vurdering den aktuelle salgspris?",
+        "answer": "Ikke automatisk. Den offentlige vurdering og et konkret bud fra markedet er forskellige størrelser."
+      },
+      {
+        "question": "Hvornår justerer jeg udbudsprisen?",
+        "answer": "Hvis nye pålidelige handler ændrer sammenligningen. Kontrollér også om de nuværende oplysninger i annoncen skaber unødig tvivl."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Sammenlign boliger på markedet",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "boligfotos-lys-rum-og-raekkefoelge",
+    "title": "Boligfotos der viser rum, adgang og dagslys",
+    "metaTitle": "Boligfotografering: vis indretningen realistisk",
+    "description": "Planlæg en enkel serie af boligbilleder og vis private og fælles områder uden overdrivelse.",
+    "keywords": [
+      "boligfotos til salgsannonce",
+      "realistiske boligbilleder",
+      "fotografer rum med telefon"
+    ],
+    "intro": "En god billedserie svarer på, hvordan man kommer fra entréen til stuen, og om terrassen faktisk hænger sammen med boligen. Tænk som en seer på mobilen, ikke som en stylist.",
+    "sections": [
+      {
+        "title": "Brug ruten gennem boligen som rækkefølge",
+        "paragraphs": [
+          "Start med den udsigt der bedst forklarer boligen. Vis derefter opholdsrum, køkken, værelser og adgang til relevante udearealer. Hvis et foto viser et fælles gårdrum, så sig det i billedteksten."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vis rummenes proportioner i almindeligt lys",
+        "paragraphs": [
+          "Hold kameraet i en passende højde og undgå en vidvinkel der forvrænger væggene. Prøv den lyse del af dagen, og fortæl om et rum åbner mod gård eller gade uden at vise personer eller private oplysninger."
+        ],
+        "subsections": [
+          {
+            "title": "Kontrollér hver fil i annoncens mobilvisning",
+            "paragraphs": [
+              "Tjek at størrelsen og retningen passer, at hovedmotivet er tydeligt, og at du ikke gentager den samme vinkel. Få hjælp af en opdateret plantegning hvis indretningen er svær at forstå."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan en mørk plet redigeres væk?",
+        "answer": "Lysjustering kan hjælpe, men fjern ikke en væsentlig skade eller mangel fra et billede."
+      },
+      {
+        "question": "Hvad bør være det første foto?",
+        "answer": "Et genkendeligt hovedrum, en reel attraktiv udeplads eller en oversigt, der viser boligen korrekt."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Tilføj billeder til din annonce",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "koeb-bolig-i-udlandet-fra-danmark",
+    "title": "Køb bolig i udlandet fra Danmark: få styr på rettigheder og valuta",
+    "metaTitle": "Køb bolig i udlandet: finansiering og lokal kontrol",
+    "description": "Få uafhængig kontrol af ejerskab og lokale regler, og beregn hvad købet koster i DKK ved forskellige valutakurser.",
+    "keywords": [
+      "køb bolig i udlandet fra Danmark",
+      "boligkøb valuta og finansiering",
+      "lokal kontrol af ejendomsret"
+    ],
+    "intro": "Et hus i Spanien kan have en pris i euro, mens du sparer op i kroner. Den viste omregning fortæller ikke, hvilken dokumentation der kræves lokalt, eller hvad bank og overførsel samlet vil koste.",
+    "sections": [
+      {
+        "title": "Få undersøgelse fra en uafhængig lokal rådgiver",
+        "paragraphs": [
+          "Bed rådgiveren forklare ejerskabsform, registrering, byrder og om du må anvende boligen som planlagt. Brug ikke sælgerens materiale som eneste bevis. Få afgørende vilkår oversat, når det er nødvendigt."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Regn i kontraktvaluta først og DKK bagefter",
+        "paragraphs": [
+          "Opdel købesum, lokale afgifter, sagsomkostninger og overførsel. Beregn både et forventet og et dårligere valutaudfald. Spørg långiveren, hvilke udenlandske boliger og sikkerheder den overhovedet vil vurdere."
+        ],
+        "subsections": [
+          {
+            "title": "Aftal en fortsættelse uden pres for depositum",
+            "paragraphs": [
+              "Læs hvordan en eventuel reservation fungerer, hvem der modtager penge, og om refusion kan gælde. Få fuldmagt og elektronisk underskrift kontrolleret lokalt, hvis du ikke rejser."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er en pris i DKK på skærmen endelig?",
+        "answer": "Nej. Aftalen, kursen og gebyrerne på betalingsdagen kan påvirke hvad du faktisk betaler."
+      },
+      {
+        "question": "Kan jeg bruge den danske købsaftale som standard?",
+        "answer": "Ikke uden lokal vurdering. Brug en rådgiver der kender reglerne hvor ejendommen ligger."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Udforsk boligmarkeder i udlandet",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "vaerelse-med-budget-og-faellesudgifter",
+    "title": "Find et værelse i et bofællesskab der passer til budgettet",
+    "metaTitle": "Værelse i bofællesskab: husleje, depositum og transport",
+    "description": "Sammenlign månedlige udgifter og indflytningsbeløb, og afklar hvem der hæfter når en beboer flytter.",
+    "keywords": [
+      "find værelse i bofællesskab budget",
+      "værelse depositum og forbrug",
+      "delebolig kontrakt Danmark"
+    ],
+    "intro": "Et værelse i udkanten af Aarhus kan være billigere på annoncen, men dyrere efter pendling og indflytning. Regn på den forventede tid du faktisk vil bo der.",
+    "sections": [
+      {
+        "title": "Før to budgetter ved siden af hinanden",
+        "paragraphs": [
+          "Læg husleje, forbrug, internet og transport sammen for hver måned. Beregn depositum, eventuel forudbetalt leje og flytning som særskilt startbeløb. Hold beløbene i DKK så du ikke blander valutaer."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Afklar forskellen på hovedlejer og fremleje",
+        "paragraphs": [
+          "Læs hvem der underskriver, hvad der sker ved fraflytning, og hvordan fælles regninger fordeles. Hvis du fremlejer, så spørg efter den dokumentation der afklarer at værelset må tilbydes."
+        ],
+        "subsections": [
+          {
+            "title": "Gennemgå plads til fælles brug",
+            "paragraphs": [
+              "Se på køkkenskabe, vask, opbevaring og regler om støj og gæster. Bed om en præcis beskrivelse af værelset og hvad der følger med."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skal jeg betale depositum før kontrakten?",
+        "answer": "Betal ikke depositum før du har en lejekontrakt. Kontrollér også udlejers identitet og ret til at tilbyde værelset."
+      },
+      {
+        "question": "Hvordan ved jeg om forbrug er med?",
+        "answer": "Få en skriftlig opgørelse og spørg om forbruget er fast, aconto eller fordelt efter regning."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Find et værelse i delebolig",
+      "target": "browse"
+    },
+    "sources": [
+      "https://lifeindenmark.borger.dk/housing-and-moving/rental-property/renting-a-home"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "ferieudlejning-eller-kort-privat-ophold",
+    "title": "Ferieudlejning eller kort privat ophold: hvad er forskellen?",
+    "metaTitle": "Feriebolig og kort privat ophold i Danmark",
+    "description": "Afklar boligtype, faktisk anvendelse, lokal praksis og samlet gæstepris inden du annoncerer et kort ophold.",
+    "keywords": [
+      "ferieudlejning eller kort privat ophold",
+      "udlejning helårsbolig feriegæster",
+      "privat værelse til ferie"
+    ],
+    "intro": "Et privat værelse i København og et helt sommerhus ved Vestkysten giver forskellige oplevelser. Gæsten skal forstå forskellen, og udlejeren skal undersøge de regler der knytter sig til stedet og anvendelsen.",
+    "sections": [
+      {
+        "title": "Start med at beskrive hvad gæsten får",
+        "paragraphs": [
+          "Nævn om det er et værelse, en hel bolig eller et sommerhus, om bad og køkken deles, og hvilke datoer og gæster der er omfattet. Forklar check-in, samlet pris, obligatoriske tillæg og afbestilling."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Undersøg reglerne for netop boligtypen",
+        "paragraphs": [
+          "Plan- og Landdistriktsstyrelsen behandler blandt andet egen fulde helårsbolig, udlejning af værelser og ferieboliger i særskilte vejledninger. Tjek den relevante vejledning og nødvendige kommunale eller kontraktuelle betingelser; brug ikke en anden boligtypes regler som standard."
+        ],
+        "subsections": [
+          {
+            "title": "Hold prisen for ophold og annonce adskilt",
+            "paragraphs": [
+              "Gæsteprisen gælder boligen og perioden. Omkostningen for udgiveren ved at oprette en annonce er et separat forhold og skal ikke beskrives som overnatningspris."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er »privat« nok til at afgøre reglerne?",
+        "answer": "Nej. Den faktiske anvendelse, boligtypen og de konkrete vilkår er det afgørende udgangspunkt."
+      },
+      {
+        "question": "Er en nattepris nok til sammenligning?",
+        "answer": "Nej. Sammenlign den samlede pris for samme periode og se på hvad der er inkluderet."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Se boliger til korte ophold",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.plst.dk/udlejning",
+      "https://www.plst.dk/udlejning/ferieboliger-fleksboliger-og-vaerelser-mv"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "find-bolig-direkte-hos-privat-udlejer",
+    "title": "Find en bolig direkte hos en privat udlejer",
+    "metaTitle": "Bolig uden mellemled: søg og kontrollér tilbuddet",
+    "description": "Sortér private boligtilbud på samlet pris, få bekræftet udlejers rolle og undgå at sende mere end nødvendigt.",
+    "keywords": [
+      "bolig direkte hos privat udlejer",
+      "find bolig uden mellemled",
+      "kontrol af privat boligannonce"
+    ],
+    "intro": "Det kan være lettest at få svar, når du skriver til den der har boligen. Men private annoncer kræver samme kontrol af aftale, pris og identitet som andre boliger.",
+    "sections": [
+      {
+        "title": "Skeln mellem grundhusleje og hvad du betaler i alt",
+        "paragraphs": [
+          "Søg med ønsket indflytning, kommune, samlet budget og privat udlejer, hvis filteret findes. Bed om bekræftelse af forbrug, varme og engangsbetalinger, så flere tilbud kan sammenlignes."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Læs hvem der skal stå på lejekontrakten",
+        "paragraphs": [
+          "Hvis det er fremleje, så afklar hvem hovedlejeren er, og om boligen må udlejes videre. Se stedet, bekræft en kontakt via en forsvarlig metode, og send ikke CPR-nummer eller unødvendige ID-billeder i den første besked."
+        ],
+        "subsections": [
+          {
+            "title": "Se efter skift i oplysninger undervejs",
+            "paragraphs": [
+              "Hvis adressen eller navnet ændres, så få årsagen forklaret før du går videre. Et overraskende betalingslink til et fremvisningsgebyr er ikke grund til at skynde sig."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er en bolig uden mellemled fri for omkostninger?",
+        "answer": "Nej. Kontrakten kan stadig omfatte depositum, husleje og andre tilladte betalinger."
+      },
+      {
+        "question": "Må jeg stole på en flot videofremvisning?",
+        "answer": "Brug den til at vurdere boligen. Den viser ikke i sig selv ejerskab eller rette udlejer."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Se boligtilbud fra private",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 10,
+    "slug": "sikker-bolighandel-skoede-og-betaling",
+    "title": "Sådan gennemfører du en bolighandel med sikker betaling",
+    "metaTitle": "Sikker bolighandel: dokumenter, skøde og betalingskontrol",
+    "description": "Få uoverensstemmelser afklaret, og bekræft betalingsoplysninger gennem et selvstændigt etableret kontaktpunkt.",
+    "keywords": [
+      "sikker bolighandel Danmark",
+      "skøde og tinglysning",
+      "kontrollér betalingsoplysninger boligkøb"
+    ],
+    "intro": "Mellem accept og overtagelse kommer mange praktiske beskeder. Aftal på forhånd hvem der bekræfter en ændring i købsaftalen eller i betalingsinstruksen.",
+    "sections": [
+      {
+        "title": "Sammenhold ejendom og kontaktperson",
+        "paragraphs": [
+          "Kontrollér adresse, sælgers ret til at overdrage, og hvem der må handle på en eventuel virksomheds vegne. Bed boligadvokaten eller den ansvarlige rådgiver gennemgå skøde, servitutter og forhold der skal afklares inden handlen."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Bekræft betaling uden at bruge de nye oplysninger",
+        "paragraphs": [
+          "Hvis modtager eller konto pludselig ændres, så stop og ring til den kendte rådgiver på et nummer du allerede har verificeret. En videresendt e-mail, et bilag eller et skærmbillede er ikke selvstændig bekræftelse."
+        ],
+        "subsections": [
+          {
+            "title": "Gør overtagelsen til en dokumenteret aftale",
+            "paragraphs": [
+              "Notér nøgler, relevante målerstande og synlige nye afvigelser. Kend tidsplanen for tinglysning og frigivelse af betaling før overtagelsesdagen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er en bankkvittering på et billede et betalingsbevis?",
+        "answer": "Ikke nok. Bekræft indbetaling med den part eller instans der er aftalt."
+      },
+      {
+        "question": "Hvad gør jeg ved pres for at betale nu?",
+        "answer": "Vent til modtager, beløb og forfald er bekræftet gennem en uafhængig kanal."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Gå til boligkataloget",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.borger.dk/bolig-og-flytning/ejerbolig/bolighandel/salg-af-ejerbolig"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "virksomhedsoverdragelse-klargoer-drift",
+    "title": "Gør din virksomhed klar til salg: hvad skal overdrages?",
+    "metaTitle": "Virksomhedsoverdragelse i Danmark: aktiver, aftaler og drift",
+    "description": "Gør danske virksomhedstilbud forståelige med inventarliste, kontrakter og dokumenteret drift før forhandling.",
+    "keywords": [
+      "virksomhedsoverdragelse Danmark",
+      "virksomhed sælges lejekontrakt",
+      "inventar og varelager ved virksomhedssalg"
+    ],
+    "intro": "Hvis en cykelbutik skifter ejer, er det ikke givet at lejemål, værkstedsmaskiner og rammeaftaler følger med. Vis hvordan køber kan fortsætte driften uden at antage mere end der faktisk er aftalt.",
+    "sections": [
+      {
+        "title": "Angiv hvad der ikke indgår i overdragelsen",
+        "paragraphs": [
+          "Skeln mellem varelager, ejede og leasede maskiner, navn, kundeaftaler og adgang til lokalet. Markér hvor udlejer eller leverandør kan skulle godkende et skifte. Gør det klart om parterne drøfter aktiver eller ejerandele."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Giv nøgletal for flere regnskabsår",
+        "paragraphs": [
+          "Forklar ejerens egen arbejdsindsats, sæsonudsving og vigtige engangsposter. Beskriv særskilt omsætning, bruttoavance og driftsresultat. Lad være med at sætte lighedstegn mellem høj omsætning og lønsom drift."
+        ],
+        "subsections": [
+          {
+            "title": "Vis detaljer efter den offentlige præsentation",
+            "paragraphs": [
+              "Offentliggør branche, landsdel og overdragelsens omfang. Del fortrolige aftaler og personoplysninger begrænset og afklar med rådgivere hvad der gælder for medarbejdere og tilladelser."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Følger bygningen med i et virksomhedssalg?",
+        "answer": "Ikke automatisk. Beskriv om lokalet ejes, lejes eller skal forhandles særskilt."
+      },
+      {
+        "question": "Hvordan afklarer jeg varelagerets værdi?",
+        "answer": "Fastlæg hvad der er med, hvilken dato der tælles på, og hvordan ukurante varer behandles."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Annoncér en virksomhed til overdragelse",
+      "target": "publish"
+    },
+    "sources": [
+      "https://virksomhedsguiden.dk/content/temaer/optimer-din-forretning/ydelser/faa-styr-paa-virksomhedens-juridiske-forhold-foer-du-saetter-den-til-salg/eb24310a-2ab9-4a55-a2d0-80fe3d0eb58e/"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "erhvervslejemal-vaelg-efter-anvendelse",
+    "title": "Vælg et erhvervslejemål efter drift, adgang og ombygning",
+    "metaTitle": "Erhvervslokale: lokalplan, adgang og omkostninger",
+    "description": "Afprøv arbejdsdagen på adressen, og afklar anvendelse og ombygning før et dansk erhvervslejemål underskrives.",
+    "keywords": [
+      "vælg erhvervslejemål Danmark",
+      "erhvervslokale lokalplan",
+      "erhvervsleje ombygning og drift"
+    ],
+    "intro": "Et pænt butikslokale med stor facade kan være et dårligt værksted, hvis der ikke er adgang for varer og lydfølsomme naboer er tæt på. Gennemgå driften fra åbning til lukning.",
+    "sections": [
+      {
+        "title": "Gå både kundernes og leverandørernes rute",
+        "paragraphs": [
+          "Tjek trapper, indgang, offentlige forbindelser, lastning og lager i de timer hvor de reelt bruges. Ved tidsbestilte ydelser kan adgang og parkering betyde mere end forbipasserende kunder."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Afklar lokalplan og kontrakt før du lejer",
+        "paragraphs": [
+          "Spørg kommunen om planforhold og eventuelle tilladelser til din anvendelse. Se også hvad lejekontrakten tillader ved ombygning, udsugning, facadeskilte og ændrede åbningstider."
+        ],
+        "subsections": [
+          {
+            "title": "Sæt kroner på etablering og udflytning",
+            "paragraphs": [
+              "Læg husleje, forbrug, forsikring, indretning og mulig retablering sammen over den forventede periode. Afklar skriftligt hvem der betaler for de nødvendige arbejder."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg regne med at forrige lejers anvendelse er godkendt for mig?",
+        "answer": "Nej. Se på de konkrete aktiviteter og ændringer du vil gennemføre og få dem afklaret med rette myndighed."
+      },
+      {
+        "question": "Hvordan sammenligner jeg to adresser?",
+        "answer": "Sammenlign de samlede udgifter over samme periode, plus tid til åbning og driftsadgang."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Søg efter erhvervslokaler",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.plst.dk/kommuneplanlaegning/zoneforhold"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "flere-relevante-koebere-til-fremvisning",
+    "title": "Gør eksisterende boliginteresse til flere relevante fremvisninger",
+    "metaTitle": "Fra boligspørgsmål til fremvisning med relevante købere",
+    "description": "Fjern konkrete hindringer mellem en interesseret besked og et aftalt besøg uden at jagte flere visninger.",
+    "keywords": [
+      "flere relevante boligkøbere",
+      "få flere fremvisninger",
+      "gør boliginteresse konkret"
+    ],
+    "intro": "En stor del af arbejdet ligger efter det første klik. En køber med forbehold om ejerudgifter, overtagelse eller særlige behov har brug for et klart svar før en fremvisning.",
+    "sections": [
+      {
+        "title": "Se hvor interesserede stopper",
+        "paragraphs": [
+          "Registrér antallet af relevante spørgsmål, aftaler og fremmødte. Mange spørgsmål men få aftaler peger på svarkvalitet, fleksibilitet eller oplysninger som mangler – ikke nødvendigvis på lav trafik."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Gør det enkelt at vælge et tidspunkt",
+        "paragraphs": [
+          "Svar først på det konkrete spørgsmål og tilbyd to realistiske tidsrum. Stil en plantegning og relevante kendte oplysninger om forbrug eller fællesarbejder til rådighed, i stedet for at bruge påstande om at boligen passer til alle."
+        ],
+        "subsections": [
+          {
+            "title": "Mål på gennemførte aftaler, ikke antal kontakter",
+            "paragraphs": [
+              "Notér hyppige indvendinger uden unødvendige private informationer. Ændr én praksis ad gangen og sammenlign over tilsvarende antal dage."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Skal jeg sænke prisen, hvis folk udebliver?",
+        "answer": "Ikke automatisk. Find ud af om problem er tid, mangelfulde svar eller dokumentation; sammenlign derefter prisgrundlaget."
+      },
+      {
+        "question": "Er en fremvisning en købsaftale?",
+        "answer": "Nej. Et besøg viser interesse, men er hverken finansieringsbevis eller bindende tilbud."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Præsenter boligen for købere",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "bolig-i-danmark-fra-udlandet",
+    "title": "Find bolig i Danmark mens du stadig bor i udlandet",
+    "metaTitle": "Boligsøgning fra udlandet: dansk bolig, valuta og indflytning",
+    "description": "Forbered områder, videofremvisning og nøgleaftale før en flytning til Danmark uden at betale i blinde.",
+    "keywords": [
+      "find bolig i Danmark fra udlandet",
+      "videofremvisning lejebolig Danmark",
+      "indrejse og indflytning bolig"
+    ],
+    "intro": "Hvis du starter nyt job i Aalborg inden du har set en lejlighed, så skeln mellem første arbejdsdag, din ankomst og den faktiske nøgleoverdragelse. En overgangsløsning kan gøre det lettere at vælge rigtigt.",
+    "sections": [
+      {
+        "title": "Vælg områder med realistisk transport",
+        "paragraphs": [
+          "Sammenlign faktisk cykel- eller busrute på arbejdsdagens tider. Regn budget i danske kroner med husleje, forbrug og indflytningsbetaling. Kontrollér hvilken dato boligen faktisk kan overtages."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Brug livevideo som et første kvalitetstjek",
+        "paragraphs": [
+          "Bed om at se ruten fra opgang til bolig, relevante installationer og det inventar som er annonceret. Få om muligt en betroet person til fysisk fremvisning, og bekræft identitet og ret til at udleje særskilt."
+        ],
+        "subsections": [
+          {
+            "title": "Afklar registrering og levering af nøgler",
+            "paragraphs": [
+              "Undersøg med kommunen hvilke regler og dokumenter der gælder for adresse i din situation. Aftal fremgangsmåde hvis tidsplanen ændres, og send først nødvendige papirer når tilbuddet er verificeret."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hvordan skriver jeg tidspunktet for fremvisningen?",
+        "answer": "Angiv lokal dansk tid og eventuelt tiden i dit eget land, så begge kender tidspunktet."
+      },
+      {
+        "question": "Kan en forudbetaling erstatte kontrakten?",
+        "answer": "Nej. Aftal alle betingelser og få en lejekontrakt inden en depositumbetaling."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Søg bolig i Danmark",
+      "target": "browse"
+    },
+    "sources": [
+      "https://lifeindenmark.borger.dk/housing-and-moving/rental-property/renting-a-home"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "boligannonce-synlighed-filtre-og-link",
+    "title": "Gør boligannoncen synlig i den rigtige søgning",
+    "metaTitle": "Findbar boligannonce: kommune, prisfilter og offentligt link",
+    "description": "Kontrollér felter, offentlig adresse og søgeplacering, og mål forskellen mellem visning og interesse.",
+    "keywords": [
+      "gør boligannonce synlig",
+      "boligannonce søgefiltre",
+      "offentligt link bolig til salg"
+    ],
+    "intro": "Du kan skrive en god tekst, men hvis rækkehuset er registreret som lejlighed, mister du læsere som bruger netop boligtypen som filter. Tjek den vej en førstegangsbruger rent faktisk følger.",
+    "sections": [
+      {
+        "title": "Gennemfør søgningen i små trin",
+        "paragraphs": [
+          "Søg ude af login med kommune, boligtype og salg eller leje. Tilføj derefter pris i DKK, værelser og areal. Kontrollér både postby og præcis beliggenhed, når adressen ligger tæt på en kommunegrænse."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Del det link der kan åbnes uden din konto",
+        "paragraphs": [
+          "Prøv den offentlige annonce på en telefon. Del kun det oprindelige link i relevante kanaler der accepterer boligannoncer. En kladde, et privat link eller en dublet skaber ikke bedre visning."
+        ],
+        "subsections": [
+          {
+            "title": "Skeln synlighed fra mangel på interesse",
+            "paragraphs": [
+              "Få visninger peger på status og filtre, mens mange åbninger uden beskeder peger på oplysninger, pris eller kontaktforløb. Brug perioder af nogenlunde samme længde til at sammenligne."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hjælper flere navne på nabobyer i overskriften?",
+        "answer": "Beliggenheden i søgefeltet skal være korrekt. Omtal andre områder kun hvis det hjælper med en reel rute eller placering."
+      },
+      {
+        "question": "Garanterer ekstra fremhævelse et salg?",
+        "answer": "Nej. En placering kan ændres uden garanti for interesse, fremvisning eller handel."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Se muligheder for at annoncere",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
