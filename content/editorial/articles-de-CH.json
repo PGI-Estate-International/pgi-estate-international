@@ -1,0 +1,861 @@
+[
+  {
+    "id": 1,
+    "slug": "eigenheim-ohne-makler-verkaufen",
+    "title": "Das Eigenheim in der Schweiz privat verkaufen",
+    "metaTitle": "Privater Hausverkauf: Grundbuch, Nettoerlös und Übergabe",
+    "description": "Bereiten Sie den Verkauf von privat mit klaren Unterlagen, einem realistischen Nettoerlös und einem abgestimmten Übergabetermin vor.",
+    "keywords": [
+      "Hausverkauf Schweiz privat",
+      "Eigenheim verkaufen ohne Makler",
+      "Unterlagen Schweizer Immobilienverkauf"
+    ],
+    "intro": "Für einen Verkauf von privat lohnt zuerst der Blick auf den Betrag, der nach der Abwicklung übrig bleibt. Danach gehören die Rechte am Grundstück und der Termin für den Besitzesantritt auf den Tisch.",
+    "sections": [
+      {
+        "title": "Vom Erlös nach Kosten rückwärts rechnen",
+        "paragraphs": [
+          "Rechnen Sie in CHF. Ermitteln Sie Restschuld, mögliche Kosten einer vorzeitigen Hypotheksauflösung sowie kantonal relevante Steuern und Gebühren. Fragen Sie die zuständige Stelle oder eine Fachperson nach der konkreten Grundstückgewinnsteuer; ein Beispiel aus einem anderen Kanton ist kein sicherer Ansatz."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Unterlagen für das Objekt zusammenstellen",
+        "paragraphs": [
+          "Der Grundbuchstand, Dienstbarkeiten und verfügbare Bauunterlagen sind beim Haus wichtig. Bei Stockwerkeigentum helfen zusätzlich Reglement und Angaben zum Erneuerungsfonds. Fotografieren Sie keine Dokumente mit privaten Angaben für das Inserat."
+        ],
+        "subsections": [
+          {
+            "title": "Besitzesantritt klar definieren",
+            "paragraphs": [
+              "Verhandeln Sie Preis, Finanzierung und Besitzesantritt getrennt. Klären Sie mit der zuständigen Beurkundungsperson, wie Übergabe, Zahlung und Grundbucheintrag abgestimmt werden."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist meine Preisforderung gleich meinem Nettoerlös?",
+        "answer": "Nein. Kreditablösung, Abwicklungskosten und je nach Kanton und Situation Steuern können den Betrag verändern."
+      },
+      {
+        "question": "Soll ich Zusagen per Nachricht als Abschluss behandeln?",
+        "answer": "Nein. Lassen Sie Kaufvertrag und öffentliche Beurkundung mit der zuständigen Fachperson koordinieren."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Eigenheim zum Verkauf inserieren",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.ch.ch/de/wohnen/wohneigentum/haus-oder-wohnung-verkaufen/"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "mietwohnung-terminfrei-vermieten",
+    "title": "Eine Mietwohnung ohne unnötige Leerzeit neu vergeben",
+    "metaTitle": "Mietwohnung neu vergeben: Mietzins und Terminplanung",
+    "description": "Planen Sie Neubezug und Übergabe vorausschauend und machen Sie Mietzins sowie Nebenkosten transparent.",
+    "keywords": [
+      "Mietwohnung Schweiz vermieten",
+      "Neuvermietung ohne Leerzeit",
+      "Mietzins Nebenkosten Inserat"
+    ],
+    "intro": "Die häufigste Zeitreserve liegt zwischen Abgabe und Neubezug. Prüfen Sie deshalb den tatsächlichen Auszug, bevor Sie ein frühes Einzugsdatum versprechen.",
+    "sections": [
+      {
+        "title": "Abnahme und offene Arbeiten einplanen",
+        "paragraphs": [
+          "Überprüfen Sie, wie lange Reinigung, Schlüsselübergabe und mögliche Reparaturen dauern. Bieten Sie Termine mit genügend Vorlauf und geben Sie eine nachvollziehbare Bezugsfrist statt eines unsicheren Datums an."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Die Monatskosten verständlich ausweisen",
+        "paragraphs": [
+          "Trennen Sie Nettomietzins, ausgewiesene Nebenkosten und separat berechnete Leistungen. Klären Sie bei Nebenkosten, ob Akonto oder Pauschale gemeint ist. Prüfen Sie mit der zuständigen kantonalen Stelle, ob besondere Vorgaben zum Anfangsmietzins oder zu Formularen gelten."
+        ],
+        "subsections": [
+          {
+            "title": "Den Bewerbungsprozess kurz und fair halten",
+            "paragraphs": [
+              "Nennen Sie die nächsten Schritte und fordern Sie nur nötige Unterlagen über einen geeigneten privaten Kanal an. Halten Sie das Übergabeprotokoll und die Schlüsselübersicht bereit."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kann ich mit einem früheren Datum mehr Anfragen erhalten?",
+        "answer": "Vielleicht, aber geben Sie nur einen realistischen Zeitpunkt an. Eine spätere Verschiebung kann Bewerbungen und Übergabe verzögern."
+      },
+      {
+        "question": "Bedeutet Akonto, dass nie etwas nachzuzahlen ist?",
+        "answer": "Nein. Klären Sie die Abrechnung und die vertraglich enthaltenen Kosten; eine Akontozahlung ist keine feste Zusage für den Schlussbetrag."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Mietwohnung ausschreiben",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.ch.ch/de/wohnen/miete/mietvertrag-und-pachtvertrag/"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "wohnungsinserat-schreiben-schweiz",
+    "title": "Ein Schweizer Wohnungsinserat schreiben, das einen Vergleich ermöglicht",
+    "metaTitle": "Wohnungsinserat formulieren: Lage, Mietzins und Ausstattung",
+    "description": "Zeigen Sie Flächenbasis, Monatskosten und Verfügbarkeit verständlich und vermeiden Sie unklare Aussagen über Lage oder Ausstattung.",
+    "keywords": [
+      "Wohnungsinserat Schweiz schreiben",
+      "Immobilieninserat CHF",
+      "Nebenkosten korrekt angeben"
+    ],
+    "intro": "Eine Anzeige mit «2½ Zimmer, sanierter Altbau, ÖV in Gehdistanz» wird nützlicher, wenn sie erklärt, was der halbe Raum ist, welchen Weg Sie gemessen haben und welche monatlichen Kosten dazugehören.",
+    "sections": [
+      {
+        "title": "Zahlen in die passenden Felder eintragen",
+        "paragraphs": [
+          "Füllen Sie Gemeinde, Zimmer, Fläche, Transaktion und CHF-Preis getrennt aus. Schreiben Sie im Text, welche Flächen enthalten sind und ob ein Einstellplatz optional oder ein Kellerabteil inbegriffen ist."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vom Quartier in die Wohnung führen",
+        "paragraphs": [
+          "Nennen Sie eine überprüfte Nahverkehrsverbindung, danach die Raumfolge und wichtige Merkmale wie Waschturm, Lift oder Zugang ohne Stufen. Trennen Sie gemeinschaftliche Nutzung von privater Ausstattung."
+        ],
+        "subsections": [
+          {
+            "title": "Den Bezugstermin und Kostenrest erklären",
+            "paragraphs": [
+              "Nennen Sie das früheste Bezugsdatum und den Gesamtmietzins. Führen Sie mögliche zusätzliche Kosten sichtbar auf und schreiben Sie, ab wann ein zeitabhängiger Preis oder eine Option gilt."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie genau muss die Lage sein?",
+        "answer": "So genau, dass sich Quartier und Wege abschätzen lassen. Veröffentlichen Sie private Details nicht ohne sachlichen Grund."
+      },
+      {
+        "question": "Muss ich jede Renovation in den Titel setzen?",
+        "answer": "Nein. Nehmen Sie die entscheidenden Merkmale in den Titel und erläutern Sie im Text Zustand und Umfang."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Wohnungsinserat verfassen",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "verkehrswert-von-wohnung-abschaetzen",
+    "title": "Was ist eine Eigentumswohnung in der Schweiz wert?",
+    "metaTitle": "Wohnungswert schätzen: Vergleich und Stockwerkeigentum",
+    "description": "Vergleichen Sie Lage, Zustand und Kosten der Eigentümergemeinschaft und ermitteln Sie daraus eine begründete CHF-Spanne.",
+    "keywords": [
+      "Wohnungswert Schweiz schätzen",
+      "Verkehrswert Stockwerkeigentum",
+      "Erneuerungsfonds Immobilienbewertung"
+    ],
+    "intro": "Eine Wohnung mit Seesicht und eine Wohnung im selben Gebäude ohne Aussicht sind keine sauberen Zwillinge. Je kleiner die Vergleichsgruppe, desto deutlicher müssen Sie zeigen, worauf ein Zuschlag oder Abschlag beruht.",
+    "sections": [
+      {
+        "title": "Referenzen mit belegbaren Eigenschaften auswählen",
+        "paragraphs": [
+          "Notieren Sie Gebäudetyp, Stockwerk, Licht, ÖV-Anschluss, Baujahr und Zustand. Verwenden Sie erzielte Kaufpreise, wenn Sie sie zuverlässig kennen. Separieren Sie einen Einstellplatz, falls er nicht bei jedem Vergleich im Preis steckt."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Die Unterlagen der Gemeinschaft mitbewerten",
+        "paragraphs": [
+          "Schauen Sie auf Stand und absehbare Beanspruchung des Erneuerungsfonds sowie bekannte Beschlüsse. Ein niedriger heutiger Beitrag sagt wenig, wenn teure Arbeiten bereits geplant sind."
+        ],
+        "subsections": [
+          {
+            "title": "Eine CHF-Spanne statt einer Scheingenauigkeit ausweisen",
+            "paragraphs": [
+              "Notieren Sie einen plausiblen unteren und oberen Bereich und begründen Sie die grösste Unsicherheit. Bei wenigen belastbaren Referenzen ist ein unabhängiges lokales Gutachten hilfreicher als Quervergleiche über mehrere Kantone."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kann ich den Steuerwert als Verkaufspreis übernehmen?",
+        "answer": "Nein. Ein Steuerwert dient einem anderen Zweck und ist nicht automatisch der am Markt erzielbare Preis."
+      },
+      {
+        "question": "Ist ein Angebotspreis ein Vergleichsverkauf?",
+        "answer": "Nein. Er zeigt, wie ein Objekt vermarktet wird, nicht den vereinbarten Kaufpreis."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Immobilien in der Schweiz vergleichen",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "wohnungsfotos-aussagekraeftig-aufnehmen",
+    "title": "Immobilienfotos: Eine Wohnung mit Rundgang statt Weitwinkel zeigen",
+    "metaTitle": "Wohnungsfotos aufnehmen: Aussicht, Licht und Raumfolge",
+    "description": "Fotografieren Sie Aussichten, Zugänge und Räume so, dass Interessenten die tatsächliche Wohnung am Handy einschätzen können.",
+    "keywords": [
+      "Wohnungsfotos Schweiz",
+      "Immobilienfotos mit Aussicht",
+      "Inserat Fotos Grundriss"
+    ],
+    "intro": "Bei einer Schweizer Hanglage kann der Blick vom Balkon das stärkste Motiv sein. Das Titelbild muss aber auch erklären, woher die Aussicht stammt und was tatsächlich zur angebotenen Wohnung gehört.",
+    "sections": [
+      {
+        "title": "Objekt und Aussicht visuell zuordnen",
+        "paragraphs": [
+          "Zeigen Sie den Balkon oder Sitzplatz einmal zusammen mit seinem Zugang und dann die Aussicht aus normaler Position. Koppeln Sie Innenbilder an eine nachvollziehbare Reihenfolge, etwa Entrée, Wohnen, Zimmer und Nasszelle."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nebenräume nur dann ergänzen, wenn sie etwas klären",
+        "paragraphs": [
+          "Ein Foto vom Einstellplatz, vom Keller oder von der Waschküche beantwortet oft eine praktische Frage. Kennzeichnen Sie Gemeinschaftsbereiche und schliessen Sie erkennbare Namen, Nummernschilder oder Briefe aus."
+        ],
+        "subsections": [
+          {
+            "title": "Ein zweites Lichtfenster einplanen",
+            "paragraphs": [
+              "In einem tiefen Tal oder dicht bebauten Quartier kann ein anderer Aufnahmezeitpunkt die Wohnung besser erklären. Korrigieren Sie Helligkeit dezent, ohne künstliche Sonne oder wegretuschierte Mängel vorzutäuschen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Sollte ich jedes Foto auf dem Handy prüfen?",
+        "answer": "Ja. Kontrollieren Sie vor dem Hochladen, ob die entscheidenden Objekte auf einem schmalen Bildschirm erkennbar bleiben."
+      },
+      {
+        "question": "Wann hilft ein Grundriss zusätzlich?",
+        "answer": "Wenn die Raumfolge aus Aufnahmen allein unklar bleibt. Verwenden Sie nur einen aktuellen Plan, den Sie veröffentlichen dürfen."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Eigene Fotos zum Inserat ergänzen",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "auslandsimmobilie-aus-der-schweiz-kaufen",
+    "title": "Eine Auslandsimmobilie aus der Schweiz finanzieren und prüfen",
+    "metaTitle": "Auslandskauf aus der Schweiz: CHF-Risiko und Grundbuch",
+    "description": "Prüfen Sie Erwerbsrechte, Finanzierung und Wechselkurse, wenn Kaufpreis und Einkommen nicht in derselben Währung liegen.",
+    "keywords": [
+      "Immobilie im Ausland kaufen aus Schweiz",
+      "Auslandshypothek Schweizer Wohnsitz",
+      "Kaufpreis in Fremdwährung"
+    ],
+    "intro": "Wer in Schweizer Franken verdient und eine Wohnung in Italien oder Frankreich kaufen möchte, hat zwei getrennte Projekte: die Prüfung der Immobilie im Zielland und die Finanzierung über die Grenze.",
+    "sections": [
+      {
+        "title": "Den Vertragsbetrag mit zwei CHF-Szenarien berechnen",
+        "paragraphs": [
+          "Rechnen Sie beim Kaufpreis und bei Nebenkosten mit einem plausiblen sowie einem für Sie ungünstigeren Wechselkurs. Trennen Sie einmalige Transfers von laufenden Gebühren und prüfen Sie, welche Beträge die Bank tatsächlich finanzieren würde."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Eine unabhängige Prüfung im Zielland organisieren",
+        "paragraphs": [
+          "Fragen Sie dort nach den Erwerbsvoraussetzungen, dem Register, Belastungen und der geplanten Nutzung. Lassen Sie klären, was eine schweizerische Vollmacht oder Übersetzung nach örtlichen Regeln wert ist."
+        ],
+        "subsections": [
+          {
+            "title": "Kauf und laufenden Betrieb getrennt finanzieren",
+            "paragraphs": [
+              "Planen Sie Hausverwaltung, Unterhalt, Abgaben und Reisen zusätzlich zur Finanzierung. Verlassen Sie sich für die Kostenplanung nicht allein auf einen in CHF angezeigten Richtwert."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kann ich das ausländische Objekt bei jeder Schweizer Bank belehnen?",
+        "answer": "Nicht automatisch. Fragen Sie die Bank früh, welche Standorte, Sicherheiten und Währungen sie für Ihren Fall berücksichtigt."
+      },
+      {
+        "question": "Wo prüfe ich die Kosten der Eigentumsübertragung?",
+        "answer": "Bei einer im Zielland qualifizierten Fachperson und den zuständigen Behörden. Regeln für Schweizer Käufe gelten dort nicht automatisch."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Immobilienmärkte im Ausland erkunden",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "wg-zimmer-budget-schweizer-franken",
+    "title": "Ein WG-Zimmer in der Schweiz passend zum Budget finden",
+    "metaTitle": "WG-Zimmer in CHF vergleichen: Mietzins, Depot und ÖV",
+    "description": "Bilden Sie ein Monatsbudget, trennen Sie Einzugskosten und prüfen Sie bei der WG den Haupt- oder Untermietvertrag.",
+    "keywords": [
+      "WG-Zimmer Schweiz Budget",
+      "WG-Mietzins CHF",
+      "Untermietvertrag WG Schweiz"
+    ],
+    "intro": "Eine WG in Winterthur kann trotz tieferem Mietzins teurer sein, wenn Sie täglich nach Zürich pendeln. Vergleichen Sie deshalb Vertragskosten und Alltagswege über dieselbe Zeitspanne.",
+    "sections": [
+      {
+        "title": "Zwei Zahlen für jedes Zimmer notieren",
+        "paragraphs": [
+          "Ermitteln Sie erst die laufenden Monatskosten inklusive vereinbarter Nebenkosten und realistisch benötigtem ÖV. Notieren Sie separat, was zum Start anfällt. ch.ch weist für Wohnräume auf höchstens drei Monatsmieten als Depot hin, wenn es vertraglich verlangt wird."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Die Vertragsrolle und Auszugsfolge verstehen",
+        "paragraphs": [
+          "Prüfen Sie, ob Sie Untermieter werden oder gemeinsam einen Mietvertrag unterschreiben. Klären Sie Vertragsdauer, Kündigung, Schlüssel, Depot und welche Kosten die Mitbewohner untereinander aufteilen."
+        ],
+        "subsections": [
+          {
+            "title": "Auch Waschküche und Stauraum prüfen",
+            "paragraphs": [
+              "Fragen Sie nach Gemeinschaftszeiten, Anzahl Schränke und Nutzung des Veloraums. Wenn Sie im Homeoffice arbeiten, prüfen Sie zudem Zimmerlage und Internet, bevor Sie die Preise vergleichen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist das WG-Depot eine zusätzliche Monatsmiete?",
+        "answer": "Nein. Es ist eine Sicherheit. Prüfen Sie die Vertragsbedingungen und die dafür gewählte Abwicklung, statt direkt aufgrund einer Anzeige zu bezahlen."
+      },
+      {
+        "question": "Ist das ÖV-Abo Teil der Miete?",
+        "answer": "In der Regel nicht; rechnen Sie es als separate persönliche Ausgabe ein. Prüfen Sie, welche Zone und Fahrstrecke Sie wirklich brauchen."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "WG-Zimmer vergleichen",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/de/wohnen/miete/mietvertrag-und-pachtvertrag/"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "ferienwohnung-kurzaufenthalt-schweiz",
+    "title": "Ferienwohnung oder Kurzaufenthalt von privat: Was gilt am Standort?",
+    "metaTitle": "Ferienvermietung und privater Aufenthalt in der Schweiz",
+    "description": "Unterscheiden Sie private Zimmer, touristische Wohnungen und die Standortregeln für Schweizer Kurzaufenthalte.",
+    "keywords": [
+      "Ferienwohnung oder Kurzaufenthalt Schweiz",
+      "Kurzzeitvermietung Zürich",
+      "Gästezimmer privat Schweiz"
+    ],
+    "intro": "Zwei Nächte in einem Gästezimmer unterscheiden sich für Reisende von einer exklusiv genutzten Ferienwohnung. Ob am Standort Vorgaben greifen, hängt aber von der tatsächlichen Nutzung ab und nicht allein davon, ob die Anzeige von privat stammt.",
+    "sections": [
+      {
+        "title": "Zürcher Stadtregeln unterscheiden die Nutzungsform",
+        "paragraphs": [
+          "Die Stadt Zürich behandelt die gelegentliche Vermietung einer weiterhin als Hauptwohnsitz genutzten Wohnung anders als die Umwandlung von Wohnraum in kommerzielle Kurzzeitunterkünfte. Prüfen Sie die städtischen Kriterien für das konkrete Objekt; andere Gemeinden können anders verfahren."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vor dem Inserat die Leistung aus Sicht der Gäste abgrenzen",
+        "paragraphs": [
+          "Nennen Sie, ob Bad und Küche privat oder geteilt sind, wie viele Personen Platz haben und ob Bettwäsche oder Endreinigung eingeschlossen sind. Legen Sie den CHF-Gesamtpreis für die Nächte offen und zeigen Sie gegebenenfalls zusätzliche Abgaben separat."
+        ],
+        "subsections": [
+          {
+            "title": "Die Inseratskosten vom Aufenthalt trennen",
+            "paragraphs": [
+              "Die Plattformgebühr für eine Veröffentlichung ist nicht der Unterkunftspreis der Reisenden. Ordnen Sie die Anzeige erst nach Prüfung der tatsächlichen Nutzung der richtigen Kategorie zu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Regelt der Zusatz «von privat» die Bewilligung?",
+        "answer": "Nein. Prüfen Sie die kommunalen, kantonalen und, wenn einschlägig, vertraglichen Bedingungen."
+      },
+      {
+        "question": "Darf ich Beispielregeln aus Zürich auf Graubünden übertragen?",
+        "answer": "Nein. Erkundigen Sie sich bei der zuständigen Gemeinde am Standort."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Unterkünfte für Kurzaufenthalte ansehen",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.stadt-zuerich.ch/de/planen-und-bauen/baubewilligungen/kurzzeitvermietungen.html"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "wohnung-von-privat-mieten-schweiz",
+    "title": "Eine Wohnung in der Schweiz direkt von privat mieten",
+    "metaTitle": "Privates Wohnungsangebot finden und in CHF vergleichen",
+    "description": "Nutzen Sie die richtigen Suchfilter und überprüfen Sie Kosten, Vertragsrolle und Objekt, bevor Sie Unterlagen senden.",
+    "keywords": [
+      "Wohnung von privat mieten Schweiz",
+      "Mietwohnung ohne Vermittler",
+      "privates Wohnungsangebot prüfen"
+    ],
+    "intro": "Bei einer Schweizer Wohnungsbewerbung können Nachweise gefragt sein. Eine öffentliche Nachricht ist aber nicht der richtige Ort für einen vollständigen Betreibungsregisterauszug oder einen Ausweis.",
+    "sections": [
+      {
+        "title": "Die Suche auf einen Gesamtmietzins begrenzen",
+        "paragraphs": [
+          "Verwenden Sie den Filter für Privatanbieter, wenn vorhanden. Vergleichen Sie Mietzins samt Nebenkosten sowie separat ungedeckte Ausgaben. Fragen Sie nach Einzugstermin und danach, wer den Mietvertrag unterschreiben wird."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Den konkreten Vertragsweg abklären",
+        "paragraphs": [
+          "Ein Inserent kann Eigentümer, Verwaltung oder Hauptmieter sein. Vergewissern Sie sich bei der Besichtigung, wer vermieten oder untervermieten darf. Reichen Sie erforderliche Nachweise nur digital geschützt oder über den vereinbarten privaten Kanal ein."
+        ],
+        "subsections": [
+          {
+            "title": "Wenn jemand Geld vor dem Termin verlangt",
+            "paragraphs": [
+              "Fragen Sie nach dem nachvollziehbaren Grund und prüfen Sie das Angebot unabhängig. Überweisen Sie kein Depot allein, um überhaupt Zugang zu einer Besichtigung zu erhalten."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kann ich auch über eine private Anzeige an eine Verwaltung geraten?",
+        "answer": "Ja. Verifizieren Sie, wer tatsächlich Vertragspartner wird, statt allein auf das Profil zu vertrauen."
+      },
+      {
+        "question": "Sind alle Nebenkosten in einer CHF-Zahl enthalten?",
+        "answer": "Das hängt von der Anzeige und dem Vertrag ab. Bitten Sie um eine Aufstellung der laufenden Kosten."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Private Wohnungen entdecken",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/de/wohnen/miete/betreibungsregisterauszug-bestellen/"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "immobilienkauf-schweiz-sicher-abwickeln",
+    "title": "Den Kauf einer Immobilie in der Schweiz sicher abwickeln",
+    "metaTitle": "Kaufabwicklung Schweiz: Beurkundung, Zahlung und Übergabe",
+    "description": "Stimmen Sie Grundbuch, notarielle Abwicklung, Zahlungsweg und Besitzesantritt sicher aufeinander ab.",
+    "keywords": [
+      "Immobilienkauf Schweiz sicher abwickeln",
+      "Grundbuch und Kaufvertrag",
+      "Immobilienzahlung sicher verifizieren"
+    ],
+    "intro": "Gerade beim Wechsel von der Besichtigung zur Beurkundung gehören die Schritte hin zum Eintrag und zur Übergabe auf einen gemeinsamen Zeitplan. Vereinbaren Sie, wer welche Bedingung bestätigt.",
+    "sections": [
+      {
+        "title": "Grundbuch und Vertragsentwurf unabhängig abgleichen",
+        "paragraphs": [
+          "Prüfen Sie gemeinsam mit der zuständigen Fachperson, was übertragen wird, welche Dienstbarkeiten oder Pfandrechte eingetragen sind und wann der Besitzesantritt erfolgen soll. Fragen Sie nach der Behandlung von Nutzungsrechten an Einstellplatz oder Keller."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Zahlung und Freigabe nicht per E-Mail neu regeln",
+        "paragraphs": [
+          "Lassen Sie Zahlungsweg und Empfänger verlässlich bestätigen. Wenn eine neue Kontoverbindung eingeht, stoppen Sie. Klären Sie sie über eine unabhängige Telefonnummer mit der Stelle, die den Verkauf tatsächlich abwickelt."
+        ],
+        "subsections": [
+          {
+            "title": "Beim Besitzesantritt die offenen Punkte protokollieren",
+            "paragraphs": [
+              "Halten Sie Schlüssel, Zählerstände, bekannte Mängel und übernommene Ausstattung fest. Ein datiertes Protokoll hilft, den vereinbarten Zustand von späteren Veränderungen zu trennen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Reicht eine unterschriebene Reservationsbestätigung?",
+        "answer": "Nicht als Ersatz für die formelle Kaufabwicklung. Lassen Sie Verpflichtungen, Sicherheiten und Rückzahlungsbedingungen prüfen."
+      },
+      {
+        "question": "Muss ich für eine Kontoänderung sofort reagieren?",
+        "answer": "Nein. Verifizieren Sie die Änderung unabhängig und überweisen Sie erst nach eindeutiger Bestätigung."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Schweizer Immobilienangebote prüfen",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/de/wohnen/wohneigentum/haus-oder-wohnung-verkaufen/"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "geschaeftsuebergabe-schweiz-vorbereiten",
+    "title": "Eine Geschäftsübernahme in der Schweiz sauber vorbereiten",
+    "metaTitle": "Betrieb verkaufen: Mietrechte, Inventar und Kundenstruktur",
+    "description": "Bereiten Sie eine Schweizer Geschäftsübergabe mit klarem Umfang, verlässlichen Zahlen und einem geprüften Standortvertrag vor.",
+    "keywords": [
+      "Geschäftsübergabe Schweiz",
+      "Geschäft verkaufen Schweiz",
+      "Betriebsübernahme Mietvertrag"
+    ],
+    "intro": "Der Verkauf einer Velowerkstatt in Bern umfasst nicht notwendig das Gebäude oder den Mietvertrag. Käufer benötigen eine klare Abgrenzung zwischen dem, was am ersten Arbeitstag übernommen werden kann, und dem, was neu ausgehandelt werden muss.",
+    "sections": [
+      {
+        "title": "Die betriebliche Unabhängigkeit prüfen",
+        "paragraphs": [
+          "Notieren Sie Schlüsselpersonen, wichtige Lieferanten und Ausrüstung, die nicht dem Betrieb gehört. Erklären Sie, welches Wissen beim bisherigen Inhaber liegt und wie eine vereinbarte Übergabe das abdecken könnte."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "CHF-Zahlen über mehrere vergleichbare Jahre vorbereiten",
+        "paragraphs": [
+          "Erklären Sie saisonale Schwankungen, Investitionen und einmalige Ereignisse. Trennen Sie Umsatz und Ertrag. Veröffentlichen Sie keine Kundenlisten oder Personenangaben; geben Sie vertrauliche Unterlagen abgestuft frei."
+        ],
+        "subsections": [
+          {
+            "title": "Rechte am Standort separat verhandeln",
+            "paragraphs": [
+              "Stellen Sie klar, ob Geschäftslokal, Mietvertrag oder Nutzungsbewilligungen zur geplanten Übergabe gehören. Lassen Sie Vertragsform und erforderliche Zustimmung fachkundig prüfen."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Gehört ein Werkzeug oder Fahrzeug automatisch zum Kauf?",
+        "answer": "Nein. Verzeichnen Sie Eigentum, Leasing und allfälligen Ausschluss jeder wichtigen Position im Kaufumfang."
+      },
+      {
+        "question": "Was gehört nicht in eine öffentliche Anzeige?",
+        "answer": "Persönliche Daten und vertrauliche Verträge. Fassen Sie stattdessen Geschäft, Region und angebotenen Umfang nachvollziehbar zusammen."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Eine Geschäftsübergabe veröffentlichen",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kmu.admin.ch/de/kauf-eines-unternehmens-pro-und-contra"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "gewerbeflaeche-standort-und-kosten-schweiz",
+    "title": "Eine Gewerbefläche in der Schweiz passend zur Nutzung wählen",
+    "metaTitle": "Gewerbemiete Schweiz: Nutzung, Kundenwege und Ausbau",
+    "description": "Vergleichen Sie Gewerbeflächen anhand tatsächlicher Wege, Bewilligungen und Ausbaukosten in CHF.",
+    "keywords": [
+      "Gewerbefläche Schweiz mieten",
+      "Geschäftslokal Nutzungsbewilligung",
+      "Gewerbemiete Ausbaukosten CHF"
+    ],
+    "intro": "Für eine Praxis nahe Bahnhof und einen Laden mit grossen Lieferungen gelten unterschiedliche Standortkriterien. Prüfen Sie zwei Standorte anhand eines gewöhnlichen Betriebstags statt anhand des Lageplans allein.",
+    "sections": [
+      {
+        "title": "Das Lokal in der Hauptverkehrszeit besuchen",
+        "paragraphs": [
+          "Testen Sie ÖV, Zugang ohne Stufen, Anlieferung und Kundensichtbarkeit zu den vorgesehenen Zeiten. Klären Sie, ob Gemeinschaftsbereiche und Zufahrten tatsächlich so genutzt werden dürfen, wie Ihr Betrieb es braucht."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nutzung und Ausbau bei der Gemeinde früh ansprechen",
+        "paragraphs": [
+          "Vergleichen Sie den Vertragsentwurf mit dem geplanten Betrieb. Erkundigen Sie sich bei der zuständigen Stelle, welche Nutzungs- oder Baubewilligungen nötig sind, etwa bei Abluft, Reklamefläche oder Umbau."
+        ],
+        "subsections": [
+          {
+            "title": "Mietzins mit Ausbau und Rückbau vergleichen",
+            "paragraphs": [
+              "Rechnen Sie CHF-Miete, Nebenkosten, Ausbau und mögliche Wiederherstellungskosten auf dieselbe Dauer. Legen Sie vertraglich fest, wer für welche Investition aufkommt."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kann ich die frühere Nutzung einfach übernehmen?",
+        "answer": "Klären Sie das anhand Ihres konkreten Vorhabens. Änderungen am Angebot, an der Einrichtung oder am Betrieb können zusätzliche Prüfungen erforderlich machen."
+      },
+      {
+        "question": "Welcher Standort ist insgesamt günstiger?",
+        "answer": "Vergleichen Sie Gesamtaufwand und nutzbare Fläche sowie realistische Vertragsdauer; die Grundmiete allein genügt nicht."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Gewerbeflächen in der Schweiz suchen",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.kmu.admin.ch/de/standortsuche-faktoren-fuer-die-richtige-wahl"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "passende-kaeuferanfragen-schweiz-vermehren",
+    "title": "Kaufinteresse in der Schweiz in konkrete Besichtigungen verwandeln",
+    "metaTitle": "Mehr ernsthafte Anfragen für Schweizer Wohnimmobilien",
+    "description": "Beantworten Sie die wichtigsten Fragen vorab und messen Sie konkrete Besichtigungen statt bloss Aufrufe.",
+    "keywords": [
+      "Kaufinteressenten Schweiz gewinnen",
+      "Stockwerkeigentum Kaufanfragen",
+      "passende Besichtigung Wohnung"
+    ],
+    "intro": "Wer ein CHF-Budget abstimmt, braucht mehr als schöne Fotos: Der potenzielle Käufer möchte wissen, ob Renovation, Parkplatz und terminliche Bedingungen zum eigenen Finanzierungsrahmen passen.",
+    "sections": [
+      {
+        "title": "Die Fragen aus echten Anfragen sortieren",
+        "paragraphs": [
+          "Bündeln Sie wiederkehrende Unsicherheiten etwa zu Erneuerungsfonds, Einstellplatz und Besitzesantritt in einer kurzen verständlichen Auskunft. Stellen Sie diese nur mit belegbaren Zahlen bereit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Den Termin an der Kaufentscheidung ausrichten",
+        "paragraphs": [
+          "Bieten Sie konkrete Fenster und fragen Sie, welche entscheidende Information vor der Besichtigung noch fehlt. Bei einem Familienhaus kann ein überprüfbarer Weg zum ÖV oder zu Betreuung und Alltag hilfreicher sein als eine allgemeine Beschreibung als «Toplage»."
+        ],
+        "subsections": [
+          {
+            "title": "Qualifizierte Termine vom Reichweitenwert trennen",
+            "paragraphs": [
+              "Vergleichen Sie wahrgenommene Besichtigungen und wiederkehrende Einwände. Ändern Sie zuerst genau eine Hürde, damit Sie wissen, was die Resonanz beeinflusst hat."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist eine schriftliche Anfrage schon ein Kaufangebot?",
+        "answer": "Nein. Klären Sie gegebenenfalls Form und Bindungswirkung mit einer Fachperson, bevor Sie Zusagen machen."
+      },
+      {
+        "question": "Muss ich die Reichweite erhöhen, wenn kaum Termine zustande kommen?",
+        "answer": "Nicht unbedingt. Prüfen Sie bei ausreichend Anfragen zuerst Kostenklarheit, Antwortzeit und Terminfenster."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Schweizer Immobilien für Interessenten vorstellen",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "wohnungssuche-vom-ausland-schweiz",
+    "title": "Aus dem Ausland eine Wohnung in der Schweiz suchen",
+    "metaTitle": "Wohnungssuche aus dem Ausland: Schweiz, CHF und Einzug",
+    "description": "Planen Sie die Suche mit CHF-Mietbudget, realistischem Arbeitsweg und überprüfter Schlüsselübergabe aus der Ferne.",
+    "keywords": [
+      "Wohnung Schweiz aus Ausland suchen",
+      "Schweiz Umzug Mietwohnung",
+      "Wohnungsbesichtigung aus dem Ausland"
+    ],
+    "intro": "Die günstigere Anzeige im Nachbarkanton lohnt nur, wenn tägliche Wege, Bezugstermin und Unterlagen passen. Machen Sie die Auswahl unabhängig von einem einzelnen Besuchswochenende.",
+    "sections": [
+      {
+        "title": "Den Suchkorridor entlang einer realen Verbindung legen",
+        "paragraphs": [
+          "Definieren Sie zwei oder drei Orte an einer passenden Bahn- oder Busverbindung. Vergleichen Sie Monatsmiete in CHF und saisonal realistische Fahrzeiten zu den für Sie typischen Abfahrtsstunden."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Die Besichtigung über nachvollziehbare Belege ergänzen",
+        "paragraphs": [
+          "Bitten Sie um einen Live-Rundgang und, wenn möglich, einen Termin für eine Vertrauensperson. Klären Sie unabhängig, wer vermietet, und welche Nachweise die Verwaltung für Ihre Situation akzeptiert."
+        ],
+        "subsections": [
+          {
+            "title": "Die Übergabe nicht an eine unsichere Anreise koppeln",
+            "paragraphs": [
+              "Vereinbaren Sie Schlüsselübergabe und Ausweichtermin. Klären Sie mit der künftigen Wohngemeinde die Unterlagen für die Anmeldung. Planen Sie bei Unsicherheit kurzfristige Unterkunft und endgültigen Einzug separat."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Muss ich sensible Unterlagen direkt schicken?",
+        "answer": "Nein. Prüfen Sie das Angebot und benutzen Sie einen geeigneten privaten Kanal für erforderliche Nachweise."
+      },
+      {
+        "question": "In welcher Zeit soll ich einen Videotermin vorschlagen?",
+        "answer": "In Schweizer Ortszeit und mit Angabe Ihrer lokalen Uhrzeit, falls sie abweicht."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Wohnungen in der Schweiz suchen",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "suchbarkeit-von-schweizer-immobilieninseraten-verbessern",
+    "title": "Wie wird ein Schweizer Immobilieninserat überhaupt gefunden?",
+    "metaTitle": "Schweizer Immobilieninserat sichtbar machen: Ort, CHF und Filter",
+    "description": "Prüfen Sie Gemeinde, Postleitzahl, CHF-Budget und veröffentlichte URL mit einer Suche aus Sicht von Interessenten.",
+    "keywords": [
+      "Schweizer Immobilieninserat sichtbarer machen",
+      "Immobilienfilter Gemeinde und CHF",
+      "Wohnungsinserat auffindbar"
+    ],
+    "intro": "Ein Inserat kann mit «bei Lausanne» verständlich sein und trotzdem aus einer exakten Gemeindesuche fallen. Testen Sie die Möglichkeiten der Plattform, bevor Sie zusätzliche Sichtbarkeit einkaufen.",
+    "sections": [
+      {
+        "title": "Suche, Währung und Gebietsgrenzen nacheinander prüfen",
+        "paragraphs": [
+          "Suchen Sie im öffentlichen Katalog mit tatsächlich verwendeter Gemeinde und Objektart. Grenzen Sie danach Budget in CHF, Zimmerzahl und Anbieterstatus ein. Achten Sie darauf, dass der Filter den beabsichtigten Kauf oder die Miete abbildet."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nur einen dauerhaft erreichbaren Link verbreiten",
+        "paragraphs": [
+          "Öffnen Sie den Originallink ausgeloggt und am Handy. Teilen Sie ihn dort, wo die betreffende Gemeinde oder Objektart relevant ist und Beiträge zulässig sind. Mehrfachpublikationen können dagegen veraltete Informationen hinterlassen."
+        ],
+        "subsections": [
+          {
+            "title": "Reichweite getrennt von der Angebotsqualität analysieren",
+            "paragraphs": [
+              "Prüfen Sie zuerst Einblendungen, danach Öffnungen. Viele Öffnungen ohne Anfrage deuten auf ein anderes Problem als die Auffindbarkeit. Ändern Sie nicht gleichzeitig Kategorien, Preis und Bilder."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Helfen zusätzliche Namen naher Städte im Titel?",
+        "answer": "Nur wenn sie sachlich helfen. Die richtige Gemeinde im Suchfeld ist wichtiger als eine Reihe von Ortsnamen."
+      },
+      {
+        "question": "Ist ein hervorgehobenes Inserat eine Verkaufsgarantie?",
+        "answer": "Nein. Eine Hervorhebung verändert je nach Bedingungen die Anzeige oder Platzierung, garantiert aber keine Transaktion."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Veröffentlichungsoptionen für die Schweiz prüfen",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
