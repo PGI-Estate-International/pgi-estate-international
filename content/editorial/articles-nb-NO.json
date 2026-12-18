@@ -1,0 +1,900 @@
+[
+  {
+    "id": 1,
+    "slug": "selge-bolig-selv-norge",
+    "title": "Selge bolig selv i Norge: ha oppgjøret klart før budrunden",
+    "metaTitle": "Privat boligsalg: salgsdokumenter, bud og oppgjør",
+    "description": "Gjør et privat boligsalg mer oversiktlig med dokumentasjon, skriftlige budvilkår og en avtalt løsning for oppgjør og overtakelse.",
+    "keywords": [
+      "selge bolig selv",
+      "privat boligsalg",
+      "oppgjør ved privat salg"
+    ],
+    "intro": "En privat visning kan du organisere selv. Det vanskeligste er ofte alt som skjer mellom bud og nøkkel: finansiering, oppgjør, heftelser og overtakelse. Bestem hvem som håndterer de punktene før kjøperne kommer.",
+    "sections": [
+      {
+        "title": "Samle papirene ut fra eierformen",
+        "paragraphs": [
+          "Skill mellom selveier, borettslagsandel og andre eierformer. Finn opplysninger om felleskostnader, eventuell fellesgjeld og kjente avvik. Vurder en kvalifisert bygningssakkyndig til å lage en tilstandsrapport som kjøperen faktisk kan bruke."
+        ],
+        "subsections": [
+          {
+            "title": "Gjør budene sammenlignbare",
+            "paragraphs": [
+              "Registrer beløp, frist, ønsket overtakelse og forbehold. Et bud med usikker finansiering er ikke nødvendigvis like godt som et lavere beløp med ryddige vilkår."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Avtal oppgjør og overtakelse med fagperson",
+        "paragraphs": [
+          "Gå gjennom kontrakt, tinglysing der det er aktuelt og betaling med en fagperson som skal håndtere oppgjøret. Sett av tid til målerstand, nøkler og en enkel protokoll ved overtakelsen. Sjekk at ingen personopplysninger publiseres med salgsdokumentene."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er tilstandsrapport et krav i alle salg?",
+        "answer": "Nei, Forbrukerrådet opplyser at den ikke er lovpålagt. Rådet er likevel å bruke en godkjent rapport, så partene kan forholde seg til bedre dokumentasjon."
+      },
+      {
+        "question": "Hva er et oppgjørsoppdrag?",
+        "answer": "En kvalifisert aktør håndterer avtalte deler av pengeoppgjøret og eierskiftet. Avklar skriftlig hva oppdraget dekker og hva du fortsatt må gjøre selv."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      13
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/kjop-og-salg-av-bolig/sjekkliste-for-du-kjoper-bolig/",
+      "https://www.kartverket.no/eiendom/dokumentavgift-og-gebyr/dokumentavgift-ved-overforing-av-fast-eigedom"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "leie-ut-leilighet-uten-ventetid",
+    "title": "Leie ut leiligheten: avklar innflytting, kontrakt og depositum",
+    "metaTitle": "Utleie i Norge: slik unngår du forsinkelser ved innflytting",
+    "description": "Forbered annonse, visning og ordinær depositumskonto før innflytting, slik at både utleier og leietaker kan ta en ryddig beslutning.",
+    "keywords": [
+      "leie ut leilighet Norge",
+      "utleiekontrakt",
+      "depositumskonto"
+    ],
+    "intro": "En bolig med innflytting 1. august er ikke klar hvis du mangler dato for nøkkeloverlevering eller ennå ikke vet hva strøm koster. Bruk annonsen til å avklare de praktiske punktene tidlig.",
+    "sections": [
+      {
+        "title": "Oppgi hva leietakeren faktisk kan planlegge",
+        "paragraphs": [
+          "Sett inn dato, hvor lenge boligen er ledig, hva som følger med, og hvordan variable utgifter håndteres. Opplys om eventuelle begrensninger fra eierform, vedtekter eller utleier, før du lover en periode."
+        ],
+        "subsections": [
+          {
+            "title": "Organiser én ryddig søknadsrunde",
+            "paragraphs": [
+              "Samle spørsmål på en fast kanal, bruk samme vurderingskriterier og begrens innsamling av persondata. Hold visning på to praktiske tidspunkter fremfor å haste gjennom én enkelt avtale."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Avtal depositum samtidig med kontrakten",
+        "paragraphs": [
+          "I ordinære norske leieforhold skal avtalt depositum stå på en særskilt konto i leietakerens navn, ikke på utleierens konto. Gå gjennom kontrakten og ta en felles runde med inventarliste og bilder ved innflytting."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg be kandidaten vippse depositum for å reservere boligen?",
+        "answer": "Ikke bruk privat betaling som erstatning for depositumskonto. Avklar kontrakt og ordinær konto på en måte partene kan kontrollere."
+      },
+      {
+        "question": "Hvordan unngår jeg diskusjon om vask og inventar?",
+        "answer": "Før en enkel protokoll sammen ved innflytting. Ta gjerne bilder av eksisterende merker og skriv ned hvilket inventar som er med."
+      }
+    ],
+    "related": [
+      3,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/husleie/sjekkliste-husleie/",
+      "https://www.forbrukerradet.no/forside/bolig/husleie/depositum/"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "skrive-boligannonse-norge",
+    "title": "Skriv boligannonsen fra leserens ståsted",
+    "metaTitle": "Boligannonse i Norge: fellesgjeld, areal og klare fakta",
+    "description": "Bygg en norsk boligannonse som viser eierform, arealkilde og bokostnader uten å blande prisantydning og totalpris.",
+    "keywords": [
+      "skrive boligannonse",
+      "prisantydning og totalpris",
+      "annonse borettslag"
+    ],
+    "intro": "Det mest nyttige tallet i en borettslagsannonse er ikke alltid det største eller det første. Kjøperen trenger å forstå hva som betales for andelen, eventuell gjeld i fellesskapet og hva som betales hver måned.",
+    "sections": [
+      {
+        "title": "Samle nøkkeltall på samme sted",
+        "paragraphs": [
+          "Oppgi eierform, areal med kilde, etasje, eventuell heis og kjente månedlige kostnader. Når fellesgjeld og omkostninger er relevante, vis hvordan de inngår i sammenligningen i stedet for å gjemme dem i et vedlegg."
+        ],
+        "subsections": [
+          {
+            "title": "Gi rommene riktige navn",
+            "paragraphs": [
+              "Hvis det er uklart om et innredet loft er godkjent til varig opphold, ikke annonser det bare som soverom. Oppgi hva det brukes til i dag og hva som må kontrolleres hos kommunen."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Skriv ett praktisk neste steg",
+        "paragraphs": [
+          "Fortell hvor salgsdokumentene er tilgjengelige og hvordan en interessent avtaler visning. Bruk etterprøvbare setninger: «bod i kjeller» er mer nyttig enn «svært god oppbevaring» dersom resten ikke er forklart."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg bruke gammelt arealtall fra forrige annonse?",
+        "answer": "Sammenlign med dagens dokumentasjon først. Forklar hvilken arealbetegnelse og kilde du bruker, og la være å presentere sprikende tall som like."
+      },
+      {
+        "question": "Er felleskostnadene uforanderlige?",
+        "answer": "Nei. Oppgi perioden tallet gjelder og eventuelle varslede endringer som er kjent. Ikke lov uendret beløp bare fordi en økning ikke er bekreftet."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/kjop-og-salg-av-bolig/sjekkliste-for-du-kjoper-bolig/"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "vurdere-boligverdi-norge",
+    "title": "Vurder boligverdien med lokale salg og reelle bokostnader",
+    "metaTitle": "Slik anslår du boligverdi i Norge med sammenlignbare salg",
+    "description": "Beregn et begrunnet verdiintervall etter faktiske transaksjoner, eierform, fellesgjeld og tekniske forhold som kan påvirke prisen.",
+    "keywords": [
+      "vurdere boligverdi",
+      "salgspriser i nærområdet",
+      "verdi borettslagsbolig"
+    ],
+    "intro": "En leilighet i Trondheim med høy fellesgjeld kan ha en lavere prisantydning enn en tilsvarende bolig med lite fellesgjeld. Før du bruker den som sammenligning må du regne på samme grunnlag.",
+    "sections": [
+      {
+        "title": "Velg sammenligninger fra det samme delmarkedet",
+        "paragraphs": [
+          "Start med nylige, avsluttede salg av boliger med lik eierform og plassering. Noter fellesgjeld, kostnader og teknisk standard. Et salg langt unna sier mindre enn et relevant salg i et nærliggende bygg."
+        ],
+        "subsections": [
+          {
+            "title": "Skriv ned hva som trekker opp og ned",
+            "paragraphs": [
+              "Ta med utsikt, trapp eller heis, trygg sykkelparkering og nødvendig vedlikehold. Behandle slitte dreneringsforhold eller en planlagt felles rehabilitering som usikkerhet, ikke som et nøyaktig fradrag uten dokumentasjon."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sett et intervall før du velger prisstrategi",
+        "paragraphs": [
+          "Oppgi et spenn og forklar hvilke salgsdata som underbygger det. For låneformål eller arveoppgjør, avklar med aktuelle parter om de trenger en særskilt verdivurdering."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er prisantydningen på en usolgt bolig et godt sammenligningsgrunnlag?",
+        "answer": "Ikke alene. Den sier hva selger forsøker å oppnå, ikke hva en kjøper faktisk har betalt."
+      },
+      {
+        "question": "Hvordan bruker jeg eldre salg fra samme blokk?",
+        "answer": "Sjekk hva som har endret seg i markedet og bygget siden salget. Hvis felleskostnader eller standard er endret, dokumenter det før du sammenligner."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/kjop-og-salg-av-bolig/sjekkliste-for-du-kjoper-bolig/"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "boligfoto-som-viser-reell-standard-norge",
+    "title": "Ta boligbilder som viser rom, lys og faktisk standard",
+    "metaTitle": "Boligbilder i Norge: fra første bilde til planløsning",
+    "description": "Lag en troverdig bildeserie som viser både solforhold, romflyt og typiske norske kvaliteter som bod, entré eller uteplass.",
+    "keywords": [
+      "boligfoto med mobil",
+      "bilder til boligannonse",
+      "boligens planløsning"
+    ],
+    "intro": "Om utsikten er flott fra balkongen men ikke fra sofaen, bør serien vise forskjellen. Gode boligbilder lar interessenten forstå hvor fotografen står, også når ingen er der for å forklare.",
+    "sections": [
+      {
+        "title": "Planlegg opptak i riktig vær og lys",
+        "paragraphs": [
+          "Ta et rolig hovedbilde når rommet faktisk har brukbart dagslys. Vis vinteradkomst, utekrok eller bod dersom de har reell betydning. Bruk normalt perspektiv og hold vertikale linjer rette."
+        ],
+        "subsections": [
+          {
+            "title": "Gjør små rom forståelige",
+            "paragraphs": [
+              "Stå i døråpningen og vis hvordan skap, vaskemaskin eller seng får plass. To bilder som forklarer et gjennomgangsrom er bedre enn en bred vinkel som får rommet til å se firkantet ut."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Vær presis om hva bildet viser",
+        "paragraphs": [
+          "Skjul påloggingsdetaljer, brev og identifiserbare private bilder. Merk felles takterrasse som felles; ikke presenter styling eller digital innredning som eksisterende inventar. Vis gjerne ett bilde som gjør et dokumentert forhold lettere å forstå."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bør jeg bruke et sommerbilde midt på vinteren?",
+        "answer": "Du kan vise det som et tydelig merket sesongbilde. Kombiner med nyere bilder hvis adkomst og solforhold er viktige ved visningen."
+      },
+      {
+        "question": "Trenger boligen både en plan og mange bilder?",
+        "answer": "En lesbar plantegning forklarer sammenhengene. Bruk bildene til å vise dagslys, standard og detaljer som plantegningen ikke kan vise."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "kjope-bolig-i-utlandet-fra-norge",
+    "title": "Kjøpe bolig i utlandet fra Norge: regn i to valutaer",
+    "metaTitle": "Boligkjøp fra Norge: lokal registrering og kostnad i NOK",
+    "description": "Sett en valutabuffer, sammenlign lokale kjøpskostnader og bruk en uavhengig rådgiver før du betaler for eiendom i utlandet.",
+    "keywords": [
+      "kjøpe bolig i utlandet fra Norge",
+      "budsjett i NOK",
+      "valutarisiko ved boligkjøp"
+    ],
+    "intro": "En familie som budsjetterer i norske kroner, men skal gjøre opp i en annen valuta, må følge to tall samtidig. Et overtakelsesbeløp som var godt innenfor rammen på visningsdagen kan bli dyrere når kursen endrer seg.",
+    "sections": [
+      {
+        "title": "Hold den norske finansieringen adskilt fra anskaffelsen",
+        "paragraphs": [
+          "Be banken bekrefte hvilke sikkerheter den godtar og når midlene kan utbetales. Regn med mulig valutapåslag, lokale avgifter, fremtidig vedlikehold og forsikring. Sett av en separat reserve fremfor å bruke den som budrom."
+        ],
+        "subsections": [
+          {
+            "title": "Bruk lokal definisjon av eierskap",
+            "paragraphs": [
+              "Norske begreper som skjøte og tinglysing gir ikke i seg selv svar i et annet land. La en uavhengig lokal rådgiver kontrollere registrert eier, heftelser og muligheten for utleie eller nødvendige tillatelser."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Avklar reservasjon og oppgjør før du overfører",
+        "paragraphs": [
+          "Få mottaker, kontraktsvilkår og eventuelt refusjonsgrunnlag forklart skriftlig. Undersøk også hvordan norsk rapportering kan bli påvirket, med kvalifisert rådgivning når du er usikker."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bør jeg sammenligne utenlandske annonser i NOK?",
+        "answer": "Ja som sorteringshjelp, men behold pris og kostnader i avtalens valuta. Bruk bankens reelle omregning og gebyrer i betalingsbudsjettet."
+      },
+      {
+        "question": "Holder det å kjenne til en norsk eiendomsprosess?",
+        "answer": "Nei. Bruk norsk erfaring til å stille spørsmål, ikke som bevis på rettigheter eller dokumentenes virkning i et annet land."
+      }
+    ],
+    "related": [
+      4,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.kartverket.no/eiendom/dokumentavgift-og-gebyr/dokumentavgift-ved-overforing-av-fast-eigedom"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "finne-kollektiv-med-lavere-totalpris",
+    "title": "Finne kollektiv i Norge: sjekk totalpris og hvem som hefter",
+    "metaTitle": "Kollektiv eller hybel: leie, strøm og kontraktsansvar",
+    "description": "Vurder et norsk kollektiv etter romkostnad, strøm, reisevei og ansvar i kontrakten, ikke bare den annonserte husleien.",
+    "keywords": [
+      "finne kollektiv Norge",
+      "leie rom i kollektiv",
+      "solidarisk ansvar leiekontrakt"
+    ],
+    "intro": "Et rom på Laksevåg og et rom nær universitetet kan ha svært ulik reisetid, strømregning og kontrakt. Se på hverdagen din før du velger det laveste annonsebeløpet.",
+    "sections": [
+      {
+        "title": "Gjør valgene sammenlignbare",
+        "paragraphs": [
+          "Skriv opp husleie, forventede tillegg, kollektivtransport og beløpet du må ha tilgjengelig første måned. Spør om utgiftene varierer med vinteroppvarming eller antall beboere."
+        ],
+        "subsections": [
+          {
+            "title": "Se hvem som faktisk står på kontrakten",
+            "paragraphs": [
+              "Et eget rom med egen kontrakt og leie av en hel bolig sammen er forskjellige avtaler. Kontroller særlig om en felles kontrakt sier at du kan bli ansvarlig for en annens ubetalte leie."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Test bofellesskapet under visning",
+        "paragraphs": [
+          "Snakk om ro på kveldstid, renhold, oppbevaring og hva som skjer hvis en person vil flytte. Få skriftlig svar på egne plikter og bruk riktig depositumsløsning ved avtale."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hva bør jeg spørre om før jeg erstatter en som flytter ut?",
+        "answer": "Avklar om det skrives ny kontrakt, hvordan tidligere depositum håndteres, og hva som er eksisterende slitasje."
+      },
+      {
+        "question": "Er en felles strømregning et problem?",
+        "answer": "Ikke nødvendigvis. Be om en tydelig fordelingsregel og hvordan du får innsyn i faktiske utgifter."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      14
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/husleie/sjekkliste-husleie/",
+      "https://www.forbrukerradet.no/forside/bolig/husleie/depositum/"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "sesongleie-eller-kortopphold-norge",
+    "title": "Sesongleie eller kortopphold i Norge: sammenlign hele oppholdet",
+    "metaTitle": "Norsk sesongleie og kortopphold: pris, periode og vilkår",
+    "description": "Se forskjellen mellom et sesongopphold og et kort privat opphold, og vurder kostnad, avbestilling og praktisk ansvar før du avtaler.",
+    "keywords": [
+      "sesongleie Norge",
+      "kortopphold mellom privatpersoner",
+      "leie hytte vinteren"
+    ],
+    "intro": "En vinterleie nær Hafjell kan ha samme døgnpris på papiret som noen helger, men andre krav til strøm, snømåking og disponering. Bruk samme tidsrom i regnestykket før du sammenligner.",
+    "sections": [
+      {
+        "title": "Skill mellom tilgjengelighet og prismodell",
+        "paragraphs": [
+          "En sesongannonse skal gjøre det klart hvilke uker eller måneder boenheten kan brukes. I et kortopphold trenger du ankomsttid, hva som følger med, sluttvask og eventuelle ekstrakostnader for den konkrete bestillingen."
+        ],
+        "subsections": [
+          {
+            "title": "Prøv å regne på et endret opphold",
+            "paragraphs": [
+              "Sjekk hva som skjer hvis du må flytte avreisedagen, eller hvis kupert vinteradkomst gjør det vanskelig å komme fram. Be om skriftlige avbestillings- og betalingsvilkår før du bekrefter."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kontroller avtalen bak kategorien",
+        "paragraphs": [
+          "PGI Estate International bruker kategoriene til å hjelpe søket. En kategori avgjør ikke hvilke norske regler som gjelder. Avklar om eierformen eller avtaler begrenser utleie, og undersøk gjeldende regler for det konkrete oppholdet."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hva sammenligner jeg for en hel sesong?",
+        "answer": "Spør om samlet leie, strøm, kostnader til praktisk drift og hva som skjer hvis oppholdet avbrytes. Ta med disse beløpene i samme oversikt."
+      },
+      {
+        "question": "Er kortopphold automatisk uten avtale?",
+        "answer": "Nei. Be om en skriftlig bekreftelse med pris, datoer, avbestilling og begge parters praktiske ansvar."
+      }
+    ],
+    "related": [
+      2,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": []
+  },
+  {
+    "id": 9,
+    "slug": "finne-bolig-direkte-uten-megler-norge",
+    "title": "Finne bolig direkte fra eier: tryggere søk uten mellomledd",
+    "metaTitle": "Bolig direkte fra privat utleier eller selger i Norge",
+    "description": "Avgrens søket, sjekk råderett og gå gjennom skriftlige vilkår før du sender dokumenter eller betaler en privat annonsør.",
+    "keywords": [
+      "finne bolig direkte fra eier",
+      "privat utleier Norge",
+      "kontroll av boligannonse"
+    ],
+    "intro": "Direkte kontakt er nyttig når du får raske, etterprøvbare svar. Men et bilde av nøklene viser ikke at avsender kan leie ut boligen. Bruk den første samtalen til å få verifiserbare opplysninger.",
+    "sections": [
+      {
+        "title": "Filtrer etter det du ikke kan forhandle bort",
+        "paragraphs": [
+          "Skille mellom boligkjøp og leie, fastsett pendlingsramme, og marker krav til tilgjengelighet eller innflyttingsdato. Når du tar kontakt, spør målrettet om det som faktisk mangler i annonsen."
+        ],
+        "subsections": [
+          {
+            "title": "Kontroller hvem du inngår avtale med",
+            "paragraphs": [
+              "Be om dokumentasjon på at avtaleparten kan selge eller leie ut. Avtal visning, sjekk at beliggenhet og bolig stemmer, og hold betalingsdialogen skriftlig."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hold dokumentflyten ryddig",
+        "paragraphs": [
+          "I et vanlig leieforhold skal avtalt depositum ikke betales til en privat konto. Hvis noen ber om penger eller sensitive dokumenter før grunnleggende opplysninger er bekreftet, utsett beslutningen og verifiser kontakten på en annen måte."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er legitimasjon det første jeg bør sende?",
+        "answer": "Nei. Bekreft adressen og hvem du avtaler med før du deler mer enn nødvendige kontaktopplysninger."
+      },
+      {
+        "question": "Kan jeg ha med en annen på visning?",
+        "answer": "Avtal det på forhånd. En ekstra person kan ha bedre tid til å se tekniske forhold eller sikre at dere får svar på spørsmålene."
+      }
+    ],
+    "related": [
+      7,
+      10,
+      14
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/husleie/sjekkliste-husleie/"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "sikkert-boligoppgjor-norge",
+    "title": "Slik reduserer du risikoen i et norsk boligoppgjør",
+    "metaTitle": "Trygt eierskifte i Norge: heftelser, oppgjør og overtakelse",
+    "description": "Kontroller salgsdokumenter og betalingsmottaker gjennom uavhengige kanaler, og dokumenter overtakelse og eventuelle restarbeider.",
+    "keywords": [
+      "sikkert boligoppgjør",
+      "kontrollere heftelser",
+      "boligens overtakelsesprotokoll"
+    ],
+    "intro": "Når en person sender deg nye betalingsinstrukser samme dag som oppgjøret, bør du ikke bruke den personens eget telefonnummer til å kontrollere dem. Sett en fast kontaktvei før dere kommer så langt.",
+    "sections": [
+      {
+        "title": "Sjekk eiendommen i riktige dokumenter",
+        "paragraphs": [
+          "For fast eiendom, bruk grunnboksopplysninger og hjelp fra oppgjørsansvarlig til å avklare heftelser. Skill dette fra dokumentasjon som sier noe om boligens tekniske tilstand eller hva som er godkjent."
+        ],
+        "subsections": [
+          {
+            "title": "Velg en trygg måte å avklare betaling på",
+            "paragraphs": [
+              "Bruk telefonnummer du har kontrollert separat. Ingen ny instruks om kontonummer bør utløse en betaling før den er bekreftet. Avklar beløp, tidspunkt og forbehold skriftlig."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Se etter avvik sammen før overtakelsen avsluttes",
+        "paragraphs": [
+          "Gå rommene gjennom og noter mangler, målerstand og nøkler i protokollen. Ikke signer en standardtekst som sier at alt er i orden hvis du mener noe står igjen, uten at det først er forklart og dokumentert."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Er en tilstandsrapport det samme som en grunnboksutskrift?",
+        "answer": "Nei. Den ene handler om teknisk tilstand, den andre om registrerte forhold knyttet til eiendommen."
+      },
+      {
+        "question": "Hva gjør jeg hvis det er uenighet ved overtakelse?",
+        "answer": "Dokumenter det konkret og kontakt oppgjørsansvarlig eller relevant rådgiver før partene improviserer med penger eller signering."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/kjop-og-salg-av-bolig/sjekkliste-for-du-kjoper-bolig/",
+      "https://www.kartverket.no/eiendom/dokumentavgift-og-gebyr/dokumentavgift-ved-overforing-av-fast-eigedom",
+      "https://www.forbrukerradet.no/forside/bolig/kjop-og-salg-av-bolig/mangler-brukt/"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "selge-virksomhet-inventar-og-avtaler-norge",
+    "title": "Selge en virksomhet i Norge: avgrens hva kjøperen overtar",
+    "metaTitle": "Virksomhetssalg: ansatte, leieavtale, inventar og varemerke",
+    "description": "Forbered et norsk virksomhetssalg med oversikt over selskapsform, utstyr, lokaler, avtaler og forhold som må undersøkes om ansatte.",
+    "keywords": [
+      "selge virksomhet Norge",
+      "virksomhetsoverdragelse",
+      "salgsannonse for bedrift"
+    ],
+    "intro": "Ved salg av en sykkelbutikk kan kjøperen være like opptatt av verkstedplassen og leverandøravtalene som av varelageret. Skriv presist hva som følger med før dere diskuterer pris som om alt er avklart.",
+    "sections": [
+      {
+        "title": "Lag én oversikt med fire tydelige grupper",
+        "paragraphs": [
+          "List lokaler, utstyr og varelager, immaterielle verdier og andre avtaler. Marker hva virksomheten eier, hva den leaser og hva som krever samtykke. Oppgi hvilken virksomhet eller hvilke eiendeler salget faktisk gjelder."
+        ],
+        "subsections": [
+          {
+            "title": "Avklar ansatte tidlig med faglig hjelp",
+            "paragraphs": [
+              "Altinn beskriver særregler ved virksomhetsoverdragelse. Bruk oppdatert rådgivning til å avklare om reglene gjelder, hvilke opplysninger partene må gi og når medvirkning må skje. Ikke del personopplysninger i en åpen annonse."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Skriv en annonse som åpner for kontroll",
+        "paragraphs": [
+          "Beskriv bransje, driftssted og salgsobjekt på et overordnet nivå. Presenter relevante regnskapstall med dato og kilde. Fortell hvilke avklaringer som gjenstår rundt kontrakt eller næringslokale."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Inngår alltid gårdeierens samtykke automatisk i et salg?",
+        "answer": "Nei. Sjekk leiekontrakten og om ny virksomhet eller leietaker krever særskilt godkjenning."
+      },
+      {
+        "question": "Hva skal jeg gjøre hvis kjøper bare vil ha inventaret?",
+        "answer": "Lag en tydelig inventarliste, kontroller eierskap og heftelser, og få rådgivning om avtaler, ansatte og skattebehandling der det kan berøres."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://info.altinn.no/starte-og-drive/arbeidsforhold/opphor-av-arbeidsforhold/virksomhetsoverdragelse/"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "finne-naeringslokale-norge",
+    "title": "Velg næringslokale etter drift, bruk og samlet kostnad",
+    "metaTitle": "Næringslokale i Norge: bruksendring, leiekostnad og krav",
+    "description": "Undersøk et norsk næringslokale ved å kontrollere godkjent bruk, ventilasjon, varelevering og ansvar for ombygging.",
+    "keywords": [
+      "finne næringslokale",
+      "bruksendring lokale",
+      "leie butikklokale"
+    ],
+    "intro": "Et lager i Drammen kan være billig å leie, men ubrukelig dersom leveranser krever en bil som ikke kommer inn. En kort funksjonstest under visningen kan spare en lang diskusjon om kontrakten.",
+    "sections": [
+      {
+        "title": "Gå opp en faktisk arbeidsdag",
+        "paragraphs": [
+          "Start med varelevering, adkomst for ansatte og kunder, skiltplass og ventilasjon. Noter hva som er synlig og hva utleier fortsatt må dokumentere. For eksempel er god gulvplass ikke det samme som egnet ventilasjon for servering."
+        ],
+        "subsections": [
+          {
+            "title": "Kontroller godkjent bruk hos kommunen",
+            "paragraphs": [
+              "Direktoratet for byggkvalitet forklarer når annen bruk kan være søknadspliktig. Be kommunen avklare dagens godkjenning og hva planlagt drift innebærer, før du bestiller ombygging eller forplikter deg til åpning."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Les leiekontrakten med alle kostnader på bordet",
+        "paragraphs": [
+          "Lag en samlet plan for grunnleie, felleskostnader, vedlikehold, indeksregulering og tilbakeføring ved utflytting. Få avklart hvem som har ansvar hvis tekniske arbeider eller tillatelser blir forsinket."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg åpne virksomheten så snart leieavtalen er signert?",
+        "answer": "Ikke gå ut fra det. Kontroller godkjent bruk og de tillatelsene som gjelder for virksomheten din først."
+      },
+      {
+        "question": "Hva bør jeg be om når andelen felleskostnader er uklar?",
+        "answer": "Be om siste faktiske avregning, beregningsgrunnlag og hva budsjettet for neste periode dekker."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.dibk.no/bygge-eller-endre/arbeid-pa-eksisterende-bygg/bruksendring"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "faa-flere-reelle-boliginteressenter-norge",
+    "title": "Få flere reelle kjøpere fra visning til bud",
+    "metaTitle": "Fra boliginteresse til bud: gjør neste steg enklere",
+    "description": "Øk kvaliteten på henvendelser og visninger ved å avklare faktiske kjøpshindre før du bruker tid på flere klikk.",
+    "keywords": [
+      "flere boliginteressenter",
+      "fra visning til bud",
+      "forberede visning"
+    ],
+    "intro": "Når åtte personer har bedt om salgsoppgaven, men ingen har meldt seg på visning, er det ikke sikkert du trenger en ny annonse. Du trenger å se hva personer ikke fikk svar på etter at de klikket.",
+    "sections": [
+      {
+        "title": "Fjern usikkerhet der den faktisk oppstår",
+        "paragraphs": [
+          "Lag en liste over gjentatte spørsmål om felleskostnader, våtrom, oppgraderinger eller parkering. Legg svar med dokumentasjon lett tilgjengelig, så hver interessent får samme opplysninger."
+        ],
+        "subsections": [
+          {
+            "title": "Bruk visningstiden til å vise funksjon",
+            "paragraphs": [
+              "La besøkende sjekke adkomst og oppbevaring, og gi dem rom til å gå gjennom dokumentene. Avtal et alternativ hvis den første visningen kolliderer med vanlig arbeidsreise eller et annet lokalt tidspunkt."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Se på overgangen mellom trinnene",
+        "paragraphs": [
+          "Mål henvendelser, gjennomførte visninger og reelle bud hver for seg. Hvis mange kommer men ikke legger inn bud, undersøk hvilke fakta, prisforventninger eller vilkår som stopper dem. Det er ikke samme problem som lav synlighet i søket."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bør jeg endre alle deler av annonsen når ingen byr?",
+        "answer": "Ikke før du vet hvor hindringen ligger. Start med det vanligste ubesvarte spørsmålet, og se om flere går videre etter visning."
+      },
+      {
+        "question": "Hvordan følger jeg opp uten å mase?",
+        "answer": "Svar konkret på forespørsler og send avtalte dokumenter. La kunden selv avgjøre om neste steg er aktuelt."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5
+    ],
+    "cta": {
+      "label": "Opprett en eiendomsannonse",
+      "target": "publish"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "finne-bolig-i-norge-fra-utlandet",
+    "title": "Søke bolig i Norge fra utlandet: gjør flyttingen praktisk mulig",
+    "metaTitle": "Bolig i Norge fra utlandet: områdevalg, visning og avtale",
+    "description": "Vurder pendleruter, digitale visninger og dokumentasjon før du binder deg til en bolig du ennå ikke har kunnet besøke.",
+    "keywords": [
+      "søke bolig i Norge fra utlandet",
+      "digital boligvisning Norge",
+      "finne hybel før flytting"
+    ],
+    "intro": "Skal du jobbe tidlig i Bergen, må du vite hvordan du kommer frem før den vanlige rushtiden. En bydel som ser nær ut på kartet kan ligge på den andre siden av en krevende kollektivforbindelse.",
+    "sections": [
+      {
+        "title": "Bruk lokale søkeord og en realistisk reisetid",
+        "paragraphs": [
+          "Skille mellom kollektiv, hybel og selvstendig leilighet. Sjekk faktisk reise til arbeid eller studier på et relevant tidspunkt, og vurder om oppvarming og kollektivkostnader endrer hvilke områder som passer."
+        ],
+        "subsections": [
+          {
+            "title": "Be om en digital visning som kan kontrolleres",
+            "paragraphs": [
+              "Be annonsøren gå fra inngangen og vise postkasse, rom og relevante fellesarealer i sanntid. Spør om oppvarming, bod og overtakelsesdato. En direktesending erstatter ikke selvstendig kontroll av eier eller leierett."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Så snart kontrakten er konkret, sjekk depositum og reserveplan",
+        "paragraphs": [
+          "Les avtalen med en som forstår språket, og bekreft hvem som har rett til å leie ut. Ved ordinær norsk husleie, avtal depositumskonto hvis depositum kreves. Velg eventuelt en midlertidig løsning ved uklarhet."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg sammenligne leier fra ulike byer bare på romprisen?",
+        "answer": "Ikke uten å sammenligne strøm, transport, møbler og hvilken periode prisen gjelder. Start med forventet månedskostnad."
+      },
+      {
+        "question": "Hva kan jeg gjøre hvis annonsøren ikke vil vise boligen direkte?",
+        "answer": "Be om en annen kontrollbar visning eller en kjent kontakt på stedet. Ikke erstatt visning med et forhastet forskudd."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      9
+    ],
+    "cta": {
+      "label": "Utforsk eiendomsannonsene",
+      "target": "browse"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": [
+      "https://www.forbrukerradet.no/forside/bolig/husleie/sjekkliste-husleie/",
+      "https://www.forbrukerradet.no/forside/bolig/husleie/depositum/"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "gjore-boligannonse-mer-synlig-norge",
+    "title": "Gjør boligannonsen synlig i den riktige norske boligsøkingen",
+    "metaTitle": "Bedre synlighet i boligsøk: riktige filtre, tekst og bilde",
+    "description": "Forbedre oppdagelsen i søk med riktig kommune, eierform, kategori, hovedbilde og små endringer som du kan måle.",
+    "keywords": [
+      "synlig boligannonse",
+      "bedre treff i boligsøk",
+      "filtrere eiendomsannonser"
+    ],
+    "intro": "Dersom et kontor i nærheten av Oslo havner i kategorien bolig til leie, hjelper det lite om tekst eller hovedbilde er pent. Leseren må kunne finne annonsen før den kan vurderes.",
+    "sections": [
+      {
+        "title": "Test sorteringen som en vanlig bruker",
+        "paragraphs": [
+          "Søk etter eiendomstypen, velg riktig kommune og sett en realistisk prisgrense. Kontroller at annonsefeltene beskriver eierform, pris og bruk slik at annonsen ikke faller utenfor relevante filter."
+        ],
+        "subsections": [
+          {
+            "title": "Velg tittel og bilde som bekrefter treffet",
+            "paragraphs": [
+              "Skriv konkret, for eksempel hva slags bolig det er og hvilken egenskap som kan verifiseres. Velg et bilde som hører til boligen, og unngå søkeord for områder den ikke ligger i."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Følg tallene på det første trinnet",
+        "paragraphs": [
+          "Endre én ting av gangen og noter datoen. Se på visninger i liste og klikk når tallene finnes, ikke bare antall meldinger. Sammenlign publiseringsalternativene etter at grunnopplysningene er riktige."
+        ],
+        "subsections": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan jeg forbedre synlighet uten en betalt fremheving?",
+        "answer": "Ja. Feil kategori, utydelig pris og dårlig hovedbilde kan utbedres først. Ingen fremheving kan love salg eller riktig treff alene."
+      },
+      {
+        "question": "Er flere klikk det samme som flere kvalifiserte kjøpere?",
+        "answer": "Nei. Klikk måler tidlig interesse. Visning og bud viser hvordan interesserte vurderer boligen i neste trinn."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Se publiseringsalternativene",
+      "target": "pricing"
+    },
+    "faqHeading": "Ofte stilte spørsmål",
+    "sourcesHeading": "Offentlige kilder",
+    "sources": []
+  }
+]
