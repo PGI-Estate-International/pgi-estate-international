@@ -1,0 +1,11 @@
+# PGI Estate International: guides par marché
+Les fichiers content/editorial/articles-LL-CC.json sont les éditions propres au pays. Chaque édition reprend quinze intentions de recherche stables; l'approche, les exemples, les formulations et les sources sont propres au marché. Une traduction littérale n'est pas une nouvelle édition.
+## Publication contrôlée
+1. Relever le déploiement Cloudflare actif et en conserver, dans un espace privé, les octets et le SHA-256. Ne pas versionner le Worker de production, ses liaisons ni ses options privées.
+2. Valider le lot éditorial avec apply-editorial sur sa base de référence vérifiée. Le résultat de cette compilation n'est pas à déployer sur une production plus récente.
+3. Étendre uniquement les données éditoriales du fichier **actif exporté** avec extend-editorial; le script exige l'empreinte actuelle et refuse d'altérer une édition déjà en ligne. Maintenir les dates de publication, les URL de référence et les liens réciproques. Une modification éditoriale d'une édition existante doit être examinée séparément.
+4. Exécuter test-market-editions et qa-release sur la totalité des éditions prévues. qa-indexnow couvre l'inscription des nouveaux chemins et le traitement d'une limitation du service, hors réseau.
+5. Avant de mettre en circulation un candidat, comparer son code et ses liaisons sans valeurs de secrets. Si une version éditée ailleurs est arrivée, rebaser sur la vraie base ou différer; ne jamais écraser cette version. Après publication, contrôler les pages, les liens d'Avantages, le sitemap et le tag de mesure sur des exemples publics.
+## Mesure et indexation
+Conserver la propriété GA4 existante et le consentement avant collecte. La route canonique fixe le marché éditorial. « Publier en toute simplicité » est un seul événement navigation_click avec action publish_help, pas un deuxième événement. Les achats ne sont pas simulés: l'activation des encaissements n'entre pas dans cette intervention.
+Le sitemap rend les guides disponibles aux robots. Présence dans le sitemap, réception IndexNow et indexation par un moteur sont trois états différents. Utiliser uniquement le mécanisme IndexNow existant et respecter son délai de reprise.
