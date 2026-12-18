@@ -70,10 +70,11 @@ for(const l of 'bg ca cs da de el en es et fi fr ga he hr hu is it lb lt lv mt n
  assert.deepEqual(b.guides.filter(x=>a.guides.some(r=>r.url===x.url)),a.guides,l+' published directory');
  assert.deepEqual({...b,guides:[]},{...a,guides:[]},l+' directory, unchanged elsewhere');
  const ad=new URL(a.guides[8].url).pathname, old=(await body(base,ad)), now=(await body(worker,ad));
+ guidePages[l]={route:ad,text:now.text,filtered:new Map()};
  parity(old,now,ad);
- assert.deepEqual(match(normalize(now.text),/href="([^"]+)"/g).filter(p=>!expected.has(p)),match(normalize(old.text),/href="([^"]+)"/g),l+' old benefits links exactly preserved in sequence');
+ assert.deepEqual(match(normalize(now.text.replace(/<nav class="pgi-guide-actions pgi-guide-market-selector"[\s\S]*?<\/nav>/g,'')),/href="([^"]+)"/g).filter(p=>!expected.has(p)),match(normalize(old.text),/href="([^"]+)"/g),l+' old benefits links exactly preserved in sequence');
  assert.equal(match(now.text,/class="pgi-guide-article">(<h1>.*?<\/h1>)/g)[0],match(old.text,/class="pgi-guide-article">(<h1>.*?<\/h1>)/g)[0]);
- guidePages[l]=now.text;
+
 }
 const bodyClient=await body(worker,'/_pgi-analytics/client.js');
 const bodyCollector=await body(worker,'/_pgi-analytics/collector.js');
@@ -100,7 +101,9 @@ function simulate(source,item,choice,pathname,opts={}){
 const firsts=new Set();
 for(const [route,item] of expected){
  assert.ok(newSitemap.includes(origin+route));
- assert.ok(guidePages[item.l].includes('href="'+route+'"'));
+ const gLocale=guidePages[item.l], mq=item.market?"?country="+item.market:"";
+ if(!gLocale.filtered.has(mq))gLocale.filtered.set(mq,(await body(worker,gLocale.route+mq)).text);
+ assert.ok(gLocale.filtered.get(mq).includes('href="'+route+'"'));
  const r=await body(worker,route);
  assert.equal(r.status,200);
  assert.equal(r.headers.get('content-language'),item.tag);
@@ -121,6 +124,15 @@ for(const [route,item] of expected){
  assert.equal(config[2].allow_google_signals,false);assert.equal(config[2].allow_ad_personalization_signals,false);
  const ev=g.w.dataLayer.filter(x=>x[0]==='event');assert.equal(ev.length,1);assert.equal(ev[0][1],'page_view');assert.equal(ev[0][2].market_country,item.market);assert.equal(ev[0][2].site_language,item.l);assert.equal(ev[0][2].guide_topic,item.a.id+17);
  assert.doesNotMatch(JSON.stringify(ev),/example\.invalid|123456789|secret|phone_number|local-test/);
+ if(a.config.publishGuidePaths){
+   const dest=a.config.publishGuidePaths.find(p=>p.startsWith('/'+item.l+'/guides/'));
+   assert.ok(dest && b.config.publishGuidePaths.includes(dest));
+   assert.ok(g.w.pgiCollect({...g.event,name:'navigation_click',data:{...g.event.data,action:'publish_help',target_route:dest}}));
+   const click=g.w.dataLayer.filter(x=>x[0]==='event').at(-1);
+   assert.equal(click[1],'navigation_click');assert.equal(click[2].action,'publish_help');assert.equal(click[2].target_route,dest);
+   assert.equal(g.scripts.length,1);
+ }
+
  g.revoke();assert.equal(g.w['ga-disable-'+id],true);assert.equal(g.w.pgiCollect(g.event),false);assert.equal(g.scripts.length,1);
 }
 const marketGroupsMap=new Map();
@@ -131,19 +143,25 @@ for(const meta of expected.values()){
 }
 let groupedLocales=0, marketSelections=0;
 for(const [l,markets] of marketGroupsMap){
- if(!guidePages[l].includes('class="pgi-guide-market"'))continue;
  groupedLocales++;
- const benefit=new URL(JSON.parse((await body(worker,'/agent/locales/'+l+'.json')).text).guides[8].url).pathname;
+ const benefit=guidePages[l].route;
  for(const country of markets){
    const filtered=await body(worker,benefit+'?country='+country);
    assert.equal(filtered.status,200);
-   const blocks=Array.from(filtered.text.matchAll(/<details class="pgi-guide-market"([^>]*)><summary class="outline">([^<]+)<\/summary>(.*?)<\/details>/g), m=>({flags:m[1],label:m[2],body:m[3]}));
-   assert.equal(blocks.length,markets.size);
-   assert.equal(blocks.filter(x=>x.flags.includes('open')).length,1);
-   const open=blocks.find(x=>x.flags.includes('open')), cPath='/'+l+'/guides/'+country.toLowerCase()+'/';
-   assert.equal(open.label,new Intl.DisplayNames([l],{type:'region'}).of(country));
-   assert.ok(match(open.body,/href="([^"]+)"/g).every(route=>route.startsWith(cPath)&&expected.has(route)));
+   const blocks=Array.from(filtered.text.matchAll(/<section class="pgi-guide-market" data-guide-market="([A-Z]{2})"[^>]*>(.*?)<\/section>/g), m=>({code:m[1],body:m[2]}));
+   assert.equal(blocks.length,1);
+   const current=blocks[0], cPath='/'+l+'/guides/'+country.toLowerCase()+'/';
+   assert.equal(current.code,country);
+   const regionalLinks=match(filtered.text,/href="(\/[a-z]{2}\/guides\/[a-z]{2}\/[a-z0-9-]+\/)"/g);
+   assert.equal(regionalLinks.length,15);
+   assert.ok(regionalLinks.every(route=>route.startsWith(cPath)&&expected.has(route)));
+   if(markets.size>1)assert.match(filtered.text,/pgi-guide-market-selector/);
    marketSelections++;
+ }
+ const other='FR'=== [...markets][0]?'US':'FR';
+ if(!markets.has(other)){
+   const absent=await body(worker,benefit+'?country='+other);
+   assert.doesNotMatch(absent.text,/data-guide-market="/,'no foreign fallbacks');
  }
 }
 console.log(JSON.stringify({candidate,unchangedRoutes:unchanged.length,unauthenticatedProtectedOrBlocked:privateRequests.length,oldMarketDirectoriesAndBenefits:30,priorSitemap:priorSitemap.length,newSitemap:newSitemap.length,newMarketRoutes:expected.size,exactConsentCollectorSuites:firsts.size,groupedLocales,marketSelections,mockNetworkCalls:network}));
