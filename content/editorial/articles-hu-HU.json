@@ -1,0 +1,905 @@
+[
+  {
+    "id": 1,
+    "slug": "ingatlan-eladas-kozvetito-nelkul",
+    "title": "Lakáseladás közvetítő nélkül Magyarországon",
+    "metaTitle": "Lakáseladás saját kézben: iratok és ajánlatok",
+    "description": "Készítse elő a tulajdoni és társasházi iratokat, a megtekintést és a vételi ajánlatok összehasonlítását.",
+    "keywords": [
+      "lakáseladás közvetítő nélkül",
+      "eladás tulajdonostól",
+      "lakáseladás dokumentumai"
+    ],
+    "intro": "Egy budapesti társasházi lakás eladásánál már az első érdeklődő megkérdezheti, hogy a tároló is a vételár része-e. Ezt a hirdetés előtt tisztázza, ne az alku végén.",
+    "sections": [
+      {
+        "title": "Egyeztesse az ingatlan adatait",
+        "paragraphs": [
+          "Nézze át az aktuális tulajdoni lapot, és tisztázza, pontosan mi tartozik a lakáshoz. Külön írja le a külön nyilvántartott vagy csak használatba adott tárolót és parkolót."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Adjon minden vevőjelöltnek azonos tájékoztatást",
+        "paragraphs": [
+          "Készítsen rövid jegyzetet a közös költségről, az ismert hibákról és a társasházi munkákról. Ne tegyen személyes adatot tartalmazó iratot a nyilvános hirdetésbe."
+        ],
+        "subsections": [
+          {
+            "title": "Az ajánlat feltételei is számítanak",
+            "paragraphs": [
+              "Az áron túl hasonlítsa össze a fizetés és a birtokbaadás ütemezését, valamint a finanszírozás feltételeit. Kérjen ügyvédi segítséget az elfogadás előtt."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kiírhatom a tárolót a lakás részeként?",
+        "answer": "Csak akkor, ha pontosan megjelöli, hogy tulajdon, használati jog vagy más megállapodás alapján tartozik hozzá."
+      },
+      {
+        "question": "Elég a szóbeli vételi szándék?",
+        "answer": "Nem érdemes erre alapozni a következő lépést. A feltételeket írásban egyeztesse, és nézesse át ügyvéddel."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Adjon fel eladási hirdetést",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 2,
+    "slug": "lakas-berbeadas-gyorsan",
+    "title": "Lakás bérbeadása: hogyan legyen kevesebb a felesleges kör?",
+    "metaTitle": "Lakáskiadás: díjak, megtekintés és átadás",
+    "description": "A pontos költségek, a berendezés és a költözés időpontja már a megtekintés előtt tisztázható.",
+    "keywords": [
+      "lakás bérbeadása",
+      "kiadó lakás hirdetés",
+      "bérbeadás költségek"
+    ],
+    "intro": "Egy debreceni lakásnál a bérlő gyakran még a megtekintés előtt tudni akarja, hogy a havi összeg a közös költséget is fedezi-e. Az alapadatokból összeállítható egy rövid, mindenkinek elküldhető tájékoztató.",
+    "sections": [
+      {
+        "title": "Egyértelmű összegek forintban",
+        "paragraphs": [
+          "Írja külön a bérleti díjat, a közös költséget, a fogyasztástól függő tételeket és az esetleges óvadékot. Ne ígérjen biztos rezsit, ha az elmúlt hónapok számai nem állnak rendelkezésre."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tervezze össze a szerződést és az átadást",
+        "paragraphs": [
+          "Azonos, indokolható feltételek szerint kezelje a jelentkezéseket. Csak a döntéshez szükséges adatot kérje, és csak ellenőrzött csatornán."
+        ],
+        "subsections": [
+          {
+            "title": "Készüljön rövid átadási jegyzőkönyvvel",
+            "paragraphs": [
+              "Írja fel a mérőállásokat és a kulcsok számát, és rögzítse a lakás állapotát. Legyen világos, kinél jelezhető a meghibásodás."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mi legyen a hirdetésben, ha még laknak benne?",
+        "answer": "A megtekintés módja és a valóban vállalható költözési időpont; az ott lakó személyes adata nem tartozik a hirdetésbe."
+      },
+      {
+        "question": "A közös költség azonos a rezsivel?",
+        "answer": "Nem. Jelezze, mit tartalmaz, és mely fogyasztások vagy szolgáltatások fizetendők külön."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Tegyen közzé kiadó lakást",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 3,
+    "slug": "ingatlanhirdetes-megirasa",
+    "title": "Hogyan írjon pontos ingatlanhirdetést magyar vevőknek?",
+    "metaTitle": "Ingatlanhirdetés: alapterület, állapot és ár",
+    "description": "Mutassa meg, mit jelent az alapterület, melyik költség mit fedez, és mikor nézhető meg az ingatlan.",
+    "keywords": [
+      "ingatlanhirdetés írása",
+      "lakáshirdetés szöveg",
+      "alapterület és erkély"
+    ],
+    "intro": "Egy szegedi lakás hirdetésében a „belváros, jó állapot” önmagában kevés. Írja oda, hogyan nyílnak a szobák, van-e lift, és a lakásból vagy csak a lépcsőházból lehet-e kijutni a teraszra.",
+    "sections": [
+      {
+        "title": "A cím után jöjjenek az ellenőrizhető részletek",
+        "paragraphs": [
+          "Adja meg a települést vagy kerületet, az ingatlan típusát és a dokumentumban szereplő alapterületet. A kültéri részeket és a kiegészítő helyiségeket külön tüntesse fel."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Tegye egyértelművé a vételárat",
+        "paragraphs": [
+          "A forintban feltüntetett ár mellett jelezze, ha a parkoló külön megvásárolható. A használati költségeket ne foglalja bele kimondatlanul a vételárba."
+        ],
+        "subsections": [
+          {
+            "title": "Különítse el a tényt és a tervet",
+            "paragraphs": [
+              "Ne nevezzen elkészült felújításnak egy javaslatot. Írja le, melyik munka történt meg, melyikről született döntés, és melyik csak lehetőség."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Szerepeljen a teljes cím a hirdetésben?",
+        "answer": "Nem feltétlenül. A környéket mutassa be pontosan, a házszámot vagy lakásszámot egyeztetett megtekintésnél is megadhatja."
+      },
+      {
+        "question": "Összeadhatom a teraszt és a lakás belső területét?",
+        "answer": "A könnyű összehasonlíthatóság érdekében adja meg külön a két értéket és a mérés alapját."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Készítse el az ingatlanhirdetést",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 4,
+    "slug": "lakas-arbecsles-magyarorszag",
+    "title": "Lakás árbecslése Magyarországon összehasonlítható adatokból",
+    "metaTitle": "Lakás árbecslése: kínálat és tényleges ügyletek",
+    "description": "Vesse össze a megfelelő környék, ingatlantípus és időszak árait, majd adjon reális forinttartományt.",
+    "keywords": [
+      "lakás árbecslése",
+      "négyzetméterár KSH",
+      "lakásár kerületenként"
+    ],
+    "intro": "A budapesti átlag segítségével követhető a trend, de az nem mondja meg egy újpesti, felújítandó lakás árát. Olyan viszonyítási pont kell, amelyet ugyanúgy mértek és hasonló időben értékesítettek vagy hirdettek meg.",
+    "sections": [
+      {
+        "title": "Használja megfelelően a KSH adatait",
+        "paragraphs": [
+          "Az Ingatlanadattár segít a települések és kerületek összevetésében. A kijelzett átlag nem helyettesíti a konkrét lakás állapotának és környezetének ismeretét."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Külön sor az eltéréseknek",
+        "paragraphs": [
+          "Az ártól függetlenül rögzítse az épülettípust, emeletet, liftet, állapotot és a parkolót. A kínálati árat ne keverje össze a tényleges szerződéses árral."
+        ],
+        "subsections": [
+          {
+            "title": "Adjon meg sávot és ellenőrzési dátumot",
+            "paragraphs": [
+              "Mutassa meg, mennyit változik a becslés egy kiugró összehasonlítás nélkül. Kevés adat esetén inkább vállalja a bizonytalanságot, mintsem indokolatlanul pontos árat adjon."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A négyzetméterár minden esetben összevethető?",
+        "answer": "Nem. Először ellenőrizze, milyen területet vettek alapul, és mit tartalmaz az ár."
+      },
+      {
+        "question": "Mikor kérjek külön értékbecslést?",
+        "answer": "Ha a lakás állapota vagy jogi helyzete eltér a környék kínálatától, vagy ha nincs elég összehasonlítható adat."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Hasonlítsa össze a magyarországi lakásokat",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ksh.hu/s/ingatlanadattar/"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 5,
+    "slug": "lakasfoto-keszitese-hirdeteshez",
+    "title": "Lakásfotó készítése: mutassa be a valódi alaprajzot",
+    "metaTitle": "Lakásfotózás hirdetéshez: fény, helyiségek és részletek",
+    "description": "Érthető képsorral mutassa meg a lakás beosztását, állapotát és az ablakból látható kilátást.",
+    "keywords": [
+      "lakásfotó készítése",
+      "ingatlanfotók hirdetéshez",
+      "lakás fotózása"
+    ],
+    "intro": "Egy balatoni panoráma jól mutat első képként, de nem segít megérteni, hogyan nyílik a háló. Készítsen olyan sorrendet, amelyet a néző egy valódi bejárásként tud követni.",
+    "sections": [
+      {
+        "title": "A bejárást kövesse a képek sorrendje",
+        "paragraphs": [
+          "Mutassa meg a nappalit és a szomszédos helyiségek kapcsolatát. Ne használjon olyan nagy látószöget, amely látványosan megnyújtja a keskeny teret."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Legyen világos, honnan készültek a képek",
+        "paragraphs": [
+          "A saját erkélyből látott panorámát és az utcáról készített környékfotót ne jelölje ugyanúgy. A társasházi közös teret csak mint ilyet mutassa be."
+        ],
+        "subsections": [
+          {
+            "title": "Távolítsa el a személyes adatokat a képről",
+            "paragraphs": [
+              "Tegye el a névvel ellátott leveleket és a családi képeket. Ne retusáljon ki olyan elemet vagy hibát, amelyet a vevő a helyszínen megtapasztalna."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kell külön fotó a fürdőszobáról?",
+        "answer": "Igen, ha segít megítélni az elrendezést és az állapotot. Kerülje a tükörben látszó személyeket."
+      },
+      {
+        "question": "Beletehetek egy utcafotót a képsorba?",
+        "answer": "Igen, ha egyértelműen a környéket mutatja, és jogosult a kép felhasználására."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Készítse elő a képeket a hirdetéshez",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 6,
+    "slug": "ingatlanvasarlas-magyarorszagon-kulfoldrol",
+    "title": "Ingatlanvásárlás Magyarországon külföldről",
+    "metaTitle": "Magyarországi ingatlanvétel távolról: ár és ellenőrzés",
+    "description": "Ellenőrizze az ingatlan nyilvántartási adatait, a teljes forintköltséget és a megtekintés lehetőségeit.",
+    "keywords": [
+      "ingatlanvásárlás Magyarországon",
+      "lakásvétel külföldről",
+      "magyar lakás költségei"
+    ],
+    "intro": "Ha külföldről Győrben és Budapesten is néz lakást, a várostól függetlenül először mindig tisztázza, mit tartalmaz a hirdetett vételár. A szép fotók nem adnak választ a teherre, a hozzá tartozó garázsra vagy az átadásra.",
+    "sections": [
+      {
+        "title": "Azonosítsa az ingatlant és az aláíró felet",
+        "paragraphs": [
+          "Egyeztesse a címet és a nyilvántartási adatokat. Kérjen magyar ügyvédi ellenőrzést a tulajdonos szerepéről, a terhekről és az Ön helyzetére alkalmazandó feltételekről."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "A vételárat és a várható költségeket forintban tervezze",
+        "paragraphs": [
+          "Külön kezelje a járulékos ügyleti tételeket, a felújítást és az üzemeltetést. Az átváltás becslése nem azonos a tényleges váltási összeggel."
+        ],
+        "subsections": [
+          {
+            "title": "Ragaszkodjon ellenőrizhető bemutatáshoz",
+            "paragraphs": [
+              "Videóhívásban nézze meg a lépcsőházat és a lakás tényleges tájolását is. A személyes megtekintést vagy független műszaki vizsgálatot ne helyettesítse pusztán egy videóval."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A megvásárlás rendezi a tartózkodási ügyemet?",
+        "answer": "Ezt ne feltételezze. A személyes helyzetét külön ellenőrizze az illetékes hatóságnál."
+      },
+      {
+        "question": "A videós megtekintés után küldjek azonnal pénzt?",
+        "answer": "Ne. Előbb az iratok, az aláíró és a fizetés feltételei legyenek ellenőrizve."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Nézze meg a magyarországi ajánlatokat",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 7,
+    "slug": "lakasmegosztas-szoba-koltsegvetes",
+    "title": "Szobabérlés és lakásmegosztás: hogyan férjen bele a keretbe?",
+    "metaTitle": "Szobabérlés Magyarországon: megosztott költségek és lakótársak",
+    "description": "Egyeztesse a lakótársakkal a szobahasználatot, a rezsit és a szerződést, mielőtt költözne.",
+    "keywords": [
+      "szobabérlés Magyarország",
+      "lakótárs Budapest",
+      "megosztott lakás költsége"
+    ],
+    "intro": "Egy budapesti szoba bérleti díja jól hangozhat, amíg kiderül, hogy a fűtést egyenlő arányban fizetik, és hajnalban több átszállással lehet munkába érni. Hasonlítsa össze a valódi havi költséget és a napi útvonalat.",
+    "sections": [
+      {
+        "title": "Kérdezze meg, mi tartozik a szobához",
+        "paragraphs": [
+          "Tisztázza a saját és közös helyiségeket, a tárolót és a használható felszereléseket. Számolja hozzá a közlekedést és a megosztott szolgáltatásokat."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nézze meg, ki és mire szerződik",
+        "paragraphs": [
+          "Tudja meg, hogy külön szobára kötnek szerződést, vagy a lakótársak együtt állapodnak meg. Egyeztessék, kihez fordulnak, ha valamelyikük kiköltözik."
+        ],
+        "subsections": [
+          {
+            "title": "Beszéljék át a mindennapi szabályokat",
+            "paragraphs": [
+              "A csendes időszak, vendégek, takarítás és internet használata később kevesebb vitát okoz, ha már a költözés előtt egyértelmű."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A rezsi mindig egyenlően oszlik meg?",
+        "answer": "Nem. Kérdezze meg a felosztás módját, és legyen erről írásos feljegyzés."
+      },
+      {
+        "question": "Elég a lakótársnak utalni?",
+        "answer": "Előbb ellenőrizze a fizetés jogcímét és a jogosult személyét. Ne pusztán egy üzenet alapján utaljon."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Keressen szobát vagy megosztott lakást",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 8,
+    "slug": "szezonalis-berles-rovid-szallas-kulonbseg",
+    "title": "Szezonális bérlés vagy rövid tartózkodás magánszemélynél?",
+    "metaTitle": "Szezonális bérlés és rövid szállás Magyarországon",
+    "description": "Ismerje fel a külön kategóriákat, és fizetés előtt ellenőrizze a teljes árat, a feltételeket és a visszaigazolást.",
+    "keywords": [
+      "szezonális bérlés",
+      "rövid szállás magánszemélynél",
+      "nyaraló foglalása"
+    ],
+    "intro": "Egy egyhetes balatoni nyaraló és egy budapesti, két éjszakás ajánlat más költségeket és szolgáltatásokat tartalmazhat. Még azonos foglalási időszaknál sem érdemes ugyanazokat az elvárásokat rájuk alkalmazni.",
+    "sections": [
+      {
+        "title": "Olvassa el a választott kategória leírását",
+        "paragraphs": [
+          "A PGI Estate International két külön kategóriában kezeli a szezonális bérlést és a magánszemélyek közötti rövid tartózkodást. Az elnevezés és a naptár nem igazolja a jogszerű működést vagy a foglalást."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ellenőrizze a szállás és az ajánlat adatait",
+        "paragraphs": [
+          "Kérje el az árat forintban valamennyi díjjal együtt, az érkezési feltételeket és a lemondási szabályokat. Magyarországi szálláshely esetén ellenőrizze az alkalmazandó nyilvántartási előírásokat."
+        ],
+        "subsections": [
+          {
+            "title": "Kérjen visszaigazolást utalás előtt",
+            "paragraphs": [
+              "Egyeztesse a címet, a szolgáltató adatait és a teljes időszakot. A naptárban szabad időpont és a tényleges visszaigazolás két külön dolog."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A tisztítási díj automatikusan része az árnak?",
+        "answer": "Nem. Kérje írásban a teljes árat és annak összetevőit az Ön dátumaira."
+      },
+      {
+        "question": "A naptár szabad napja már foglalás?",
+        "answer": "Nem. Várja meg a szolgáltató ellenőrizhető visszaigazolását."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Hasonlítsa össze a szállásajánlatokat",
+      "target": "browse"
+    },
+    "sources": [
+      "https://info.ntak.hu/szallas"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 9,
+    "slug": "lakas-keresese-kozvetito-nelkul",
+    "title": "Hogyan találjon lakást közvetítő nélkül?",
+    "metaTitle": "Lakáskeresés közvetítő nélkül Magyarországon",
+    "description": "Szűrje a magánhirdetéseket, ellenőrizze a jogosultságot és tartsa kézben a beküldött adatokat.",
+    "keywords": [
+      "lakás közvetítő nélkül",
+      "lakás tulajdonostól",
+      "albérlet ingatlanközvetítő nélkül"
+    ],
+    "intro": "Ha ugyanaz a pécsi lakás többféle elérhetőséggel szerepel, ne a leghamarabb válaszolónak küldjön igazolványt. Előbb tisztázza, hogy ki és milyen jogosultsággal hirdet.",
+    "sections": [
+      {
+        "title": "A lakhatási feltételekkel szűrjön",
+        "paragraphs": [
+          "Határozza meg a keretet, a költözési időpontot és a nélkülözhetetlen feltételeket. Megtekintés előtt kérdezzen rá a felszámított külön díjakra."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Egyeztesse az ajánlattevő jogosultságát",
+        "paragraphs": [
+          "A magánhirdetés jelölés nem helyettesíti az ellenőrzést. Derítse ki, hogy a hirdető tulajdonosként vagy más nevében jár el, és hasonlítsa össze az adatokat a dokumentumokkal."
+        ],
+        "subsections": [
+          {
+            "title": "Ne az első üzenetben küldje el teljes adatait",
+            "paragraphs": [
+              "Kezdetben elég lehet az időpont és a lakhatási igény tisztázása. Személyes dokumentumot csak indokolt kérésre, megfelelő csatornán adjon át."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A többször szereplő lakás feltétlenül gyanús?",
+        "answer": "Nem, de indokolja a cím, a díj és a hirdető szerepének pontos tisztázását."
+      },
+      {
+        "question": "Előre kifizessem a megtekintést?",
+        "answer": "Ellenőrizetlen kérésre ne utaljon csak azért, hogy címet vagy időpontot kapjon."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Keressen magánhirdetéseket",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 10,
+    "slug": "biztonsagos-ingatlanugylet-magyarorszag",
+    "title": "Biztonságos ingatlanügylet: ellenőrzés fizetés előtt",
+    "metaTitle": "Ingatlanügylet ellenőrzése: tulajdoni lap és fizetés",
+    "description": "Vesse össze a hiteles iratokat, az aláírási jogosultságot és a fizetés módját, mielőtt kötelezettséget vállal.",
+    "keywords": [
+      "biztonságos ingatlanügylet",
+      "tulajdoni lap ellenőrzése",
+      "ingatlan utalás biztonság"
+    ],
+    "intro": "Az utolsó pillanatban kapott új számlaszámot akkor is ellenőrizze, ha az üzenet az ügylet pontos részleteire hivatkozik. A hiteles megerősítés másik, korábban ellenőrzött csatornán történik.",
+    "sections": [
+      {
+        "title": "Azonosítsa a feleket és az ügylet tárgyát",
+        "paragraphs": [
+          "Friss tulajdoni lapon és az ügyvéd segítségével ellenőrizze az ingatlant, az eladót és az esetleges bejegyzéseket. Tisztázza, melyik megállapodás vonatkozik a parkolóra vagy tárolóra."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ütemezze a pénzmozgást a szerződés szerint",
+        "paragraphs": [
+          "Dokumentálja az összeget, a forintfizetés ütemét és a kedvezményezettet. Ne feltételezze, hogy egy szóbeli változtatás módosítja a megállapodást."
+        ],
+        "subsections": [
+          {
+            "title": "Állítsa meg az utalást eltérés esetén",
+            "paragraphs": [
+              "Az új elérhetőség helyett a korábban ellenőrzött telefonszámon keresse meg az ügyvédet vagy érintett felet. A változást ellenőrizhetően vezessék át."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A tulajdoni lapon látszik minden, ami a lakással kapcsolatos?",
+        "answer": "Nem. Az ingatlan-nyilvántartási adatok mellett a műszaki és szerződéses körülményeket külön ellenőrizze."
+      },
+      {
+        "question": "A képernyőkép bizonyítja, hogy megérkezett a pénz?",
+        "answer": "Nem. Ellenőrizze a jóváírást a saját bankjánál vagy a megállapodott, hiteles elszámolási módon."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Nézze meg az eladó ingatlanokat",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 11,
+    "slug": "mukodo-vallalkozas-eladasa-magyarorszag",
+    "title": "Működő vállalkozás eladása Magyarországon",
+    "metaTitle": "Vállalkozás eladása: eszközök vagy üzletrész?",
+    "description": "Határolja el az átruházott eszközöket, szerződéseket és üzletrészt, majd készüljön fel a vállalkozás átvilágítására.",
+    "keywords": [
+      "vállalkozás eladása",
+      "üzletrész átruházása",
+      "működő üzlet eladása"
+    ],
+    "intro": "Egy székesfehérvári műhely eladásakor az egyik érdeklődő az ügyfélkört keresheti, a másik a műhelyt az eszközökkel együtt. Az első lépés annak tisztázása, hogy az ajánlat pontosan mire szól.",
+    "sections": [
+      {
+        "title": "Rendezze az eladott elemek listáját",
+        "paragraphs": [
+          "Különítse el a gépeket, készletet, márkához kapcsolódó elemeket, bérleti jogviszonyt és az esetleges üzletrészt. Jelezze, mi igényli harmadik fél hozzájárulásának ellenőrzését."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Készítsen áttekinthető számsort",
+        "paragraphs": [
+          "Tegye külön a szezonális és egyszeri tételeket, és mutassa meg az ismétlődő kiadásokat. Az árbevétel mellett legyen érthető, mi marad a rendszeres terhek után."
+        ],
+        "subsections": [
+          {
+            "title": "A bizalmas adatokat lépésenként ossza meg",
+            "paragraphs": [
+              "Ne tegyen közzé ügyféllistát, béradatot vagy érzékeny szerződést. Az átvilágítás során könyvelővel és ügyvéddel egyeztesse, mit és hogyan ad át."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Az árbevétel meghatározza a vételárat?",
+        "answer": "Nem önmagában. Az eredmény, az eszközök állapota és a teljesítmény fenntarthatósága is számít."
+      },
+      {
+        "question": "Biztosan továbbvihető az üzlethelyiség bérlete?",
+        "answer": "Ezt nem szabad feltételezni. Nézesse át a szerződést és az átadáshoz szükséges feltételeket."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Hirdesse meg az eladó vállalkozást",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.e-cegjegyzek.hu/"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 12,
+    "slug": "uzlethelyiseg-keresese-magyarorszag",
+    "title": "Üzlethelyiség keresése Magyarországon a működéshez igazítva",
+    "metaTitle": "Üzlethelyiség: funkció, elérés és teljes költség",
+    "description": "Próbálja ki az áruszállítás útvonalát, és ellenőrizze a rendeltetést, mielőtt üzlethelyiséget bérel.",
+    "keywords": [
+      "üzlethelyiség keresése",
+      "üzlethelyiség bérlése",
+      "kereskedelmi ingatlan Magyarország"
+    ],
+    "intro": "Egy győri bemutatóteremnek látható bejárat kell, egy kis műhelynek viszont jól járható rakodóút. Elsőként írja le vállalkozása egy szokásos napját, és a helyszínen próbálja ki a legfontosabb folyamatokat.",
+    "sections": [
+      {
+        "title": "Térképezze fel az érkezési útvonalakat",
+        "paragraphs": [
+          "Nézze meg a kaput, az áruszállítást, a lépcsőket és a házon belüli tárolást. Látogasson el olyan órában is, amikor ténylegesen működne az üzlet."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ellenőrizze a használat feltételeit",
+        "paragraphs": [
+          "Egyeztesse a rendeltetést, a szerződés korlátait és az átalakítás lehetőségét. Ha üzlete szellőztetést vagy külön infrastruktúrát igényel, azt még az aláírás előtt tisztázza."
+        ],
+        "subsections": [
+          {
+            "title": "Számolja ki a megnyitás teljes költségét",
+            "paragraphs": [
+              "A forintban megadott díjhoz adja hozzá a felújítást és a bevétel nélküli előkészítési időt. Azonos hónapszámmal hasonlítsa össze az alternatív helyeket."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Minden tevékenység végezhető egy utcai üzletben?",
+        "answer": "Nem. Ellenőrizze a helyiség rendeltetését, az adott tevékenység feltételeit és a megállapodást."
+      },
+      {
+        "question": "Mikor térjek vissza újabb megtekintésre?",
+        "answer": "Lehetőleg a várható ügyfél- vagy szállítási csúcs idején, amikor a működési korlátok jobban látszanak."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Hasonlítsa össze az üzleti helyiségeket",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.e-cegjegyzek.hu/"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 13,
+    "slug": "megfelelo-lakasvevok-vonzasa",
+    "title": "Hogyan vonzza az ingatlanhoz a megfelelő vevőket?",
+    "metaTitle": "Lakásvevők: az érdeklődéstől az érdemi megtekintésig",
+    "description": "Segítse a vevő döntését a költségek és a választás szempontjainak tisztázásával már a megtekintés előtt.",
+    "keywords": [
+      "lakásvevők szerzése",
+      "lakás megtekintés szervezése",
+      "vevői érdeklődés"
+    ],
+    "intro": "Egy lift nélküli emeleti lakás sok kattintást kaphat, de a babakocsival közlekedő érdeklődőnek a pontos feljutás a döntő kérdés. Több hirdetés helyett először ezt az információt tegye világossá.",
+    "sections": [
+      {
+        "title": "Tisztázza a döntési szempontokat előre",
+        "paragraphs": [
+          "Kérdezze meg, mit kell mindenképpen látnia a jelöltnek, és válaszoljon ellenőrizhetően. Ha egy műszaki kérdés nyitott, mondja meg, mikorra tisztázható."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Szervezzen összehasonlítható megtekintést",
+        "paragraphs": [
+          "Mutassa meg a bejáratot, a nappali fényét és a használatba tartozó helyiségeket. Adja át egységesen a költségeket és az ismert munkák állását."
+        ],
+        "subsections": [
+          {
+            "title": "Használja fel a visszatérő okokat",
+            "paragraphs": [
+              "Ha több látogató ugyanazon körülmény miatt lép vissza, pontosítson a hirdetésben vagy a jelentkezéskor. Ne kezeljen egy lelkes üzenetet eladásként."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mindig árengedményt jelez a kevés ajánlat?",
+        "answer": "Nem. Nézze meg, hogy a megtekintésen kiderülő hiány vagy váratlan körülmény ismétlődik-e."
+      },
+      {
+        "question": "Mit érdemes mérni a megtekintés után?",
+        "answer": "Az érdeklődő érdemi következő lépését: újabb kérdés, ismételt megtekintés vagy írásos ajánlat."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Készítse elő vevőinek a megtekintést",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.ksh.hu/s/ingatlanadattar/"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 14,
+    "slug": "lakas-keresese-magyarorszagon-kulfoldrol",
+    "title": "Lakáskeresés Magyarországon külföldről, rövid idő alatt",
+    "metaTitle": "Magyarországi lakáskeresés távolról: cím, útvonal, ellenőrzés",
+    "description": "Válasszon környéket útvonal és költség alapján, és készítse elő a magyarországi megtekintéseket.",
+    "keywords": [
+      "lakáskeresés Magyarországon külföldről",
+      "videós lakásmegtekintés",
+      "kiadó lakás költözés előtt"
+    ],
+    "intro": "Ha két napra utazik Budapestre lakást nézni, ne a képek sorrendjében foglalja a megtekintéseket. Készítsen környékenként rövid listát és próbálja ki a munkába vezető útvonalat a megfelelő napszakban.",
+    "sections": [
+      {
+        "title": "Készítsen összehasonlítható listát",
+        "paragraphs": [
+          "Rögzítse a környéket, a forintban megadott havi teljes összeget, a pontos címet amikor ellenőrizhető, és a tényleges költözési lehetőséget."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Kérjen élő videót az utcától a lakásig",
+        "paragraphs": [
+          "Kövesse végig a kaput, a lépcsőt vagy liftet és az ablakból látható környezetet. Ha a videóban kimarad egy rész, legyen külön alkalom annak ellenőrzésére."
+        ],
+        "subsections": [
+          {
+            "title": "Hagyjon mozgásteret az utazásban",
+            "paragraphs": [
+              "Rakja egymás mellé a közeli címeket, és hagyjon tartalékidőt. Ne kössön megállapodást, amíg az ajánlat és a hirdető nem ellenőrzött."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Elég a kerület neve a közlekedés megítéléséhez?",
+        "answer": "Nem. Ellenőrizze a címtől induló útvonalat, mert ugyanazon kerületen belül is nagy lehet a különbség."
+      },
+      {
+        "question": "Kinek fizethető az óvadék?",
+        "answer": "Ellenőrzött jogosultnak, az egyértelmű, írásban rögzített feltételek szerint."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Kezdje a magyarországi lakáskeresést",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.mo.hu/szuf_ugyleiras?id=18c5a7b6-5487-4836-898a-1ebfcd905e14"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  },
+  {
+    "id": 15,
+    "slug": "ingatlanhirdetes-lathatosaganak-javitasa",
+    "title": "Ingatlanhirdetés láthatósága Magyarországon: keresse meg az akadályt",
+    "metaTitle": "Ingatlanhirdetés láthatósága: szűrők, kép és megnyitás",
+    "description": "Ellenőrizze a hirdetés besorolását, és mérje külön a megjelenést, a kattintást és a valódi megkeresést.",
+    "keywords": [
+      "ingatlanhirdetés láthatósága",
+      "hirdetés kattintások",
+      "ingatlanhirdetés javítása"
+    ],
+    "intro": "Egy eladó kispesti ingatlan hiába kap jó képet, ha a kiadó ingatlanok közé került. Mielőtt a szöveget újraírja vagy kiemelést választ, ellenőrizze, hogy megjelenik-e a megfelelő találatok között.",
+    "sections": [
+      {
+        "title": "Keressen úgy, ahogyan egy vevő keresne",
+        "paragraphs": [
+          "Próbálja ki a kerületet, az ingatlantípust és a forintos árhatárt. Nézze meg, mi történik, ha a vevő kizárja a számára nem megfelelő típusú ingatlant."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Mérje külön a megjelenést és a megnyitást",
+        "paragraphs": [
+          "Ha a hirdetés látszik, de kevesen nyitják meg, ellenőrizze az első képet, címet és kijelzett árat. Ha megnyitják, de nem írnak, a részletes adatok és a feltételek tisztázása lehet fontosabb."
+        ],
+        "subsections": [
+          {
+            "title": "Hasonlítson össze azonos időszakokat",
+            "paragraphs": [
+              "Egyszerre csak egy láthatósági változtatást próbáljon ki. Jegyezze fel az időpontot, hogy az eltérő forgalom vagy hétvége ne látszódjon a változtatás hatásának."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "A kattintás egyben vásárlási szándék?",
+        "answer": "Nem. Csak az érdeklődés első jele; a megtekintést és ajánlatot külön kell értelmezni."
+      },
+      {
+        "question": "Érdemes rögtön kiemelni egy nehezen megtalálható hirdetést?",
+        "answer": "Előbb javítsa a besorolást és a kijelzett adatokat. A kiemelés nem javítja meg a téves címet vagy árat."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Tekintse át a hirdetési lehetőségeket",
+      "target": "pricing"
+    },
+    "sources": [
+      "https://www.ksh.hu/s/ingatlanadattar/"
+    ],
+    "market": "HU",
+    "locale": "hu-HU"
+  }
+]
