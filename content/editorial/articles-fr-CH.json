@@ -1,0 +1,861 @@
+[
+  {
+    "id": 1,
+    "slug": "vendre-appartement-ppe-sans-courtier",
+    "title": "Vendre son logement sans courtier en Suisse romande",
+    "metaTitle": "Vente immobilière sans courtier : préparer le dossier suisse",
+    "description": "Vérifiez ce qui est vendu, préparez les pièces de votre PPE et comparez les offres avant la signature chez le notaire.",
+    "keywords": [
+      "vendre appartement PPE suisse romande",
+      "vente maison sans courtier",
+      "documents vente de particulier à particulier"
+    ],
+    "intro": "L’acheteur d’un appartement à Lausanne voudra savoir si la place de parc et le jardin privatif relèvent du même lot. Cette réponse mérite d’être prête avant les visites plutôt que négociée après une offre.",
+    "sections": [
+      {
+        "title": "Faire la liste des droits effectivement compris",
+        "paragraphs": [
+          "Pour une propriété par étages, rapprochez le lot, les droits d’usage et les annexes des pièces de la PPE et du registre foncier. Présentez les charges, les éléments utiles du fonds de rénovation et les travaux décidés. Pour une maison, repérez les servitudes qui peuvent avoir une incidence sur l’accès ou l’usage."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Décrire une transaction réalisable",
+        "paragraphs": [
+          "Comparez les propositions sur le prix en CHF, les preuves de financement au stade adéquat et la date souhaitée. Clarifiez ce qui reste dans le logement. Demandez au notaire ce qu’il faut faire avant l’authentification de l’acte et le transfert au registre foncier."
+        ],
+        "subsections": [
+          {
+            "title": "Ne pas confondre prix et solde net",
+            "paragraphs": [
+              "Pour votre budget, faites chiffrer le remboursement de l’hypothèque et les coûts applicables à votre cas. Les impôts et frais ne se déduisent pas d’une règle prise dans un autre canton."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une offre supérieure vaut-elle toujours mieux ?",
+        "answer": "Non. Si elle est assortie de conditions ou d’une date incompatible, comparez le risque de report et les autres éléments avant d’accepter."
+      },
+      {
+        "question": "Le courtier est-il nécessaire pour passer chez le notaire ?",
+        "answer": "La commercialisation et la formalisation du transfert répondent à deux fonctions distinctes. Vendre de particulier à particulier ne dispense pas de la procédure du notaire."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Publier un logement à vendre",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.ch.ch/fr/logement/propriete-du-logement/acheter-un-bien-immobilier/contrat-d-achat-d-un-bien-immobilier/"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "louer-appartement-regie-ou-direct",
+    "title": "Louer un appartement rapidement en Suisse romande, sans sauter les contrôles",
+    "metaTitle": "Location rapide : loyer, charges et calendrier en Suisse",
+    "description": "Préparez un loyer lisible, une date d’entrée réaliste et des visites compatibles avec la remise des clés.",
+    "keywords": [
+      "louer appartement suisse romande rapidement",
+      "loyer net et charges",
+      "visite et état des lieux suisse"
+    ],
+    "intro": "Le délai utile se joue souvent entre le départ du locataire et la remise des clés. Proposer le premier jour du mois n’aide pas si la peinture ou la restitution de l’ancien jeu de clés n’est pas encore réglée.",
+    "sections": [
+      {
+        "title": "Distinguer ce que paiera le prochain locataire",
+        "paragraphs": [
+          "Présentez le loyer net, les charges et les prestations séparées, comme la place de parc si elle n’est pas incluse. Précisez s’il s’agit d’acomptes ou d’un forfait. Comparez des logements vraiment comparables et renseignez-vous sur les démarches et formulaires applicables dans votre canton."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Proposer des créneaux cohérents avec l’entrée",
+        "paragraphs": [
+          "Regroupez les visites et indiquez quand vous répondrez aux dossiers. Limitez les justificatifs aux éléments nécessaires au stade de la demande, via un canal privé. Expliquez aux candidats les étapes jusqu’à la signature sans leur promettre la réservation."
+        ],
+        "subsections": [
+          {
+            "title": "Préparer l’état des lieux à l’avance",
+            "paragraphs": [
+              "Vérifiez inventaire, clés, relevés et éventuels travaux. Précisez les éléments loués et ce qui sera réglé séparément, afin d’éviter des nouvelles négociations à l’entrée."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Comment comparer deux loyers ?",
+        "answer": "Prenez un même périmètre : logement, charges, éventuel stationnement et autres prestations. Ne mélangez pas loyer net et total mensuel."
+      },
+      {
+        "question": "Peut-on publier si la date n’est pas encore arrêtée ?",
+        "answer": "Oui, mais précisez ce qui est estimatif et à quel moment vous pourrez confirmer la date."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Préparer une annonce de location",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.ch.ch/fr/logement/location-d-un-logement/bail-a-loyer-et-bail-a-ferme/"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "rediger-annonce-immobiliere-en-suisse-romande",
+    "title": "Rédiger une annonce immobilière claire en Suisse romande",
+    "metaTitle": "Annonce immobilière romande : pièces, loyer et situation",
+    "description": "Présentez le nombre de pièces, la surface, les CHF et les accès de façon à rendre une offre immédiatement comparable.",
+    "keywords": [
+      "rédiger annonce immobilière suisse romande",
+      "annonce propriété par étages",
+      "prix et charges en CHF"
+    ],
+    "intro": "« À deux pas du Léman » n’est pas une information exploitable sans préciser où et à quelle distance. Dans une bonne annonce, le titre situe, les champs chiffrent et le texte explique l’usage réel du logement.",
+    "sections": [
+      {
+        "title": "Donner aux filtres des valeurs propres",
+        "paragraphs": [
+          "Saisissez commune, devise, surface, pièces et type de transaction dans les champs dédiés. Expliquez ensuite le mode de présentation du nombre de pièces et distinguez surface du logement, balcon et cave. Un droit d’utilisation exclusif ne se décrit pas simplement comme une propriété privée."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Rendre la description utile aux visites",
+        "paragraphs": [
+          "Décrivez un trajet concret du palier au séjour, puis l’accès à la loggia ou au jardin. Si vous mentionnez un train, un bus ou un arrêt de métro, indiquez une distance ou une durée de marche clairement estimée."
+        ],
+        "subsections": [
+          {
+            "title": "Dire ce que le montant recouvre",
+            "paragraphs": [
+              "Indiquez en CHF le prix ou le loyer, expliquez les charges et mentionnez ce qui est proposé en plus. Un stationnement séparé qui rend la facture plus élevée ne doit pas être caché dans le dernier paragraphe."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel détail choisir pour le titre ?",
+        "answer": "Un élément distinctif vérifié, tel que la proximité de la gare, une terrasse accessible depuis le séjour ou une entrée sans marches."
+      },
+      {
+        "question": "Faut-il toutes les informations dès le titre ?",
+        "answer": "Non. Le titre situe l’offre ; sa lisibilité dépend aussi des bons champs et d’un texte ordonné."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Rédiger mon annonce immobilière",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "estimer-prix-logement-suisse-ppe",
+    "title": "Estimer un appartement en Suisse : quels comparables retenir ?",
+    "metaTitle": "Estimation immobilière suisse : prix, PPE et fourchette",
+    "description": "Construisez une estimation en CHF à partir de références crédibles et des particularités du bien, au-delà d’un prix au mètre carré.",
+    "keywords": [
+      "estimer appartement en Suisse",
+      "estimer une PPE suisse romande",
+      "prix au mètre carré CHF"
+    ],
+    "intro": "Deux appartements de même surface à Fribourg peuvent différer par la vue, les travaux votés ou la disponibilité. Une bonne estimation explique la variation plutôt que d’additionner des pourcentages arbitraires.",
+    "sections": [
+      {
+        "title": "Sélectionner les ventes qui répondent à une question précise",
+        "paragraphs": [
+          "Regroupez les références par commune, micro-emplacement, étage, orientation et type de bâtiment. Distinguez prix signés, lorsqu’ils sont accessibles et fiables, et demandes affichées dans les annonces actuelles. Excluez les cas où un élément important comme un garage ne peut pas être isolé."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Comparer les charges et les engagements collectifs",
+        "paragraphs": [
+          "Pour une PPE, regardez la situation des travaux et du fonds de rénovation plutôt que la seule dernière facture. Signalez une réfection importante déjà décidée et les différences de surface comptée. Ne mélangez pas le prix d’une place de parc séparée et celui du logement."
+        ],
+        "subsections": [
+          {
+            "title": "Poser des bornes prudentes",
+            "paragraphs": [
+              "Expliquez quelles références justifient le bas et le haut de la fourchette. Quand les données sont rares ou atypiques, faites contrôler l’estimation par une expertise locale indépendante."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une estimation fiscale est-elle la dernière valeur de marché ?",
+        "answer": "Non automatiquement. Elle obéit à ses propres règles et ne remplace pas l’examen des transactions comparables."
+      },
+      {
+        "question": "Puis-je comparer Vaud et Genève au même prix par mètre carré ?",
+        "answer": "Pas sans ajuster au contexte. Comparez d’abord des biens similaires sur leur propre marché local."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Comparer des logements en Suisse",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "photos-annonce-immobiliere-suisse-romande",
+    "title": "Photos immobilières : montrer le logement plutôt que le décor",
+    "metaTitle": "Photos de logement : lumière, parcours et vue réelle",
+    "description": "Concevez une série de photos lisible sur téléphone et distinguez clairement le bien, la vue et les espaces communs.",
+    "keywords": [
+      "photos immobilières suisse romande",
+      "prendre appartement en photo",
+      "vue balcon annonce immobilière"
+    ],
+    "intro": "Une vue sur le lac prise depuis l’espace commun ne prouve pas qu’on la voit depuis le salon. Une bonne série de photos montre d’où l’on regarde et aide à se représenter les déplacements d’une pièce à l’autre.",
+    "sections": [
+      {
+        "title": "Relier chaque image à un espace identifié",
+        "paragraphs": [
+          "Photographiez une terrasse avec son accès, une cuisine avec sa connexion au séjour et un garage avec son emplacement. Si le jardin appartient à la PPE ou si l’on partage la buanderie, indiquez-le. Le lecteur ne devrait pas déduire d’une photo qu’il aura un droit exclusif."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Respecter l’échelle et la lumière du vallon ou du quartier",
+        "paragraphs": [
+          "Essayez un autre moment si l’ombre cache ce qu’il faut comparer. Redressez les lignes avec mesure. Ne prêtez pas aux pièces une taille, une vue ou une luminosité artificielle et n’effacez pas un défaut significatif."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifier sur un vrai téléphone",
+            "paragraphs": [
+              "Contrôlez recadrage, orientation et détails visibles. Retirez les plaques, les noms et les documents personnels. Remplacez une photo répétée par un angle montrant une circulation ou une pièce absente."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Que faire si une pièce paraît petite sans grand-angle ?",
+        "answer": "Présentez-la sous deux angles précis ou joignez un plan actualisé. Le but est de comprendre l’espace, pas de l’agrandir à l’écran."
+      },
+      {
+        "question": "Une photo de la rue est-elle utile ?",
+        "answer": "Oui si elle aide à comprendre l’accès, à condition de l’identifier comme photo de l’environnement."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Ajouter des photos à mon annonce",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "acheter-bien-etranger-depuis-suisse-romande",
+    "title": "Acheter un logement à l’étranger depuis la Suisse romande",
+    "metaTitle": "Achat immobilier depuis la Suisse : devise, droits et financement",
+    "description": "Préparez un achat transfrontalier avec une vérification locale, deux scénarios de change et un vrai budget de détention.",
+    "keywords": [
+      "acheter immobilier à l’étranger depuis Suisse",
+      "achat maison en France franc suisse",
+      "financement logement hors Suisse"
+    ],
+    "intro": "Pour un ménage payé en francs suisses qui regarde en France ou en Italie, la question n’est pas seulement de convertir un montant. Le coût à la date prévue, les droits réels et les conditions du financement doivent être vérifiés séparément.",
+    "sections": [
+      {
+        "title": "Construire un tableau à deux devises",
+        "paragraphs": [
+          "Inscrivez prix, frais locaux, transfert et dépenses récurrentes dans la devise du contrat, puis convertissez dans celle du revenu. Comparez un taux de travail avec un taux moins favorable. Une conversion affichée pour lecture n’est pas un cours garanti à l’envoi."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Appeler tôt la banque et un spécialiste local indépendant",
+        "paragraphs": [
+          "La banque doit expliquer les garanties qu’elle accepte. Le professionnel du pays d’achat vérifie registre, qualité du vendeur, restrictions et usage prévu. Ne lui substituez ni une vidéo ni le dossier du seul vendeur."
+        ],
+        "subsections": [
+          {
+            "title": "Sécuriser la signature avant de voyager",
+            "paragraphs": [
+              "Clarifiez modalités de procuration et traduction, délai d’accès aux fonds et restitution d’un éventuel acompte. Faites vérifier les conditions avant toute réservation payante."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pourquoi distinguer coût d’achat et coût annuel ?",
+        "answer": "Un prix acceptable peut cacher des dépenses récurrentes en devise étrangère : entretien, gestion, assurances et déplacements."
+      },
+      {
+        "question": "Une procuration suisse suffit-elle partout ?",
+        "answer": "Non. Demandez à l’autorité ou au professionnel du pays visé quelle forme sera acceptée."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Explorer des biens hors de Suisse",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "colocation-suisse-budget-en-francs",
+    "title": "Trouver une colocation en Suisse sans dépasser son budget",
+    "metaTitle": "Colocation en CHF : loyer, trajet, garantie et sous-location",
+    "description": "Calculez l’entrée et la dépense mensuelle, puis vérifiez les responsabilités avant de choisir une chambre.",
+    "keywords": [
+      "colocation suisse budget CHF",
+      "chambre sous-location romandie",
+      "charges et garantie colocation"
+    ],
+    "intro": "Une chambre à Yverdon peut être abordable, mais le coût et le temps de train vers Lausanne changent le choix. Comparez vos dépenses de logement et de déplacement sur la même durée, sans oublier l’argent à avancer.",
+    "sections": [
+      {
+        "title": "Établir deux plafonds indépendants",
+        "paragraphs": [
+          "Additionnez loyer, charges, internet et trajet. Évaluez ensuite la garantie, le premier loyer et les frais de déménagement en CHF. Pour un bail d’habitation suisse, ch.ch précise que la garantie ne doit pas dépasser trois mois de loyer."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Lire les rôles dans le contrat",
+        "paragraphs": [
+          "Demandez si vous signez le bail principal avec d’autres personnes ou si vous êtes sous-locataire. Clarifiez préavis, responsabilités et restitution de la garantie si une seule personne part."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifier l’espace réellement partagé",
+            "paragraphs": [
+              "Renseignez-vous sur la buanderie, le local à vélo, les rangements de cuisine et le calme au moment où vous travaillerez. Visitez bien la chambre prévue, et non une autre pièce présentée en exemple."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Les charges sont-elles toujours une somme fixe ?",
+        "answer": "Non. Demandez si elles sont forfaitaires, versées en acompte ou réparties sur les factures."
+      },
+      {
+        "question": "Peut-on payer pour avoir seulement le droit de visiter ?",
+        "answer": "Ne versez pas d’argent sous pression. Vérifiez le logement et l’autorisation de le proposer avant engagement."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Rechercher une chambre en colocation",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/fr/logement/location-d-un-logement/bail-a-loyer-et-bail-a-ferme/"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "location-vacances-et-court-sejour-suisse",
+    "title": "Location de vacances ou court séjour chez l’habitant en Suisse ?",
+    "metaTitle": "Séjours courts en Suisse : hébergement et règles locales",
+    "description": "Décrivez l’usage, l’espace et le coût complet, puis vérifiez ce que le canton et la commune permettent pour l’adresse.",
+    "keywords": [
+      "location vacances suisse romande",
+      "court séjour chez particulier Suisse",
+      "location courte durée logement en Suisse"
+    ],
+    "intro": "Un studio loué pour skier en Valais et une chambre partagée un week-end à Genève exigent des descriptions différentes. La catégorie commerciale seule ne détermine pas les démarches liées à l’hébergement.",
+    "sections": [
+      {
+        "title": "Distinguer droits d’accès et durée du séjour",
+        "paragraphs": [
+          "Dites si l’on partage le logement avec l’hôte, quel espace est privatif, quand on accède aux clés et quelles prestations sont incluses. Donnez le montant pour toute la période en CHF, sans confondre tarif d’hébergement et prix de mise en ligne."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Prendre la commune comme point de départ",
+        "paragraphs": [
+          "Demandez à l’autorité locale quelles conditions s’appliquent à l’adresse et à l’usage, ainsi que les éventuelles taxes. Par exemple, la ville de Zurich publie sa propre distinction entre location occasionnelle de sa résidence principale et transformation en hébergement commercial ; ce n’est pas une règle suisse unique."
+        ],
+        "subsections": [
+          {
+            "title": "Inscrire les frais explicites avant réservation",
+            "paragraphs": [
+              "Présentez nettoyage, linge, éventuelle garantie supplémentaire et annulation. Faites vérifier les contraintes du bail ou de la PPE avant de promettre une disponibilité."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le statut de particulier suffit-il pour proposer un séjour ?",
+        "answer": "Non. Vérifiez la situation du logement et les autorisations ou conditions applicables."
+      },
+      {
+        "question": "Un prix par nuit suffit-il ?",
+        "answer": "Non. Un total pour les dates demandées permet de comparer plus justement des séjours aux services différents."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Voir les hébergements de courte durée",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.stadt-zuerich.ch/de/planen-und-bauen/baubewilligungen/kurzzeitvermietungen.html"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "logement-direct-proprietaire-suisse-romande",
+    "title": "Trouver un logement directement auprès d’un propriétaire en Suisse romande",
+    "metaTitle": "Logement de particulier : recherche et vérification en Suisse",
+    "description": "Filtrez les offres directes, comparez le montant mensuel et identifiez le signataire avant de transmettre vos pièces.",
+    "keywords": [
+      "trouver logement particulier suisse romande",
+      "logement sans intermédiaire Suisse",
+      "dossier location particulier suisse"
+    ],
+    "intro": "La proximité avec le propriétaire permet des réponses rapides sur le quartier ou les travaux. Elle ne rend pas une annonce fiable par défaut. Vérifiez qui reçoit le dossier et pourquoi avant d’envoyer un extrait ou une pièce d’identité.",
+    "sections": [
+      {
+        "title": "Limiter la recherche aux logements réellement comparables",
+        "paragraphs": [
+          "Choisissez la commune, le nombre de pièces, l’entrée et le maximum charges comprises. Pensez à une place de parc si elle vous est indispensable et gardez le même périmètre de coûts pour chaque option."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Faire préciser le rôle de l’annonceur",
+        "paragraphs": [
+          "Un contact peut être un propriétaire, une régie mandatée ou la personne qui envisage une sous-location. Confirmez le rôle, l’autorisation si elle est nécessaire et à qui le contrat sera signé. N’envoyez pas de documents à un numéro non vérifié."
+        ],
+        "subsections": [
+          {
+            "title": "Vérifier sur place coûts et accès",
+            "paragraphs": [
+              "Comparez pièce, accès et conditions à ce qui est annoncé. Si l’on vous pousse à payer juste pour visiter, interrompez la démarche et validez l’annonce par un canal indépendant."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Sans régie signifie-t-il sans garantie ?",
+        "answer": "Non. Le bail peut prévoir une garantie de loyer et d’autres obligations indépendamment d’un intermédiaire."
+      },
+      {
+        "question": "Quel justificatif donner au premier message ?",
+        "answer": "En général, le besoin et les disponibilités suffisent pour établir le contact. Transmettez les documents nécessaires plus tard, de façon sécurisée."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Chercher des logements de particulier",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/fr/logement/location-d-un-logement/bail-a-loyer-et-bail-a-ferme/"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "transaction-immobiliere-suisse-acte-et-versement",
+    "title": "Sécuriser une transaction immobilière suisse, de l’acte à la remise des clés",
+    "metaTitle": "Vente immobilière suisse : rôle du notaire et sécurité du versement",
+    "description": "Attribuez chaque vérification à la bonne personne et contrôlez indépendamment tout changement d’instructions de paiement.",
+    "keywords": [
+      "sécuriser achat immobilier Suisse",
+      "notaire registre foncier versement",
+      "coordonnées de paiement achat immobilier"
+    ],
+    "intro": "Une instruction de versement modifiée au moment de la signature est un motif de pause, même quand les personnes semblent déjà connues. Organisez le point de contact indépendant avant le premier paiement.",
+    "sections": [
+      {
+        "title": "Donner au notaire les incohérences à résoudre",
+        "paragraphs": [
+          "Vérifiez acte, parcelle ou lot, pouvoirs du signataire et questions de servitudes ou de gages. Laissez le notaire vous préciser comment se coordonnent authentification et inscription au registre foncier. En cas d’écart entre offre et projet, ne signez pas pour gagner une journée."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmer la voie de paiement par une source autonome",
+        "paragraphs": [
+          "Obtenez par avance les conditions, l’échéance et le bénéficiaire du versement. Si une nouvelle instruction arrive, utilisez un numéro déjà connu, ou celui publié indépendamment par l’étude, pour refaire les vérifications plutôt que de répondre au message qui demande le changement."
+        ],
+        "subsections": [
+          {
+            "title": "Consigner séparément la prise de possession",
+            "paragraphs": [
+              "Clarifiez la date, les clés, les compteurs et l’état du bien à la remise. Faites résoudre les divergences par le canal convenu."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une capture d’écran prouve-t-elle le paiement ?",
+        "answer": "Non. Demandez la confirmation prévue dans la procédure de transaction."
+      },
+      {
+        "question": "Le versement transfère-t-il seul la propriété ?",
+        "answer": "Non. Demandez au notaire le déroulement exact de l’authentification et du transfert au registre foncier."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Consulter les biens disponibles",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.ch.ch/fr/logement/propriete-du-logement/acheter-un-bien-immobilier/contrat-d-achat-d-un-bien-immobilier/"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "cession-commerce-suisse-reprise-local",
+    "title": "Céder un commerce en Suisse romande : préparer les conditions de reprise",
+    "metaTitle": "Cession de commerce suisse : actifs, bail et exploitation",
+    "description": "Faites une distinction nette entre entreprise, stock, équipements et local avant de présenter une reprise.",
+    "keywords": [
+      "cession commerce suisse romande",
+      "reprise PME bail commercial",
+      "évaluation fonds et stock commerce suisse"
+    ],
+    "intro": "Un atelier ou un tea-room ne se résume pas à ses ventes mensuelles. Le repreneur doit savoir quels contrats, outils, accès au local et moyens de fonctionnement lui seront réellement transmis.",
+    "sections": [
+      {
+        "title": "Inventorier ce qui restera au premier jour",
+        "paragraphs": [
+          "Séparez actifs détenus, matériel en leasing, stock et marque. Distinguez la cession de certains actifs d’une reprise de la société. Pour le local, indiquez s’il est vendu, occupé en vertu d’un bail ou soumis à un nouvel accord."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Donner des chiffres qui expliquent la reprise",
+        "paragraphs": [
+          "Montrez la saisonnalité et les dépenses que supportera effectivement le repreneur. Distinguez activité ordinaire et opérations ponctuelles. Formulez séparément les risques liés à un fournisseur, une personne clé ou un droit d’exploiter qui doit être contrôlé."
+        ],
+        "subsections": [
+          {
+            "title": "Échelonner l’accès aux pièces",
+            "paragraphs": [
+              "Publiez une présentation non confidentielle. Donnez aux candidats sérieux un accès limité à l’inventaire et aux contrats nécessaires, puis faites examiner structure, passifs et fiscalité par les professionnels concernés."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le bail est-il compris automatiquement ?",
+        "answer": "Non. Consultez le contrat et faites confirmer les conditions nécessaires à la reprise de l’occupation."
+      },
+      {
+        "question": "Quel prix indiquer pour le stock ?",
+        "answer": "Expliquez s’il est inclus, à reprendre séparément ou à évaluer selon un inventaire et une date de référence."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Publier une cession d’activité",
+      "target": "publish"
+    },
+    "sources": [
+      "https://www.kmu.admin.ch/fr/due-diligence-examen-detaille-dune-entreprise"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "local-commercial-suisse-choix-implantation",
+    "title": "Choisir un local commercial adapté à son activité en Suisse romande",
+    "metaTitle": "Local commercial : accès, bail et coût réel d’implantation",
+    "description": "Testez fréquentation, livraisons, droit d’usage et aménagement d’un local commercial avant de le prendre à bail.",
+    "keywords": [
+      "local commercial suisse romande",
+      "choisir arcade commerciale",
+      "coût total bail commercial suisse"
+    ],
+    "intro": "Une arcade à Genève peut offrir une forte visibilité tout en imposant un mauvais accès de livraison. Comparez au moins deux sites avec le même service, les mêmes horaires et les mêmes besoins techniques.",
+    "sections": [
+      {
+        "title": "Faire le parcours d’un client et celui d’une livraison",
+        "paragraphs": [
+          "Vérifiez accès en transports publics, visibilité de l’entrée, marches, stockage et accès aux heures où l’activité fonctionnera. Un cabinet sur rendez-vous et un commerce de passage ne donnent pas la même valeur à l’emplacement."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Vérifier le bail et l’usage autorisé auprès des bons interlocuteurs",
+        "paragraphs": [
+          "Faites confirmer votre activité au bailleur et interrogez la commune sur les autorisations pertinentes, par exemple pour une extraction, une enseigne ou un changement d’usage. Une ancienne exploitation n’est pas à elle seule une autorisation pour un nouvel usage."
+        ],
+        "subsections": [
+          {
+            "title": "Répartir l’aménagement et la sortie dans le budget",
+            "paragraphs": [
+              "Ajoutez charges, assurance, travaux et remise en état éventuelle au loyer demandé. Comparez en CHF sur la même durée et formalisez qui porte chaque dépense."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "La vitrine suffit-elle à départager deux options ?",
+        "answer": "Non. Vérifiez la clientèle réelle aux bons horaires, la facilité d’accès et les contraintes opérationnelles."
+      },
+      {
+        "question": "Que faire si l’usage n’est pas clair au bail ?",
+        "answer": "Ne prenez pas l’annonce pour une garantie. Faites préciser la destination et vérifiez les démarches auprès de l’autorité compétente."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Chercher une arcade ou un local commercial",
+      "target": "browse"
+    },
+    "sources": [
+      "https://www.kmu.admin.ch/fr/recherche-de-site-comment-choisir-ou-implanter-son-entreprise"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "interesse-acheteurs-visites-qualifiees-suisse",
+    "title": "Transformer l’intérêt des acheteurs suisses en visites sérieuses",
+    "metaTitle": "Visites immobilières qualifiées : améliorer le passage à l’action",
+    "description": "Traitez les questions qui freinent les demandes et les rendez-vous après que des acheteurs ont trouvé votre annonce.",
+    "keywords": [
+      "attirer des acheteurs immobiliers suisses",
+      "visites qualifiées PPE",
+      "convertir demandes immobilières en visites"
+    ],
+    "intro": "Augmenter les clics ne résout pas une hésitation sur les charges de PPE ou un horaire impossible. Pour convertir l’intérêt déjà présent, faites une différence entre le volume d’appels et les visites qui ont effectivement lieu.",
+    "sections": [
+      {
+        "title": "Relever les questions qui bloquent la décision",
+        "paragraphs": [
+          "Repérez si les personnes demandent la même chose avant de choisir un rendez-vous. Pour un appartement, expliquez par exemple ce que comprennent les charges, s’il existe des travaux décidés et si la place de parc est à part. Ne présentez que ce que vous pouvez établir."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Donner un rendez-vous facile à confirmer",
+        "paragraphs": [
+          "Fournissez un plan lisible, une date de disponibilité réaliste et deux horaires différents. Demandez quel point doit être clarifié avant le déplacement. Une hésitation formulée tôt évite de bloquer un créneau pour une offre qui ne convient pas."
+        ],
+        "subsections": [
+          {
+            "title": "Tester une correction et non un paquet de nouveautés",
+            "paragraphs": [
+              "Comparez sur des périodes similaires le nombre de visites réalisées et la nature des questions. Changez d’abord un seul élément, comme les disponibilités, pour comprendre le résultat."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un bon nombre d’appels prouve-t-il que les acheteurs sont prêts ?",
+        "answer": "Non. Une prise de contact n’est ni une vérification du financement ni un engagement d’achat."
+      },
+      {
+        "question": "Faut-il d’abord baisser la demande ?",
+        "answer": "Pas automatiquement. Situez le point de blocage. Des créneaux rares ou un dossier incomplet réclament une autre réponse."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Présenter mon bien aux acheteurs",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "rechercher-logement-suisse-depuis-etranger",
+    "title": "Chercher un logement suisse depuis l’étranger",
+    "metaTitle": "Recherche de logement à distance : Suisse, CHF et remise des clés",
+    "description": "Préparez vos quartiers, le coût mensuel et une visite en direct sans engager de fonds sur une simple vidéo.",
+    "keywords": [
+      "chercher logement suisse depuis étranger",
+      "location Suisse visite vidéo",
+      "arrivée Suisse romande logement"
+    ],
+    "intro": "Si le travail commence à Neuchâtel avant que vous puissiez vous déplacer, séparez la date d’arrivée et le premier jour du bail. La recherche gagne en fiabilité avec deux ou trois zones sur un axe de transport réel et une solution temporaire au besoin.",
+    "sections": [
+      {
+        "title": "Comparer le logement à la vie quotidienne envisagée",
+        "paragraphs": [
+          "Calculez loyer et charges en CHF, puis simulez le vrai temps de trajet jusqu’au travail ou au lieu d’étude. Confirmez la date écrite de disponibilité, et non le simple « libre rapidement ». Demandez si une place de parc ou un abonnement change sensiblement le coût."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Demander une visite qui répond à la distance",
+        "paragraphs": [
+          "En vidéo directe, suivez le trajet de l’entrée jusqu’au logement et vérifiez les équipements annoncés. Si possible, faites visiter par une personne de confiance. Faites confirmer indépendamment l’identité et le rôle de celui qui fera signer."
+        ],
+        "subsections": [
+          {
+            "title": "S’organiser avant de prendre un engagement financier",
+            "paragraphs": [
+              "Vérifiez les pièces réellement nécessaires, le canal de transmission et le jour de remise des clés. Renseignez-vous auprès de la commune sur les démarches de domicile si elles sont pertinentes. Une location transitoire peut être une meilleure option qu’une avance précipitée."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel horaire utiliser pour une présentation vidéo ?",
+        "answer": "Donnez l’heure locale du logement et la vôtre si elles diffèrent."
+      },
+      {
+        "question": "Un enregistrement vidéo justifie-t-il un paiement immédiat ?",
+        "answer": "Non. C’est un filtre, pas une preuve du droit de louer. Vérifiez le contrat et le destinataire avant tout engagement."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Chercher un logement en Suisse",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "visibilite-annonce-suisse-filtres-et-diffusion",
+    "title": "Vérifier la visibilité de son annonce immobilière en Suisse",
+    "metaTitle": "Annonce suisse visible : commune, filtres CHF et lien public",
+    "description": "Testez comment une annonce est trouvée avant de modifier sa diffusion ou ses options de visibilité.",
+    "keywords": [
+      "visibilité annonce immobilière Suisse",
+      "mettre en valeur annonce filtres CHF",
+      "annonce immobilière commune exacte"
+    ],
+    "intro": "« Région de Morges » aide à décrire un secteur, mais ne doit pas remplacer la commune exacte dans le champ de recherche. Pour retrouver les bonnes offres, les lecteurs utilisent les champs de la plateforme avant même d’ouvrir le texte.",
+    "sections": [
+      {
+        "title": "Simuler une recherche sans votre session",
+        "paragraphs": [
+          "Ouvrez le catalogue sans être connecté et cherchez comme un visiteur : commune, location ou achat, catégorie, budget en CHF, surface et statut du déposant. Activez un filtre à la fois pour repérer ce qui fait disparaître l’annonce."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Garder un seul lien public de référence",
+        "paragraphs": [
+          "Vérifiez qu’il fonctionne depuis un téléphone et qu’il ne mène ni à un aperçu privé ni à une version expirée. Diffusez cette adresse dans des canaux pertinents où la publication est admise. Corrigez la fiche au lieu de créer un doublon."
+        ],
+        "subsections": [
+          {
+            "title": "Distinguer ce qui est affiché de ce qui est ouvert",
+            "paragraphs": [
+              "Analysez sur des périodes de durée comparable. Peu d’affichages : vérifiez statut et catégorie. Des affichages sans ouverture : examinez la vignette et le titre. Des ouvertures sans prise de contact : c’est un autre problème que le référencement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ajouter le nom de plusieurs cantons aide-t-il ?",
+        "answer": "Non si le bien se trouve dans une seule commune. Utilisez les vrais champs, puis expliquez les accès utiles dans le texte."
+      },
+      {
+        "question": "Une mise en avant garantit-elle des visites ?",
+        "answer": "Non. Elle peut modifier la présentation ou la place selon ses conditions, sans garantir ni visites ni achat."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Voir les options de publication en Suisse",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
