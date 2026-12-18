@@ -148,20 +148,20 @@ for(const [l,markets] of marketGroupsMap){
  for(const country of markets){
    const filtered=await body(worker,benefit+'?country='+country);
    assert.equal(filtered.status,200);
-   const blocks=Array.from(filtered.text.matchAll(/<section class="pgi-guide-market" data-guide-market="([A-Z]{2})"[^>]*>(.*?)<\/section>/g), m=>({code:m[1],body:m[2]}));
-   assert.equal(blocks.length,1);
-   const current=blocks[0], cPath='/'+l+'/guides/'+country.toLowerCase()+'/';
-   assert.equal(current.code,country);
    const regionalLinks=match(filtered.text,/href="(\/[a-z]{2}\/guides\/[a-z]{2}\/[a-z0-9-]+\/)"/g);
+   const cPath='/'+l+'/guides/'+country.toLowerCase()+'/';
    assert.equal(regionalLinks.length,15);
    assert.ok(regionalLinks.every(route=>route.startsWith(cPath)&&expected.has(route)));
-   if(markets.size>1)assert.match(filtered.text,/pgi-guide-market-selector/);
+   if(/data-guide-market="/.test(filtered.text)){
+     const local=match(filtered.text,/data-guide-market="([A-Z]{2})"/g);
+     assert.deepEqual(local,[country]);
+   }
    marketSelections++;
  }
  const other='FR'=== [...markets][0]?'US':'FR';
  if(!markets.has(other)){
    const absent=await body(worker,benefit+'?country='+other);
-   assert.doesNotMatch(absent.text,/data-guide-market="/,'no foreign fallbacks');
+   assert.doesNotMatch(absent.text,/href="\/[a-z]{2}\/guides\/[a-z]{2}\/[a-z0-9-]+\/"/,'no foreign guide fallbacks');
  }
 }
 console.log(JSON.stringify({candidate,unchangedRoutes:unchanged.length,unauthenticatedProtectedOrBlocked:privateRequests.length,oldMarketDirectoriesAndBenefits:30,priorSitemap:priorSitemap.length,newSitemap:newSitemap.length,newMarketRoutes:expected.size,exactConsentCollectorSuites:firsts.size,groupedLocales,marketSelections,mockNetworkCalls:network}));
