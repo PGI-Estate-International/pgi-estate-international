@@ -1,0 +1,954 @@
+[
+  {
+    "id": 1,
+    "slug": "vanzare-locuinta-intre-particulari",
+    "title": "Cum vinzi o locuință direct, fără agenție",
+    "metaTitle": "Vânzarea locuinței între particulari: un ghid practic",
+    "description": "Verifică actele, organizează vizionările și compară ofertele înainte să vinzi singur o locuință în România.",
+    "keywords": [
+      "vânzare locuință fără agenție",
+      "vânzare imobil între particulari",
+      "vizionare apartament"
+    ],
+    "intro": "La vânzarea directă, cumpărătorul îți va pune întrebările pe care le-ar fi adresat intermediarului. Dacă ai pregătit răspunsurile despre suprafață, costurile imobilului și data predării, vei avea mai puține reveniri și vei compara mai ușor ofertele.",
+    "sections": [
+      {
+        "title": "Pregătește răspunsurile înaintea vizionărilor",
+        "paragraphs": [
+          "Pentru un apartament într-un bloc din Iași, notează ce este inclus în preț: boxa, parcarea, mobilierul sau doar apartamentul. Cere informații despre cheltuielile și lucrările asociației. Compară actele cu situația reală și discută din timp cu notarul despre documentele necesare."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Ține evidența ofertelor, nu a promisiunilor",
+        "paragraphs": [
+          "Roagă cumpărătorul să precizeze prețul, termenul și dacă depinde de aprobarea unui credit. Un preț nominal mai mare nu compensează automat o predare imposibilă pentru tine sau un termen de finanțare incert."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Negociază separat predarea",
+        "paragraphs": [
+          "Scrie dacă locuința se predă liberă, când pot fi preluate cheile și care bunuri rămân. Dacă apartamentul este închiriat, verifică ce se întâmplă cu contractul în vigoare."
+        ],
+        "subsections": [
+          {
+            "title": "Ce se schimbă în cazul unei locuințe închiriate?",
+            "paragraphs": [
+              "Dacă există un chiriaș, aceasta este o informație de transmis înainte de negocierea termenului de predare. Notarul sau specialistul local îți poate explica ce documente clarifică situația."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Public toate documentele în anunț?",
+        "answer": "Nu. Prezintă datele necesare pentru a înțelege oferta, iar înscrisurile care conțin date personale transmite-le numai în etapa și prin canalul potrivit."
+      },
+      {
+        "question": "Este suficientă o ofertă la prețul cerut?",
+        "answer": "Nu. Verifică identitatea, calendarul tranzacției, finanțarea și eventualele condiții înainte de a accepta."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      10
+    ],
+    "cta": {
+      "label": "Publică un anunț de vânzare",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 2,
+    "slug": "inchiriere-rapida-apartament",
+    "title": "Cum reduci timpul necesar pentru a închiria un apartament",
+    "metaTitle": "Închiriază mai repede: costuri clare, vizionări și predare",
+    "description": "Pregătește o ofertă completă, de la chirie și utilități până la vizionare și inventarul de predare.",
+    "keywords": [
+      "închiriere rapidă apartament",
+      "anunț de închiriere",
+      "chirie cu utilități"
+    ],
+    "intro": "O închiriere durează mai mult când aceleași neclarități reapar la fiecare apel. Publică separat condițiile pe care candidatul le poate verifica singur: data de intrare, costul estimat în lunile reci și ce va găsi în apartament.",
+    "sections": [
+      {
+        "title": "Arată ce intră în bugetul lunar",
+        "paragraphs": [
+          "În Timișoara, compară apartamente similare din aceeași zonă și include faptul că două locuințe cu chirii identice pot avea costuri diferite de încălzire. Precizează ce utilități sunt separate, care costuri sunt variabile și în ce monedă se face plata."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Organizează vizionările și predarea",
+        "paragraphs": [
+          "Grupează vizionările în două intervale. Pregătește lista bunurilor și, la predare, notați starea lor și indexurile contoarelor. Confirmă ce documente sunt necesare printr-un canal potrivit, fără să le ceri în comentarii sau mesaje publice."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică pașii fiscali aplicabili",
+        "paragraphs": [
+          "Consultă indicațiile ANAF pentru înregistrarea contractului în cazul închirierii de către o persoană fizică. Dacă folosești locuința pentru alt tip de activitate, verifică regimul înainte să preiei un model de contract."
+        ],
+        "subsections": [
+          {
+            "title": "Pregătește o listă de predare",
+            "paragraphs": [
+              "Separă lista bunurilor de inventarul stării lor. O fotografie a blatului sau a pardoselii la predare reduce neînțelegerile fără să înlocuiască documentele convenite."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Mobilarea reduce întotdeauna perioada fără chiriaș?",
+        "answer": "Nu. Uită-te la cererea din zonă și la costul mobilării. Uneori dotările esențiale explicate bine sunt mai utile decât mobilierul suplimentar."
+      },
+      {
+        "question": "Care este prima corecție dacă nu răspunde nimeni?",
+        "answer": "Verifică prețul complet și data de intrare, apoi fotografia principală. Cititorul trebuie să le înțeleagă înainte să îți scrie."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      8
+    ],
+    "cta": {
+      "label": "Pregătește un anunț de închiriere",
+      "target": "publish"
+    },
+    "sources": [
+      "https://static.anaf.ro/static/10/Bucuresti/Inreg_contr_PF_Cedare_fol.pdf"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "scrie-anunt-imobiliar-clar",
+    "title": "Cum scrii un anunț imobiliar care răspunde întrebărilor utile",
+    "metaTitle": "Anunț imobiliar clar: titlu, suprafață și costuri",
+    "description": "Folosește un titlu precis, descrie compartimentarea și evită neclaritățile despre suprafață și preț.",
+    "keywords": [
+      "cum scrii un anunț imobiliar",
+      "titlu anunț apartament",
+      "descriere apartament de vânzare"
+    ],
+    "intro": "Un anunț ușor de înțeles se poate citi în două etape. Titlul și primele rânduri lasă cititorul să evalueze oferta. Restul descrierii îl ajută să decidă dacă merită o vizionare.",
+    "sections": [
+      {
+        "title": "Construiește titlul din fapte, nu din superlative",
+        "paragraphs": [
+          "«Apartament cu două camere, balcon, Mănăștur» oferă mai multă informație decât «Ofertă exclusivă». Adaugă un singur detaliu distinctiv dacă este verificabil. Păstrează prețul, moneda și categoria în câmpurile dedicate."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Descrie spațiul cum îl vei arăta la vizionare",
+        "paragraphs": [
+          "Spune dacă a doua încăpere este dormitor separat sau dacă se trece prin ea pentru a ajunge în altă cameră. Distinge suprafața utilă de balcon sau alte spații, potrivit documentelor, și nu amesteca valori măsurate diferit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Clarifică limitele de la început",
+        "paragraphs": [
+          "Etajul fără lift, data îndepărtată de eliberare și lucrările cunoscute merită precizate. Un detaliu spus la timp filtrează solicitările nepotrivite fără a afecta oamenii interesați de oferta reală."
+        ],
+        "subsections": [
+          {
+            "title": "Ordinea recomandată a informațiilor",
+            "paragraphs": [
+              "Începe cu date despre locuință și cost, apoi amplasare și disponibilitate. Abia la final adaugă detaliile opționale, cum sunt spațiile comune sau elementele de mobilier."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Cât de lungă trebuie să fie descrierea?",
+        "answer": "Atât cât este necesar ca să se înțeleagă costul, dotările, amplasarea și disponibilitatea. Grupează informația în paragrafe scurte."
+      },
+      {
+        "question": "Trebuie să public numărul apartamentului?",
+        "answer": "Verifică cerințele pieței și ale platformei. De multe ori, zona și reperele verificabile oferă orientarea necesară fără a publica un detaliu inutil."
+      }
+    ],
+    "related": [
+      5,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Scrie și publică anunțul",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 4,
+    "slug": "estimare-pret-locuinta",
+    "title": "Cum estimezi prețul unei locuințe fără să te bazezi pe un singur anunț",
+    "metaTitle": "Estimează prețul locuinței: repere și ajustări",
+    "description": "Construiește un interval credibil prin comparații locale pentru suprafață, stare, etaj și costuri.",
+    "keywords": [
+      "estimare preț apartament",
+      "comparabile imobiliare",
+      "evaluare locuință România"
+    ],
+    "intro": "Dacă zece apartamente sunt de vânzare cu același preț, asta nu dovedește că s-au și vândut la suma respectivă. O estimare serioasă spune ce tip de date folosești și ce rămâne necunoscut.",
+    "sections": [
+      {
+        "title": "Alege investigația mică, dar comparabilă",
+        "paragraphs": [
+          "Pentru un apartament în Brașov, începe cu aceeași zonă, un tip de clădire similar și o cameră în plus sau în minus doar dacă poți explica diferența. Nu compara direct o locuință renovată cu una care impune înlocuirea instalațiilor."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Separă prețul cerut de suma obținută",
+        "paragraphs": [
+          "Unde poți obține date credibile despre tranzacții, folosește-le separat. În lipsa lor, descrie prețurile din anunțuri ca piață concurentă, nu ca dovadă a valorii încasate. Un evaluator local poate verifica un bun cu puține comparabile."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Prezintă un interval, nu o precizie artificială",
+        "paragraphs": [
+          "Calculează o limită inferioară și una superioară. Notează separat ce schimbi dacă parcarea se cumpără distinct sau dacă suprafața comparată nu include aceeași categorie de spații."
+        ],
+        "subsections": [
+          {
+            "title": "Când comparabilele nu sunt suficiente",
+            "paragraphs": [
+              "Dacă proprietățile vecine diferă prea mult, arată de ce intervalul este larg. Nu ascunde lipsa datelor printr-o cifră cu două zecimale."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pot folosi un calculator online ca evaluare finală?",
+        "answer": "Nu trata rezultatul ca verdict. Un calculator nu vede renovările, defectele sau ambiguitățile actelor."
+      },
+      {
+        "question": "Când merită recalculat prețul?",
+        "answer": "Când apar comparabile mai bune sau când vezi repetat aceeași obiecție la vizionări. Înainte de reducere, verifică și dacă datele din anunț sunt complete."
+      }
+    ],
+    "related": [
+      1,
+      3,
+      13
+    ],
+    "cta": {
+      "label": "Compară anunțuri din piață",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 5,
+    "slug": "fotografii-imobiliare-utile",
+    "title": "Cum faci fotografii care ajută cumpărătorul să înțeleagă locuința",
+    "metaTitle": "Fotografii imobiliare: lumină, traseu și imagine principală",
+    "description": "Arată camerele într-o ordine ușor de urmărit, cu lumină naturală și proporții corecte.",
+    "keywords": [
+      "fotografii imobiliare",
+      "prima poză a anunțului",
+      "poze apartament de vânzare"
+    ],
+    "intro": "Imaginea de copertă răspunde la întrebarea «ce locuință este?», nu «ce cameră arată cel mai spectaculos?». Restul galeriilor sunt mai utile atunci când explică accesul, compartimentarea și starea reală.",
+    "sections": [
+      {
+        "title": "Arată traseul pe care îl va parcurge cineva",
+        "paragraphs": [
+          "Într-un apartament semidecomandat din Ploiești, fă o imagine care arată accesul din sufragerie spre cealaltă cameră. O galerie de cadre strânse poate ascunde involuntar cum se circulă între încăperi."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Pregătește lumină și cadre corecte",
+        "paragraphs": [
+          "Fotografiază la ora cu lumină uniformă, îndreaptă verticalele și nu folosi un obiectiv care alungește excesiv camera. Scoate din cadru actele, fotografiile de familie și plăcuțele auto."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Selectează fotografii după informația pe care o aduc",
+        "paragraphs": [
+          "Începe cu spațiul reprezentativ, apoi include bucătăria, dormitorul, baia și anexele, acolo unde contează. Înainte de încărcare, deschide galeria pe telefon și verifică dacă subiectul se înțelege fără mărire."
+        ],
+        "subsections": [
+          {
+            "title": "Ce arată fotografia de copertă?",
+            "paragraphs": [
+              "Alege cadrul pe care cititorul îl poate recunoaște imediat la vizită. O vedere spectaculoasă care nu aparține apartamentului nu ar trebui să fie imaginea principală."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Merită repetate cadre din aceeași cameră?",
+        "answer": "Doar dacă arată ceva diferit, de exemplu legătura spre balcon sau spațiul de depozitare."
+      },
+      {
+        "question": "Pot lumina fotografia după captură?",
+        "answer": "Da, moderat. Nu elimina defecte relevante și nu simula lumină sau dimensiuni pe care spațiul nu le are."
+      }
+    ],
+    "related": [
+      3,
+      13,
+      15
+    ],
+    "cta": {
+      "label": "Adaugă fotografii în anunț",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 6,
+    "slug": "cumparare-locuinta-strainatate",
+    "title": "Cum cumperi un imobil în altă țară pornind din România",
+    "metaTitle": "Cumpărarea unui imobil în străinătate: buget și verificări",
+    "description": "Calculează costul în moneda contractului și verifică dreptul dobândit înainte de avans sau semnare.",
+    "keywords": [
+      "cumpărare imobil în străinătate",
+      "buget imobiliar internațional",
+      "acte cumpărare casă în altă țară"
+    ],
+    "intro": "Cumpărarea în altă țară funcționează mai bine dacă nu pornești de la presupunerea că actele seamănă cu cele din România. Verifică ce drept primești, cum se transferă și care document sau registru îl confirmă.",
+    "sections": [
+      {
+        "title": "Ține două bugete, nu doar o conversie",
+        "paragraphs": [
+          "Dacă lucrezi la Cluj și analizezi un apartament în Italia, notează prețul și taxele în euro și calculează separat ce înseamnă pentru bugetul tău în lei. În alte piețe apar valute și costuri suplimentare. Nu presupune că rata de schimb din anunț este cea oferită de bancă."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Confirmă cine poate cumpăra și ce dobândește",
+        "paragraphs": [
+          "Întreabă un profesionist local independent despre dreptul de proprietate, restricțiile pentru cumpărător, eventualele sarcini și utilizările admise. Distinge proprietatea de alte drepturi pe termen determinat."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică documentele înainte să transferi bani",
+        "paragraphs": [
+          "O vizionare online este utilă pentru selecție, nu pentru validarea actelor. Află care documente necesită traducere și cum poți verifica identitatea și contul beneficiarului."
+        ],
+        "subsections": [
+          {
+            "title": "Ce delegi unui profesionist local?",
+            "paragraphs": [
+              "Confirmă din ce surse pot fi verificate drepturile, ce documente rămân de obținut și care condiții trebuie rezolvate înainte de orice plată."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pot semna din România?",
+        "answer": "Depinde de regulile și procedura din țara imobilului. Întreabă ce formă de semnare ori procură este acceptată."
+      },
+      {
+        "question": "Prețul afișat este costul complet?",
+        "answer": "Nu neapărat. Solicită costurile actelor, taxele, plățile bancare și cheltuielile recurente înainte de a compara."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      14
+    ],
+    "cta": {
+      "label": "Explorează piețele imobiliare",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 7,
+    "slug": "camera-impartita-buget",
+    "title": "Cum alegi o cameră într-un apartament împărțit",
+    "metaTitle": "Cameră în apartament împărțit: calculează bugetul real",
+    "description": "Compară chiria camerei, facturile și banii necesari la mutare înainte de a alege colegii și contractul.",
+    "keywords": [
+      "cameră de închiriat cu buget limitat",
+      "apartament împărțit",
+      "cheltuieli colegi de apartament"
+    ],
+    "intro": "O cameră aproape de facultate poate avea chirie mai mare, dar cost total mai mic decât una departe. Comparația devine utilă abia când pui transportul și facturile în același buget.",
+    "sections": [
+      {
+        "title": "Calculează luna tipică și suma inițială",
+        "paragraphs": [
+          "Exemplu ipotetic în București: 1.150 lei chirie, 230 lei utilități și 100 lei transport înseamnă 1.480 lei pentru o lună obișnuită. Garanția de la început schimbă suma de care ai nevoie la mutare, dar nu este o cheltuială lunară."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Întreabă cine semnează și cum se împart facturile",
+        "paragraphs": [
+          "Stabilește cine are dreptul să închirieze camera, ce document vei semna și cine suportă partea unui coleg care pleacă. Cere o explicație scrisă despre garanție și despre plata încălzirii în sezonul rece."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Probează ziua obișnuită în locuință",
+        "paragraphs": [
+          "Verifică accesul la baie, rafturile din bucătărie și traseul până la serviciu sau facultate. Întreabă despre zgomot, invitați, curățenie și spațiul de lucru."
+        ],
+        "subsections": [
+          {
+            "title": "Locuința trebuie să funcționeze în fiecare zi",
+            "paragraphs": [
+              "Dacă lucrezi de acasă, află când este liniște și unde ai un loc de lucru. Mai multe servicii incluse nu compensează lipsa unei condiții esențiale."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pot calcula utilitățile dintr-o factură de vară?",
+        "answer": "Nu ca singur reper. Cere exemple pentru perioade diferite și verifică dacă suma include internet, întreținere și încălzire."
+      },
+      {
+        "question": "Este normal să plătesc ca să primesc adresa pentru vizionare?",
+        "answer": "Nu plăti sub presiune. Verifică identitatea, spațiul și dreptul de a-l oferi înainte de a transfera bani."
+      }
+    ],
+    "related": [
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Caută o cameră într-o locuință împărțită",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 8,
+    "slug": "inchiriere-sezoniera-sedere-intre-particulari",
+    "title": "Închiriere sezonieră sau ședere la un particular: ce le deosebește?",
+    "metaTitle": "Închiriere sezonieră și ședere la particular: diferențe",
+    "description": "Deosebește categoria anunțului, durata, costurile și regimul local înainte de publicare sau rezervare.",
+    "keywords": [
+      "închiriere sezonieră sau ședere la particular",
+      "cazare pe termen scurt",
+      "cost rezervare locuință"
+    ],
+    "intro": "Un weekend rezervat la un proprietar în Brașov și o casă oferită turiștilor pe parcursul sezonului pot arăta similar într-un catalog. Verificările sunt însă dictate de utilizarea reală, nu de denumirea unei categorii ori de statutul de persoană fizică al gazdei.",
+    "sections": [
+      {
+        "title": "Descrie exact ce rezervă oaspetele",
+        "paragraphs": [
+          "Indică dacă primește locuința întreagă sau doar o cameră, numărul de persoane, datele și dotările. Dacă există spații comune ori reguli de acces, prezintă-le înainte de rezervare."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compară prețul final, nu numai prețul pe noapte",
+        "paragraphs": [
+          "Pentru trei nopți, însumează tariful, curățenia și orice cheltuială aplicabilă. Explică separat o garanție rambursabilă, condițiile de anulare și intervalul de sosire. Tariful de cazare nu este tariful plătit pentru publicarea anunțului."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică cerințele înainte de publicare",
+        "paragraphs": [
+          "Întreabă autoritatea locală sau serviciul competent ce obligații depind de adresă și de forma de exploatare. Nu presupune că o ședere rezervată între particulari este automat în afara regulilor turistice."
+        ],
+        "subsections": [
+          {
+            "title": "Alege categoria după utilizarea reală",
+            "paragraphs": [
+              "Nu folosi categoria cea mai populară pentru a ocoli o regulă. Folosește descrierea și filtrul care corespund perioadei și tipului de acces pe care le oferi."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Orice ședere scurtă înseamnă închiriere sezonieră?",
+        "answer": "Nu automat. Uită-te la scop, condiții, servicii și regimul aplicabil în locul respectiv."
+      },
+      {
+        "question": "Ce compar dacă una dintre oferte are tarif variabil?",
+        "answer": "Folosește aceleași date, același număr de oaspeți și același tip de acces. Verifică totalul în moneda în care vei plăti."
+      }
+    ],
+    "related": [
+      2,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Vezi anunțurile de ședere",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 9,
+    "slug": "gasire-locuinta-fara-intermediar",
+    "title": "Cum cauți o locuință direct de la proprietar",
+    "metaTitle": "Locuință fără intermediar: filtre și verificări",
+    "description": "Folosește filtrul pentru particulari, compară costurile și verifică persoana care propune locuința.",
+    "keywords": [
+      "locuință direct de la proprietar",
+      "apartament fără intermediari",
+      "anunț particular imobiliare"
+    ],
+    "intro": "Căutarea directă poate scurta conversația, dar nu înlocuiește verificarea. Selectează câteva oferte comparabile și cere două confirmări simple înainte de a trimite acte sau a programa un drum lung.",
+    "sections": [
+      {
+        "title": "Începe cu nevoia de deplasare și bugetul complet",
+        "paragraphs": [
+          "Pentru o mutare în Constanța, verifică traseul în perioada în care vei locui acolo, nu doar distanța pe hartă. Combină zona și plafonul de cost cu filtrul pentru particulari, când acesta este disponibil."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Cere disponibilitatea și costul complet",
+        "paragraphs": [
+          "În primul mesaj, întreabă când este liber imobilul și ce include prețul: parcare, întreținere, utilități sau alte costuri. Un răspuns clar face mai eficientă vizionarea decât un dosar personal trimis preventiv."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică dreptul de a oferi imobilul",
+        "paragraphs": [
+          "La vizionare, identifică locuința exactă și persoana cu care ar urma să semnezi. O înregistrare video sau o fotografie cu cheile nu dovedește acest drept."
+        ],
+        "subsections": [
+          {
+            "title": "Controlează datele înainte de a plăti",
+            "paragraphs": [
+              "Dacă îți propune să semnezi altcineva decât proprietarul, întreabă pe ce document și în ce limite îl reprezintă."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dispar toate costurile dacă nu există agent?",
+        "answer": "Nu. Pot exista costuri ale contractului, cheltuieli cu actele sau taxe aplicabile."
+      },
+      {
+        "question": "Un preț mic dovedește o fraudă?",
+        "answer": "Nu. Dar dacă este asociat cu presiune la plată sau cu refuzul verificărilor, nu transfera bani până nu clarifici situația."
+      }
+    ],
+    "related": [
+      6,
+      7,
+      10
+    ],
+    "cta": {
+      "label": "Vezi anunțurile particularilor",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 10,
+    "slug": "tranzactie-imobiliara-verificata",
+    "title": "Cum verifici o tranzacție imobiliară înainte să plătești",
+    "metaTitle": "Tranzacție imobiliară sigură: acte, identitate și plată",
+    "description": "Verifică imobilul, semnatarul și beneficiarul plății din surse independente înainte de avans sau transfer.",
+    "keywords": [
+      "tranzacție imobiliară sigură",
+      "verificare carte funciară",
+      "fraudă la avans imobiliar"
+    ],
+    "intro": "Într-o vânzare, verificările au trei obiecte diferite: bunul, dreptul de a semna și traseul banilor. Faptul că unul este corect nu îi validează automat pe ceilalți.",
+    "sections": [
+      {
+        "title": "Folosește identificatori, nu doar fotografii",
+        "paragraphs": [
+          "În România, verifică numărul cadastral și datele de carte funciară împreună cu profesionistul care te asistă. Serviciul ANCPI oferă extrase de informare. Nu confunda documentul de informare cu documentația cerută pentru autentificarea actului."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică separat plata și beneficiarul",
+        "paragraphs": [
+          "Dacă găsești un cont nou într-un e-mail, nu răspunde cu ordinul de plată. Confirmă schimbarea pe un număr de telefon deja verificat și cere ca persoana responsabilă de tranzacție să confirme beneficiarul și rolul său."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Limitează documentele personale și păstrează o urmă",
+        "paragraphs": [
+          "Trimite doar actele necesare printr-un canal sigur și păstrează versiunile contractului și confirmările. O diferență între adresă, cont sau persoana împuternicită trebuie lămurită înainte de semnare."
+        ],
+        "subsections": [
+          {
+            "title": "Un cont schimbat implică o nouă verificare",
+            "paragraphs": [
+              "Nu apela numărul de contact din mesajul care anunță schimbarea. Folosește o coordonată independentă deja confirmată anterior."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Este suficientă captura unui transfer?",
+        "answer": "Nu. Verifică încasarea și condițiile prin canalul convenit pentru tranzacție."
+      },
+      {
+        "question": "Ce fac dacă persoana insistă că oferta expiră imediat?",
+        "answer": "Nu trimite avansul sub presiune. Clarifică documentele, contractul și beneficiarul din surse independente."
+      }
+    ],
+    "related": [
+      1,
+      6,
+      9,
+      11
+    ],
+    "cta": {
+      "label": "Consultă catalogul imobiliar",
+      "target": "browse"
+    },
+    "sources": [
+      "https://epay.ancpi.ro/"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "vanzare-afacere-comerciala",
+    "title": "Cum pregătești vânzarea unei afaceri comerciale",
+    "metaTitle": "Vânzarea unei afaceri: active, contracte și rezultate",
+    "description": "Stabilește exact ce transferi, explică rezultatele și oferă documentele în etape înaintea unei cesiuni.",
+    "keywords": [
+      "vânzarea unei afaceri comerciale",
+      "dosar de cesiune",
+      "active firmă de vânzare"
+    ],
+    "intro": "«Cafenea de vânzare» poate descrie transferul unor echipamente, al unei societăți ori al activității și contractelor. Spune clar ce propui; termenii juridici și efectele lor diferă de la o țară la alta.",
+    "sections": [
+      {
+        "title": "Inventariază lucrurile pe care cumpărătorul se bazează",
+        "paragraphs": [
+          "Pentru o cafenea în Oradea, separă mobilierul propriu, echipamentele în folosință, stocul și dreptul de a ocupa spațiul. Cere confirmarea condițiilor de transfer acolo unde există clauze, acorduri sau autorizații."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Explică rezultatele, nu doar încasările",
+        "paragraphs": [
+          "Arată cifrele comparabile pe mai multe perioade. Separă cifra de afaceri de marjă și de rezultat. Spune de ce veniturile cresc în anumite luni și ce costuri excepționale nu se repetă."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Nu publica dosarul financiar integral",
+        "paragraphs": [
+          "Publică numai un rezumat util. Cumpărătorii serioși pot primi ulterior documentele relevante printr-un canal cu acces controlat. Cere consiliere locală înainte să promiți transferul unui contract sau al unei autorizații."
+        ],
+        "subsections": [
+          {
+            "title": "Când deschizi documentele unui cumpărător",
+            "paragraphs": [
+              "Stabilește dinainte ce informații trimiți fără restricții, ce poți arăta unui cumpărător care a trecut de prima discuție și ce poate verifica doar prin profesioniști."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Localul se vinde împreună cu afacerea?",
+        "answer": "Doar dacă este inclus expres. Precizează dacă este proprietate vândută sau un spațiu închiriat."
+      },
+      {
+        "question": "Kiturile, stocul sau echipamentele sunt toate incluse?",
+        "answer": "Nu automat. Fă o listă datată care precizează ce intră în preț și ce se evaluează separat."
+      }
+    ],
+    "related": [
+      10,
+      12,
+      15
+    ],
+    "cta": {
+      "label": "Publică un anunț de cesiune",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 12,
+    "slug": "alegere-spatiu-comercial",
+    "title": "Cum alegi un spațiu comercial potrivit activității tale",
+    "metaTitle": "Spațiu comercial: verifică utilizarea, accesul și costul",
+    "description": "Alege un spațiu în funcție de activitatea permisă, accesul clienților și costul total de funcționare.",
+    "keywords": [
+      "spațiu comercial pentru afacere",
+      "alegere amplasament comercial",
+      "cost total spațiu comercial"
+    ],
+    "intro": "Un spațiu de colț cu vitrină nu este automat potrivit. Înainte de vizite, treci pe o singură pagină ce ai de făcut în spațiu: livrări, stocare, program, acces public și dotări tehnice.",
+    "sections": [
+      {
+        "title": "Numără publicul relevant, nu doar trecătorii",
+        "paragraphs": [
+          "Într-o zonă din Sibiu, diferențiază traficul de weekend de cel din zilele în care plănuiești să deschizi. Pentru servicii pe bază de programare, pot conta mai mult accesul cu transportul public, parcarea și o intrare ușor de găsit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Verifică destinația spațiului și lucrările permise",
+        "paragraphs": [
+          "Cere de la proprietar informații despre destinație, instalații și eventualele restricții. Pentru alimentație, de pildă, verifică ventilația și acordul privind lucrările. Confirmă cu autoritatea competentă ce formalități se aplică activității tale, înainte de semnare."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compară bugete calculate pe aceeași durată",
+        "paragraphs": [
+          "Adaugă chiriei costurile comune, asigurarea, utilitățile, amenajarea și eventualele taxe refacturate. Clarifică cine plătește când o lucrare rămâne în spațiu după plecare."
+        ],
+        "subsections": [
+          {
+            "title": "Cost inițial sau cost recurent?",
+            "paragraphs": [
+              "Un cost de amenajare mare poate face mai scump un spațiu cu chirie mică. Compară ambele oferte pe durata pe care intenționezi să o folosești."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Orice ofertă de spațiu comercial permite orice activitate?",
+        "answer": "Nu. Contractul, caracteristicile și condițiile locale trebuie verificate pentru activitatea concretă."
+      },
+      {
+        "question": "Ce test fac între două locații apropiate?",
+        "answer": "Vizitează-le în aceleași intervale și simulează accesul unui client și al unui furnizor. Compară apoi costul complet, nu doar chiria."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      11
+    ],
+    "cta": {
+      "label": "Caută un spațiu comercial",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 13,
+    "slug": "cumparatori-imobiliari-potriviti",
+    "title": "Cum atragi cumpărători potriviți după ce au văzut anunțul",
+    "metaTitle": "De la anunț la vizionare: atrage cumpărători potriviți",
+    "description": "Folosește răspunsuri clare, probe utile și programări simple pentru a transforma interesul în vizionări.",
+    "keywords": [
+      "atragere cumpărători imobil",
+      "solicitări de vizionare relevante",
+      "conversia anunțului imobiliar"
+    ],
+    "intro": "În acest ghid urmărești ce se întâmplă după ce cumpărătorul a deschis oferta. Mai multe afișări nu compensează un răspuns lent, costuri neclare sau un calendar imposibil pentru vizionări.",
+    "sections": [
+      {
+        "title": "Măsoară unde se rupe traseul",
+        "paragraphs": [
+          "Pentru un apartament din Arad, numără separat întrebările relevante, vizionările stabilite și vizionările efectiv ținute. Dacă cei interesați nu ajung la vizită, propune mai întâi două intervale ușor de ales, în loc să scazi imediat prețul."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Răspunde ca să ajuți decizia",
+        "paragraphs": [
+          "Spune ce este inclus în preț și ce costuri sau lucrări se cunosc. Pentru o întrebare repetată despre parcare ori lift, adaugă răspunsul în anunț. Confirmă o singură dată adresa și ora prin canalul convenit."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Schimbă câte o variabilă",
+        "paragraphs": [
+          "Păstrează evidența obiecțiilor fără a reutiliza datele personale. După o modificare, compară perioade asemănătoare și urmărește contactele și vizionările, nu numai cifrele brute de trafic."
+        ],
+        "subsections": [
+          {
+            "title": "Ce urmărești după o schimbare",
+            "paragraphs": [
+              "Dacă schimbarea îmbunătățește numărul de vizite ținute, dar nu și relevanța lor, verifică dacă anunțul a devenit mai accesibil fără să fie mai precis."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Când are sens o reducere de preț?",
+        "answer": "Când comparabilele o justifică sau când obiecțiile valide despre cost sunt recurente. Nu corectează o organizare slabă a vizionărilor."
+      },
+      {
+        "question": "Un contact pertinent este o ofertă?",
+        "answer": "Nu. Arată că nevoia și calendarul par compatibile, nu că există angajament sau finanțare confirmată."
+      }
+    ],
+    "related": [
+      1,
+      4,
+      5,
+      15
+    ],
+    "cta": {
+      "label": "Prezintă oferta cumpărătorilor",
+      "target": "publish"
+    },
+    "sources": []
+  },
+  {
+    "id": 14,
+    "slug": "cautare-locuinta-din-strainatate",
+    "title": "Cum cauți de la distanță o locuință în România",
+    "metaTitle": "Caută locuință în România din străinătate: selecție și video",
+    "description": "Organizează vizionări de la distanță și verifică oferta în România fără să grăbești plata.",
+    "keywords": [
+      "caută locuință în România din străinătate",
+      "vizionare video apartament",
+      "închiriere de la distanță"
+    ],
+    "intro": "Dacă te muți din Bruxelles la Iași, poți face o selecție solidă înainte de sosire fără să transformi o vizionare video într-o rezervare. Începe cu adresa aproximativă, data reală de mutare și câteva criterii eliminatorii.",
+    "sections": [
+      {
+        "title": "Construiește o listă scurtă comparabilă",
+        "paragraphs": [
+          "Notează bugetul în moneda indicată pentru plată, deplasarea zilnică, tipul de încălzire și costul total. Dacă nu știi exact când vii, întreabă ce alternative există fără să îți asumi deja chiria pentru o lună fixă."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Fă vizionarea video ușor de verificat",
+        "paragraphs": [
+          "Cere un traseu live de la intrare la camere și confirmă dotările declarate. Dacă este posibil, roagă o persoană de încredere să vadă locuința și zona la o oră potrivită."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Pregătește întâlnirea și predarea",
+        "paragraphs": [
+          "Scrie ambele ore locale în invitație. Confirmă cine are drept să semneze, cine predă cheile, data primei plăți și cum se transmite documentația în siguranță."
+        ],
+        "subsections": [
+          {
+            "title": "Validează predarea înaintea sosirii",
+            "paragraphs": [
+              "Dacă predarea rămâne incertă, compară costul unei soluții de tranziție cu cheltuiala de a te angaja prea devreme la o locuință permanentă."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ce fac dacă am doar o filmare înregistrată?",
+        "answer": "Folosește-o la selecție, nu ca dovadă de disponibilitate sau a dreptului de a închiria. Cere o verificare suplimentară."
+      },
+      {
+        "question": "Trebuie să trimit dosarul încă de la primul mesaj?",
+        "answer": "Nu. Întreabă ce este necesar și alege un canal sigur abia după ce oferta și destinatarul sunt verificați."
+      }
+    ],
+    "related": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "cta": {
+      "label": "Caută în piața de destinație",
+      "target": "browse"
+    },
+    "sources": []
+  },
+  {
+    "id": 15,
+    "slug": "vizibilitate-anunt-imobiliar",
+    "title": "Cum faci un anunț imobiliar mai ușor de găsit",
+    "metaTitle": "Vizibilitatea anunțului imobiliar: filtre și distribuție",
+    "description": "Corectează încadrarea în catalog, folosește un link de referință și măsoară afișările fără să le confunzi cu vânzările.",
+    "keywords": [
+      "vizibilitate anunț imobiliar",
+      "distribuire anunțuri imobiliare",
+      "filtre căutare imobiliara"
+    ],
+    "intro": "Un anunț poate avea fotografii excelente și totuși să nu apară în căutarea potrivită. Aici urmărești descoperirea ofertei, nu negocierea, rata de răspuns la mesaj sau organizarea vizionării.",
+    "sections": [
+      {
+        "title": "Fă testul din perspectiva celui care caută",
+        "paragraphs": [
+          "Dacă publici o garsonieră la Brașov, testează întâi localitatea și categoria, apoi adaugă un plafon de preț. Dacă oferta dispare la un filtru pe care ar trebui să-l treacă, verifică tipul ales, moneda, suprafața introdusă și statutul de particular ori profesionist."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Distribuie adresa unică a anunțului",
+        "paragraphs": [
+          "Folosește aceeași adresă în canalele relevante unde distribuirea este permisă. Evită ofertele duplicate sau mesajele trimise în comunități fără legătură cu proprietatea."
+        ],
+        "subsections": []
+      },
+      {
+        "title": "Compară afișările cu deschiderile",
+        "paragraphs": [
+          "Dacă scad afișările, uită-te la filtre, statutul publicării și distribuție. Dacă sunt multe deschideri, dar aproape niciun contact, problema poate fi în ofertă sau în informațiile din pagină."
+        ],
+        "subsections": [
+          {
+            "title": "Învață din două rapoarte diferite",
+            "paragraphs": [
+              "Un raport despre afișări răspunde la întrebarea «câți au putut găsi oferta?». Un raport despre contacte răspunde la o altă întrebare: «câți au dorit să continue?»."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Rezolv problema prin mai multe cuvinte-cheie?",
+        "answer": "Nu. Folosește natural vocabularul local și completează câmpurile care intră în căutare. Repetarea unei expresii nu repară categoria."
+      },
+      {
+        "question": "Promovarea garantează vizionări sau vânzare?",
+        "answer": "Nu. O opțiune poate schimba poziția ori prezentarea în anumite condiții, fără a garanta trafic sau tranzacții."
+      }
+    ],
+    "related": [
+      3,
+      5,
+      13
+    ],
+    "cta": {
+      "label": "Consultă serviciile de publicare",
+      "target": "pricing"
+    },
+    "sources": []
+  }
+]
