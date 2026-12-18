@@ -1,6 +1,6 @@
 # PGI Estate International | Guides par marché
 
-État vérifié le 18 décembre 2026. 15 articles par édition principale publiée. Les pages régionales restent distinctes, même lorsqu’elles utilisent la même langue.
+État vérifié le 18 décembre 2026 : 765 articles publiés, 30 langues ; 690 guides nationaux (46 séries de 15) et 75 guides dans cinq éditions secondaires. Les 47 accueils, dont le Vatican avec une notice institutionnelle, restent distincts.
 
 | Pays | Accueil régional | Guides du pays | Devise locale | État |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@
 | Liechtenstein | [de-li](https://pgi-estate.com/de-li/) | [Ouvrir](https://pgi-estate.com/de/guides/vorteile/?country=LI) | CHF | 15 guides |
 | Lituanie | [lt-lt](https://pgi-estate.com/lt-lt/) | [Ouvrir](https://pgi-estate.com/lt/guides/privalumai/) | EUR | 15 guides |
 | Luxembourg | [fr-lu](https://pgi-estate.com/fr-lu/) | [Ouvrir](https://pgi-estate.com/fr/guides/avantages/?country=LU) | EUR | 15 guides |
-| Malte | [mt-mt](https://pgi-estate.com/mt-mt/) | [Ouvrir](https://pgi-estate.com/mt/guides/vantaggi/) | EUR | Édition maltaise à valider |
+| Malte | [mt-mt](https://pgi-estate.com/mt-mt/) | [Ouvrir](https://pgi-estate.com/mt/guides/vantaggi/) | EUR | 15 guides |
 | Mexique | [es-mx](https://pgi-estate.com/es-mx/) | [Ouvrir](https://pgi-estate.com/es/guides/ventajas/?country=MX) | MXN | 15 guides |
 | Monaco | [fr-mc](https://pgi-estate.com/fr-mc/) | [Ouvrir](https://pgi-estate.com/fr/guides/avantages/?country=MC) | EUR | 15 guides |
 | Norvège | [nb-no](https://pgi-estate.com/nb-no/) | [Ouvrir](https://pgi-estate.com/nb/guides/fordeler/) | NOK | 15 guides |
@@ -52,4 +52,4 @@
 | Tchéquie | [cs-cz](https://pgi-estate.com/cs-cz/) | [Ouvrir](https://pgi-estate.com/cs/guides/vyhody/) | CZK | 15 guides |
 | État de la Cité du Vatican | [it-va](https://pgi-estate.com/it-va/) | [Ouvrir](https://pgi-estate.com/it/guides/vantaggi/?country=VA#pgi-vatican-housing-context) | EUR | Notice institutionnelle, hors séries |
 
-Éditions secondaires, sans substitution : [Canada anglophone](https://pgi-estate.com/en/guides/advantages/?country=CA) et [Suisse germanophone](https://pgi-estate.com/de/guides/vorteile/?country=CH), 15 guides chacune.
+Éditions secondaires, sans substitution : [Canada anglophone](https://pgi-estate.com/en/guides/advantages/?country=CA), [Suisse germanophone](https://pgi-estate.com/de/guides/vorteile/?country=CH), [Luxembourg luxembourgeois](https://pgi-estate.com/lb/guides/), [Irlande irlandaise](https://pgi-estate.com/ga/guides/) et [Suisse romanche](https://pgi-estate.com/rm/guides/), 15 guides chacune.
