@@ -45,10 +45,11 @@ for(const [tag, items] of locales){
   assert.ok(directory.guides.every(x=>x&&x.url));
   const benefit=directory.guides[8].url;
   const benefitsURL=new URL(benefit);
-  const benefitsRes=await get(benefitsURL.pathname);
+  const marketQuery=market?'?country='+market:'';
+  const benefitsRes=await get(benefitsURL.pathname+marketQuery);
   assert.equal(benefitsRes.status,200);
   const benefitHtml=await benefitsRes.text();
-  const guidesRes=await get('/'+l+'/guides/');
+  const guidesRes=await get('/'+l+'/guides/'+marketQuery);
   const guideHtml=await guidesRes.text();
   const llms=await (await get('/'+l+'/llms.txt')).text();
   const analytics=await get('/_pgi-analytics/client.js');
