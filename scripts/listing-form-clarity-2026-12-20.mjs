@@ -67,3 +67,36 @@ export function updatePortal(source) {
 export function updatePublishPage(source) {
  return replaceOnce(source, [[" if(view==='publish')out=out.replace('<section id=\"page\">',()=>pgiWorldReach(l)+'<section id=\"page\">');",""]]);
 }
+
+export function alignCityLabels(source) {
+ return replaceOnce(source, [
+ [
+  "field(f,'city',t('city'),'text',d.city||'').required=true;field(f,'type',t('type'),'select',d.type",
+  "field(f,'city',lang==='fr'?'Ville':t('city'),'text',d.city||'').required=true;field(f,'type',t('type'),'select',d.type"
+ ],
+ [
+  "field(f,'city',t('city'),'text',cached.city||'').required=true;field(f,'type',t('type'),'select',cached.type",
+  "field(f,'city',lang==='fr'?'Ville':t('city'),'text',cached.city||'').required=true;field(f,'type',t('type'),'select',cached.type"
+ ]
+]);
+}
+
+export function alignPublicGuide(source) {
+ const prefix='e(({"fr":"Tarifs de référence en euros.';
+ const start=source.indexOf(prefix);
+ const end=source.indexOf('})[l]||',start);
+ if (start<0 || end<0) throw Error('Pricing notice unavailable');
+ const full=JSON.parse(source.slice(start+3,end+1));
+ const concise={};
+ for (const [locale, notice] of Object.entries(full)) {
+  const sentences=notice.split('. ');
+  if (sentences.length!==3) throw Error('Unexpected public notice for '+locale);
+  concise[locale]=sentences.slice(0,2).join('. ')+'.';
+ }
+ const lookup=n=>'e(('+JSON.stringify(n)+')[l]||'+JSON.stringify(n.en)+')';
+ return replaceOnce(source, [
+  ["Créez votre espace client à l'aide de votre adresse électronique. Choisissez le pays où se trouve le bien, la commune, le type de logement et la nature de la transaction. Un logement situé en Espagne doit être classé en Espagne, même si vous habitez en France.","Choisissez le pays et la ville où se trouve le bien, puis indiquez votre projet. Vous pouvez vérifier votre e-mail maintenant ou remplir la fiche d’abord."],
+  ["Le dépôt définitif et la diffusion publique sont des étapes distinctes.","Votre brouillon reste privé. L’annonce sera visible après paiement et validation."],
+  [lookup(full),lookup(concise)]
+ ]);
+}
