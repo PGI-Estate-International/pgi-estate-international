@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {pgiPhotoPath} from './seo-guides.mjs';
+const id='12345678-1234-1234-1234-123456789abc';
+test('original-language filename and separate slots',()=>{for(const [title,city] of [['Maison à vendre','Paris'],['Piso en venta','Madrid'],['Διαμέρισμα','Αθήνα'],['דירה למכירה','תל אביב'],['Апартамент','София']]){const one=pgiPhotoPath({title,city},id,1),two=pgiPhotoPath({title,city},id,2);assert.notEqual(one,two);assert(decodeURIComponent(one).includes(city.toLowerCase().replace(/ /g,'-')));assert(one.endsWith('-01.webp'))}});
+test('public data only, no unsafe filename separators',()=>{const p=decodeURIComponent(pgiPhotoPath({title:'Maison / villa https://example.com x@y.com 0612345678',city:'Paris'},id,1));assert(!p.includes('example.com'));assert(!p.includes('@'));assert(!p.includes('0612345678'));assert(p.endsWith('paris-01.webp'))});
