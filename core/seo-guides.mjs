@@ -1,7 +1,7 @@
 // Canonical descriptive filename uses only the moderated public listing data, in the original language.
 function pgiPhotoSlugPart(value){return String(value??'').normalize('NFC').toLowerCase().replace(/https?:\/\/[^\s]+|[\w.%+-]+@[\w.-]+\.[a-z]{2,}/giu,' ').replace(/(?:\+?\d[\s().-]*){7,}/g,' ').replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-+|-+$/g,'')}
 function pgiPhotoSlug(x){const clip=(v,n)=>Array.from(v).slice(0,n).join('').replace(/-+$/g,'');const title=pgiPhotoSlugPart(x?.title),city=clip(pgiPhotoSlugPart(x?.city),30);const first=clip(title,84);if(!city||('-'+first+'-').includes('-'+city+'-'))return first||city||'property';return [clip(title,83-Array.from(city).length),city].filter(Boolean).join('-')||'property'}
-export function pgiPhotoPath(x,id,slot){return '/listing-photo/'+encodeURIComponent(String(id))+'/'+slot+'/'+encodeURIComponent(pgiPhotoSlug(x))+'-'+String(slot).padStart(2,'0')+'.webp'}
+export function pgiPhotoPath(x,id,slot){const ref=String(id).toLowerCase();return '/listing-photo/'+encodeURIComponent(ref)+'/'+slot+'/'+encodeURIComponent(pgiPhotoSlug(x)+'-'+ref)+'-'+String(slot).padStart(2,'0')+'.webp'}
 
 // Static, localized editorial pages. The Worker and offline build share this renderer.
 export const PGI_GUIDE_TOPICS=['pricing','list-a-property','buy-property','rent-property','sell-property','property-photography','estate-agents','property-safety'];

@@ -125,7 +125,7 @@ const reviewWords={"fr":["Soumettre pour validation","En attente de validation",
 // Canonical descriptive filename uses only the moderated public listing data, in the original language.
 function pgiPhotoSlugPart(value){return String(value??'').normalize('NFC').toLowerCase().replace(/https?:\/\/[^\s]+|[\w.%+-]+@[\w.-]+\.[a-z]{2,}/giu,' ').replace(/(?:\+?\d[\s().-]*){7,}/g,' ').replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-+|-+$/g,'')}
 function pgiPhotoSlug(x){const clip=(v,n)=>Array.from(v).slice(0,n).join('').replace(/-+$/g,'');const title=pgiPhotoSlugPart(x?.title),city=clip(pgiPhotoSlugPart(x?.city),30);const first=clip(title,84);if(!city||('-'+first+'-').includes('-'+city+'-'))return first||city||'property';return [clip(title,83-Array.from(city).length),city].filter(Boolean).join('-')||'property'}
-function pgiPhotoPath(x,id,slot){return '/listing-photo/'+encodeURIComponent(String(id))+'/'+slot+'/'+encodeURIComponent(pgiPhotoSlug(x))+'-'+String(slot).padStart(2,'0')+'.webp'}
+function pgiPhotoPath(x,id,slot){const ref=String(id).toLowerCase();return '/listing-photo/'+encodeURIComponent(ref)+'/'+slot+'/'+encodeURIComponent(pgiPhotoSlug(x)+'-'+ref)+'-'+String(slot).padStart(2,'0')+'.webp'}
 
 /* Automatic high-quality WebP encode: preserve aspect ratio, never upscale, keep existing upload limits. */
 const pgiPhotoJobs=new WeakMap();let pgiPhotoQueue=Promise.resolve();

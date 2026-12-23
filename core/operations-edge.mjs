@@ -20,7 +20,7 @@ async function pgiOperations(request,base,session,json,error){
  const d=await r.json();return json(rpc==='pgi_moderation_queue'?{items:d}:d,200,s.response);
  }catch(e){return error(e.status||503,s.response)}
 }
-function pgiPhotoPathMatch(path){const m=/^\/listing-photo\/([a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})\/(10|[1-9])(?:\/([^/?#]{1,1100}))?\.webp$/i.exec(path);if(!m)return null;if(m[3]){try{const slug=decodeURIComponent(m[3]);if(!/^[\p{L}\p{M}\p{N}]+(?:-[\p{L}\p{M}\p{N}]+)*-\d{2}$/u.test(slug)||Array.from(slug).length>87)return null}catch{return null}}return m}
+function pgiPhotoPathMatch(path){const m=/^\/listing-photo\/([a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})\/(10|[1-9])(?:\/([^/?#]{1,1100}))?\.webp$/i.exec(path);if(!m)return null;if(m[3]){try{const slug=decodeURIComponent(m[3]);if(!/^[\p{L}\p{M}\p{N}]+(?:-[\p{L}\p{M}\p{N}]+)*-\d{2}$/u.test(slug)||Array.from(slug).length>124)return null}catch{return null}}return m}
 
 
 
