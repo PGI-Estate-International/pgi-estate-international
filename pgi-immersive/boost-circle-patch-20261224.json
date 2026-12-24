@@ -1,0 +1,34 @@
+{
+  "oldWorkerSha": "95c3f69512d3c4264d5cd5ebbcf895e5e0167172fdd071540ec3789551cffa9e",
+  "oldRev": "62f050b5f21f",
+  "newRev": "c97cab6a4253",
+  "js": [
+    [
+      "function header(){",
+      "const PGI_BOOST_CIRCLE_COPY={\"fr\":\"Boostez votre annonce\",\"en\":\"Boost your listing\",\"it\":\"Valorizza il tuo annuncio\",\"es\":\"Impulsa tu anuncio\",\"pt\":\"Destaque o seu anúncio\",\"de\":\"Inserat aufwerten\",\"nl\":\"Boost uw advertentie\",\"pl\":\"Wyróżnij ogłoszenie\",\"el\":\"Προβάλετε την αγγελία σας\",\"he\":\"קדמו את המודעה שלכם\",\"sv\":\"Lyft din annons\",\"ro\":\"Promovează anunțul\",\"cs\":\"Zvýrazněte inzerát\",\"sk\":\"Zvýraznite inzerát\",\"da\":\"Fremhæv din annonce\",\"fi\":\"Tehosta ilmoitustasi\",\"nb\":\"Fremhev annonsen din\",\"is\":\"Efldu auglýsinguna\",\"hu\":\"Emelje ki hirdetését\",\"bg\":\"Отличете обявата си\",\"hr\":\"Istaknite oglas\",\"sl\":\"Izpostavite oglas\",\"et\":\"Tõsta kuulutus esile\",\"lv\":\"Izceliet savu sludinājumu\",\"lt\":\"Išryškinkite skelbimą\",\"ca\":\"Destaca el teu anunci\",\"mt\":\"Agħti spinta lir-reklam\",\"ga\":\"Cuir d’fhógra chun cinn\",\"lb\":\"Annonce ervirhiewen\",\"rm\":\"Valurisar tia annunzia\"};\nfunction pgiSyncBoostCircle(){\n const a=document.querySelector('.pgi-home-header>nav>a#publish');if(!a)return;\n const target=current==='draft'?root.querySelector('#pgi-publish-visibility'):null;\n if(!target||target.hidden||target.closest('[hidden]')){\n  if(a.dataset.pgiBoostCircle==='1'){delete a.dataset.pgiBoostCircle;a.textContent=t('post');a.href=pageHref('publish');a.onclick=null;a.removeAttribute('aria-controls');a.removeAttribute('aria-label');a.removeAttribute('title');}\n  return;\n }\n const copy=PGI_BOOST_CIRCLE_COPY[lang]||PGI_BOOST_CIRCLE_COPY.en;\n a.dataset.pgiBoostCircle='1';a.textContent=copy;a.href='#pgi-publish-visibility';a.setAttribute('aria-controls','pgi-publish-visibility');a.setAttribute('aria-label',copy);a.title=copy;\n a.onclick=event=>{const section=root.querySelector('#pgi-publish-visibility');if(current!=='draft'||!section||section.hidden||section.closest('[hidden]'))return;event.preventDefault();section.setAttribute('tabindex','-1');section.focus({preventScroll:true});section.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};\n}\n\nfunction header(){"
+    ],
+    [
+      "if(title)root.append(e('h1',title,'live-title'));pgiPrivatePage()}",
+      "if(title)root.append(e('h1',title,'live-title'));pgiPrivatePage();pgiSyncBoostCircle()}"
+    ],
+    [
+      "root.append(p);if(valuation)root.append(valuation);};",
+      "root.append(p);if(valuation)root.append(valuation);pgiSyncBoostCircle();};"
+    ],
+    [
+      "root.append(p);if(valuation)root.append(valuation)}\nfunction iconSvg(id){",
+      "root.append(p);if(valuation)root.append(valuation);pgiSyncBoostCircle()}\nfunction iconSvg(id){"
+    ],
+    [
+      "node.disabled=false;node.onclick=()=>location.assign(href)}}}updateHeaderLinks();",
+      "node.disabled=false;node.onclick=()=>location.assign(href)}}pgiSyncBoostCircle()}updateHeaderLinks();"
+    ]
+  ],
+  "cssAppend": "\n/* PGI: only the contextual publication circle. */\n.pgi-home-header>nav>a#publish[data-pgi-boost-circle=\"1\"]::before{background-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-3%2064%2049%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23b18539%22%2F%3E%3Cstop%20offset%3D%22.3%22%20stop-color%3D%22%23fffbe5%22%2F%3E%3Cstop%20offset%3D%22.58%22%20stop-color%3D%22%23d6a74c%22%2F%3E%3Cstop%20offset%3D%22.85%22%20stop-color%3D%22%23fff9d6%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ba8738%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%201l5.5%2011.5%2012.6%201.8-9.1%208.9%202.2%2012.5L32%2029.8l-11.2%205.9%202.2-12.5-9.1-8.9%2012.6-1.8z%22%2F%3E%3Cpath%20d%3D%22M12%2043h40%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")}\n.pgi-home-header>nav>a#publish[data-pgi-boost-circle=\"1\"]{overflow-wrap:normal;hyphens:auto}\n#pgi-publish-visibility:focus{outline:none}\n#pgi-publish-visibility{scroll-margin-block-start:18px}\n",
+  "oldJsSha": "4d77e643cc643809fb9eb0583e25b07021091c90a2bfc2bfb679e4d6e94e79ca",
+  "newJsSha": "68b65d061aa7636ea33b7ed0e2d0e36315a32c36d87e8a4a3da9d596c6cb3cb1",
+  "oldCssSha": "684430cd4af519bc9a175d5ee30bf92430e5d338396e8726cfe02dbcf32bbe58",
+  "newCssSha": "ff7e5c7e5f6972349fdfb0558395dd1bd8add96ba1f38dc15c0e94133d429b37",
+  "workerSha": "6356f88d39d6a6d073cbbf40148b7dc72ee1beb84cf50ce264dcf55ae1ccb135",
+  "portalSha": "b84fed5039d7640376ca2c94acad43096bd3f14f3147200ca3159bbda3bd9fa8"
+}
