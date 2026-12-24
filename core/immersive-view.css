@@ -27,3 +27,17 @@
 /* Existing Premium ribbon is fixed to physical right in all languages.
    Keep the media badge on physical left, including RTL, without covering it. */
 .pgi-immersive-marked>.pgi-immersive-card-mark{inset-inline-start:auto;inset-inline-end:auto;left:8px;right:auto;max-width:45%;overflow:hidden;text-overflow:ellipsis}
+
+/* Compact, readable optional-media preview on the original deposit form. */
+label.pgi-immersive-option:not([hidden]){display:grid!important;grid-template-columns:24px minmax(0,1fr);align-items:start;gap:12px;padding:14px;text-align:start;min-width:0}
+label.pgi-immersive-option[hidden]{display:none!important}
+label.pgi-immersive-option>input[type=checkbox]{width:22px;height:22px;min-width:0;min-height:0;margin:3px 0 0;justify-self:start;accent-color:#795332}
+.pgi-immersive-option-content{display:grid;min-width:0;gap:7px;line-height:1.45}
+.pgi-immersive-option-title{font-size:1.08rem;color:#583822}
+.pgi-immersive-option-intro,.pgi-immersive-option-note{font-weight:400;color:#65584b}
+.pgi-immersive-option-prices{display:grid;gap:4px;padding-block:4px}
+.pgi-immersive-option-line{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:.88rem}
+.pgi-immersive-option-line strong{white-space:nowrap;color:#684724}
+.pgi-immersive-service-grid article p{font-size:.92rem;margin:.5rem 0 0;line-height:1.45}
+#pgi-pricing-options.pgi-home-pricing .pgi-home-rate-card-premium .pgi-rate-premium-title{justify-content:flex-start;column-gap:8px;row-gap:4px}
+#pgi-pricing-options.pgi-home-pricing .pgi-home-rate-card-premium .pgi-rate-premium-title>span:first-child{flex:0 1 auto}

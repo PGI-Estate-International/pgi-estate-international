@@ -2,9 +2,10 @@ import {mountImmersiveDraft} from './immersive-draft-view.mjs';
 import {mountImmersiveSelection} from './immersive-selection-view.mjs';
 import {mountNativeUpload} from './immersive-native-upload-view.mjs';
 // All copy is served as local first-party static assets, only when needed.
-async function copySet(){const r=await fetch('/pgi-immersive-copy.json',{cache:'force-cache'});if(!r.ok)throw Error('copy_unavailable');return r.json()}
+async function copySet(){const r=await fetch('/pgi-immersive-copy.json',{cache:'no-cache'});if(!r.ok)throw Error('copy_unavailable');return r.json()}
 let copies;
 async function config(){const r=await fetch('/customer-immersive/config',{cache:'no-store',credentials:'same-origin'});if(!r.ok)throw Error('config_unavailable');return r.json()}
+export async function immersiveOptionDetails(lang){copies||=await copySet();const get=k=>copies[k][lang]||copies[k].en;return {title:get('draft')[0],labels:get('media').slice(0,4),info:get('explainer'),note:get('market')}}
 export async function immersiveOptionLabel(lang){copies||=await copySet();return (copies.draft[lang]||copies.draft.en)[0]}
 export async function mountPortalImmersive({doc,host,draftId,lang,request,formatPrice,onChanged}){
  copies||=await copySet();const c=await config();if(c?.enabled!==true)return null;
