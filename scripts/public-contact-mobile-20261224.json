@@ -1,0 +1,30 @@
+{
+  "oldWorkerSha": "0882c9c205fc45925003311b564773d5ede1393300129f6b8b72d9c9753ce348",
+  "oldRev": "298dc5e3d66a",
+  "newRev": "1026f307eed2",
+  "js": [
+    [
+      "box=e('fieldset'),legend=e('legend',w[0]),notice=e('p',w[3],'live-muted');",
+      "box=e('fieldset',undefined,'pgi-public-contact'),legend=e('legend',w[0]),notice=e('p',w[3],'pgi-contact-intro');"
+    ],
+    [
+      "const mail=e('input'),tel=e('input'),mailLabel=e('label'),telLabel=e('label');",
+      "const mail=e('input'),tel=e('input'),mailLabel=e('label',undefined,'pgi-contact-choice'),telLabel=e('label',undefined,'pgi-contact-choice');"
+    ],
+    [
+      "mailLabel.append(mail,document.createTextNode(w[1]));telLabel.append(tel,document.createTextNode(w[2]));",
+      "mailLabel.append(mail,e('span',w[1]));telLabel.append(tel,e('span',w[2]));"
+    ],
+    [
+      "\n phone.maxLength=16;phone.placeholder='+33612345678';phone.pattern=",
+      "\n phone.closest('label').classList.add('pgi-contact-number');phone.maxLength=16;phone.placeholder='+33612345678';phone.pattern="
+    ]
+  ],
+  "cssAppend": "\n/* Public contact consent: responsive, native checkboxes, no layout changes elsewhere. */\n.live-form fieldset.pgi-public-contact{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:10px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;padding:12px 14px 14px;margin:6px 0;border:1px solid #d5bd90;border-radius:12px;background:linear-gradient(145deg,#fffdfa,#f7f0e2);color:#423b32;overflow-wrap:anywhere}\n.live-form .pgi-public-contact>legend{max-width:100%;box-sizing:border-box;padding:0 7px;margin:0 0 2px;color:#795e30;font-size:1.04rem;line-height:1.35;font-weight:750}\n.live-form .pgi-public-contact>.pgi-contact-intro{grid-column:1/-1;margin:0 0 3px;padding:0;color:#685949;font-size:.88rem;font-weight:400;line-height:1.5}\n.live-form .pgi-public-contact>label.pgi-contact-choice{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;min-height:50px;min-width:0;width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #ddc9a6;border-radius:9px;background:#fff;cursor:pointer;font-size:.95rem;line-height:1.4;font-weight:650;transition:background-color .15s,border-color .15s}\n.live-form .pgi-public-contact>.pgi-contact-choice>input[type=checkbox]{appearance:auto;-webkit-appearance:checkbox;accent-color:#927037;flex:0 0 21px;width:21px;height:21px;min-width:21px;margin:0;padding:0;cursor:pointer}\n.live-form .pgi-public-contact>.pgi-contact-choice>span{display:block;min-width:0;flex:1;overflow-wrap:anywhere}\n.live-form .pgi-public-contact>.pgi-contact-choice:has(input:checked){border-color:#a78040;background:#fcf5e7;box-shadow:inset 0 0 0 1px #e1cc9f}\n.live-form .pgi-public-contact>.pgi-contact-choice:focus-within{outline:2px solid #a78040;outline-offset:2px}\n.live-form .pgi-public-contact>label.pgi-contact-number{display:flex;grid-column:1/-1;min-width:0;padding:2px 0 0;gap:6px;font-size:.87rem;font-weight:600;line-height:1.4;color:#685949}\n.live-form .pgi-public-contact>label.pgi-contact-number[hidden]{display:none}\n.live-form .pgi-public-contact .pgi-contact-number>input{width:100%;max-width:100%;min-width:0;box-sizing:border-box;min-height:44px;background:white;font-size:16px;direction:ltr}\n@media(max-width:480px){.live-form fieldset.pgi-public-contact{padding:10px;gap:9px;border-radius:11px}.live-form .pgi-public-contact>legend{font-size:1rem;padding:0 5px}.live-form .pgi-public-contact>label.pgi-contact-choice{padding:10px;gap:10px;min-height:48px;font-size:.92rem}}\n",
+  "oldJsSha": "419d539114f65116e88943e1f66d7490fc2bbbdae59d4664b222b6ccc5246a0c",
+  "newJsSha": "90e53661137b61837200cf94c6ace6802c7e5a7168054e2ef9ad322d70eee3c0",
+  "oldCssSha": "055d80bd3f5190dcbb5392d65a84a762042dc230c3a86613f858973ebb534a89",
+  "newCssSha": "fac4495a11ef275485a24447c644cd8b57cd9299645914f415feb89f50be4678",
+  "workerSha": "4981ad6608f8065994b7100ebe6e458348593685c3dd87a5a1d5cd9773013227",
+  "portalSha": "5fa9d17ebd9a35556744618db5a121c4894d5a0f78266352e0bb6925cdc8f550"
+}
