@@ -1,0 +1,121 @@
+{
+  "oldWorker": "20c97fd2c92434aa48414d1287e33925ac591eddc980e29b67f30ed57bd12b5a",
+  "expected": "74b2b25a0985e688f626836c1fe38388c654fc021c4242ea3e6264a3d1e04839",
+  "oldPortal": "26fc15fc235ec79070ba352f0530bf8982f842a2cbfa8d463bc2c9f3f27a4dd5",
+  "newPortal": "c961b9f3728daa4913ab6a8989c1f7813116b12696845465aae506517323ad2f",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "b5553bde695f",
+  "newRevision": "89098e20d6ae",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "checked_at": "2026-12-24",
+    "BE": {
+      "status": "eligible residential, selected stage",
+      "source": [
+        "https://be.brussels/fr/logement/location/discrimination-au-logement/faq-discrimination-au-logement",
+        "https://www.vlaanderen.be/bouwen-wonen-en-energie/huren-en-verhuren/een-huis-of-appartement-huren/een-huis-of-appartement-huren-op-de-privemarkt/voor-u-een-woning-huurt-of-verhuurt",
+        "https://publicaties.vlaanderen.be/view-file/79550",
+        "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/05/01",
+        "https://logement.wallonie.be/fr/bail/discrimination-locataire"
+      ],
+      "notes": "Common conservative subset for all three regions: proof of identity at signing/selected stage, and generic proof of total resources at selected stage (may be requested earlier by law). Never dictate type, origin, source or employer; tenant chooses suitable proof, unnecessary information masked. Brussels permits identity only at signing. No compulsory income multiple or discrimination. Field review must enforce these conditions."
+    },
+    "NL": {
+      "status": "eligible residential, selected stage",
+      "source": [
+        "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/discriminatie-op-de-woningmarkt/wat-kun-je-doen-bij-woondiscriminatie",
+        "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/discriminatie-op-de-woningmarkt/woondiscriminatie-voorkomen",
+        "https://autoriteitpersoonsgegevens.nl/themas/identificatie/paspoort-en-identiteitskaart/identiteitsbewijs-bij-koop-huur-of-verkoop"
+      ],
+      "notes": "National government lists income proof and landlord statement/current rental information. Limit to selected stage, no compulsory full ID copy or health/ethnicity/etc. Prior rental references where relevant and alternative evidence accepted. Identity not included for all advertisers because AP source specifically addresses intermediaries."
+    },
+    "SE": {
+      "status": "eligible residential, selected stage",
+      "source": [
+        "https://www.boverket.se/sv/om-boverket/publikationer/2017/hyresvardars-krav-pa-blivande-hyresgaster/",
+        "https://www.boverket.se/sv/om-boverket/publikationer/2021/risk-for-diskriminering-och-hinder-for-etablering-pa-bostadsmarknaden/",
+        "https://www.boverket.se/globalassets/publikationer/dokument/2017/hyresvardars-krav-pa-blivande-hyresgaster.pdf#page=24"
+      ],
+      "notes": "Boverket explicitly identifies income proof and former landlord references; national 2021 official report notes legitimate ability-to-pay purpose and nondiscrimination. Require proportional evidence only at selected stage, alternative income sources and no mandatory employment type; references where relevant."
+    },
+    "CA": {
+      "status": "pending provincial intersection",
+      "source": [
+        "https://www.priv.gc.ca/en/privacy-topics/landlords-and-tenants/privacy-in-the-landlord-and-tenant-relationship"
+      ],
+      "notes": "Federal authority describes checking/viewing identity and income, not necessarily copying. Provincial rules and Québec/other jurisdictions require separate verification."
+    },
+    "AU": {
+      "status": "pending state/territory intersection",
+      "source": [
+        "https://www.oaic.gov.au/__data/assets/pdf_file/0022/263254/IRE-Pty-Ltd-Privacy-2026-AICmr-24.pdf",
+        "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-3-app-3-collection-of-solicited-personal-information"
+      ],
+      "notes": "Recent OAIC determination distinguishes initial application from later verification and notes jurisdiction-specific lists. No blanket activation without comparing all state/territory sets."
+    },
+    "PT": {
+      "status": "pending document-specific treatment",
+      "source": [
+        "https://files.dre.pt/1s/2006/08/15200/56535654.pdf",
+        "https://www.cnpd.pt/cidadaos/areas-tematicas/reproducao-cartao-cidadao/",
+        "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/imposto_selo/Documents/Modelo_2_IS_Instrucoes.pdf"
+      ],
+      "notes": "Lease and tax registry require party identification; CNPD prohibits compulsory ID copies absent specific authority and alternatives. Need narrow confirmation for general proof category."
+    },
+    "ES": {
+      "status": "pending document-specific treatment",
+      "source": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+      ],
+      "notes": "Article 37 written lease includes parties identity; not sufficient alone to establish document requirements including regional rules."
+    },
+    "IT": {
+      "status": "pending document-specific treatment",
+      "source": [
+        "https://agenziaentrate.gov.it/portale/documents/20143/3015794/GUIDA%2BAFFITTI%2B17%2BOTTOBRE%2BINTERNET%2B%281%29.pdf",
+        "https://www1.agenziaentrate.gov.it/sites/campania/files/public/downloads/Richiesta%20semplificata%20servizi%20per%20covid/istruzioni%20modello%20RLI.pdf"
+      ],
+      "notes": "Registration and party details not yet sufficient for document checklist."
+    },
+    "NO": {
+      "status": "pending document-specific treatment",
+      "source": [
+        "https://www.forbrukerradet.no/kontrakter/hus/husleiekontrakt-bokmal/",
+        "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2022/gebyr-til-krokatjonnvegen-15-as/"
+      ],
+      "notes": "Written lease/eID and case-by-case credit legitimate-interest rules not enough for general documentary checklist."
+    },
+    "DK": {
+      "status": "pending specific rental guidance",
+      "source": [
+        "https://www.datatilsynet.dk/regler-og-vejledning/gdpr-univers-for-smaa-virksomheder/trin-2-spoerg-dig-selv-hvorfor"
+      ],
+      "notes": "General data minimisation only."
+    },
+    "FI": {
+      "status": "pending specific rental guidance",
+      "source": [
+        "https://www.finlex.fi/fi/lainsaadanto/1995/481?language=fin",
+        "https://www.finlex.fi/fi/viranomaiset/tietosuojavaltuutettu/2020/681"
+      ],
+      "notes": "Residential tenancy act and different context of existing contract data; no confirmation of exact documentation."
+    },
+    "GB": {
+      "status": "pending four-jurisdiction intersection",
+      "source": [
+        "https://www.falkirk.gov.uk/private-housing/renting-privately-what-you-should-know/frequently-asked-questions",
+        "https://www.rctcbc.gov.uk/EN/Business/InformationforLandlords/RelatedDocuments/TenancyandPropertyManagementStandards.pdf"
+      ],
+      "notes": "Scotland and Wales separately; no England-specific Right to Rent applied nationwide. Northern Ireland evidence still needed."
+    },
+    "MT": {
+      "status": "pending document-specific treatment",
+      "source": [
+        "https://www.servizz.gov.mt/en/Services/web-05163",
+        "https://housingauthority.gov.mt/wp-content/uploads/2025/04/FAQ-English-with-template.pdf"
+      ],
+      "notes": "National lease registration requirement; tenancy documentation category not yet confirmed for all."
+    }
+  }
+}
