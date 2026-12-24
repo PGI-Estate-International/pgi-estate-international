@@ -5,3 +5,14 @@ function stub(){let doc={created:[],createElement(tag){let e=new El(tag,doc);doc
 const media=[{kind:'video',provider:'youtube',providerId:'AbCdEfG1234'},{kind:'360',provider:'kuula',providerId:'abc12'},{kind:'3d',provider:'matterport',providerId:'Zh14WDtkjdC'}];
 for(const lang of languages)test('localized viewer no network until click '+lang,()=>{assert.equal(copy[lang].length,6);const {doc,host}=stub();const root=mountImmersiveViewer({doc,host,media,copy:copy[lang]});assert.ok(root);assert.equal(doc.created.filter(x=>x.tagName==='iframe').length,0);root.children[0].click();let f=doc.created.find(x=>x.tagName==='iframe');assert.match(f.src,/youtube-nocookie/);assert.equal(root.children[3].children[1].children.length,1);root.children[3].close();assert.equal(root.children[3].children[1].children.length,0);assert.equal(doc.focused,root.children[0]);const badge=mountImmersiveCardBadge({doc,host,media,copy:copy[lang]});assert.equal(badge.textContent,copy[lang].slice(0,3).join(' · '));});
 test('no badge or viewer for no media and reject unsafe descriptors',()=>{let {doc,host}=stub();for(const media of [[],[{kind:'video',provider:'youtube',providerId:'<script>'}]]){assert.equal(mountImmersiveViewer({doc,host,media,copy:copy.fr}),null);assert.equal(mountImmersiveCardBadge({doc,host,media,copy:copy.fr}),null)}assert.equal(host.children.length,0)});
+test('native private video only requests a ticket and constructs a video after click',async()=>{
+ const {doc,host}=stub();const id='12345678-1234-1234-1234-123456789abc',storageOrigin='https://br-test.storage.c-1.eu-central-1.aws.neon.tech',bucket='pgi-immersive-private';let requests=0;
+ const root=mountImmersiveViewer({doc,host,copy:copy.fr,media:[{kind:'video',provider:'native',providerId:id}],storageOrigin,bucket,nativeTicket:async()=>{requests++;return {url:storageOrigin+'/'+bucket+'/checked/'+id+'.mp4?X-Amz-Expires=60&X-Amz-Signature='+'1'.repeat(64)}}});
+ assert.equal(requests,0);assert.equal(doc.created.filter(x=>x.tagName==='video').length,0);
+ root.children[0].click();await new Promise(r=>setImmediate(r));assert.equal(requests,1);assert.equal(doc.created.filter(x=>x.tagName==='video').length,1);root.children[1].close();assert.equal(root.children[1].children[1].children.length,0);
+});
+test('native ticket from a different host never loads',async()=>{
+ const {doc,host}=stub();const id='12345678-1234-1234-1234-123456789abc';
+ const root=mountImmersiveViewer({doc,host,copy:copy.fr,media:[{kind:'video',provider:'native',providerId:id}],storageOrigin:'https://br-test.storage.c-1.eu-central-1.aws.neon.tech',bucket:'pgi-immersive-private',nativeTicket:async()=>({url:'https://outside.invalid/checked/'+id+'.mp4'})});
+ root.children[0].click();await new Promise(r=>setImmediate(r));assert.equal(doc.created.filter(x=>x.tagName==='video').length,0);
+});

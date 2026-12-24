@@ -56,3 +56,22 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,public,pgi_ops,p
  WHERE p_contact ~ '^[0-9]{1,30}$' AND a.crm_contact_id::text=p_contact AND a.crm_synced_at IS NOT NULL
 $$;
 REVOKE ALL ON FUNCTION pgi_immersive.crm_option_snapshot(text) FROM PUBLIC,anonymous,authenticated;
+
+-- No checkout IDs in the URL or browser analytics. On a consented, authenticated
+-- return to the account, recover recent complete receipts directly from payment truth.
+CREATE FUNCTION public.pgi_immersive_recent_receipts() RETURNS jsonb
+LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path=pg_catalog,public,pgi_ops,pgi_immersive,auth AS $$
+DECLARE actor text:=auth.user_id(); data jsonb;
+BEGIN
+ IF actor IS NULL THEN RAISE EXCEPTION 'not_owner' USING ERRCODE='42501'; END IF;
+ SELECT coalesce(jsonb_agg(r.receipt),'[]'::jsonb) INTO data FROM (
+  SELECT public.pgi_immersive_measurement_receipt(o.id) AS receipt
+  FROM pgi_ops.stripe_checkout_orders o
+  WHERE o.user_id=actor AND o.livemode AND o.state='fulfilled' AND o.paid_at>=now()-interval '24 hours' AND o.fulfilled_at IS NOT NULL
+  AND EXISTS(SELECT 1 FROM pgi_ops.stripe_checkout_order_lines l JOIN pgi_immersive.order_media m ON m.line_id=l.id WHERE l.order_id=o.id)
+  ORDER BY o.paid_at DESC LIMIT 20
+ ) r WHERE r.receipt IS NOT NULL;
+ RETURN data;
+END $$;
+REVOKE ALL ON FUNCTION public.pgi_immersive_recent_receipts() FROM PUBLIC,anonymous,authenticated;
+GRANT EXECUTE ON FUNCTION public.pgi_immersive_recent_receipts() TO authenticated;

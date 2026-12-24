@@ -27,16 +27,20 @@ export function mediaEmbed(row){
  if(row.kind==='3d'&&row.provider==='matterport')return `https://my.matterport.com/show/?m=${id}&play=0`;
  fail('invalid_media_record');
 }
+export function validMediaDescriptor(row){
+ if(row?.kind==='video'&&row.provider==='native'&&uuid.test(row.providerId||'')&&row.providerId===row.providerId.toLowerCase())return true;
+ try{mediaEmbed(row);return true}catch{return false}
+}
 export function quoteImmersive({draftId,selection,media,market,enabledMarkets,owned,listingDurationDays,renewal=false,renewalConsent=false}){
  if(!uuid.test(draftId||'')||owned!==true||!Array.isArray(enabledMarkets)||!enabledMarkets.includes(market)||!Number.isInteger(listingDurationDays)||listingDurationDays<1||listingDurationDays>180)fail('invalid_listing_scope');
  if(!Array.isArray(selection)||!selection.length||selection.length>3||new Set(selection).size!==selection.length||selection.some(s=>!Object.hasOwn(IMMERSIVE_SKUS,s))||selection.includes('immersive_pack')&&selection.length!==1)fail('invalid_selection');
  if(renewal&&renewalConsent!==true)fail('renewal_consent_required');
  const kinds=selection.flatMap(s=>skuKind[s]);if(!Array.isArray(media)||media.length>3||new Set(media.map(m=>m.kind)).size!==media.length)fail('invalid_media_records');
- for(const kind of kinds){const m=media.find(x=>x.kind===kind);if(!m||m.approval!=='approved'||m.rightsConfirmed!==true||m.available!==true||m.draftId!==draftId)fail('media_review_required');mediaEmbed(m);if(kind==='video'&&(!Number.isFinite(m.durationSeconds)||m.durationSeconds<1||m.durationSeconds>60))fail('video_duration');}
+ for(const kind of kinds){const m=media.find(x=>x.kind===kind);if(!m||m.approval!=='approved'||m.rightsConfirmed!==true||m.available!==true||m.draftId!==draftId)fail('media_review_required');if(!validMediaDescriptor(m))fail('invalid_media_record');if(kind==='video'&&(!Number.isFinite(m.durationSeconds)||m.durationSeconds<1||m.durationSeconds>60))fail('video_duration');}
  const lines=selection.map(sku=>Object.freeze({draftId,sku,quantity:1,unitMinor:IMMERSIVE_SKUS[sku],currency:'EUR',durationDays:listingDurationDays,kind:'one_time'}));return Object.freeze({draftId,market,currency:'EUR',totalMinor:lines.reduce((a,b)=>a+b.unitMinor,0),lines:Object.freeze(lines),renewal:Boolean(renewal)});
 }
 // Mapping fetched from the correct Stripe catalogue by trusted backend adapter. Never accept it from the browser.
 export function stripeImmersiveLines(quote,prices){if(!quote||!Array.isArray(quote.lines)||!quote.lines.length)fail('invalid_quote');let sum=0;const seen=new Set(),out=quote.lines.map(x=>{const p=prices?.[x.sku];if(seen.has(x.sku)||!Object.hasOwn(IMMERSIVE_SKUS,x.sku)||x.quantity!==1||x.unitMinor!==IMMERSIVE_SKUS[x.sku]||x.currency!=='EUR'||!p||!/^price_[A-Za-z0-9]+$/.test(p.id)||p.active!==true||p.livemode!==false||p.type!=='one_time'||p.currency!=='eur'||p.unit_amount!==x.unitMinor)fail('stripe_price_mismatch');seen.add(x.sku);sum+=x.unitMinor;return {price:p.id,quantity:1}});if(sum!==quote.totalMinor||quote.currency!=='EUR'||seen.has('immersive_pack')&&seen.size>1)fail('invalid_quote');return out;}
 export function publicMedia(rows,now=Date.now()){
- if(!Array.isArray(rows))return [];const seen=new Set();return rows.filter(x=>{if(!x||!MEDIA_KINDS.includes(x.kind)||seen.has(x.kind)||x.published!==true||x.approval!=='approved'||x.paymentStatus!=='paid'||x.available!==true||!Number.isFinite(Date.parse(x.expiresAt))||Date.parse(x.expiresAt)<=now)return false;try{mediaEmbed(x)}catch{return false}seen.add(x.kind);return true}).map(({kind,provider,providerId})=>({kind,provider,providerId}));
+ if(!Array.isArray(rows))return [];const seen=new Set();return rows.filter(x=>{if(!x||!MEDIA_KINDS.includes(x.kind)||seen.has(x.kind)||x.published!==true||x.approval!=='approved'||x.paymentStatus!=='paid'||x.available!==true||!Number.isFinite(Date.parse(x.expiresAt))||Date.parse(x.expiresAt)<=now)return false;if(!validMediaDescriptor(x))return false;seen.add(x.kind);return true}).map(({kind,provider,providerId})=>({kind,provider,providerId}));
 }
