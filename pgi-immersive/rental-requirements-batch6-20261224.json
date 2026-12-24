@@ -1,0 +1,65 @@
+{
+  "oldWorker": "571cac9ec93505c0b285020bcc07dae09ee5dcdeb1ae2ff51627a3b4db0cbba1",
+  "expected": "f8518da28014bd44b80513a4b3db8dc068432096873bd2a8e5b2af538c3aef8b",
+  "oldPortal": "ce1f19863e7d7abc05372ebe1d08a38a023e51c6beeaae5c6277c46259e3eb23",
+  "newPortal": "a476f010654c5bd32baa9b74f3639459863471d7ee096e6c55e1accfa628b7b1",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SI\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CZ\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IL\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SI\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CZ\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IL\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IS\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"GR\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"RO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"MT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "8dd32625930e",
+  "newRevision": "b2e81c21f054",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]},\"GB\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BR\":{\"residential\":[\"identity\",\"income\"]},\"PT\":{\"residential\":[\"identity\"]},\"IT\":{\"residential\":[\"identity\"]},\"FI\":{\"residential\":[\"identity\",\"income\"]},\"ES\":{\"residential\":[\"identity\"]},\"CA\":{\"residential\":[\"identity\"]},\"AU\":{\"residential\":[\"identity\"]},\"SI\":{\"residential\":[\"identity\"]},\"CZ\":{\"residential\":[\"identity\"]},\"LU\":{\"residential\":[\"identity\"]},\"CO\":{\"residential\":[\"identity\"]},\"IL\":{\"residential\":[\"identity\"]},\"IS\":{\"residential\":[\"identity\"]},\"GR\":{\"residential\":[\"identity\"]},\"RO\":{\"residential\":[\"identity\"]},\"LT\":{\"residential\":[\"identity\"]},\"MT\":{\"residential\":[\"identity\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "IS": {
+      "sources": [
+        "https://island.is/en/gerd-og-skraning-husaleigusamninga/parties-to-a-lease-agreement",
+        "https://island.is/en/landlord"
+      ],
+      "basis": "Mandatory written and registered private residential leases from Jan 2026; official HMS guide requires identities of both parties. Selected stage only, optional viewing of identity, never request copies or national identification numbers via PGI.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "GR": {
+      "sources": [
+        "https://www.gov.gr/el/services/1001524/misthoteria-akineton",
+        "https://www.aade.gr/diloseis-misthosis-akiniton",
+        "https://www.aade.gr/sites/default/files/2020-09/%CE%A3%CF%85%CF%87%CE%BD%CE%AD%CF%82%20%CE%95%CF%81%CF%89%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82%20%CE%91%CF%80%CE%B1%CE%BD%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82%20%28%CE%95%CE%BD%CE%B7%CE%BC%CE%B5%CF%81%CF%89%CF%CE%BC%CE%B5%CE%BD%CE%BF%20%CE%BC%CE%B5%201192_2020%29.pdf"
+      ],
+      "basis": "Official long-term electronic declaration requires tenant identification, tax ID or alternative identification for foreign renters. Generic optional presentation of identity only at selected contracting stage, not a particular nationality or document, no copies or tax numbers in PGI.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "RO": {
+      "sources": [
+        "https://www.anaf.ro/declaratii/c168/locatar",
+        "https://static.anaf.ro/static/10/Cluj/cj_cedare_bunuri_19mar2026.pdf",
+        "https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_C168_2024_180225.pdf"
+      ],
+      "basis": "ANAF landlord declaration C168 collects identification of each lessee on lease registration including CNP/CIF where applicable, do not demand specific national identifier/copy. Selected stage optional presentation only. No unverified income or credit evidence.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "LT": {
+      "sources": [
+        "https://www.registrucentras.lt/lt/duk/atsakymas/kokie-privalomi-duomenys-turetu-buti-irasyti-nekilnojamojo-turto-nuomos-sutartyje-ar-yra-nustatyta-nuomos-sutarties-forma"
+      ],
+      "basis": "Official state real property register identifies names and personal codes required for registering a written lease. Optional identity verification where appropriate at selected contract stage; no copies or IDs collected and not a mandatory application requirement.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "MT": {
+      "sources": [
+        "https://rentregistration.mt/wp-content/uploads/2020/01/LN-355-of-2019-Registration-of-Private-Residential-Lease-Contracts-Regulations.pdf",
+        "https://rentregistration.mt/wp-content/uploads/2019/12/Long_Private_Residential_Leases_-_EDITED_RF.pdf",
+        "https://rentregistration.mt/create-and-terminate-a-registration/"
+      ],
+      "basis": "Housing Authority long private residential model identifies lessee with valid identification document. Mandatory lease registration legal notice 355, also includes shared residential tenancy. Selected stage presentation only, no copies or ID numbers via PGI.",
+      "choices": [
+        "identity"
+      ]
+    }
+  }
+}
