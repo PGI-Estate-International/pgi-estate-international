@@ -16,3 +16,14 @@ test('fallback administrative verification explicitly authorizes same-video link
  assert.equal((await router(req('POST',{id,fallbackId,sameVideo:true}),env)).status,200);assert.deepEqual(calls.at(-1).params,[id,fallbackId]);assert.match(calls.at(-1).query,/review_native_fallback\(\$1::uuid,\$2::uuid\)/);
  email='other@example.com';assert.equal((await router(req(),env)).status,403);assert.equal(calls.length,2);
 });
+
+test('private RPC rejects redirect without forwarding credentials', async()=>{
+ const host='ep-test-pooler.c-9.eu-central-1.aws.neon.tech';
+ let count=0;
+ const rpc=createImmersivePrivateRpc({PGI_IMMERSIVE_DB:'postgresql://pgi_immersive_runtime:example-only@'+host+'/neondb?sslmode=require',PGI_IMMERSIVE_DB_HOST:host},async(url,options)=>{
+  count++;assert.equal(url,'https://'+host+'/sql');assert.equal(options.redirect,'manual');
+  return new Response(null,{status:307,headers:{Location:'https://untrusted.invalid/secret'}});
+ });
+ await assert.rejects(rpc('pgi_immersive.admin_candidates'),{message:'private_rpc_redirect',upstreamStatus:307});
+ assert.equal(count,1);
+});
