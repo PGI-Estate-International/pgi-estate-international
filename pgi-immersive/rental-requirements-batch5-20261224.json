@@ -1,0 +1,63 @@
+{
+  "oldWorker": "d1d11cc9dc12c22f6db57540b29ac9d21e56dac6660d179e5e7791253c648483",
+  "expected": "571cac9ec93505c0b285020bcc07dae09ee5dcdeb1ae2ff51627a3b4db0cbba1",
+  "oldPortal": "0d6a97f43213772aab55f64dff780021920e6128aa40a68521b1db39317d5ade",
+  "newPortal": "ce1f19863e7d7abc05372ebe1d08a38a023e51c6beeaae5c6277c46259e3eb23",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SI\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CZ\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IL\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "0b7e1bb8a659",
+  "newRevision": "8dd32625930e",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]},\"GB\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BR\":{\"residential\":[\"identity\",\"income\"]},\"PT\":{\"residential\":[\"identity\"]},\"IT\":{\"residential\":[\"identity\"]},\"FI\":{\"residential\":[\"identity\",\"income\"]},\"ES\":{\"residential\":[\"identity\"]},\"CA\":{\"residential\":[\"identity\"]},\"AU\":{\"residential\":[\"identity\"]},\"SI\":{\"residential\":[\"identity\"]},\"CZ\":{\"residential\":[\"identity\"]},\"LU\":{\"residential\":[\"identity\"]},\"CO\":{\"residential\":[\"identity\"]},\"IL\":{\"residential\":[\"identity\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "SI": {
+      "sources": [
+        "https://www.ip-rs.si/mnenja-zvop-2/processing-tenant-data-in-the-context-of-a-rental-agreement-1729663689"
+      ],
+      "basis": "Privacy Commissioner, 18 October 2024, Art. 94(1) ZVOP-2 expressly permits landlord viewing ID to verify identity; copy may be impermissible. Selected stage only; no copy or number collected.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "CZ": {
+      "sources": [
+        "https://mmr.gov.cz/cs/ministerstvo/bytova-politika/najemni-vztahy/najemni-smlouva",
+        "https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2025/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2025/realitni-maklerka-uoou-0148722"
+      ],
+      "basis": "Housing ministry guidance requires identifying the contracting parties. Data protection authority condemns early unnecessary copy of ID, savings/bank and irrelevant data. Only view proof at contract formation, no ID copy requested or collected on platform.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "LU": {
+      "sources": [
+        "https://logement.public.lu/dam-assets/documents/locataire/bail-loyer/bl-loi-modifiee-du-21-09-2006-consolid.pdf",
+        "https://guichet.public.lu/fr/citoyens/logement/location/contrat-litige/conclure-contrat-bail-location.html"
+      ],
+      "basis": "Law on residential leases Art 5 requires complete identity under penalty of nullity, incl joint leases. Optional verification of identity upon contract, no copies or personal numbers requested on site. Other evidence not validated.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "CO": {
+      "sources": [
+        "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8738",
+        "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981"
+      ],
+      "basis": "Ley 820 Art 3 requires names and identification of parties, including shared residence. Ley 1581 restricts personal data treatment to specified legitimate purpose and authorization. Optional check of identity before contract only, not a document copy or ID number. No income or guarantee rules extrapolated.",
+      "choices": [
+        "identity"
+      ]
+    },
+    "IL": {
+      "sources": [
+        "https://fs.knesset.gov.il/20/law/20_lsr_389390.pdf",
+        "https://www.gov.il/he/pages/id_collecting",
+        "https://www.tel-aviv.gov.il/Forms/LeaseAgreement.pdf"
+      ],
+      "basis": "2017 enacted Rental and Borrowing Law section 25c and Second Schedule requires identities of parties. National privacy authority specifically recommends sight of identity card without copy or retention where suitable; only selected applicants, no request for numbers or copies on PGI.",
+      "choices": [
+        "identity"
+      ]
+    }
+  }
+}
