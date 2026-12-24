@@ -1,32 +1,182 @@
 {
-"fr":["Visites immersives","Les photos restent incluses selon le tarif actuel. En option, présentez le bien en vidéo (60 secondes maximum), avec une visite panoramique 360° ou une visite virtuelle 3D existante.","Options cumulables, valables pendant la publication et renouvelables sur votre choix. Le pack remplace les trois options individuelles. Prix de référence en euros ; paiement selon le marché.","Déposez votre annonce"],
-"en":["Immersive tours","Photos remain included under the current pricing. Optionally add a video (up to 60 seconds), a 360° panoramic tour or an existing 3D virtual tour.","Options can be combined, last for the listing period and can be renewed at your choice. The pack replaces the three separate options. Reference prices in euros; payment depends on the market.","Post your listing"],
-"it":["Visite immersive","Le foto restano incluse secondo le tariffe attuali. Aggiungi un video (massimo 60 secondi), una visita panoramica 360° o una visita virtuale 3D esistente.","Opzioni cumulabili, valide per la durata dell’annuncio e rinnovabili a scelta. Il pacchetto sostituisce le tre opzioni singole. Prezzi di riferimento in euro; pagamento secondo il mercato.","Pubblica il tuo annuncio"],
-"es":["Visitas inmersivas","Las fotos siguen incluidas según la tarifa actual. Añada un vídeo (hasta 60 segundos), una visita panorámica 360° o una visita virtual 3D existente.","Opciones acumulables, válidas durante la publicación y renovables a elección. El paquete sustituye las tres opciones por separado. Precios de referencia en euros; pago según el mercado.","Publica tu anuncio"],
-"pt":["Visitas imersivas","As fotografias continuam incluídas na tarifa atual. Adicione um vídeo (até 60 segundos), uma visita panorâmica 360° ou uma visita virtual 3D existente.","Opções cumuláveis, válidas durante a publicação e renováveis por escolha. O pacote substitui as três opções individuais. Preços de referência em euros; pagamento conforme o mercado.","Publique o seu anúncio"],
-"de":["Immersive Besichtigungen","Fotos bleiben nach dem bisherigen Tarif enthalten. Optional können Sie ein Video (bis zu 60 Sekunden), eine 360°-Panoramabesichtigung oder eine vorhandene virtuelle 3D-Tour ergänzen.","Optionen sind kombinierbar, für die Anzeigendauer gültig und auf Wunsch verlängerbar. Das Paket ersetzt die drei Einzeloptionen. Referenzpreise in Euro; Zahlung je nach Markt.","Inserat aufgeben"],
-"nl":["Immersieve bezichtigingen","Foto’s blijven inbegrepen volgens het huidige tarief. Voeg optioneel een video (maximaal 60 seconden), een 360°-panorama of een bestaande virtuele 3D-tour toe.","Opties zijn combineerbaar en gelden zolang de advertentie loopt; u kunt ze naar keuze verlengen. Het pakket vervangt de drie losse opties. Referentieprijzen in euro; betaling per markt.","Plaats uw advertentie"],
-"pl":["Wirtualne prezentacje","Zdjęcia są nadal uwzględnione zgodnie z obecnym cennikiem. Opcjonalnie dodaj film (do 60 sekund), panoramę 360° lub istniejący wirtualny spacer 3D.","Opcje można łączyć i odnawiać zgodnie z wyborem, na czas publikacji ogłoszenia. Pakiet zastępuje trzy pojedyncze opcje. Ceny referencyjne w euro; płatność zależy od rynku.","Dodaj ogłoszenie"],
-"el":["Καθηλωτικές περιηγήσεις","Οι φωτογραφίες παραμένουν ενταγμένες στην τρέχουσα τιμολόγηση. Προσθέστε προαιρετικά βίντεο (έως 60 δευτερόλεπτα), πανοραμική περιήγηση 360° ή υπάρχουσα εικονική περιήγηση 3D.","Οι επιλογές συνδυάζονται, ισχύουν για τη διάρκεια της αγγελίας και ανανεώνονται κατόπιν επιλογής. Το πακέτο αντικαθιστά τις τρεις μεμονωμένες επιλογές. Τιμές αναφοράς σε ευρώ· πληρωμή ανά αγορά.","Δημοσιεύστε την αγγελία σας"],
-"he":["סיורים אימרסיביים","התמונות כלולות לפי התעריף הקיים. ניתן להוסיף סרטון (עד 60 שניות), סיור פנורמי 360° או סיור וירטואלי 3D קיים.","ניתן לשלב אפשרויות, התקפות למשך פרסום המודעה ולחידוש לפי בחירה. החבילה מחליפה את שלוש האפשרויות הנפרדות. מחירי ייחוס באירו; התשלום לפי השוק.","פרסום מודעה"],
-"sv":["Immersiva visningar","Bilder ingår enligt nuvarande prislista. Lägg till en video (högst 60 sekunder), en 360°-panoramavisning eller en befintlig virtuell 3D-visning.","Tillval kan kombineras, gäller under annonsperioden och förnyas på begäran. Paketet ersätter de tre separata tillvalen. Referenspriser i euro; betalning beroende på marknad.","Publicera din annons"],
-"ro":["Tururi captivante","Fotografiile rămân incluse conform tarifului actual. Adăugați opțional un videoclip (cel mult 60 de secunde), un tur panoramic 360° sau un tur virtual 3D existent.","Opțiunile se pot combina și sunt valabile în perioada publicării, cu reînnoire la alegere. Pachetul înlocuiește cele trei opțiuni separate. Prețuri de referință în euro; plata în funcție de piață.","Publică anunțul"],
-"cs":["Virtuální prohlídky","Fotografie zůstávají zahrnuty podle stávajících cen. Volitelně přidejte video (maximálně 60 sekund), panoramatickou prohlídku 360° nebo existující virtuální 3D prohlídku.","Možnosti lze kombinovat, platí po dobu inzerátu a lze je dle volby prodloužit. Balíček nahrazuje tři samostatné možnosti. Referenční ceny v eurech; platba podle trhu.","Vložte inzerát"],
-"sk":["Virtuálne prehliadky","Fotografie zostávajú zahrnuté podľa aktuálnej tarify. Voliteľne pridajte video (maximálne 60 sekúnd), panoramatickú prehliadku 360° alebo existujúcu virtuálnu 3D prehliadku.","Možnosti možno kombinovať, platia počas inzercie a možno ich podľa voľby obnoviť. Balík nahrádza tri jednotlivé možnosti. Referenčné ceny v eurách; platba podľa trhu.","Pridajte inzerát"],
-"da":["Immersive fremvisninger","Billeder er fortsat inkluderet efter gældende priser. Tilføj eventuelt en video (højst 60 sekunder), en 360°-panoramavisning eller en eksisterende virtuel 3D-tur.","Tilvalg kan kombineres, gælder i annonceperioden og kan fornyes efter eget valg. Pakken erstatter de tre separate tilvalg. Referencepriser i euro; betaling afhænger af markedet.","Opret din annonce"],
-"fi":["Immersiiviset esittelyt","Kuvat sisältyvät edelleen nykyisen hinnaston mukaan. Lisää halutessasi video (enintään 60 sekuntia), 360°-panoraama tai olemassa oleva virtuaalinen 3D-kierros.","Vaihtoehdot voi yhdistää ja uusia halutessaan ilmoituksen voimassaolon ajaksi. Paketti korvaa kolme erillistä vaihtoehtoa. Viitehinnat euroina; maksu markkinan mukaan.","Julkaise ilmoitus"],
-"nb":["Oppslukende visninger","Bilder inngår fortsatt i gjeldende priser. Legg til en video (maksimalt 60 sekunder), 360°-panoramavisning eller eksisterende virtuell 3D-tur.","Tilvalg kan kombineres, gjelder i annonseperioden og kan fornyes etter eget ønske. Pakken erstatter de tre separate tilvalgene. Referansepriser i euro; betaling avhenger av markedet.","Legg ut annonsen din"],
-"is":["Sýndarheimsóknir","Myndir eru áfram innifaldar samkvæmt gildandi verðskrá. Bættu við myndbandi (allt að 60 sekúndum), 360° víðmynd eða fyrirliggjandi 3D sýndarheimsókn.","Valkosti má sameina og endurnýja að eigin vali á birtingartíma. Pakkinn kemur í stað þriggja stakra valkosta. Viðmiðunarverð í evrum; greiðsla eftir markaði.","Birtu auglýsinguna"],
-"hu":["Virtuális bemutatók","A fényképek a jelenlegi díjszabás szerint továbbra is benne foglaltatnak. Opcionálisan adjon hozzá videót (legfeljebb 60 másodperc), 360°-os panorámát vagy meglévő 3D virtuális túrát.","Az opciók kombinálhatók, a hirdetés időtartamára érvényesek és igény szerint megújíthatók. A csomag helyettesíti a három külön opciót. Referenciaárak euróban; fizetés piactól függően.","Adja fel hirdetését"],
-"bg":["Виртуални огледи","Снимките остават включени според текущата тарифа. Добавете по избор видео (до 60 секунди), панорамен оглед 360° или съществуващ виртуален 3D тур.","Опциите се комбинират, важат през срока на обявата и се подновяват по избор. Пакетът заменя трите отделни опции. Референтни цени в евро; плащане според пазара.","Публикувайте обявата си"],
-"hr":["Virtualni obilasci","Fotografije ostaju uključene prema sadašnjoj cijeni. Po želji dodajte video (do 60 sekundi), panoramu 360° ili postojeći virtualni 3D obilazak.","Opcije se mogu kombinirati, vrijede za vrijeme trajanja oglasa i obnavljaju se po izboru. Paket zamjenjuje tri zasebne opcije. Referentne cijene u eurima; plaćanje ovisi o tržištu.","Objavite oglas"],
-"sl":["Virtualni ogledi","Fotografije ostajajo vključene po trenutni tarifi. Po želji dodajte video (do 60 sekund), panoramski ogled 360° ali obstoječi virtualni 3D ogled.","Možnosti je mogoče združevati, veljajo v času objave in se obnovijo po izbiri. Paket nadomešča tri ločene možnosti. Referenčne cene v evrih; plačilo glede na trg.","Objavite oglas"],
-"et":["Immersiivsed ringkäigud","Fotod kuuluvad kehtiva hinnakirja järgi jätkuvalt hinna sisse. Soovi korral lisage video (kuni 60 sekundit), 360° panoraam või olemasolev 3D virtuaaltuur.","Valikuid saab kombineerida ja soovi korral pikendada kuulutuse kehtivusajaks. Pakett asendab kolme eraldi valikut. Võrdlushinnad eurodes; makse sõltub turust.","Avaldage kuulutus"],
-"lv":["Ieskaujošas apskates","Fotogrāfijas joprojām iekļautas saskaņā ar pašreizējo tarifu. Pēc izvēles pievienojiet video (līdz 60 sekundēm), 360° panorāmas apskati vai esošu virtuālo 3D tūri.","Iespējas var kombinēt; tās ir spēkā sludinājuma laikā un pēc izvēles atjaunojamas. Pakete aizstāj trīs atsevišķās iespējas. Atsauces cenas eiro; maksājums atkarīgs no tirgus.","Publicējiet sludinājumu"],
-"lt":["Virtualios apžiūros","Nuotraukos ir toliau įtrauktos pagal galiojančius įkainius. Pasirinktinai pridėkite vaizdo įrašą (iki 60 sekundžių), 360° panoramą arba esamą virtualų 3D turą.","Parinktis galima derinti ir pratęsti savo pasirinkimu skelbimo galiojimo laikotarpiui. Paketas pakeičia tris atskiras parinktis. Orientacinės kainos eurais; mokėjimas pagal rinką.","Paskelbkite skelbimą"],
-"ca":["Visites immersives","Les fotos continuen incloses segons la tarifa actual. Afegeix opcionalment un vídeo (fins a 60 segons), una visita panoràmica 360° o una visita virtual 3D existent.","Opcions combinables, vàlides durant la publicació i renovables a elecció. El paquet substitueix les tres opcions individuals. Preus de referència en euros; pagament segons el mercat.","Publica el teu anunci"],
-"mt":["Żjarat immersivi","Ir-ritratti jibqgħu inklużi skont it-tariffa attwali. Żid vidjo fakultattiv (sa 60 sekonda), żjara panoramika 360° jew żjara virtwali 3D eżistenti.","L-għażliet jistgħu jingħaqdu, jibqgħu validi matul il-pubblikazzjoni u jiġġeddu bl-għażla tiegħek. Il-pakkett jieħu post it-tliet għażliet separati. Prezzijiet ta’ referenza f’euro; ħlas skont is-suq.","Ippubblika r-reklam tiegħek"],
-"ga":["Turais thumthacha","Tá grianghraif fós san áireamh de réir an ráta reatha. Cuir físeán (suas le 60 soicind), turas lánléargais 360° nó turas fíorúil 3D atá ann cheana leis más mian leat.","Is féidir roghanna a chur le chéile; maireann siad ar feadh na fógraíochta agus is féidir iad a athnuachan de rogha. Tagann an pacáiste in áit na dtrí rogha ar leith. Praghsanna tagartha in euro; íocaíocht de réir an mhargaidh.","Foilsigh d’fhógra"],
-"lb":["Immersiv Besichtegungen","Fotoe bleiwen nom aktuelle Tarif abegraff. Füügt fakultativ e Video (bis zu 60 Sekonnen), eng 360°-Panoramabesichtegung oder e bestoende virtuelle 3D-Tour bäi.","Optioune kënne kombinéiert ginn, gëlle fir d’Dauer vun der Annonce a kënnen op Wonsch verlängert ginn. De Pak ersetzt déi dräi eenzel Optiounen. Referenzpräisser an Euro; Bezuelung jee nom Marché.","Verëffentlecht Är Annonce"],
-"rm":["Visitas immersivas","Fotos restan inclusas tenor il tarif actual. Agiuntai facultativamain in video (maximalmain 60 secundas), ina visita panoramica 360° u ina visita virtuala 3D existenta.","Las opziuns pon vegnir cumbinadas, valan durant la publicaziun e pon vegnir renovadas tenor giavisch. Il pachet remplazza las trais opziuns singulas. Pretschs da referenza en euros; pajament tenor il martgà.","Publitgai Voss inserat"]
+  "fr": [
+    "Visites immersives",
+    "Les photos restent incluses selon le tarif actuel. En option, présentez le bien en vidéo (60 secondes maximum), avec une visite panoramique 360° ou une visite virtuelle 3D existante.",
+    "Personnalisez votre annonce : choisissez une ou plusieurs options, ou le pack qui réunit les trois. Vous pouvez les renouveler avec votre annonce.",
+    "Déposez votre annonce"
+  ],
+  "en": [
+    "Immersive tours",
+    "Photos remain included under the current pricing. Optionally add a video (up to 60 seconds), a 360° panoramic tour or an existing 3D virtual tour.",
+    "Make your listing stand out: choose one or more options, or the pack with all three. You can renew them with your listing.",
+    "Post your listing"
+  ],
+  "it": [
+    "Visite immersive",
+    "Le foto restano incluse secondo le tariffe attuali. Aggiungi un video (massimo 60 secondi), una visita panoramica 360° o una visita virtuale 3D esistente.",
+    "Personalizza il tuo annuncio: scegli una o più opzioni, oppure il pacchetto con tutte e tre. Puoi rinnovarle insieme all’annuncio.",
+    "Pubblica il tuo annuncio"
+  ],
+  "es": [
+    "Visitas inmersivas",
+    "Las fotos siguen incluidas según la tarifa actual. Añada un vídeo (hasta 60 segundos), una visita panorámica 360° o una visita virtual 3D existente.",
+    "Personalice su anuncio: elija una o varias opciones, o el paquete que incluye las tres. Puede renovarlas junto con su anuncio.",
+    "Publica tu anuncio"
+  ],
+  "pt": [
+    "Visitas imersivas",
+    "As fotografias continuam incluídas na tarifa atual. Adicione um vídeo (até 60 segundos), uma visita panorâmica 360° ou uma visita virtual 3D existente.",
+    "Personalize o seu anúncio: escolha uma ou mais opções, ou o pacote com as três. Pode renová-las juntamente com o anúncio.",
+    "Publique o seu anúncio"
+  ],
+  "de": [
+    "Immersive Besichtigungen",
+    "Fotos bleiben nach dem bisherigen Tarif enthalten. Optional können Sie ein Video (bis zu 60 Sekunden), eine 360°-Panoramabesichtigung oder eine vorhandene virtuelle 3D-Tour ergänzen.",
+    "Gestalten Sie Ihre Anzeige individuell: Wählen Sie eine oder mehrere Optionen oder das Paket mit allen drei. Sie können sie zusammen mit Ihrer Anzeige verlängern.",
+    "Inserat aufgeben"
+  ],
+  "nl": [
+    "Immersieve bezichtigingen",
+    "Foto’s blijven inbegrepen volgens het huidige tarief. Voeg optioneel een video (maximaal 60 seconden), een 360°-panorama of een bestaande virtuele 3D-tour toe.",
+    "Geef uw advertentie een eigen uitstraling: kies één of meer opties of het pakket met alle drie. U kunt ze samen met uw advertentie verlengen.",
+    "Plaats uw advertentie"
+  ],
+  "pl": [
+    "Wirtualne prezentacje",
+    "Zdjęcia są nadal uwzględnione zgodnie z obecnym cennikiem. Opcjonalnie dodaj film (do 60 sekund), panoramę 360° lub istniejący wirtualny spacer 3D.",
+    "Wyróżnij swoje ogłoszenie: wybierz jedną lub kilka opcji albo pakiet ze wszystkimi trzema. Możesz je odnowić razem z ogłoszeniem.",
+    "Dodaj ogłoszenie"
+  ],
+  "el": [
+    "Καθηλωτικές περιηγήσεις",
+    "Οι φωτογραφίες παραμένουν ενταγμένες στην τρέχουσα τιμολόγηση. Προσθέστε προαιρετικά βίντεο (έως 60 δευτερόλεπτα), πανοραμική περιήγηση 360° ή υπάρχουσα εικονική περιήγηση 3D.",
+    "Αναδείξτε την αγγελία σας: επιλέξτε μία ή περισσότερες επιλογές ή το πακέτο που περιλαμβάνει και τις τρεις. Μπορείτε να τις ανανεώσετε μαζί με την αγγελία σας.",
+    "Δημοσιεύστε την αγγελία σας"
+  ],
+  "he": [
+    "סיורים אימרסיביים",
+    "התמונות כלולות לפי התעריף הקיים. ניתן להוסיף סרטון (עד 60 שניות), סיור פנורמי 360° או סיור וירטואלי 3D קיים.",
+    "שדרגו את המודעה שלכם: בחרו אפשרות אחת או יותר, או חבילה הכוללת את שלושתן. תוכלו לחדש אותן יחד עם המודעה.",
+    "פרסום מודעה"
+  ],
+  "sv": [
+    "Immersiva visningar",
+    "Bilder ingår enligt nuvarande prislista. Lägg till en video (högst 60 sekunder), en 360°-panoramavisning eller en befintlig virtuell 3D-visning.",
+    "Gör din annons mer attraktiv: välj ett eller flera tillval eller paketet med alla tre. Du kan förnya dem tillsammans med annonsen.",
+    "Publicera din annons"
+  ],
+  "ro": [
+    "Tururi captivante",
+    "Fotografiile rămân incluse conform tarifului actual. Adăugați opțional un videoclip (cel mult 60 de secunde), un tur panoramic 360° sau un tur virtual 3D existent.",
+    "Personalizați-vă anunțul: alegeți una sau mai multe opțiuni ori pachetul cu toate trei. Le puteți reînnoi împreună cu anunțul.",
+    "Publică anunțul"
+  ],
+  "cs": [
+    "Virtuální prohlídky",
+    "Fotografie zůstávají zahrnuty podle stávajících cen. Volitelně přidejte video (maximálně 60 sekund), panoramatickou prohlídku 360° nebo existující virtuální 3D prohlídku.",
+    "Zvýrazněte svůj inzerát: vyberte jednu či více možností nebo balíček se všemi třemi. Můžete je obnovit spolu s inzerátem.",
+    "Vložte inzerát"
+  ],
+  "sk": [
+    "Virtuálne prehliadky",
+    "Fotografie zostávajú zahrnuté podľa aktuálnej tarify. Voliteľne pridajte video (maximálne 60 sekúnd), panoramatickú prehliadku 360° alebo existujúcu virtuálnu 3D prehliadku.",
+    "Zvýraznite svoj inzerát: vyberte jednu alebo viac možností či balík so všetkými tromi. Môžete ich obnoviť spolu s inzerátom.",
+    "Pridajte inzerát"
+  ],
+  "da": [
+    "Immersive fremvisninger",
+    "Billeder er fortsat inkluderet efter gældende priser. Tilføj eventuelt en video (højst 60 sekunder), en 360°-panoramavisning eller en eksisterende virtuel 3D-tur.",
+    "Gør din annonce mere attraktiv: vælg ét eller flere tilvalg eller pakken med alle tre. Du kan forny dem sammen med annoncen.",
+    "Opret din annonce"
+  ],
+  "fi": [
+    "Immersiiviset esittelyt",
+    "Kuvat sisältyvät edelleen nykyisen hinnaston mukaan. Lisää halutessasi video (enintään 60 sekuntia), 360°-panoraama tai olemassa oleva virtuaalinen 3D-kierros.",
+    "Tee ilmoituksestasi houkutteleva: valitse yksi tai useampi vaihtoehto tai kaikki kolme sisältävä paketti. Voit uusia ne ilmoituksen mukana.",
+    "Julkaise ilmoitus"
+  ],
+  "nb": [
+    "Oppslukende visninger",
+    "Bilder inngår fortsatt i gjeldende priser. Legg til en video (maksimalt 60 sekunder), 360°-panoramavisning eller eksisterende virtuell 3D-tur.",
+    "Gjør annonsen mer attraktiv: velg ett eller flere tilvalg eller pakken med alle tre. Du kan fornye dem sammen med annonsen.",
+    "Legg ut annonsen din"
+  ],
+  "is": [
+    "Sýndarheimsóknir",
+    "Myndir eru áfram innifaldar samkvæmt gildandi verðskrá. Bættu við myndbandi (allt að 60 sekúndum), 360° víðmynd eða fyrirliggjandi 3D sýndarheimsókn.",
+    "Gerðu auglýsinguna þína meira aðlaðandi: veldu einn eða fleiri valkosti eða pakkann með öllum þremur. Þú getur endurnýjað þá með auglýsingunni.",
+    "Birtu auglýsinguna"
+  ],
+  "hu": [
+    "Virtuális bemutatók",
+    "A fényképek a jelenlegi díjszabás szerint továbbra is benne foglaltatnak. Opcionálisan adjon hozzá videót (legfeljebb 60 másodperc), 360°-os panorámát vagy meglévő 3D virtuális túrát.",
+    "Tegye vonzóbbá hirdetését: válasszon egy vagy több opciót, vagy a mindhármat tartalmazó csomagot. Az opciókat a hirdetéssel együtt megújíthatja.",
+    "Adja fel hirdetését"
+  ],
+  "bg": [
+    "Виртуални огледи",
+    "Снимките остават включени според текущата тарифа. Добавете по избор видео (до 60 секунди), панорамен оглед 360° или съществуващ виртуален 3D тур.",
+    "Направете обявата си по-привлекателна: изберете една или повече опции или пакета с трите. Можете да ги подновите заедно с обявата.",
+    "Публикувайте обявата си"
+  ],
+  "hr": [
+    "Virtualni obilasci",
+    "Fotografije ostaju uključene prema sadašnjoj cijeni. Po želji dodajte video (do 60 sekundi), panoramu 360° ili postojeći virtualni 3D obilazak.",
+    "Istaknite svoj oglas: odaberite jednu ili više opcija ili paket sa sve tri. Možete ih obnoviti zajedno s oglasom.",
+    "Objavite oglas"
+  ],
+  "sl": [
+    "Virtualni ogledi",
+    "Fotografije ostajajo vključene po trenutni tarifi. Po želji dodajte video (do 60 sekund), panoramski ogled 360° ali obstoječi virtualni 3D ogled.",
+    "Izpostavite svoj oglas: izberite eno ali več možnosti ali paket z vsemi tremi. Obnovite jih lahko skupaj z oglasom.",
+    "Objavite oglas"
+  ],
+  "et": [
+    "Immersiivsed ringkäigud",
+    "Fotod kuuluvad kehtiva hinnakirja järgi jätkuvalt hinna sisse. Soovi korral lisage video (kuni 60 sekundit), 360° panoraam või olemasolev 3D virtuaaltuur.",
+    "Muutke oma kuulutus atraktiivsemaks: valige üks või mitu võimalust või kõiki kolme sisaldav pakett. Saate neid koos kuulutusega pikendada.",
+    "Avaldage kuulutus"
+  ],
+  "lv": [
+    "Ieskaujošas apskates",
+    "Fotogrāfijas joprojām iekļautas saskaņā ar pašreizējo tarifu. Pēc izvēles pievienojiet video (līdz 60 sekundēm), 360° panorāmas apskati vai esošu virtuālo 3D tūri.",
+    "Padariet savu sludinājumu pievilcīgāku: izvēlieties vienu vai vairākas iespējas vai komplektu ar visām trim. Varat tās atjaunot kopā ar sludinājumu.",
+    "Publicējiet sludinājumu"
+  ],
+  "lt": [
+    "Virtualios apžiūros",
+    "Nuotraukos ir toliau įtrauktos pagal galiojančius įkainius. Pasirinktinai pridėkite vaizdo įrašą (iki 60 sekundžių), 360° panoramą arba esamą virtualų 3D turą.",
+    "Išskirkite savo skelbimą: pasirinkite vieną ar daugiau parinkčių arba paketą su visomis trimis. Jas galite atnaujinti kartu su skelbimu.",
+    "Paskelbkite skelbimą"
+  ],
+  "ca": [
+    "Visites immersives",
+    "Les fotos continuen incloses segons la tarifa actual. Afegeix opcionalment un vídeo (fins a 60 segons), una visita panoràmica 360° o una visita virtual 3D existent.",
+    "Personalitza l’anunci: tria una o més opcions o el paquet amb totes tres. Pots renovar-les juntament amb l’anunci.",
+    "Publica el teu anunci"
+  ],
+  "mt": [
+    "Żjarat immersivi",
+    "Ir-ritratti jibqgħu inklużi skont it-tariffa attwali. Żid vidjo fakultattiv (sa 60 sekonda), żjara panoramika 360° jew żjara virtwali 3D eżistenti.",
+    "Agħmel ir-reklam tiegħek aktar attraenti: agħżel għażla waħda jew aktar, jew il-pakkett bit-tlieta. Tista’ ġġeddidhom flimkien mar-reklam.",
+    "Ippubblika r-reklam tiegħek"
+  ],
+  "ga": [
+    "Turais thumthacha",
+    "Tá grianghraif fós san áireamh de réir an ráta reatha. Cuir físeán (suas le 60 soicind), turas lánléargais 360° nó turas fíorúil 3D atá ann cheana leis más mian leat.",
+    "Cuir snas ar d’fhógra: roghnaigh rogha amháin nó níos mó, nó an pacáiste ina bhfuil na trí cinn. Is féidir iad a athnuachan in éineacht leis an bhfógra.",
+    "Foilsigh d’fhógra"
+  ],
+  "lb": [
+    "Immersiv Besichtegungen",
+    "Fotoe bleiwen nom aktuelle Tarif abegraff. Füügt fakultativ e Video (bis zu 60 Sekonnen), eng 360°-Panoramabesichtegung oder e bestoende virtuelle 3D-Tour bäi.",
+    "Maacht Är Annonce méi attraktiv: Wielt eng oder méi Optiounen oder de Pak mat allen dräi. Dir kënnt se zesumme mat Ärer Annonce verlängeren.",
+    "Verëffentlecht Är Annonce"
+  ],
+  "rm": [
+    "Visitas immersivas",
+    "Fotos restan inclusas tenor il tarif actual. Agiuntai facultativamain in video (maximalmain 60 secundas), ina visita panoramica 360° u ina visita virtuala 3D existenta.",
+    "Rendai Voss'annunzia pli attractiva: tschernei ina u pliras opziuns u il pachet cun tut las trais. Vus pudais renovar ellas ensemen cun l'annunzia.",
+    "Publitgai Voss inserat"
+  ]
 }

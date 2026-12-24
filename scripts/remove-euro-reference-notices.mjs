@@ -3,6 +3,8 @@ const neutral={
 fr:"Les conversions de devises sont indicatives.",en:"Currency conversions are indicative.",it:"Le conversioni valutarie sono indicative.",es:"Las conversiones de divisas son orientativas.",pt:"As conversões de moeda são indicativas.",de:"Währungsumrechnungen sind Richtwerte.",nl:"Valutaomrekeningen zijn indicatief.",pl:"Przeliczenia walut są orientacyjne.",el:"Οι μετατροπές νομισμάτων είναι ενδεικτικές.",he:"המרות מטבע הן להערכה בלבד.",sv:"Valutaomräkningar är vägledande.",ro:"Conversiile valutare sunt orientative.",cs:"Přepočty měn jsou orientační.",sk:"Prepočty mien sú orientačné.",da:"Valutaomregninger er vejledende.",fi:"Valuuttamuunnokset ovat suuntaa antavia.",nb:"Valutaomregninger er veiledende.",is:"Gjaldmiðilsumreikningar eru til viðmiðunar.",hu:"A valutaátváltások tájékoztató jellegűek.",bg:"Валутните преобразувания са ориентировъчни.",hr:"Preračunavanja valuta su informativna.",sl:"Preračuni valut so informativni.",et:"Valuutade ümberarvestused on hinnangulised.",lv:"Valūtu pārrēķini ir informatīvi.",lt:"Valiutų perskaičiavimai yra orientaciniai.",ca:"Les conversions de moneda són orientatives.",mt:"Il-konverżjonijiet tal-munita huma indikattivi.",ga:"Is meastacháin iad tiontuithe airgeadra.",lb:"Währungsëmrechnunge si Richtwäerter.",rm:"Conversiuns da valutas èn indicativas."
 };
 const extras=[
+...[["Tarifs du catalogue en {c}. ",""],["Catalogue prices in {c}. ",""],["Prezzi di catalogo in {c}. ",""],["Precios del catálogo en {c}. ",""],["Preços de catálogo em {c}. ",""],["Katalogpreise in {c}. ",""],["Catalogusprijzen in {c}. ",""],["Ceny katalogowe w {c}. ",""],["Τιμές καταλόγου σε {c}. ",""],["מחירי הקטלוג מוצגים ב־{c}. ",""],["Katalogpriser i {c}. ",""],["Prețuri de catalog în {c}. ",""],["Katalogové ceny v {c}. ",""],["Katalógové ceny v {c}. ",""],["Katalogpriser i {c}. ",""],["Luettelohinnat valuutassa {c}. ",""],["Katalogpriser i {c}. ",""],["Verð í verðskrá er í {c}. ",""],["Katalógusárak {c} pénznemben. ",""],["Каталожни цени в {c}. ",""],["Kataloške cijene u valuti {c}. ",""],["Kataloške cene v valuti {c}. ",""],["Kataloogihinnad valuutas {c}. ",""],["Kataloga cenas valūtā {c}. ",""],["Katalogo kainos valiuta {c}. ",""],["Preus del catàleg en {c}. ",""],["Prezzijiet tal-katalgu f’{c}. ",""],["Praghsanna catalóige in {c}. ",""],["Katalogpräisser an {c}. ",""],["Pretschs dal catalog en {c}. ",""]],
+
 ["Les tarifs de référence des services sont définis en euros TTC. ",""],
 ["Les tarifs sont prévisionnels, non commercialisés actuellement et libellés en euros.","Les tarifs sont prévisionnels et non commercialisés actuellement."],
 ["Tous les prix sont prévisionnels en euros ; paiements non activés.","Tous les prix sont prévisionnels ; paiements non activés."],
@@ -69,7 +71,7 @@ export function currencyNoticePairs(source,portal){
   pairs.push([notice,neutral[l]]);
   const line=imm[l][2], idx=line.lastIndexOf('. ');
   if(idx<0)throw Error('immersion suffix '+l);
-  pairs.push([line,line.slice(0,idx+1)]);
+  if(line.split('. ').length===3)pairs.push([line,line.slice(0,idx+1)]);
  }
  return [...pairs,...extras];
 }
@@ -83,6 +85,7 @@ export function applyCurrencyNotices(source,pairs){
  const b=Buffer.from(newPortal,'utf8');
  const newAsset='"portal.js":["'+crypto.createHash('sha256').update(b).digest('hex')+'","'+b.toString('base64')+'"]';
  let next=applyPairs(source.replace(portalMatch[0],newAsset),pairs);
+ next=next.replace("Les conversions de devises sont indicatives. Le paiement en ligne n’est pas encore ouvert.","Les conversions de devises sont indicatives.").replace("Currency conversions are indicative. Online payment is not available yet.","Currency conversions are indicative.");
  const marker='const PGI_IMM_PORTAL_PATCHES=', start=source.indexOf(marker)+marker.length, end=source.indexOf(';\n',start);
  const patches=JSON.parse(source.slice(start,end));
  const enabled=raw=>{for(const [a,b] of patches){if(raw.split(a).length!==2)throw Error('portal anchor changed');raw=raw.replace(a,b)}return raw};
