@@ -19,3 +19,11 @@
 .pgi-immersive-marked>.pgi-immersive-card-mark{max-width:45%;overflow:hidden;white-space:nowrap;inset-inline-start:8px;inset-block-start:8px}
 .pgi-immersive-frame video{object-fit:contain}
 .pgi-immersive-frame>p{color:#fff;padding:1rem}
+.pgi-immersive-no-photo{position:static;max-width:100%;margin-block:.3rem}
+.pgi-immersive-option{display:flex;align-items:center;gap:.45rem;margin-block:.6rem;font-weight:600}
+.pgi-immersive-option[hidden]{display:none}
+.pgi-immersive-service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.5rem;margin-block:.7rem}
+.pgi-immersive-service-grid article{padding:.75rem;border:1px solid #b5985d;border-radius:8px;background:#fffdf8}
+/* Existing Premium ribbon is fixed to physical right in all languages.
+   Keep the media badge on physical left, including RTL, without covering it. */
+.pgi-immersive-marked>.pgi-immersive-card-mark{inset-inline-start:auto;inset-inline-end:auto;left:8px;right:auto;max-width:45%;overflow:hidden;text-overflow:ellipsis}

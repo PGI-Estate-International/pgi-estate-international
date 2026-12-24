@@ -1,7 +1,7 @@
 // Patch only exact known portal anchors. Keep disabled/default behavior unchanged.
 // This generates a candidate for QA, never deploys a Worker.
-export function patchImmersivePortal(source,{enabled=false}={}){
- let s=source;const once=(from,to)=>{if(s.split(from).length!==2)throw Error('portal_anchor_changed:'+from.slice(0,70));s=s.replace(from,to)};
+export function patchImmersivePortal(source,{enabled=false,onPatch=()=>{}}={}){
+ let s=source;const once=(from,to)=>{if(s.split(from).length!==2)throw Error('portal_anchor_changed:'+from.slice(0,70));onPatch(from,to);s=s.replace(from,to)};
  const anchor='async function customerDraft(d=null,preset=null){';
  const helper=`const PGI_IMMERSIVE_PORTAL_ENABLED=${enabled===true};function pgiImmersiveEntry(){return PGI_IMMERSIVE_PORTAL_ENABLED?import('/pgi-immersive-portal-entry.mjs'):Promise.resolve(null)}
  async function pgiImmersiveEdit(host,id){if(!PGI_IMMERSIVE_PORTAL_ENABLED)return;try{const m=await pgiImmersiveEntry();if(host.isConnected&&m)await m.mountPortalImmersive({doc:document,host,draftId:id,lang,request:customerRequest,formatPrice:n=>new Intl.NumberFormat(formatLocale(),{style:'currency',currency:'EUR'}).format(n/100),onChanged:()=>{}})}catch{if(host.isConnected)host.append(e('p',t('serverError'),'live-muted'))}}

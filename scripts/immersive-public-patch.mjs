@@ -11,7 +11,7 @@ export function patchImmersivePublic(source,{enabled=false}={}){
  function pgiImmersiveDetail(l,x,id){const m=pgiImmersiveDescriptors(x.immersive_media);if(!m.length)return '';return '<section class="pgi-immersive-detail" data-immersive-listing="'+e(id)+'" data-immersive-media="'+e(JSON.stringify(m))+'" data-immersive-language="'+e(l)+'"></section><link rel="stylesheet" href="/pgi-immersive-view.css"><script type="module" src="/pgi-immersive-public-entry.mjs"></script>'}
  `;
  once(a,helpers+a);
- once("if(!slots.length)return badge;const w=pgiPhotoPublicWords(l),label=w.title;return '<div class=\"pgi-gallery-wrap'+(badge?' pgi-premium-photo':'')+'\">'+badge+'<div class=\"'","const imm=compact?pgiImmersiveCard(l,x):'';if(!slots.length)return badge+imm;const w=pgiPhotoPublicWords(l),label=w.title;return '<div class=\"pgi-gallery-wrap'+(badge?' pgi-premium-photo':'')+(imm?' pgi-immersive-marked':'')+'\">'+badge+imm+'<div class=\"'");
+ once("if(!slots.length)return badge;const w=pgiPhotoPublicWords(l),label=w.title;return '<div class=\"pgi-gallery-wrap'+(badge?' pgi-premium-photo':'')+'\">'+badge+'<div class=\"'","const imm=compact?pgiImmersiveCard(l,x):'';if(!slots.length)return badge+imm.replace('pgi-immersive-card-mark','pgi-immersive-card-mark pgi-immersive-no-photo');const w=pgiPhotoPublicWords(l),label=w.title;return '<div class=\"pgi-gallery-wrap'+(badge?' pgi-premium-photo':'')+(imm?' pgi-immersive-marked':'')+'\">'+badge+imm+'<div class=\"'");
  once("pgiGallery(l,x,id,false,pgiPremiumBadge(l,isPremium))+'<div class=\"pgi-detail-layout\">","pgiGallery(l,x,id,false,pgiPremiumBadge(l,isPremium))+pgiImmersiveDetail(l,x,id)+'<div class=\"pgi-detail-layout\">");
  return s;
 }
