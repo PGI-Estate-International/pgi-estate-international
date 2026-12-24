@@ -41,5 +41,6 @@ export function patchImmersivePortal(source,{enabled=false,onPatch=()=>{}}={}){
  once("item.append(label,price,e('p',copy));group.append(item);","if(code!=='bump'){const ribbon=e('span',undefined,'pgi-rate-premium-ribbon');ribbon.setAttribute('aria-hidden','true');ribbon.append(e('span','PREMIUM','pgi-premium-word'));item.append(ribbon)}item.append(label,price,e('p',copy));group.append(item);");
  once("p.append(e('p',w[9],'pgi-intake-status'));const cached=d||preset||pgiPublicationDefaults(loadLocalListing()),nation=","const cached=d||preset||pgiPublicationDefaults(loadLocalListing()),nation=");
  once("const status=e('p',fr?'Le brouillon reste privé. Aucun paiement à cette étape.':en?'Your draft stays private. No payment at this step.':w[9],'live-muted');\n f.append(review,status);","f.append(review);");
+ once("const renewal=pgiRenewalChoice(f,d);if(!d)f.append(pgiPublishVisibilityInfo());const photoPicker=d?null:pgiPhotoPicker();if(photoPicker)f.append(photoPicker.box);","if(!d)f.append(pgiPublishVisibilityInfo());const photoPicker=d?null:pgiPhotoPicker();if(photoPicker)f.append(photoPicker.box);const renewal=pgiRenewalChoice(f,d);");
  return s;
 }
