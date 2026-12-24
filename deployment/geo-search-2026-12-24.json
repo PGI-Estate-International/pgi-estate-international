@@ -1,0 +1,1252 @@
+{
+  "description": "PGI Estate International: lightweight geography autocomplete and normalized catalogue search across 47 countries. Data loaded on demand, source GeoNames CC BY 4.0, link attribution in UI. Postal 45 countries incl. 5 prefix-only; no postal files for GR and IL. No paid service or billing changes.",
+  "source_worker_sha": "c9a5be7d6d368c73cfc048e39edf4ce3d0577e078c7dec277fa70a3096e7c30b",
+  "deployed_worker_sha": "6f9fac2f7540f13592f1ee39c925214ec40e37004bddd3b8d1db92e9e95a6db1",
+  "cloudflare_version": "468d49eb-511d-4fb4-9c80-34e7b0f66e23",
+  "binding": "PGI_GEO_KV",
+  "replacements": [
+    [
+      "const u=new URL(request.url);const imm=",
+      "const u=new URL(request.url);const geo=await pgiGeoRoute(request,u,env);if(geo)return geo;const imm="
+    ],
+    [
+      "res=pgiImmHtmlTransform(request,u,res,env);",
+      "res=pgiImmHtmlTransform(request,u,res,env);res=pgiGeoHtml(request,u,res);"
+    ],
+    [
+      "const cur=exact('currency',PGI_CATALOG_CURRENCIES);for(const [k,col] of [['city','city'],['postal','postal_code']]){const v=q.get(k)?.trim();if(v){if(!pgiText(v,k==='postal'?20:150))throw pgiBad();const column=k==='city'&&!q.get('postal')&&/^[0-9][0-9 -]{2,12}$/.test(v)?'postal_code':col;p.set(column,'ilike.*'+v+'*')}}",
+      "const cur=exact('currency',PGI_CATALOG_CURRENCIES);for(const [k,col] of [['city','geo_city_key'],['postal','geo_postal_key']]){const v=q.get(k)?.trim();if(v){if(!pgiText(v,k==='postal'?20:150))throw pgiBad();const column=k==='city'&&!q.get('postal')&&/^[0-9][0-9 -]{2,12}$/.test(v)?'geo_postal_key':col;const normalized=pgiGeoKey(v);if(!normalized)throw pgiBad();p.set(column,column==='geo_postal_key'?'like.'+normalized+'*':'like.*'+normalized+'*')}}"
+    ],
+    [
+      "const rawRows=await r.json();if(!Array.isArray(rawRows))return respond({code:'catalogue_unavailable'},503);const rows=includeImmersive?",
+      "let rawRows=await r.json();if(!Array.isArray(rawRows))return respond({code:'catalogue_unavailable'},503);if(!id)rawRows=await pgiGeoFallback(rawRows,new URL(target),params,c,base,token,fetcher);const rows=includeImmersive?"
+    ]
+  ],
+  "insert_before_export_default": "\nconst PGI_GEO_CLIENT=\"/* PGI Estate International — local geographic suggestions; all data is loaded only on demand. */\\n(()=>{'use strict';\\nconst C=new Set('AD AT AU BE BG BR CA CH CO CR CY CZ DE DK DO EE ES FI FR GB GR HR HU IE IL IS IT LI LT LU LV MC MT MX NL NO NZ PA PL PT RO SE SI SK SM US VA'.split(' '));\\nconst PARTIAL=new Set(['CA','GB','NL','IE','MT']),NOPOSTAL=new Set(['GR','IL']);\\nconst words={\\nfr:['Suggestions de localisation','Choisissez d’abord le pays.','Aucune suggestion correspondante. Vous pouvez saisir librement.','Code postal à compléter','Vérifiez la ville et le code postal.'],\\nen:['Location suggestions','Choose a country first.','No matching suggestion. You can enter it manually.','Complete the postal code','Check the city and postal code.'],\\nde:['Ortsvorschläge','Wählen Sie zuerst ein Land.','Kein passender Vorschlag. Freie Eingabe möglich.','Postleitzahl vervollständigen','Ort und Postleitzahl prüfen.'],\\nes:['Sugerencias de ubicación','Seleccione primero el país.','Sin sugerencia coincidente. Puede escribir libremente.','Complete el código postal','Compruebe la ciudad y el código postal.'],\\nit:['Suggerimenti di località','Selezioni prima il Paese.','Nessun suggerimento. Può inserire liberamente.','Completi il codice postale','Controlli città e codice postale.'],\\npt:['Sugestões de localização','Escolha primeiro o país.','Sem sugestões correspondentes. Pode introduzir manualmente.','Complete o código postal','Verifique a cidade e o código postal.'],\\nnl:['Locatiesuggesties','Kies eerst een land.','Geen passende suggestie. U kunt zelf invoeren.','Vul de postcode aan','Controleer de plaats en postcode.'],\\npl:['Sugestie lokalizacji','Wybierz najpierw kraj.','Brak pasującej sugestii. Możesz wpisać ręcznie.','Uzupełnij kod pocztowy','Sprawdź miasto i kod pocztowy.'],\\nel:['Προτάσεις τοποθεσίας','Επιλέξτε πρώτα χώρα.','Δεν βρέθηκε πρόταση. Μπορείτε να πληκτρολογήσετε ελεύθερα.','Συμπληρώστε τον ταχυδρομικό κώδικα','Ελέγξτε την πόλη και τον ταχυδρομικό κώδικα.'],\\nhe:['הצעות מיקום','בחרו תחילה מדינה.','אין הצעה מתאימה. אפשר להזין ידנית.','השלימו את המיקוד','בדקו את העיר והמיקוד.'],\\nsv:['Platsförslag','Välj först ett land.','Inget matchande förslag. Du kan skriva in själv.','Fyll i hela postnumret','Kontrollera ort och postnummer.'],\\nro:['Sugestii de localizare','Alegeți mai întâi țara.','Nicio sugestie potrivită. Puteți introduce manual.','Completați codul poștal','Verificați orașul și codul poștal.'],\\ncs:['Návrhy lokalit','Nejprve vyberte zemi.','Žádný odpovídající návrh. Můžete zadat ručně.','Doplňte PSČ','Zkontrolujte město a PSČ.'],\\nsk:['Návrhy lokalít','Najprv vyberte krajinu.','Žiadny zodpovedajúci návrh. Môžete zadať ručne.','Doplňte PSČ','Skontrolujte mesto a PSČ.'],\\nda:['Stedforslag','Vælg først et land.','Ingen passende forslag. Du kan indtaste selv.','Udfyld hele postnummeret','Kontrollér by og postnummer.'],\\nfi:['Paikkaehdotukset','Valitse ensin maa.','Ei vastaavaa ehdotusta. Voit kirjoittaa itse.','Täydennä postinumero','Tarkista kaupunki ja postinumero.'],\\nnb:['Stedsforslag','Velg først et land.','Ingen samsvarende forslag. Du kan skrive selv.','Fyll ut hele postnummeret','Kontroller sted og postnummer.'],\\nis:['Tillögur að staðsetningu','Veldu fyrst land.','Engin samsvarandi tillaga. Þú getur slegið inn sjálf(ur).','Ljúktu við póstnúmerið','Athugaðu bæ og póstnúmer.'],\\nhu:['Helyjavaslatok','Először válasszon országot.','Nincs megfelelő javaslat. Kézzel is megadhatja.','Egészítse ki az irányítószámot','Ellenőrizze a várost és az irányítószámot.'],\\nbg:['Предложения за местоположение','Първо изберете държава.','Няма съвпадащо предложение. Можете да въведете ръчно.','Допълнете пощенския код','Проверете града и пощенския код.'],\\nhr:['Prijedlozi lokacija','Najprije odaberite državu.','Nema odgovarajućeg prijedloga. Možete upisati ručno.','Dopunite poštanski broj','Provjerite grad i poštanski broj.'],\\nsl:['Predlogi lokacij','Najprej izberite državo.','Ni ustreznega predloga. Lahko vnesete ročno.','Dopolnite poštno številko','Preverite kraj in poštno številko.'],\\net:['Asukoha soovitused','Valige kõigepealt riik.','Sobivat soovitust pole. Saate sisestada käsitsi.','Täiendage sihtnumbrit','Kontrollige linna ja sihtnumbrit.'],\\nlv:['Atrašanās vietas ieteikumi','Vispirms izvēlieties valsti.','Nav atbilstoša ieteikuma. Varat ievadīt manuāli.','Papildiniet pasta indeksu','Pārbaudiet pilsētu un pasta indeksu.'],\\nlt:['Vietovės pasiūlymai','Pirmiausia pasirinkite šalį.','Nėra tinkamo pasiūlymo. Galite įvesti ranka.','Papildykite pašto kodą','Patikrinkite miestą ir pašto kodą.'],\\nca:['Suggeriments d’ubicació','Trieu primer el país.','Cap suggeriment coincident. Podeu escriure lliurement.','Completeu el codi postal','Comproveu la ciutat i el codi postal.'],\\nmt:['Suġġerimenti ta’ lokalità','Agħżel il-pajjiż l-ewwel.','L-ebda suġġeriment li jaqbel. Tista’ ddaħħal manwalment.','Imla l-kodiċi postali','Iċċekkja l-belt u l-kodiċi postali.'],\\nga:['Moltaí suímh','Roghnaigh tír ar dtús.','Níl moladh comhoiriúnach ann. Is féidir iontráil de láimh.','Comhlánaigh an postchód','Seiceáil an baile agus an postchód.'],\\nlb:['Virschléi fir Uertschaften','Wielt fir d’éischt d’Land.','Kee passende Virschlag. Dir kënnt fräi aginn.','Ergänzt de Postcode','Kontrolléiert d’Stad an de Postcode.'],\\nrm:['Propostas da lieu','Tscherner l’emprim il pajais.','Naginas propostas adattadas. Vus pudais endatar manualmain.','Cumplettar il numer postal','Controllar il lieu ed il numer postal.']};\\nconst lang=(document.documentElement.lang||'en').split('-')[0],W=words[lang]||words.en;\\nconst norm=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/ß/g,'ss').replace(/ς/g,'σ').replace(/[^\\\\p{L}\\\\p{N}]/gu,'');\\nconst bucket=(k,n)=>/^[0-9]/.test(k)?Number(k[0])%n:(k.codePointAt(0)||0)%n;\\nconst states=new WeakMap(),forms=new WeakMap(),cache=new Map();let seq=0,active=null;\\nconst el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!=null)a.textContent=txt;return a;};\\nconst isInput=i=>i instanceof HTMLInputElement&&['city','postal','postal_code'].includes(i.name)&&!!i.form&&!i.disabled;\\nconst getCountry=f=>{const c=f.elements.namedItem('country');return c&&C.has(c.value)?c.value:''};\\nconst getCity=f=>f.elements.namedItem('city');\\nconst getPostal=f=>f.elements.namedItem('postal_code')||f.elements.namedItem('postal');\\nconst isDeposit=f=>!!f.elements.namedItem('transaction_type')&&!!f.elements.namedItem('postal_code');\\nconst formState=f=>{let s=forms.get(f);if(!s){s={country:getCountry(f),choice:null,fromPostalCity:null,autoPostal:false};forms.set(f,s)}return s};\\nconst state=i=>{let s=states.get(i);if(s)return s;s={input:i,id:'pgi-geo-'+(++seq),serial:0,timer:null,rows:[],index:-1,box:null,last:null};states.set(i,s);i.setAttribute('autocomplete','off');i.setAttribute('aria-autocomplete','list');i.setAttribute('aria-expanded','false');i.setAttribute('aria-controls',s.id);return s};\\nfunction close(s=active){if(!s)return;s.serial++;clearTimeout(s.timer);s.timer=null;s.box?.remove();s.box=null;s.rows=[];s.index=-1;s.input.setAttribute('aria-expanded','false');s.input.removeAttribute('aria-activedescendant');if(active===s)active=null;}\\nasync function load(c,kind,b){const key=c+'/'+kind+'/'+b;if(!cache.has(key)){const p=fetch('/_pgi-geo/v1/data/'+key,{credentials:'omit',cache:'force-cache'}).then(r=>r.ok?r.json():r.status===404?[]:Promise.reject(Error('geo'))).then(x=>Array.isArray(x)?x:[]).catch(()=>{cache.delete(key);return[]});cache.set(key,p);}return cache.get(key);}\\nfunction distance(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let prev=Array.from({length:b.length+1},(_,i)=>i),back=null;for(let i=1;i<=a.length;i++){let row=[i];for(let j=1;j<=b.length;j++){let v=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(back&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,back[j-2]+1);row.push(v)}back=prev;prev=row;}return prev[b.length]}\\nfunction rankCities(data,q,fuzzy=false){const found=[],seen=new Set();let compared=0;for(const x of data){if(!Array.isArray(x)||typeof x[0]!=='string'||!Array.isArray(x[2]))continue;let score=Infinity;for(const a of x[2]){if(typeof a!=='string')continue;if(a===q)score=Math.min(score,0);else if(a.startsWith(q))score=Math.min(score,10+Math.min(25,a.length-q.length));else if(q.length>=3&&a.includes(q))score=Math.min(score,60+Math.min(25,a.length-q.length));else if(fuzzy&&q.length>=4&&Math.abs(a.length-q.length)<=2&&compared++<2500){let d=distance(a,q,q.length>=7?2:1);if(d<=(q.length>=7?2:1))score=Math.min(score,100+d*10)}}if(!Number.isFinite(score))continue;const k=norm(x[0])+'|'+norm(x[1]);if(seen.has(k))continue;seen.add(k);found.push({kind:'city',city:x[0],region:x[1]||'',codes:Array.isArray(x[3])?x[3]:[],count:Number(x[5]??x[3]?.length)||0,pop:Number(x[4])||0,score})}return found.sort((a,b)=>a.score-b.score||b.pop-a.pop||a.city.localeCompare(b.city)).slice(0,8);}\\nfunction rankPostal(data,q,c,selected){let found=[],seen=new Set();for(const x of data){if(!Array.isArray(x)||typeof x[0]!=='string'||typeof x[1]!=='string')continue;let z=norm(x[0]),partial=PARTIAL.has(c);if(!z.startsWith(q)&&!(partial&&q.startsWith(z)))continue;let key=z+'|'+norm(x[1])+'|'+norm(x[2]);if(seen.has(key))continue;seen.add(key);let score=z===q?0:partial&&q.startsWith(z)?1:10+Math.min(20,z.length-q.length);if(selected&&norm(selected.city)===norm(x[1]))score-=1;found.push({kind:'postal',code:x[0],city:x[1],region:x[2]||'',partial,score})}return found.sort((a,b)=>a.score-b.score||a.code.localeCompare(b.code)||a.city.localeCompare(b.city)).slice(0,8);}\\nfunction suggestCodes(s,c){const f=s.input.form,st=formState(f),row=st.choice;if(!row||!row.codes?.length)return[];return row.codes.slice(0,8).map(code=>({kind:'postal',code,city:row.city,region:row.region,partial:PARTIAL.has(c)}));}\\nfunction display(s,rows,message=''){if(active&&active!==s)close(active);s.box?.remove();s.index=-1;s.rows=rows;active=s;const i=s.input,host=i.parentElement;if(!host)return;host.classList.add('pgi-geo-host');const box=el('div','pgi-geo-list');box.id=s.id;s.box=box;box.setAttribute('role','listbox');box.setAttribute('aria-label',W[0]);\\n if(!rows.length){box.append(el('div','pgi-geo-message',message||W[2]));}else for(const [j,row] of rows.entries()){const btn=el('button','pgi-geo-option');btn.type='button';btn.id=s.id+'-'+j;btn.setAttribute('role','option');btn.setAttribute('aria-selected','false');btn.tabIndex=-1;let title=row.kind==='postal'?row.code+' · '+row.city:row.city;btn.append(el('strong','pgi-geo-option-title',title));let note=[row.region,row.kind==='city'&&row.count===1&&!PARTIAL.has(getCountry(i.form))?row.codes[0]:row.kind==='postal'&&row.partial?W[3]:''].filter(Boolean).join(' · ');if(note)btn.append(el('span','pgi-geo-option-note',note));btn.addEventListener('pointerdown',ev=>ev.preventDefault());btn.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();choose(s,row);});box.append(btn);}\\n const credit=el('a','pgi-geo-credit','© GeoNames');credit.href='https://www.geonames.org/';credit.target='_blank';credit.rel='noopener noreferrer';box.append(credit);host.append(box);i.setAttribute('aria-expanded','true');}\\nfunction updateIndex(s,n){if(!s.rows.length)return;s.index=(n+s.rows.length)%s.rows.length;const opts=s.box?.querySelectorAll('[role=option]')||[];opts.forEach((v,j)=>v.setAttribute('aria-selected',String(j===s.index)));const current=opts[s.index];if(current){s.input.setAttribute('aria-activedescendant',current.id);current.scrollIntoView({block:'nearest'});}}\\nfunction emit(i){i?.dispatchEvent(new Event('input',{bubbles:true}));i?.dispatchEvent(new Event('change',{bubbles:true}));}\\nlet applying=false;\\nfunction choose(s,row){const i=s.input,f=i.form;if(!f)return;const c=getCountry(f),st=formState(f),city=getCity(f),postal=getPostal(f),deposit=isDeposit(f),original=i.value;applying=true;\\n try{if(row.kind==='city'){if(city){city.value=row.city;emit(city)}st.choice=row;st.fromPostalCity=null;if(deposit&&postal){if(row.count===1&&row.codes.length===1&&!PARTIAL.has(c)){postal.value=row.codes[0];st.autoPostal=true;emit(postal);}else if(st.autoPostal){postal.value='';st.autoPostal=false;emit(postal);}const detail=postal.closest('details');if(detail&&row.codes.length>0&&row.count!==1)detail.open=true;}}\\n else if(deposit){if(city){city.value=row.city;emit(city);}if(postal){const existing=norm(postal.value),typed=norm(original),p=norm(row.code);postal.value=row.partial?(existing.startsWith(p)&&existing.length>p.length?postal.value:typed.startsWith(p)&&typed.length>p.length?original:row.code):row.code;emit(postal);const detail=postal.closest('details');if(detail)detail.open=true;}st.choice={city:row.city,codes:[row.code],count:1};st.autoPostal=true;}\\n else{const original=i.value,typed=norm(original),p=norm(row.code),code=row.partial&&typed.startsWith(p)&&typed.length>p.length?original:row.code;if(i.name==='city'){i.value=code;st.fromPostalCity=code;st.choice=null;if(postal){postal.value=code;emit(postal);st.autoPostal=true;}emit(i);}else{postal.value=code;emit(postal);st.fromPostalCity=null;st.choice=null;}}\\n }finally{applying=false;close(s)}\\n}\\nasync function run(s,serial){const i=s.input,f=i.form;if(!f||!i.isConnected||s.serial!==serial)return;const q=norm(i.value),country=getCountry(f),st=formState(f);if(!country){if(q.length>=2)display(s,[],W[1]);return;}if(!q&&i.name!=='city'){const rows=suggestCodes(s,country);if(rows.length)display(s,rows);else close(s);return;}if(q.length<2){close(s);return;}\\n const postalMode=i.name!=='city'||/^[0-9]/.test(q)||(/^[a-z]{1,3}[0-9]/i.test(q)&&PARTIAL.has(country));let rows=[];\\n if(postalMode){if(!NOPOSTAL.has(country))rows=rankPostal(await load(country,'postal',bucket(q,10)),q,country,st.choice);}\\n else{const a=await load(country,'city',bucket(q,8));rows=rankCities(a,q,false);if(!rows.length&&q.length>=4){const top=await load(country,'top',0);rows=rankCities(top.concat(a),q,true);}}\\n if(s.serial!==serial||!i.isConnected||document.activeElement!==i||getCountry(f)!==country||norm(i.value)!==q)return;s.last={country,q,rows};display(s,rows);\\n}\\nfunction schedule(i,delay=240){const s=state(i);if(active&&active!==s)close(active);clearTimeout(s.timer);const serial=++s.serial;s.timer=setTimeout(()=>run(s,serial).catch(()=>{if(s.serial===serial)close(s)}),delay);}\\ndocument.addEventListener('focusin',ev=>{if(isInput(ev.target))schedule(ev.target,0);});\\ndocument.addEventListener('input',ev=>{const i=ev.target;if(applying||!isInput(i))return;const st=formState(i.form);if(i.name==='city'){st.choice=null;st.fromPostalCity=null;if(st.autoPostal){const postal=getPostal(i.form);if(postal)postal.value='';st.autoPostal=false;}}schedule(i);});\\ndocument.addEventListener('change',ev=>{const i=ev.target;if(!(i instanceof HTMLSelectElement)||i.name!=='country'||!i.form||applying)return;const f=i.form,st=formState(f),next=getCountry(f);if(st.country===next)return;st.country=next;if(st.choice||st.fromPostalCity){let city=getCity(f),postal=getPostal(f);if(city)city.value='';if(postal)postal.value='';}st.choice=null;st.fromPostalCity=null;st.autoPostal=false;close();},true);\\ndocument.addEventListener('pointerdown',ev=>{if(active&&ev.target!==active.input&&!active.box?.contains(ev.target))close(active);},true);\\ndocument.addEventListener('keydown',ev=>{const i=ev.target;if(!isInput(i))return;const s=states.get(i);if(!s?.box)return;if(ev.key==='ArrowDown'||ev.key==='ArrowUp'){ev.preventDefault();updateIndex(s,s.index<0?(ev.key==='ArrowDown'?0:s.rows.length-1):s.index+(ev.key==='ArrowDown'?1:-1));}else if(ev.key==='Escape'){ev.preventDefault();close(s);}else if(ev.key==='Enter'&&s.index>=0&&s.rows[s.index]){ev.preventDefault();choose(s,s.rows[s.index]);}});\\ndocument.addEventListener('submit',ev=>{const f=ev.target;if(!(f instanceof HTMLFormElement)||!forms.has(f))return;const st=formState(f),city=getCity(f),postal=getPostal(f);if(!isDeposit(f)&&st.fromPostalCity&&city&&norm(city.value)===norm(st.fromPostalCity)){let p=postal;if(!p){p=el('input');p.type='hidden';p.name='postal';f.append(p);}p.value=st.fromPostalCity;city.value='';}else if(city){const s=states.get(city);const exact=s?.last?.country===getCountry(f)&&s.last.q===norm(city.value)?s.last.rows.filter(x=>x.kind==='city'&&x.score===0):[];if(exact?.length===1)city.value=exact[0].city;}if(active?.input.form===f)close(active);},true);\\n})();\\n\";\nconst PGI_GEO_STYLE=\".pgi-geo-host{position:relative}\\n.pgi-geo-list{position:absolute;inset:auto 0 auto;z-index:1000;margin-top:3px;box-sizing:border-box;max-height:300px;max-height:42dvh;overflow-y:auto;overscroll-behavior:contain;background:#fffaf1;color:#3f2a1c;border:1px solid #b99a65;border-radius:10px;box-shadow:0 12px 28px #34221836;text-align:start;padding:4px;line-height:1.35;white-space:normal}\\n.pgi-geo-list .pgi-geo-option{display:flex;flex-direction:column;align-items:flex-start;text-align:start;box-sizing:border-box;width:100%;min-height:44px;background:transparent;color:#3f2a1c;border:0;border-bottom:1px solid #eadbc6;border-radius:6px;padding:8px 10px;margin:0;font:inherit;box-shadow:none;text-transform:none;white-space:normal;letter-spacing:normal}\\n.pgi-geo-list .pgi-geo-option:hover,.pgi-geo-list .pgi-geo-option[aria-selected=true]{background:#eadbc0}\\n.pgi-geo-option-title{font-size:.96rem;overflow-wrap:anywhere}.pgi-geo-option-note{color:#76532b;font-size:.81rem;overflow-wrap:anywhere}\\n.pgi-geo-message{padding:10px;color:#60452c;font-size:.88rem}\\n.pgi-geo-list .pgi-geo-credit{display:block;color:#76532b;text-decoration:underline;font-size:.68rem;text-align:end;padding:4px 8px}\\n\";\nconst pgiGeoKey=v=>String(v||'').normalize('NFKD').toLowerCase().replace(/ß/g,'ss').replace(/ς/g,'σ').replace(/[^\\p{L}\\p{N}]/gu,'');\nasync function pgiGeoRoute(request,u,env){if(u.origin!=='https://pgi-estate.com'||!u.pathname.startsWith('/_pgi-geo/v1/'))return null;const h={...secure,'X-Robots-Tag':'noindex','Cache-Control':'public,max-age=604800,immutable'};const fail=(status)=>new Response(null,{status,headers:{...h,'Cache-Control':'no-store'}});if(!['GET','HEAD'].includes(request.method))return fail(405);const asset=u.pathname.slice('/_pgi-geo/v1/'.length);if(asset==='client.js'||asset==='style.css')return new Response(request.method==='HEAD'?null:asset==='client.js'?PGI_GEO_CLIENT:PGI_GEO_STYLE,{headers:{...h,'Content-Type':asset==='client.js'?'application/javascript; charset=utf-8':'text/css; charset=utf-8'}});const m=asset.match(/^data\\/([A-Z]{2})\\/(city|postal|top)\\/([0-9])$/);if(!m||!PGI_CATALOG_COUNTRIES.includes(m[1])||(m[2]==='city'&&+m[3]>7)||(m[2]==='top'&&m[3]!=='0'))return fail(404);try{const bytes=await env.PGI_GEO_KV.get('geo1:'+m[1]+':'+m[2]+':'+m[3],'arrayBuffer');if(!bytes)return fail(404);return new Response(request.method==='HEAD'?null:bytes,{headers:{...h,'Content-Encoding':'gzip','Content-Type':'application/json; charset=utf-8'},encodeBody:'manual'})}catch{return fail(503)}}\nfunction pgiGeoHtml(request,u,res){if(request.method!=='GET'||!res.ok||u.origin!=='https://pgi-estate.com'||!res.headers.get('Content-Type')?.includes('text/html')||u.searchParams.get('view')==='cart')return res;if(!(/^\\/(?:[a-z]{2}(?:-[a-z]{2,3})?\\/?)?$/.test(u.pathname)||/^\\/[a-z]{2}(?:-[a-z]{2,3})?\\/(?:annonces|alertes|rechercher)\\/?$/.test(u.pathname)||pgiGuideEngine.cataloguePaths().includes(u.pathname)))return res;const h=new Headers(res.headers);h.delete('ETag');h.delete('Content-Length');return new HTMLRewriter().on('head',{element(e){e.append('<link rel=\"stylesheet\" href=\"/_pgi-geo/v1/style.css\"><script defer src=\"/_pgi-geo/v1/client.js\"></script>',{html:true})}}).transform(new Response(res.body,{status:res.status,headers:h}));}\nasync function pgiGeoFallback(rawRows,target,params,c,base,token,fetcher){try{if(rawRows.length||!PGI_CATALOG_COUNTRIES.includes(c)||params.get('postal')||params.get('destinationPublic')||!target.searchParams?.has('geo_city_key'))return rawRows;const city=params.get('city')?.trim();if(!city||pgiGeoKey(city).length<4)return rawRows;const auth={Accept:'application/json','Content-Type':'application/json',Authorization:'Bearer '+token};const r=await fetcher(base+'/rpc/pgi_geo_city_variants',{method:'POST',headers:auth,body:JSON.stringify({p_country:c,p_city:city}),redirect:'manual',signal:AbortSignal.timeout(3500)});if(!r.ok)return rawRows;const v=await r.json();if(!Array.isArray(v)||v.length!==1||typeof v[0]!=='string'||v[0].length>150||pgiGeoKey(v[0])!==v[0])return rawRows;const next=new URL(target);next.searchParams.set('geo_city_key','eq.'+v[0]);const a=await fetcher(next,{method:'GET',headers:auth,redirect:'manual',signal:AbortSignal.timeout(3500)});if(a.ok){const rows=await a.json();if(Array.isArray(rows))return rows;}return rawRows;}catch{return rawRows}}\n",
+  "neon_migration": [
+    "CREATE OR REPLACE FUNCTION public.pgi_geo_key(value text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE SET search_path=pg_catalog AS $$ SELECT regexp_replace(replace(replace(casefold(normalize(value,NFKD)),'ß','ss'),'ς','σ'),'[^[:alnum:]]','','g') $$",
+    "CREATE EXTENSION IF NOT EXISTS pg_trgm WITH SCHEMA public",
+    "CREATE EXTENSION IF NOT EXISTS fuzzystrmatch WITH SCHEMA public",
+    "CREATE INDEX IF NOT EXISTS pgi_geo_city_trgm_idx ON public.pgi_public_listings USING gin (public.pgi_geo_key(city) public.gin_trgm_ops) WHERE published",
+    "CREATE INDEX IF NOT EXISTS pgi_geo_postal_prefix_idx ON public.pgi_public_listings (public.pgi_geo_key(postal_code) text_pattern_ops) WHERE published",
+    "CREATE OR REPLACE VIEW public.pgi_ranked_catalogue AS  SELECT id,\n    country,\n    city,\n    postal_code,\n    type,\n    transaction_type,\n    currency,\n    price_minor,\n    area_m2,\n    rooms,\n    bedrooms,\n    amenities,\n    energy_class,\n    title,\n    description,\n    published,\n    published_at,\n    expires_at,\n    photo_count,\n    photo_slots,\n    price_per_m2_minor,\n    premium_until,\n    bumped_at,\n        CASE\n            WHEN (premium_until > now()) THEN 1\n            ELSE 0\n        END AS premium_rank,\n    GREATEST(published_at, COALESCE(bumped_at, published_at)) AS visibility_at,\n    advertiser_type,\n    pgi_immersive_public(id) AS immersive_media,\n    rental_requirements,\n    public.pgi_geo_key(city) AS geo_city_key,\n    public.pgi_geo_key(postal_code) AS geo_postal_key\n   FROM pgi_public_listings\n  WHERE (published AND ((expires_at IS NULL) OR (expires_at > now())));",
+    "CREATE OR REPLACE FUNCTION public.pgi_geo_city_variants(p_country text,p_city text) RETURNS jsonb LANGUAGE sql STABLE SECURITY INVOKER SET search_path=pg_catalog,public AS $$\nWITH needle AS (SELECT public.pgi_geo_key(p_city) AS n WHERE p_country ~ '^[A-Z]{2}$' AND length(p_city) BETWEEN 4 AND 150),\nvariants AS (\n SELECT DISTINCT l.geo_city_key AS k\n FROM public.pgi_ranked_catalogue l CROSS JOIN needle\n WHERE l.country=p_country AND length(n) BETWEEN 4 AND 150\n AND abs(length(l.geo_city_key)-length(n))<=2\n AND public.similarity(l.geo_city_key,n)>=0.27\n AND (public.levenshtein_less_equal(l.geo_city_key,n,CASE WHEN length(n)>=7 THEN 2 ELSE 1 END)<=CASE WHEN length(n)>=7 THEN 2 ELSE 1 END OR EXISTS (SELECT 1 FROM generate_series(1,length(n)-1) i WHERE l.geo_city_key=substr(n,1,i-1)||substr(n,i+1,1)||substr(n,i,1)||substr(n,i+2)))\n AND NOT EXISTS (SELECT 1 FROM public.pgi_ranked_catalogue x WHERE x.country=p_country AND x.geo_city_key LIKE '%'||n||'%')\n ORDER BY k LIMIT 2\n) SELECT coalesce(jsonb_agg(k),'[]'::jsonb) FROM variants $$",
+    "REVOKE ALL ON FUNCTION public.pgi_geo_city_variants(text,text) FROM PUBLIC",
+    "GRANT EXECUTE ON FUNCTION public.pgi_geo_city_variants(text,text) TO anonymous, authenticated"
+  ],
+  "data_builder": "import os,zipfile,collections,unicodedata,re,gzip,json,math,hashlib\nfrom pathlib import Path\nC='AD AT AU BE BG BR CA CH CO CR CY CZ DE DK DO EE ES FI FR GB GR HR HU IE IL IS IT LI LT LU LV MC MT MX NL NO NZ PA PL PT RO SE SI SK SM US VA'.split()\nPARTIAL={'CA','GB','NL','IE','MT'}\ndef norm(s):\n return ''.join(ch for ch in unicodedata.normalize('NFKD',s.casefold()) if unicodedata.category(ch)[0] in ('L','N'))\ndef reg(s): return s.strip()[:100]\ndef bucket(key,n):\n if not key:return 0\n c=ord(key[0]);return int(key[0])%n if key[0].isascii() and key[0].isdigit() else c%n\ndef safe(s,maxlen=150):return isinstance(s,str) and 0<len(s)<=maxlen and all(unicodedata.category(x)[0] in ('L','M','N') or x in \" .'-’–\" for x in s)\ndef readzip(a): \n z=zipfile.ZipFile(a)\n for l in z.open(z.namelist()[0]):yield l.decode('utf-8').rstrip('\\r\\n').split('\\t')\ncg=collections.defaultdict(dict); pc=collections.defaultdict(set)\n# Postal locality records. Group by name and admin-region to avoid merging ambiguous places.\nfor r in readzip('postal.zip'):\n if r[0] not in C or len(r)<9:continue\n c,z,city,region,_,admin2=r[:6];city=city.strip();region=reg(region);z=z.strip()\n if not safe(z,20):continue\n # Common Canadian district labels in brackets are supplemental; keep base city name only if geographically named in the reference.\n if ' (' in city:city=city.split(' (',1)[0].strip()\n city=city.replace('–','-')\n if not safe(city):continue\n key=(norm(city),norm(region),norm(admin2))\n if not key[0]:continue\n rec=cg[c].setdefault(key,{'city':city,'region':region or reg(admin2),'codes':set(),'aliases':set(),'pop':0})\n rec['codes'].add(z);pc[c].add((z,city,rec['region']))\n# GeoNames populated places: link known spellings when a postal locality is unambiguous. Never guess a link based on proximity.\nix={c:collections.defaultdict(list) for c in C}\nfor c,groups in cg.items():\n for k in groups:ix[c][k[0]].append(k)\nfor r in readzip('cities.zip'):\n if len(r)<15 or r[8] not in C:continue\n c=r[8];name=r[1].strip()\n name=name.replace('–','-')\n if not safe(name):continue\n pop=int(r[14] or '0');aliases=[name,r[2]]+r[3].split(',')\n # Keep plausible names in Latin, Greek, Hebrew or Cyrillic scripts, plus the official main name.\n aa=[];seen=set()\n for a in aliases:\n  a=a.strip()\n  if not safe(a) or len(norm(a))<2:continue\n  if not any('LATIN' in unicodedata.name(ch,'') or 'HEBREW' in unicodedata.name(ch,'') or 'GREEK' in unicodedata.name(ch,'') or 'CYRILLIC' in unicodedata.name(ch,'') for ch in a):continue\n  na=norm(a)\n  if na not in seen:seen.add(na);aa.append(a)\n # Limit obscure variants for small places; larger centres get a broader multilingual alias list.\n aa=aa[:(40 if pop>=50000 else 12)]\n direct=ix[c].get(norm(name),[])\n match=direct if len(direct)==1 else []\n if not match:\n  poss=set(k for a in aa for k in ix[c].get(norm(a),[]) if norm(a)==norm(name) or norm(a)==norm(r[2]) or pop>=50000)\n  if len(poss)==1:match=list(poss)\n if match:\n  rec=cg[c][match[0]];rec['pop']=max(rec['pop'],pop);rec['aliases'].update(aa)\n else:\n  k=(norm(name),'geonames',r[0]);rec=cg[c].setdefault(k,{'city':name,'region':'','codes':set(),'aliases':set(),'pop':pop});rec['aliases'].update(aa)\n# Data shards: client fetches one country/bucket only on input. City record contains canonical label and valid reference codes.\nout=Path('kv');out.mkdir(exist_ok=True)\nmanifest={};entries=[]\ndef write(c,kind,b,data):\n if not data:return\n blob=json.dumps(data,ensure_ascii=False,separators=(',',':')).encode()\n enc=gzip.compress(blob,compresslevel=7,mtime=0)\n key=f'geo1:{c}:{kind}:{b}'\n path=out/f'{c}-{kind}-{b}.gz';path.write_bytes(enc)\n entries.append({'key':key,'file':str(path),'bytes':len(enc),'rows':len(data),'sha256':hashlib.sha256(enc).hexdigest()})\nfor c in C:\n cities=[[] for _ in range(8)];postal=[[] for _ in range(10)]\n for rec in cg[c].values():\n  city=rec['city'];aliases=sorted({norm(x) for x in rec['aliases']|{city} if norm(x)});codes=sorted(rec['codes'])\n  buckets=set(bucket(a,8) for a in aliases)\n  # Normalized aliases with display locality; list all exact code suggestions, no postcode guessing.\n  row=[city,rec['region'],aliases,codes[:40],rec['pop'],len(codes)]\n  for b in buckets:cities[b].append(row)\n for z,city,region in sorted(pc[c]):\n  k=norm(z)\n  if k:postal[bucket(k,10)].append([z,city,region])\n for b,d in enumerate(cities):write(c,'city',b,d)\n for b,d in enumerate(postal):write(c,'postal',b,d)\n manifest[c]={'city':sum(len(v) for v in cities),'uniqueCity':len(cg[c]),'postal':len(pc[c]),'partial':c in PARTIAL,'available':bool(pc[c]),'cityBuckets':[i for i,v in enumerate(cities) if v],'postalBuckets':[i for i,v in enumerate(postal) if v]}\nPath('manifest.json').write_text(json.dumps({'country':manifest,'entries':entries},ensure_ascii=False,indent=2))\nprint('COUNTRIES',len(manifest),'KEYS',len(entries),'COMPRESSED',sum(x['bytes'] for x in entries),'MAX',max(x['bytes'] for x in entries))\nprint('No postal reference:',[c for c in C if not manifest[c]['available']],'partial:',sorted(PARTIAL))\nprint('Largest:',sorted(entries,key=lambda x:x['bytes'],reverse=True)[:5])\nassert len(manifest)==47 and all(x['uniqueCity'] for x in manifest.values()) and len(entries)<1000",
+  "coverage": {
+    "AD": {
+      "city": 40,
+      "uniqueCity": 21,
+      "postal": 7,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        7
+      ]
+    },
+    "AT": {
+      "city": 18052,
+      "uniqueCity": 16536,
+      "postal": 18331,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "AU": {
+      "city": 19658,
+      "uniqueCity": 18796,
+      "postal": 18556,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "BE": {
+      "city": 3594,
+      "uniqueCity": 2863,
+      "postal": 2785,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "BG": {
+      "city": 884,
+      "uniqueCity": 336,
+      "postal": 3,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        2,
+        4,
+        5
+      ]
+    },
+    "BR": {
+      "city": 8750,
+      "uniqueCity": 6326,
+      "postal": 5525,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "CA": {
+      "city": 5599,
+      "uniqueCity": 4493,
+      "postal": 1643,
+      "partial": true,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "CH": {
+      "city": 5755,
+      "uniqueCity": 4497,
+      "postal": 4459,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "CO": {
+      "city": 1893,
+      "uniqueCity": 1371,
+      "postal": 3681,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "CR": {
+      "city": 580,
+      "uniqueCity": 517,
+      "postal": 473,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "CY": {
+      "city": 899,
+      "uniqueCity": 756,
+      "postal": 1126,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "CZ": {
+      "city": 17595,
+      "uniqueCity": 16129,
+      "postal": 15505,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "DE": {
+      "city": 30755,
+      "uniqueCity": 21716,
+      "postal": 22115,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "DK": {
+      "city": 1042,
+      "uniqueCity": 797,
+      "postal": 1159,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "DO": {
+      "city": 835,
+      "uniqueCity": 690,
+      "postal": 544,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1
+      ]
+    },
+    "EE": {
+      "city": 5058,
+      "uniqueCity": 4715,
+      "postal": 5398,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "ES": {
+      "city": 34318,
+      "uniqueCity": 31748,
+      "postal": 33980,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "FI": {
+      "city": 3811,
+      "uniqueCity": 2753,
+      "postal": 3576,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "FR": {
+      "city": 49388,
+      "uniqueCity": 38755,
+      "postal": 51580,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "GB": {
+      "city": 29815,
+      "uniqueCity": 27948,
+      "postal": 27442,
+      "partial": true,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "GR": {
+      "city": 4297,
+      "uniqueCity": 1985,
+      "postal": 0,
+      "partial": false,
+      "available": false,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": []
+    },
+    "HR": {
+      "city": 7672,
+      "uniqueCity": 6916,
+      "postal": 6768,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "HU": {
+      "city": 4126,
+      "uniqueCity": 3319,
+      "postal": 3571,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "IE": {
+      "city": 1210,
+      "uniqueCity": 600,
+      "postal": 139,
+      "partial": true,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "IL": {
+      "city": 1508,
+      "uniqueCity": 582,
+      "postal": 0,
+      "partial": false,
+      "available": false,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": []
+    },
+    "IS": {
+      "city": 187,
+      "uniqueCity": 148,
+      "postal": 195,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "IT": {
+      "city": 22766,
+      "uniqueCity": 19942,
+      "postal": 18386,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "LI": {
+      "city": 37,
+      "uniqueCity": 17,
+      "postal": 13,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        9
+      ]
+    },
+    "LT": {
+      "city": 18841,
+      "uniqueCity": 18617,
+      "postal": 20964,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "LU": {
+      "city": 664,
+      "uniqueCity": 586,
+      "postal": 4627,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        8
+      ]
+    },
+    "LV": {
+      "city": 6261,
+      "uniqueCity": 6036,
+      "postal": 6070,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        8
+      ]
+    },
+    "MC": {
+      "city": 42,
+      "uniqueCity": 34,
+      "postal": 29,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "postalBuckets": [
+        9
+      ]
+    },
+    "MT": {
+      "city": 245,
+      "uniqueCity": 88,
+      "postal": 73,
+      "partial": true,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "MX": {
+      "city": 159097,
+      "uniqueCity": 147443,
+      "postal": 143702,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "NL": {
+      "city": 3994,
+      "uniqueCity": 3168,
+      "postal": 4321,
+      "partial": true,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "NO": {
+      "city": 2359,
+      "uniqueCity": 2009,
+      "postal": 5132,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "NZ": {
+      "city": 1696,
+      "uniqueCity": 1511,
+      "postal": 1737,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "PA": {
+      "city": 1361,
+      "uniqueCity": 1150,
+      "postal": 726,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1
+      ]
+    },
+    "PL": {
+      "city": 56259,
+      "uniqueCity": 53403,
+      "postal": 72494,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "PT": {
+      "city": 34523,
+      "uniqueCity": 34225,
+      "postal": 206942,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "RO": {
+      "city": 18245,
+      "uniqueCity": 16093,
+      "postal": 37915,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "SE": {
+      "city": 3822,
+      "uniqueCity": 3049,
+      "postal": 18887,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "SI": {
+      "city": 1443,
+      "uniqueCity": 791,
+      "postal": 544,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    "SK": {
+      "city": 3847,
+      "uniqueCity": 3383,
+      "postal": 5233,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        8,
+        9
+      ]
+    },
+    "SM": {
+      "city": 45,
+      "uniqueCity": 27,
+      "postal": 26,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        4
+      ]
+    },
+    "US": {
+      "city": 77942,
+      "uniqueCity": 44073,
+      "postal": 41490,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "VA": {
+      "city": 6,
+      "uniqueCity": 2,
+      "postal": 1,
+      "partial": false,
+      "available": true,
+      "cityBuckets": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "postalBuckets": [
+        0
+      ]
+    }
+  }
+}
