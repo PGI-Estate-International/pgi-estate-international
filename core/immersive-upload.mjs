@@ -21,7 +21,7 @@ export function inspectMp4Prefix(b,totalBytes){
 // Pure arithmetic for independently metered upload storage. Persist/reconcile reservations
 // atomically, pessimistically reserve full declared bytes before issuing a short-lived URL.
 export function reserveUploadBytes({bytes,storedBytes,pendingBytes}){
- if(!Number.isSafeInteger(bytes)||bytes<32||bytes>MAX_VIDEO_BYTES||![storedBytes,pendingBytes].every(x=>Number.isSafeInteger(x)&&x>=0))fail('invalid_upload_quota');if(storedBytes+pendingBytes+bytes>MEDIA_CAPS.storedBytes)fail('media_storage_limit');return {reservedBytes:bytes,remainingBytes:MEDIA_CAPS.storedBytes-storedBytes-pendingBytes-bytes};
+ if(!Number.isSafeInteger(bytes)||bytes<32||bytes>MAX_VIDEO_BYTES||![storedBytes,pendingBytes].every(x=>Number.isSafeInteger(x)&&x>=0))fail('invalid_upload_quota');const reservedBytes=bytes*2;if(storedBytes+pendingBytes+reservedBytes>MEDIA_CAPS.storedBytes)fail('media_storage_limit');return {reservedBytes,remainingBytes:MEDIA_CAPS.storedBytes-storedBytes-pendingBytes-reservedBytes};
 }
 // Conservative full-object reservation per issued viewing ticket. This is not a guarantee
 // against re-use of a presigned URL. The separate Free project has its own hard egress cap.
