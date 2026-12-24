@@ -1,32 +1,212 @@
 {
-"fr":["Enrichissez votre annonce immobilière avec une vidéo du bien ou une visite virtuelle 360° ou 3D, pour permettre aux visiteurs de le découvrir à distance.","Une vidéo de 60 secondes maximum pour montrer les pièces.","Le visiteur tourne son regard dans une pièce à 360°.","Le visiteur se déplace virtuellement de pièce en pièce, dans une visite 3D déjà créée.","Regroupe les trois options."],
-"en":["Enhance your property listing with a video or a 360° or 3D virtual tour so visitors can explore the property remotely.","A video of up to 60 seconds showing the rooms.","Visitors look around a room in 360°.","Visitors move virtually from room to room in an existing 3D tour.","Includes all three options."],
-"it":["Arricchisci il tuo annuncio immobiliare con un video o una visita virtuale a 360° o 3D, per far scoprire l'immobile a distanza.","Un video di massimo 60 secondi per mostrare gli ambienti.","Il visitatore guarda intorno a sé a 360°.","Il visitatore si sposta virtualmente tra le stanze in un tour 3D esistente.","Include tutte e tre le opzioni."],
-"es":["Mejore su anuncio inmobiliario con un vídeo o una visita virtual 360° o 3D para que los visitantes descubran el inmueble a distancia.","Un vídeo de hasta 60 segundos para mostrar las estancias.","El visitante puede mirar alrededor de una estancia en 360°.","El visitante se desplaza virtualmente entre estancias en una visita 3D existente.","Incluye las tres opciones."],
-"pt":["Enriqueça o seu anúncio imobiliário com um vídeo ou uma visita virtual 360° ou 3D para que os visitantes descubram o imóvel à distância.","Um vídeo de até 60 segundos para mostrar as divisões.","O visitante pode olhar em redor de uma divisão a 360°.","O visitante desloca-se virtualmente entre divisões numa visita 3D existente.","Inclui as três opções."],
-"de":["Ergänzen Sie Ihre Immobilienanzeige mit einem Video oder einem virtuellen 360°- oder 3D-Rundgang, damit Interessenten die Immobilie aus der Ferne entdecken können.","Ein Video von bis zu 60 Sekunden zeigt die Räume.","Besucher können sich in einem Raum um 360° umsehen.","Besucher bewegen sich virtuell durch die Zimmer einer vorhandenen 3D-Tour.","Enthält alle drei Optionen."],
-"nl":["Verrijk uw vastgoedadvertentie met een video of een virtuele 360°- of 3D-rondleiding, zodat bezoekers de woning op afstand kunnen ontdekken.","Een video van maximaal 60 seconden toont de kamers.","Bezoekers kijken 360° rond in een kamer.","Bezoekers lopen virtueel van kamer naar kamer in een bestaande 3D-tour.","Bevat alle drie de opties."],
-"pl":["Wzbogać ogłoszenie nieruchomości o film lub wirtualny spacer 360° czy 3D, aby zainteresowani mogli obejrzeć ją na odległość.","Film do 60 sekund pokazujący pomieszczenia.","Odwiedzający rozgląda się po pomieszczeniu w zakresie 360°.","Odwiedzający przechodzi wirtualnie między pomieszczeniami w istniejącym spacerze 3D.","Obejmuje wszystkie trzy opcje."],
-"el":["Εμπλουτίστε την αγγελία του ακινήτου σας με βίντεο ή εικονική περιήγηση 360° ή 3D για επίσκεψη από απόσταση.","Βίντεο έως 60 δευτερολέπτων που δείχνει τους χώρους.","Ο επισκέπτης κοιτάζει γύρω του στον χώρο σε 360°.","Ο επισκέπτης μετακινείται εικονικά από δωμάτιο σε δωμάτιο σε υπάρχουσα περιήγηση 3D.","Περιλαμβάνει και τις τρεις επιλογές."],
-"he":["העשירו את מודעת הנדל״ן שלכם בסרטון או בסיור וירטואלי ב־360° או בתלת־ממד, כדי שהמבקרים יוכלו להכיר את הנכס מרחוק.","סרטון באורך של עד 60 שניות המציג את החדרים.","המבקר יכול להביט סביבו בחדר ב־360°.","המבקר עובר בין החדרים באופן וירטואלי בסיור תלת־ממדי קיים.","כולל את שלוש האפשרויות."],
-"sv":["Komplettera din bostadsannons med en video eller en virtuell 360°- eller 3D-visning så att besökare kan upptäcka bostaden på distans.","En video på högst 60 sekunder som visar rummen.","Besökaren kan se sig omkring i ett rum i 360°.","Besökaren rör sig virtuellt mellan rum i en befintlig 3D-visning.","Innehåller alla tre alternativ."],
-"ro":["Îmbogățiți anunțul imobiliar cu un videoclip sau un tur virtual 360° ori 3D, pentru ca vizitatorii să descopere proprietatea de la distanță.","Un videoclip de maximum 60 de secunde care prezintă camerele.","Vizitatorul poate privi în jurul unei camere la 360°.","Vizitatorul se deplasează virtual între camere într-un tur 3D existent.","Include toate cele trei opțiuni."],
-"cs":["Doplňte inzerát nemovitosti videem nebo virtuální prohlídkou 360° či 3D, aby si ji zájemci mohli prohlédnout na dálku.","Video do 60 sekund ukazuje jednotlivé místnosti.","Návštěvník se může rozhlédnout po místnosti v rozsahu 360°.","Návštěvník virtuálně prochází mezi místnostmi v existující 3D prohlídce.","Obsahuje všechny tři možnosti."],
-"sk":["Doplňte inzerát nehnuteľnosti videom alebo virtuálnou prehliadkou 360° či 3D, aby si ju záujemcovia mohli prezrieť na diaľku.","Video do 60 sekúnd ukazuje jednotlivé miestnosti.","Návštevník sa môže rozhliadnuť po miestnosti v rozsahu 360°.","Návštevník virtuálne prechádza medzi miestnosťami v existujúcej 3D prehliadke.","Obsahuje všetky tri možnosti."],
-"da":["Gør din boligannonce mere levende med en video eller en virtuel 360°- eller 3D-rundvisning, så besøgende kan se boligen på afstand.","En video på op til 60 sekunder viser rummene.","Besøgende kan se sig omkring i et rum i 360°.","Besøgende bevæger sig virtuelt mellem rum i en eksisterende 3D-rundvisning.","Indeholder alle tre muligheder."],
-"fi":["Täydennä kiinteistöilmoitustasi videolla tai virtuaalisella 360°- tai 3D-kierroksella, jotta kävijät voivat tutustua kohteeseen etänä.","Enintään 60 sekunnin video esittelee huoneet.","Kävijä voi katsoa huoneessa ympärilleen 360°.","Kävijä liikkuu virtuaalisesti huoneesta toiseen olemassa olevalla 3D-kierroksella.","Sisältää kaikki kolme vaihtoehtoa."],
-"nb":["Utvid eiendomsannonsen med en video eller en virtuell 360°- eller 3D-visning, slik at besøkende kan utforske eiendommen på avstand.","En video på opptil 60 sekunder viser rommene.","Besøkende kan se seg rundt i et rom i 360°.","Besøkende beveger seg virtuelt mellom rom i en eksisterende 3D-visning.","Inneholder alle tre alternativene."],
-"is":["Bættu myndbandi eða sýndarferð í 360° eða 3D við fasteignaauglýsinguna svo gestir geti skoðað eignina úr fjarlægð.","Myndband í allt að 60 sekúndur sýnir herbergin.","Gestur getur horft í kringum sig í herbergi í 360°.","Gestur fer milli herbergja í fyrirliggjandi sýndarferð í 3D.","Inniheldur alla þrjá valkostina."],
-"hu":["Egészítse ki ingatlanhirdetését videóval vagy virtuális 360°-os vagy 3D túrával, hogy az érdeklődők távolról is felfedezhessék az ingatlant.","Legfeljebb 60 másodperces videó mutatja be a helyiségeket.","A látogató 360°-ban körülnézhet egy helyiségben.","A látogató virtuálisan járhat a helyiségek között egy meglévő 3D túrán.","Mindhárom lehetőséget tartalmazza."],
-"bg":["Допълнете обявата за имот с видео или виртуална 360° или 3D обиколка, за да могат посетителите да го разгледат дистанционно.","Видео до 60 секунди показва помещенията.","Посетителят може да разглежда помещението на 360°.","Посетителят се придвижва виртуално между стаите в съществуваща 3D обиколка.","Включва и трите опции."],
-"hr":["Obogatite oglas za nekretninu videom ili virtualnom 360° ili 3D turom kako bi posjetitelji mogli razgledati nekretninu na daljinu.","Video do 60 sekundi prikazuje prostorije.","Posjetitelj može razgledati prostoriju u 360°.","Posjetitelj se virtualno kreće između prostorija u postojećoj 3D turi.","Uključuje sve tri opcije."],
-"sl":["Oglas za nepremičnino obogatite z videom ali virtualnim 360° ali 3D ogledom, da si jo obiskovalci ogledajo na daljavo.","Videoposnetek do 60 sekund prikazuje prostore.","Obiskovalec si lahko prostor ogleda v 360°.","Obiskovalec se virtualno premika med prostori v obstoječem 3D ogledu.","Vključuje vse tri možnosti."],
-"et":["Täiendage kinnisvarakuulutust video või virtuaalse 360° või 3D-tuuriga, et huvilised saaksid kinnisvaraga tutvuda kaugelt.","Kuni 60-sekundiline video näitab ruume.","Külastaja saab ruumis 360° ringi vaadata.","Külastaja liigub virtuaalselt ruumide vahel olemasoleval 3D-tuuril.","Sisaldab kõiki kolme valikut."],
-"lv":["Papildiniet nekustamā īpašuma sludinājumu ar video vai virtuālu 360° vai 3D tūri, lai apmeklētāji varētu apskatīt īpašumu attālināti.","Video līdz 60 sekundēm parāda telpas.","Apmeklētājs var aplūkot telpu 360° leņķī.","Apmeklētājs virtuāli pārvietojas starp telpām esošā 3D tūrē.","Ietver visas trīs iespējas."],
-"lt":["Papildykite nekilnojamojo turto skelbimą vaizdo įrašu arba virtualiu 360° ar 3D turu, kad lankytojai galėtų apžiūrėti būstą nuotoliniu būdu.","Iki 60 sekundžių vaizdo įrašas parodo kambarius.","Lankytojas gali apsidairyti kambaryje 360° kampu.","Lankytojas virtualiai juda tarp kambarių esamoje 3D ekskursijoje.","Apima visas tris parinktis."],
-"ca":["Enriqueix l’anunci immobiliari amb un vídeo o una visita virtual 360° o 3D perquè els visitants descobreixin l’immoble a distància.","Un vídeo de fins a 60 segons mostra les estances.","El visitant pot mirar al seu voltant en 360°.","El visitant es mou virtualment entre estances en una visita 3D existent.","Inclou les tres opcions."],
-"mt":["Arrikkixxi r-reklam tal-proprjetà b’filmat jew żjara virtwali 360° jew 3D sabiex il-viżitaturi jkunu jistgħu jesplorawha mill-bogħod.","Filmat ta’ mhux aktar minn 60 sekonda juri l-kmamar.","Il-viżitatur jista’ jħares madwar il-kamra fi 360°.","Il-viżitatur jimxi virtwalment minn kamra għal oħra fi żjara 3D eżistenti.","Jinkludi t-tliet għażliet."],
-"ga":["Cuir físeán nó turas fíorúil 360° nó 3D le d’fhógra réadmhaoine ionas gur féidir le cuairteoirí an réadmhaoin a fheiceáil ó chian.","Físeán suas le 60 soicind a thaispeánann na seomraí.","Is féidir leis an gcuairteoir breathnú timpeall an tseomra ag 360°.","Bogann an cuairteoir go fíorúil idir seomraí i dturas 3D atá ann cheana.","Cuimsíonn sé na trí rogha."],
-"lb":["Ergänzt Är Immobilienannonce mat engem Video oder engem virtuelle 360°- oder 3D-Tour, fir datt Visiteuren d'Immobilie aus der Distanz entdecke kënnen.","E Video vu maximal 60 Sekonne weist d'Zëmmeren.","De Visiteur kann sech am Zëmmer ëm 360° ëmkucken.","De Visiteur beweegt sech virtuell vun Zëmmer zu Zëmmer an enger bestoender 3D-Tour.","Ëmfaasst all dräi Optiounen."],
-"rm":["Cumplettai Voss'annunzia d'immobiglia cun in video u ina visita virtuala 360° u 3D, uschia che visitaders pon scuvrir l'immobiglia a distanza.","In video da maximalmain 60 secundas mussa las chombras.","La persuna visitadra po guardar enturn en ina chombra en 360°.","La persuna visitadra sa mova virtualmain tranter chombras en ina visita 3D existenta.","Cuntegna tut las trais opziuns."]
+  "fr": [
+    "Enrichissez votre annonce immobilière avec une vidéo du bien ou une visite virtuelle 360° ou 3D, pour permettre aux visiteurs de le découvrir à distance.",
+    "Une vidéo de 60 secondes maximum pour exposer votre bien.",
+    "Le visiteur tourne son regard dans une pièce à 360°.",
+    "Le visiteur se déplace virtuellement de pièce en pièce, dans une visite 3D déjà créée.",
+    "Regroupe les trois options."
+  ],
+  "en": [
+    "Enhance your property listing with a video or a 360° or 3D virtual tour so visitors can explore the property remotely.",
+    "A video of up to 60 seconds to showcase your property.",
+    "Visitors look around a room in 360°.",
+    "Visitors move virtually from room to room in an existing 3D tour.",
+    "Includes all three options."
+  ],
+  "it": [
+    "Arricchisci il tuo annuncio immobiliare con un video o una visita virtuale a 360° o 3D, per far scoprire l'immobile a distanza.",
+    "Un video di massimo 60 secondi per presentare il tuo immobile.",
+    "Il visitatore guarda intorno a sé a 360°.",
+    "Il visitatore si sposta virtualmente tra le stanze in un tour 3D esistente.",
+    "Include tutte e tre le opzioni."
+  ],
+  "es": [
+    "Mejore su anuncio inmobiliario con un vídeo o una visita virtual 360° o 3D para que los visitantes descubran el inmueble a distancia.",
+    "Un vídeo de hasta 60 segundos para presentar su inmueble.",
+    "El visitante puede mirar alrededor de una estancia en 360°.",
+    "El visitante se desplaza virtualmente entre estancias en una visita 3D existente.",
+    "Incluye las tres opciones."
+  ],
+  "pt": [
+    "Enriqueça o seu anúncio imobiliário com um vídeo ou uma visita virtual 360° ou 3D para que os visitantes descubram o imóvel à distância.",
+    "Um vídeo de até 60 segundos para apresentar o seu imóvel.",
+    "O visitante pode olhar em redor de uma divisão a 360°.",
+    "O visitante desloca-se virtualmente entre divisões numa visita 3D existente.",
+    "Inclui as três opções."
+  ],
+  "de": [
+    "Ergänzen Sie Ihre Immobilienanzeige mit einem Video oder einem virtuellen 360°- oder 3D-Rundgang, damit Interessenten die Immobilie aus der Ferne entdecken können.",
+    "Ein Video von bis zu 60 Sekunden, um Ihre Immobilie zu präsentieren.",
+    "Besucher können sich in einem Raum um 360° umsehen.",
+    "Besucher bewegen sich virtuell durch die Zimmer einer vorhandenen 3D-Tour.",
+    "Enthält alle drei Optionen."
+  ],
+  "nl": [
+    "Verrijk uw vastgoedadvertentie met een video of een virtuele 360°- of 3D-rondleiding, zodat bezoekers de woning op afstand kunnen ontdekken.",
+    "Een video van maximaal 60 seconden om uw woning of pand te presenteren.",
+    "Bezoekers kijken 360° rond in een kamer.",
+    "Bezoekers lopen virtueel van kamer naar kamer in een bestaande 3D-tour.",
+    "Bevat alle drie de opties."
+  ],
+  "pl": [
+    "Wzbogać ogłoszenie nieruchomości o film lub wirtualny spacer 360° czy 3D, aby zainteresowani mogli obejrzeć ją na odległość.",
+    "Film o długości do 60 sekund, aby zaprezentować swoją nieruchomość.",
+    "Odwiedzający rozgląda się po pomieszczeniu w zakresie 360°.",
+    "Odwiedzający przechodzi wirtualnie między pomieszczeniami w istniejącym spacerze 3D.",
+    "Obejmuje wszystkie trzy opcje."
+  ],
+  "el": [
+    "Εμπλουτίστε την αγγελία του ακινήτου σας με βίντεο ή εικονική περιήγηση 360° ή 3D για επίσκεψη από απόσταση.",
+    "Ένα βίντεο διάρκειας έως 60 δευτερολέπτων για να παρουσιάσετε το ακίνητό σας.",
+    "Ο επισκέπτης κοιτάζει γύρω του στον χώρο σε 360°.",
+    "Ο επισκέπτης μετακινείται εικονικά από δωμάτιο σε δωμάτιο σε υπάρχουσα περιήγηση 3D.",
+    "Περιλαμβάνει και τις τρεις επιλογές."
+  ],
+  "he": [
+    "העשירו את מודעת הנדל״ן שלכם בסרטון או בסיור וירטואלי ב־360° או בתלת־ממד, כדי שהמבקרים יוכלו להכיר את הנכס מרחוק.",
+    "סרטון של עד 60 שניות להצגת הנכס שלכם.",
+    "המבקר יכול להביט סביבו בחדר ב־360°.",
+    "המבקר עובר בין החדרים באופן וירטואלי בסיור תלת־ממדי קיים.",
+    "כולל את שלוש האפשרויות."
+  ],
+  "sv": [
+    "Komplettera din bostadsannons med en video eller en virtuell 360°- eller 3D-visning så att besökare kan upptäcka bostaden på distans.",
+    "En video på upp till 60 sekunder för att visa upp din fastighet.",
+    "Besökaren kan se sig omkring i ett rum i 360°.",
+    "Besökaren rör sig virtuellt mellan rum i en befintlig 3D-visning.",
+    "Innehåller alla tre alternativ."
+  ],
+  "ro": [
+    "Îmbogățiți anunțul imobiliar cu un videoclip sau un tur virtual 360° ori 3D, pentru ca vizitatorii să descopere proprietatea de la distanță.",
+    "Un videoclip de maximum 60 de secunde pentru a vă prezenta proprietatea.",
+    "Vizitatorul poate privi în jurul unei camere la 360°.",
+    "Vizitatorul se deplasează virtual între camere într-un tur 3D existent.",
+    "Include toate cele trei opțiuni."
+  ],
+  "cs": [
+    "Doplňte inzerát nemovitosti videem nebo virtuální prohlídkou 360° či 3D, aby si ji zájemci mohli prohlédnout na dálku.",
+    "Video v délce až 60 sekund pro prezentaci vaší nemovitosti.",
+    "Návštěvník se může rozhlédnout po místnosti v rozsahu 360°.",
+    "Návštěvník virtuálně prochází mezi místnostmi v existující 3D prohlídce.",
+    "Obsahuje všechny tři možnosti."
+  ],
+  "sk": [
+    "Doplňte inzerát nehnuteľnosti videom alebo virtuálnou prehliadkou 360° či 3D, aby si ju záujemcovia mohli prezrieť na diaľku.",
+    "Video v dĺžke do 60 sekúnd na prezentáciu vašej nehnuteľnosti.",
+    "Návštevník sa môže rozhliadnuť po miestnosti v rozsahu 360°.",
+    "Návštevník virtuálne prechádza medzi miestnosťami v existujúcej 3D prehliadke.",
+    "Obsahuje všetky tri možnosti."
+  ],
+  "da": [
+    "Gør din boligannonce mere levende med en video eller en virtuel 360°- eller 3D-rundvisning, så besøgende kan se boligen på afstand.",
+    "En video på op til 60 sekunder til at præsentere din ejendom.",
+    "Besøgende kan se sig omkring i et rum i 360°.",
+    "Besøgende bevæger sig virtuelt mellem rum i en eksisterende 3D-rundvisning.",
+    "Indeholder alle tre muligheder."
+  ],
+  "fi": [
+    "Täydennä kiinteistöilmoitustasi videolla tai virtuaalisella 360°- tai 3D-kierroksella, jotta kävijät voivat tutustua kohteeseen etänä.",
+    "Enintään 60 sekunnin video kiinteistösi esittelyyn.",
+    "Kävijä voi katsoa huoneessa ympärilleen 360°.",
+    "Kävijä liikkuu virtuaalisesti huoneesta toiseen olemassa olevalla 3D-kierroksella.",
+    "Sisältää kaikki kolme vaihtoehtoa."
+  ],
+  "nb": [
+    "Utvid eiendomsannonsen med en video eller en virtuell 360°- eller 3D-visning, slik at besøkende kan utforske eiendommen på avstand.",
+    "En video på opptil 60 sekunder for å presentere eiendommen din.",
+    "Besøkende kan se seg rundt i et rom i 360°.",
+    "Besøkende beveger seg virtuelt mellom rom i en eksisterende 3D-visning.",
+    "Inneholder alle tre alternativene."
+  ],
+  "is": [
+    "Bættu myndbandi eða sýndarferð í 360° eða 3D við fasteignaauglýsinguna svo gestir geti skoðað eignina úr fjarlægð.",
+    "Myndband sem er allt að 60 sekúndum að lengd til að kynna eignina þína.",
+    "Gestur getur horft í kringum sig í herbergi í 360°.",
+    "Gestur fer milli herbergja í fyrirliggjandi sýndarferð í 3D.",
+    "Inniheldur alla þrjá valkostina."
+  ],
+  "hu": [
+    "Egészítse ki ingatlanhirdetését videóval vagy virtuális 360°-os vagy 3D túrával, hogy az érdeklődők távolról is felfedezhessék az ingatlant.",
+    "Legfeljebb 60 másodperces videó az ingatlan bemutatására.",
+    "A látogató 360°-ban körülnézhet egy helyiségben.",
+    "A látogató virtuálisan járhat a helyiségek között egy meglévő 3D túrán.",
+    "Mindhárom lehetőséget tartalmazza."
+  ],
+  "bg": [
+    "Допълнете обявата за имот с видео или виртуална 360° или 3D обиколка, за да могат посетителите да го разгледат дистанционно.",
+    "Видео до 60 секунди, с което да представите имота си.",
+    "Посетителят може да разглежда помещението на 360°.",
+    "Посетителят се придвижва виртуално между стаите в съществуваща 3D обиколка.",
+    "Включва и трите опции."
+  ],
+  "hr": [
+    "Obogatite oglas za nekretninu videom ili virtualnom 360° ili 3D turom kako bi posjetitelji mogli razgledati nekretninu na daljinu.",
+    "Video do 60 sekundi za predstavljanje vaše nekretnine.",
+    "Posjetitelj može razgledati prostoriju u 360°.",
+    "Posjetitelj se virtualno kreće između prostorija u postojećoj 3D turi.",
+    "Uključuje sve tri opcije."
+  ],
+  "sl": [
+    "Oglas za nepremičnino obogatite z videom ali virtualnim 360° ali 3D ogledom, da si jo obiskovalci ogledajo na daljavo.",
+    "Videoposnetek do 60 sekund za predstavitev vaše nepremičnine.",
+    "Obiskovalec si lahko prostor ogleda v 360°.",
+    "Obiskovalec se virtualno premika med prostori v obstoječem 3D ogledu.",
+    "Vključuje vse tri možnosti."
+  ],
+  "et": [
+    "Täiendage kinnisvarakuulutust video või virtuaalse 360° või 3D-tuuriga, et huvilised saaksid kinnisvaraga tutvuda kaugelt.",
+    "Kuni 60-sekundiline video teie kinnisvara tutvustamiseks.",
+    "Külastaja saab ruumis 360° ringi vaadata.",
+    "Külastaja liigub virtuaalselt ruumide vahel olemasoleval 3D-tuuril.",
+    "Sisaldab kõiki kolme valikut."
+  ],
+  "lv": [
+    "Papildiniet nekustamā īpašuma sludinājumu ar video vai virtuālu 360° vai 3D tūri, lai apmeklētāji varētu apskatīt īpašumu attālināti.",
+    "Līdz 60 sekundēm garš video jūsu īpašuma prezentēšanai.",
+    "Apmeklētājs var aplūkot telpu 360° leņķī.",
+    "Apmeklētājs virtuāli pārvietojas starp telpām esošā 3D tūrē.",
+    "Ietver visas trīs iespējas."
+  ],
+  "lt": [
+    "Papildykite nekilnojamojo turto skelbimą vaizdo įrašu arba virtualiu 360° ar 3D turu, kad lankytojai galėtų apžiūrėti būstą nuotoliniu būdu.",
+    "Iki 60 sekundžių vaizdo įrašas jūsų nekilnojamajam turtui pristatyti.",
+    "Lankytojas gali apsidairyti kambaryje 360° kampu.",
+    "Lankytojas virtualiai juda tarp kambarių esamoje 3D ekskursijoje.",
+    "Apima visas tris parinktis."
+  ],
+  "ca": [
+    "Enriqueix l’anunci immobiliari amb un vídeo o una visita virtual 360° o 3D perquè els visitants descobreixin l’immoble a distància.",
+    "Un vídeo de fins a 60 segons per presentar el teu immoble.",
+    "El visitant pot mirar al seu voltant en 360°.",
+    "El visitant es mou virtualment entre estances en una visita 3D existent.",
+    "Inclou les tres opcions."
+  ],
+  "mt": [
+    "Arrikkixxi r-reklam tal-proprjetà b’filmat jew żjara virtwali 360° jew 3D sabiex il-viżitaturi jkunu jistgħu jesplorawha mill-bogħod.",
+    "Filmat ta’ mhux aktar minn 60 sekonda biex tippreżenta l-proprjetà tiegħek.",
+    "Il-viżitatur jista’ jħares madwar il-kamra fi 360°.",
+    "Il-viżitatur jimxi virtwalment minn kamra għal oħra fi żjara 3D eżistenti.",
+    "Jinkludi t-tliet għażliet."
+  ],
+  "ga": [
+    "Cuir físeán nó turas fíorúil 360° nó 3D le d’fhógra réadmhaoine ionas gur féidir le cuairteoirí an réadmhaoin a fheiceáil ó chian.",
+    "Físeán suas le 60 soicind chun do réadmhaoin a chur i láthair.",
+    "Is féidir leis an gcuairteoir breathnú timpeall an tseomra ag 360°.",
+    "Bogann an cuairteoir go fíorúil idir seomraí i dturas 3D atá ann cheana.",
+    "Cuimsíonn sé na trí rogha."
+  ],
+  "lb": [
+    "Ergänzt Är Immobilienannonce mat engem Video oder engem virtuelle 360°- oder 3D-Tour, fir datt Visiteuren d'Immobilie aus der Distanz entdecke kënnen.",
+    "E Video vu maximal 60 Sekonne fir Är Immobilie ze presentéieren.",
+    "De Visiteur kann sech am Zëmmer ëm 360° ëmkucken.",
+    "De Visiteur beweegt sech virtuell vun Zëmmer zu Zëmmer an enger bestoender 3D-Tour.",
+    "Ëmfaasst all dräi Optiounen."
+  ],
+  "rm": [
+    "Cumplettai Voss'annunzia d'immobiglia cun in video u ina visita virtuala 360° u 3D, uschia che visitaders pon scuvrir l'immobiglia a distanza.",
+    "In video da maximalmain 60 secundas per preschentar Vossa immobiglia.",
+    "La persuna visitadra po guardar enturn en ina chombra en 360°.",
+    "La persuna visitadra sa mova virtualmain tranter chombras en ina visita 3D existenta.",
+    "Cuntegna tut las trais opziuns."
+  ]
 }
