@@ -25,3 +25,13 @@ test('fallback survives no native config and never accepts arbitrary destination
  const id='12345678-1234-1234-1234-123456789abc';
  for(const [fallbackProviderId,allowed] of [['AbCdEfG1234',true],['https://evil.invalid',false]]){const {doc,host}=stub();const root=mountImmersiveViewer({doc,host,copy:copy.fr,media:[{kind:'video',provider:'native',providerId:id,fallbackProviderId}]});if(!allowed){assert.equal(root,null);continue}root.children[0].click();await new Promise(r=>setImmediate(r));assert.ok(doc.created.some(x=>x.tagName==='iframe'))}
 });
+
+test('paid pack public descriptor order: all 3 controls independently open and close without preload',()=>{
+ const {doc,host}=stub();const pack=[{kind:'360',provider:'kuula',providerId:'QATest360'},{kind:'3d',provider:'matterport',providerId:'QATest3D1'},{kind:'video',provider:'youtube',providerId:'QATest00001'}];
+ const root=mountImmersiveViewer({doc,host,media:pack,copy:copy.fr});const dlg=root.children[3],panel=dlg.children[1];
+ assert.deepEqual(root.children.slice(0,3).map(x=>x.textContent),[copy.fr[1],copy.fr[2],copy.fr[0]]);
+ assert.equal(doc.created.filter(x=>x.tagName==='iframe').length,0);
+ const domains=['kuula.co','my.matterport.com','www.youtube-nocookie.com'];
+ for(const [i,domain] of domains.entries()){root.children[i].click();assert.equal(panel.children.length,1);const iframe=panel.children[0];assert.equal(new URL(iframe.src).hostname,domain);assert.equal(dlg.open,true);dlg.close();assert.equal(panel.children.length,0);assert.equal(doc.focused,root.children[i]);}
+ const badge=mountImmersiveCardBadge({doc,host,media:pack,copy:copy.fr});assert.equal(badge.textContent,[copy.fr[1],copy.fr[2],copy.fr[0]].join(' · '));
+});
