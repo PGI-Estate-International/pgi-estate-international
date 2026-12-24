@@ -41,3 +41,10 @@ label.pgi-immersive-option>input[type=checkbox]{width:22px;height:22px;min-width
 .pgi-immersive-service-grid article p{font-size:.92rem;margin:.5rem 0 0;line-height:1.45}
 #pgi-pricing-options.pgi-home-pricing .pgi-home-rate-card-premium .pgi-rate-premium-title{justify-content:flex-start;column-gap:8px;row-gap:4px}
 #pgi-pricing-options.pgi-home-pricing .pgi-home-rate-card-premium .pgi-rate-premium-title>span:first-child{flex:0 1 auto}
+/* Same pricing treatment as the site's existing compact home tariff cards. */
+.pgi-immersive-price-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.pgi-immersive-price-head h3{margin:0;flex:1 1 9rem;min-width:0;color:#583822}
+.pgi-immersive-price-head .pgi-immersive-price-amount{display:inline-flex;align-items:baseline;gap:5px;flex:none;color:#5a3822;border:1px solid #aa874e;border-radius:7px;background:#f7ecda;padding:6px 9px;box-shadow:none;font-size:clamp(18px,3.8vw,22px);white-space:nowrap;max-width:100%;box-sizing:border-box}
+.pgi-immersive-price-amount .pgi-price-tax{font-size:.60em;font-weight:650;line-height:1.2}
+.pgi-immersive-service-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.pgi-immersive-service-grid .pgi-immersive-price-card{padding:clamp(13px,3vw,19px);border:1px solid #b5985d;background:#fffdf8;box-shadow:none;border-radius:12px}
