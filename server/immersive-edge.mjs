@@ -1,0 +1,30 @@
+import {parseMedia} from '../core/immersive-media.mjs';
+const uuid=/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
+const keys=(obj,expected)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).length===expected.length&&expected.every(k=>Object.hasOwn(obj,k));
+// Additive candidate aligned with the existing authenticated customer API. Inject only
+// existing session/RPC adapters; never accept an identity or moderation state from the request.
+export function createImmersiveDraftEdge({enabled,origin='https://pgi-estate.com',pgiSession,pgiCookie,pgiRpc,pgiSafeError,pgiJson,pgiBoundedJson,dataBase}){
+ return async request=>{
+  const u=new URL(request.url);if(enabled!==true||u.pathname!=='/customer-immersive')return pgiSafeError(404);
+  if(u.origin!==origin||request.headers.get('Sec-Fetch-Site')==='cross-site')return pgiSafeError(403);
+  const method=request.method;if(!['GET','POST'].includes(method))return pgiSafeError(405);
+  if(method==='POST'&&(u.search||request.headers.get('Origin')!==origin))return pgiSafeError(403);
+  if(!pgiCookie(request))return pgiSafeError(401);
+  let name,args;
+  try{
+   if(method==='GET'){
+    const pairs=[...u.searchParams];if(pairs.length!==1||pairs[0][0]!=='id'||!uuid.test(pairs[0][1]))return pgiSafeError(400);
+    name='pgi_immersive_draft_candidates';args={p_draft:pairs[0][1].toLowerCase()};
+   }else{
+    const b=await pgiBoundedJson(request,1500);if(!keys(b,['id','kind','url','rights','duration'])||!uuid.test(b.id)||b.rights!==true||!['video','360','3d'].includes(b.kind))return pgiSafeError(400);
+    if(b.kind==='video'?(!Number.isInteger(b.duration)||b.duration<1||b.duration>60):b.duration!==null)return pgiSafeError(400);
+    let x;try{x=parseMedia(b.kind,b.url)}catch{return pgiSafeError(400)}
+    name='pgi_immersive_submit_candidate';args={p_draft:b.id.toLowerCase(),p_kind:x.kind,p_provider:x.provider,p_provider_id:x.providerId,p_rights:true,p_duration:b.duration};
+   }
+   const s=await pgiSession(request);if(s.failed||!s.jwt&&s.user)return pgiSafeError(503,s.response);if(!s.user)return pgiSafeError(401,s.response);
+   const result=await pgiRpc(dataBase,s.jwt,name,args);if(!result.ok)return pgiSafeError([401,403].includes(result.status)?403:result.status===400?400:503,s.response);
+   const data=await result.json();if(method==='GET'?!Array.isArray(data):!data||!uuid.test(data.id||'')||!['pending','approved'].includes(data.state))return pgiSafeError(503,s.response);
+   const response=pgiJson(data,200,s.response);response.headers.set('Cache-Control','private, no-store');return response;
+  }catch{return pgiSafeError(503)}
+ };
+}
