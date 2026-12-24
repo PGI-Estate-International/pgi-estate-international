@@ -1,0 +1,10 @@
+{
+  "oldWorkerSha": "4981ad6608f8065994b7100ebe6e458348593685c3dd87a5a1d5cd9773013227",
+  "oldRev": "1026f307eed2",
+  "newRev": "8b774f19fdfa",
+  "oldCssSha": "fac4495a11ef275485a24447c644cd8b57cd9299645914f415feb89f50be4678",
+  "newCssSha": "8b774f19fdfa42335932cfe1e5b8c4e43eaa6318b9dd19356ad0908d94828fe7",
+  "old": ".pgi-photo-picker h3,.pgi-photo-picker p{margin:0}",
+  "new": ".pgi-photo-picker h3,.pgi-photo-picker p{margin:0}\n.pgi-photo-picker>h3{font-weight:750!important}",
+  "workerSha": "88a54a139b87779098b459c8af815eb368555cbca911819761bc9af771d232f8"
+}
