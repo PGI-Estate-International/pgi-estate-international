@@ -22,3 +22,7 @@ const receiptDispatch=makeMeasurementDispatch(ev=>{if(!analyticsConsent()||typeo
 export async function trackImmersiveReceipts(request){
  if(!analyticsConsent()||receiptPending)return;receiptPending=true;try{const rows=await request('/customer-immersive/receipts','GET');if(!Array.isArray(rows)||!analyticsConsent())return;for(const row of rows.slice(0,20))receiptDispatch(row,true)}catch{}finally{receiptPending=false}
 }
+
+export async function mountPortalImmersiveRenewal({doc,host,quoteId,lang,request,formatPrice,onChanged}){copies||=await copySet();const c=await config();if(c?.enabled!==true)return null;return mountImmersiveSelection({doc,host,draftId:quoteId,request,copy:copies.selection[lang]||copies.selection.en,labels:copies.media[lang]||copies.media.en,formatPrice,enabled:true,onChanged,renewal:true})}
+
+export async function immersiveSkuLabel(lang,sku){copies||=await copySet();const i=['immersive_video','immersive_360','immersive_3d','immersive_pack'].indexOf(sku);return (copies.media[lang]||copies.media.en)[i]||''}

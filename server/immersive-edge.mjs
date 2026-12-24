@@ -5,7 +5,7 @@ const keys=(obj,expected)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&Obje
 // existing session/RPC adapters; never accept an identity or moderation state from the request.
 export function createImmersiveDraftEdge({enabled,origin='https://pgi-estate.com',pgiSession,pgiCookie,pgiRpc,pgiSafeError,pgiJson,pgiBoundedJson,dataBase,publicConfig={enabled:true,nativeEnabled:false}}){
  return async request=>{
-  const u=new URL(request.url),selection=u.pathname==='/customer-immersive/selection',receipt=u.pathname==='/customer-immersive/receipts',config=u.pathname==='/customer-immersive/config';if(enabled!==true||(!selection&&!receipt&&!config&&u.pathname!=='/customer-immersive'))return pgiSafeError(404);
+  const u=new URL(request.url),renewal=u.pathname==='/customer-immersive/renewal',selection=u.pathname==='/customer-immersive/selection'||renewal,receipt=u.pathname==='/customer-immersive/receipts',config=u.pathname==='/customer-immersive/config';if(enabled!==true||(!selection&&!receipt&&!config&&u.pathname!=='/customer-immersive'))return pgiSafeError(404);
   if(u.origin!==origin||request.headers.get('Sec-Fetch-Site')==='cross-site')return pgiSafeError(403);
   const method=request.method;if((receipt||config)&&(method!=='GET'||u.search))return pgiSafeError(405);if(!['GET','POST'].includes(method))return pgiSafeError(405);
   if(method==='POST'&&(u.search||request.headers.get('Origin')!==origin))return pgiSafeError(403);
@@ -14,12 +14,12 @@ export function createImmersiveDraftEdge({enabled,origin='https://pgi-estate.com
   try{
    if(receipt||config){name='pgi_immersive_recent_receipts';args={};}else if(method==='GET'){
     const pairs=[...u.searchParams];if(pairs.length!==1||pairs[0][0]!=='id'||!uuid.test(pairs[0][1]))return pgiSafeError(400);
-    name=selection?'pgi_immersive_selection_state':'pgi_immersive_draft_candidates';args={p_draft:pairs[0][1].toLowerCase()};
+    name=renewal?'pgi_immersive_renewal_state':selection?'pgi_immersive_selection_state':'pgi_immersive_draft_candidates';args=renewal?{p_quote:pairs[0][1].toLowerCase()}:{p_draft:pairs[0][1].toLowerCase()};
    }else{
     const b=await pgiBoundedJson(request,1500);if(selection){
      const skus=['immersive_video','immersive_360','immersive_3d','immersive_pack'];
      if(!keys(b,['id','sku','mediaIds','remove'])||!uuid.test(b.id)||!skus.includes(b.sku)||typeof b.remove!=='boolean'||!Array.isArray(b.mediaIds)||b.mediaIds.some(x=>typeof x!=='string'||!uuid.test(x))||new Set(b.mediaIds).size!==b.mediaIds.length||b.mediaIds.length!==(b.remove?0:b.sku==='immersive_pack'?3:1))return pgiSafeError(400);
-     name='pgi_immersive_select';args={p_draft:b.id.toLowerCase(),p_sku:b.sku,p_media_ids:b.mediaIds.map(x=>x.toLowerCase()),p_remove:b.remove};
+     name=renewal?'pgi_immersive_renewal_select':'pgi_immersive_select';args={...(renewal?{p_quote:b.id.toLowerCase()}:{p_draft:b.id.toLowerCase()}),p_sku:b.sku,p_media_ids:b.mediaIds.map(x=>x.toLowerCase()),p_remove:b.remove};
     }else{
     if(!keys(b,['id','kind','url','rights','duration'])||!uuid.test(b.id)||b.rights!==true||!['video','360','3d'].includes(b.kind))return pgiSafeError(400);
     if(b.kind==='video'?(!Number.isInteger(b.duration)||b.duration<1||b.duration>60):b.duration!==null)return pgiSafeError(400);
