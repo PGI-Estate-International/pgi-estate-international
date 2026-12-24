@@ -1,0 +1,10 @@
+.pgi-immersive{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-block:.6rem}
+.pgi-immersive-badge{appearance:none;min-height:44px;background:#423b32;color:#fff;border:1px solid #a78a55;border-radius:22px;padding:.45rem .8rem;font:inherit;font-weight:600;cursor:pointer}
+.pgi-immersive-badge:focus-visible,.pgi-immersive-close:focus-visible{outline:3px solid #92743e;outline-offset:3px}
+.pgi-immersive-dialog{padding:1rem;border:1px solid #a78a55;border-radius:12px;width:min(94vw,960px);max-width:94vw;background:#faf9f6;color:#423b32}
+.pgi-immersive-dialog::backdrop{background:rgba(35,29,25,.75)}
+.pgi-immersive-close{min-height:44px;display:block;margin-inline-start:auto;border:1px solid #92743e;background:#fff;color:#423b32;margin-bottom:.5rem;border-radius:8px;padding:.4rem .8rem}
+.pgi-immersive-frame{aspect-ratio:16/9;background:#423b32;max-height:70vh}
+.pgi-immersive-frame iframe{display:block;width:100%;height:100%;border:0}
+/* Card marker is inert; it must not cover price or be a second nested link. */
+.pgi-immersive-card-mark{display:inline-flex;align-items:center;gap:.3rem;position:absolute;inset-block-start:8px;inset-inline-start:8px;z-index:2;background:#423b32eF;color:#fff;border:1px solid #a78a55;border-radius:5px;padding:3px 7px;font:600 11px/1.3 system-ui;pointer-events:none;max-width:calc(100% - 16px)}
