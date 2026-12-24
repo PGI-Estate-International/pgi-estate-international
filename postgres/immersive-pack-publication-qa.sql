@@ -163,3 +163,43 @@ DO $qa$ DECLARE u uuid:=gen_random_uuid();d uuid:=gen_random_uuid();v uuid:=gen_
   RAISE EXCEPTION 'QA_ROLLBACK_OK';
  EXCEPTION WHEN raise_exception THEN IF SQLERRM<>'QA_ROLLBACK_OK' THEN RAISE; END IF;
  END $qa$;
+
+-- Two individual options, video and panoramic tour.
+DO $qa$ DECLARE u uuid:=gen_random_uuid();d uuid:=gen_random_uuid();v uuid:=gen_random_uuid();w uuid:=gen_random_uuid();t uuid:=gen_random_uuid(); q jsonb; o jsonb; eid text:='evt_QAImmersive'||replace(gen_random_uuid()::text,'-',''); sid text:='cs_live_qa_'||replace(gen_random_uuid()::text,'-',''); pi text:='pi_qa_'||replace(gen_random_uuid()::text,'-',''); cid text:='cus_qa'||replace(gen_random_uuid()::text,'-',''); inv text:='in_qa'||replace(gen_random_uuid()::text,'-',''); p jsonb; se jsonb; invoice jsonb; paid bigint; sub uuid; moderator uuid; listing uuid; BEGIN
+ INSERT INTO neon_auth."user"(id,name,email,"emailVerified",banned) VALUES(u,'QA immersive only','qa-'||u::text||'@example.invalid',true,false);
+ PERFORM set_config('request.jwt.claims',jsonb_build_object('sub',u,'role','authenticated')::text,true);
+ UPDATE pgi_ops.stripe_runtime_config SET checkout_enabled=true,domestic_no_vat_declared=true,public_checkout_enabled=true,invoice_legal_ready=true WHERE singleton;
+ UPDATE pgi_ops.offer_catalog SET checkout_enabled=true WHERE code LIKE 'immersive_%';
+ INSERT INTO public.pgi_customer_drafts(id,user_id,country,city,type,transaction_type,currency,price_minor,area_m2,title,description,publication_days,advertiser_type) VALUES(d,u::text,'FR','Paris','flat','sale','EUR',10000000,50,'QA immersive non publiée','Test technique sans diffusion ni paiement',30,'private');
+ INSERT INTO pgi_immersive.media_revision(id,draft_id,kind,provider,provider_id,rights_confirmed,review_state,reviewed_at,available,duration_seconds) VALUES(v,d,'video','youtube','QATest00001',true,'approved',now(),true,30),(w,d,'360','kuula','QATest360',true,'approved',now(),true,NULL),(t,d,'3d','matterport','QATest3D1',true,'approved',now(),true,NULL);
+ q:=public.pgi_cart_v2('add',d,NULL,NULL,NULL);
+ IF q->>'total_due_minor'<>'490' THEN RAISE EXCEPTION 'base_cart_mismatch:%',q->>'total_due_minor'; END IF;
+ q:=public.pgi_immersive_select(d,'immersive_video',ARRAY[v],false);
+ IF q->>'selected'<>'true' THEN RAISE EXCEPTION 'video_not_selected'; END IF;
+ q:=public.pgi_immersive_select(d,'immersive_360',ARRAY[w],false);
+ IF q->>'selected'<>'true' THEN RAISE EXCEPTION 'panorama_not_selected'; END IF;
+ q:=public.pgi_cart_v2('get',NULL,NULL,NULL,NULL);
+ IF q->>'total_due_minor'<>'1270' THEN RAISE EXCEPTION 'two_option_total_wrong'; END IF;
+ o:=public.pgi_stripe_checkout_reserve(1270,'EUR');
+ IF o->>'amount_minor'<>'1270' OR jsonb_array_length(o->'lines')<>3 OR (SELECT count(*) FROM pgi_immersive.order_media m JOIN pgi_ops.stripe_checkout_order_lines l ON l.id=m.line_id WHERE l.order_id=(o->>'order_id')::uuid)<>2 THEN RAISE EXCEPTION 'individual_reservation_wrong'; END IF;
+ IF public.pgi_stripe_checkout_reserve(1270,'EUR')->>'order_id' IS DISTINCT FROM o->>'order_id' THEN RAISE EXCEPTION 'reservation_not_idempotent'; END IF;
+ IF EXISTS(SELECT 1 FROM pgi_immersive.grant_media g JOIN pgi_ops.stripe_checkout_order_lines l ON l.id=g.line_id WHERE l.order_id=(o->>'order_id')::uuid) THEN RAISE EXCEPTION 'unpaid_grant'; END IF;
+ IF public.pgi_immersive_measurement_receipt((o->>'order_id')::uuid) IS NOT NULL THEN RAISE EXCEPTION 'unpaid_analytics'; END IF;
+ paid:=floor(extract(epoch from now()))::bigint; 
+ IF pgi_ops.pgi_stripe_ingest_verified_event(eid,'checkout.session.completed',sid,true,paid) IS DISTINCT FROM true THEN RAISE EXCEPTION 'ingest_failed'; END IF;
+ se:=jsonb_build_object('id',sid,'order_id',o->>'order_id','livemode',true,'mode','payment','status','complete','payment_status','paid','currency','eur','amount_total',1270,'payment_intent',pi,'customer',cid,'invoice',inv,'billing_country','FR','intent_status','succeeded','amount_received',1270,'intent_currency','eur');
+ SELECT jsonb_agg(jsonb_build_object('price',stripe_price_id,'quantity',quantity,'amount',quantity*unit_minor)) INTO p FROM pgi_ops.stripe_checkout_order_lines WHERE order_id=(o->>'order_id')::uuid;
+ invoice:=jsonb_build_object('id',inv,'status','paid','customer',cid,'currency','eur','amount_paid',1270,'livemode',true,'paid_at',paid,'number','QA-NOT-A-REAL-INVOICE','pdf','https://files.stripe.com/qa-not-a-real-invoice');
+ q:=pgi_ops.pgi_stripe_checkout_event(eid,se,p,invoice);
+ IF q->>'state'<>'fulfilled' THEN RAISE EXCEPTION 'fulfillment_failed:%',q->>'state'; END IF;
+ q:=pgi_ops.pgi_stripe_checkout_event(eid,se,p,invoice);
+ IF q->>'duplicate'<>'true' OR (SELECT count(*) FROM pgi_ops.customer_invoices WHERE stripe_invoice_id=inv)<>1 OR (SELECT count(*) FROM pgi_ops.publication_receipts WHERE draft_id=d)<>1 OR (SELECT count(*) FROM public.pgi_listing_submissions WHERE draft_id=d)<>1 THEN RAISE EXCEPTION 'duplicate_receipt'; END IF;
+ SELECT id INTO STRICT sub FROM public.pgi_listing_submissions WHERE draft_id=d AND state='pending';
+ SELECT id INTO STRICT moderator FROM neon_auth."user" WHERE lower(email)='contact.pgi.estate@gmail.com' AND "emailVerified" IS TRUE AND banned IS NOT TRUE;
+ PERFORM set_config('request.jwt.claims',jsonb_build_object('sub',moderator,'role','authenticated')::text,true);
+ q:=public.pgi_moderate(sub,'approve',(SELECT updated_at FROM public.pgi_customer_drafts WHERE id=d));
+ listing:=(q->>'listing_id')::uuid;
+ IF q->>'state'<>'approved' OR (SELECT count(*) FROM pgi_immersive.grant_media WHERE listing_id=listing)<>2 OR public.pgi_immersive_public(listing) IS DISTINCT FROM '[{"kind":"360","provider":"kuula","providerId":"QATest360"},{"kind":"video","provider":"youtube","providerId":"QATest00001"}]'::jsonb THEN RAISE EXCEPTION 'individual_publication_wrong'; END IF;
+  RAISE EXCEPTION 'QA_ROLLBACK_OK';
+ EXCEPTION WHEN raise_exception THEN IF SQLERRM<>'QA_ROLLBACK_OK' THEN RAISE; END IF;
+ END $qa$;
