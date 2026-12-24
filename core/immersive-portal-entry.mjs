@@ -44,8 +44,9 @@ export function mountImmersivePreferences({doc,host,details,offers,formatPrice,o
  const el=(tag,text,klass)=>{const a=doc.createElement(tag);if(text!==undefined)a.textContent=text;if(klass)a.className=klass;return a};
  const fields=new Map(),rows=el('div',undefined,'pgi-immersive-choice-rows');
  host.append(el('legend',details.title,'pgi-immersive-option-title'),el('p',details.choice,'pgi-immersive-option-intro'));
- expected.forEach((sku,i)=>{const row=el('label',undefined,'pgi-immersive-choice-row'),input=el('input');input.type='checkbox';input.value=sku;fields.set(sku,input);
-  row.append(input,el('span',details.labels[i]),el('strong',formatPrice(offers[sku],sku)));rows.append(row);
+ expected.forEach((sku,i)=>{const row=el('label',undefined,'pgi-immersive-choice-row pgi-immersive-choice-'+sku.slice(10)),input=el('input');input.type='checkbox';input.value=sku;fields.set(sku,input);
+  const price=formatPrice(offers[sku],sku),desc=el('span',details.info?.[i+1]||'','pgi-immersive-choice-description');desc.id='pgi-choice-description-'+sku;input.setAttribute('aria-label',details.labels[i]+' '+price);input.setAttribute('aria-describedby',desc.id);
+  row.append(input,el('span',details.labels[i],'pgi-immersive-choice-name'),el('strong',price,'pgi-immersive-choice-price pgi-price-number'),desc);rows.append(row);
   input.addEventListener('change',()=>{if(input.checked){if(sku==='immersive_pack'){for(const k of expected.slice(0,3))fields.get(k).checked=false}else fields.get('immersive_pack').checked=false}onChange(expected.filter(k=>fields.get(k).checked))});
  });
  host.append(rows,el('p',details.afterSave,'pgi-immersive-option-note'));return fields;
