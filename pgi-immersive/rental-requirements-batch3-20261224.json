@@ -1,0 +1,79 @@
+{
+  "oldWorker": "74b2b25a0985e688f626836c1fe38388c654fc021c4242ea3e6264a3d1e04839",
+  "expected": "28ea29ebea46c3c93d38c47c8f6b6e9be80ea4e7ac341adc1bac91fa93fff867",
+  "oldPortal": "c961b9f3728daa4913ab6a8989c1f7813116b12696845465aae506517323ad2f",
+  "newPortal": "d5f9305dc8704f5268ea9e656abb163381eac6f665e3938587ed9dce1ce5e3f4",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "89098e20d6ae",
+  "newRevision": "502aaeef11e8",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]},\"GB\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BR\":{\"residential\":[\"identity\",\"income\"]},\"PT\":{\"residential\":[\"identity\"]},\"IT\":{\"residential\":[\"identity\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "checked_at": "2026-12-24",
+    "GB": {
+      "status": "eligible residential, selected",
+      "choices": [
+        "identity",
+        "income",
+        "references"
+      ],
+      "source": [
+        "https://www.gov.uk/private-renting/document-checks",
+        "https://assets.publishing.service.gov.uk/media/6a4509331c8bd7ce25a5e8b1/Tenant_Fees_Act_-_Tenant_Guidance.pdf",
+        "https://www.westberks.gov.uk/article/45592/Get-tenancy-ready",
+        "https://www.mygov.scot/landlord-new-tenancy",
+        "https://rentsmart.gov.wales/Uploads/Downloads/00/00/01/09/DownloadFileEN_FILE/tenant-letting-fees-detailed-guidance.pdf",
+        "https://www.anglesey.gov.wales/en/residents/trading-standards-guidance/consumer-advice/other-problems/328400",
+        "https://www.housingrights.org.uk/landlords/preparing-rent/finding-tenants",
+        "https://www.nidirect.gov.uk/articles/landlord-tenant-obligations"
+      ],
+      "notes": "Common safe subset verified across England, Scotland, Wales, Northern Ireland. Scottish government updated May 2026 explicitly allows identity/payslips or statement/previous landlord reference; Wales government guidance income and references, local authority identity proof; NI government-referred Housing Rights explicitly lists ID/income/references. No nationwide right-to-rent immigration requirement, no mandatory employer or prior tenancy, no blanket benefit/children exclusion, no fee; selected stage only and relevant alternatives."
+    },
+    "BR": {
+      "status": "eligible residential, selected",
+      "choices": [
+        "identity",
+        "income"
+      ],
+      "source": [
+        "https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm",
+        "https://www.procon.sp.gov.br/espaco-consumidor/",
+        "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm"
+      ],
+      "notes": "Federal Lei 8245 recognizes checking suitability of candidate/guarantor (art.22 VII); official PROCON SP guidance for same federal tenancy regime specifically lists tenant identification and income documentation to draw up contract. Federal LGPD arts 6,7 proportionality and necessity. Conservative selected-stage subset does not demand CPF, copy, guarantee or source of income. At most necessary proofs with alternative evidence."
+    },
+    "PT": {
+      "status": "eligible residential, selected",
+      "choices": [
+        "identity"
+      ],
+      "source": [
+        "https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-c-2012-632429",
+        "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/48952",
+        "https://www.cnpd.pt/cidadaos/areas-tematicas/reproducao-cartao-cidadao/",
+        "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/modelos_formularios/imposto_selo/Documents/Modelo_2_IS_Instrucoes.pdf"
+      ],
+      "notes": "National amended Decreto-Lei 160/2006 art 2 (republished 266-C/2012) requires parties civil identification as contract content; CNPD opinion recognizes appropriate data for contract formation, CNPD current ID guidance specifically permits sighting card or alternative identity verification, prohibits forced reproduction absent legal authority/valid consent. Only generic proof of identity at signing/selected stage; no copies demanded, no IDs posted. Do not claim universal income evidence."
+    },
+    "IT": {
+      "status": "eligible residential, selected",
+      "choices": [
+        "identity"
+      ],
+      "source": [
+        "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=17A01858&atto.dataPubblicazioneGazzetta=2017-03-15&tipoSerie=serie_generale&tipoVigenza=originario",
+        "https://www.gazzettaufficiale.it/eli/gu/2017/03/15/62/sg/pdf#page=105",
+        "https://www1.agenziaentrate.gov.it/web_app_entrate/servizi_agenzia.html"
+      ],
+      "notes": "National 2017 published residential rent templates identify contract parties including tenants with recognition document type/details; registration official RLI independently identifies parties. Selected-stage verification only, never demand a copy or disclose immigration status. No blanket proof of income, tax or guarantor because not confirmed for all tenancies."
+    },
+    "ES": {
+      "status": "pending specific documentary basis",
+      "source": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823"
+      ],
+      "notes": "National written lease requires identity of parties; search hit examples of vehicles/non-residential and regional forms not sufficient. Confirm a direct authoritative housing documentary basis."
+    }
+  }
+}
