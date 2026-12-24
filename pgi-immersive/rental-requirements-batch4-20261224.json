@@ -1,0 +1,55 @@
+{
+  "oldWorker": "28ea29ebea46c3c93d38c47c8f6b6e9be80ea4e7ac341adc1bac91fa93fff867",
+  "expected": "d1d11cc9dc12c22f6db57540b29ac9d21e56dac6660d179e5e7791253c648483",
+  "oldPortal": "d5f9305dc8704f5268ea9e656abb163381eac6f665e3938587ed9dce1ce5e3f4",
+  "newPortal": "0d6a97f43213772aab55f64dff780021920e6128aa40a68521b1db39317d5ade",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "502aaeef11e8",
+  "newRevision": "0b7e1bb8a659",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]},\"GB\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BR\":{\"residential\":[\"identity\",\"income\"]},\"PT\":{\"residential\":[\"identity\"]},\"IT\":{\"residential\":[\"identity\"]},\"FI\":{\"residential\":[\"identity\",\"income\"]},\"ES\":{\"residential\":[\"identity\"]},\"CA\":{\"residential\":[\"identity\"]},\"AU\":{\"residential\":[\"identity\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "FI": {
+      "choices": [
+        "identity",
+        "income"
+      ],
+      "sources": [
+        "https://www.suomi.fi/citizen/housing-and-construction/purchasing-a-home/guide/renting-and-selling-a-home/renting-a-home"
+      ],
+      "basis": "National public service guide expressly supports evidence to verify identity and income. Only at selected candidate stage, proportional and necessary. No nationality/residence permit, health, credit report, loan or other sensitive documents."
+    },
+    "ES": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003",
+        "https://www.aepd.es/preguntas-frecuentes/1-tus-derechos/3-identificacion-con-dni/FAQ-0115-es-necesario-proporcionar-una-copia-del-dni-para-realizar-una-contratacion"
+      ],
+      "basis": "Article 37 specifies identification of contracting parties; AEPD specifies verification without necessarily copying the ID. Selected candidate at contracting, alternative verification accepted, no ID copy requested or collected on the site; no other categories."
+    },
+    "CA": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://www.priv.gc.ca/en/privacy-topics/landlords-and-tenants/privacy-in-the-landlord-and-tenant-relationship",
+        "https://oipc.ab.ca/resource/guidance-for-landlords-and-tenants/",
+        "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/signature-bail",
+        "https://www.oipc.bc.ca/documents/investigation-reports/2035"
+      ],
+      "basis": "Federal privacy regulator and substantially similar provincial laws Alberta, Quebec and BC allow viewing proof of identity; do not require copies or numbers. Selected candidate only, verify by presentation, never ask for SIN or ID numbers. No income or employment category due regional human rights rules."
+    },
+    "AU": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://www.oaic.gov.au/__data/assets/pdf_file/0022/263254/IRE-Pty-Ltd-Privacy-2026-AICmr-24.pdf",
+        "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-3-app-3-collection-of-solicited-personal-information"
+      ],
+      "basis": "Federal privacy commissioner expressly distinguishes early application from identity verification before offering contract, including physical sighting or secure alternative. Only selected candidate, identity proof by presentation, no copying or early application data; no state-specific categories. State laws continue to apply."
+    }
+  }
+}
