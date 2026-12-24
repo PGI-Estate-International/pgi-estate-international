@@ -1,4 +1,5 @@
 import fs from 'node:fs';import crypto from 'node:crypto';
+import {removeEuroReferenceNotices} from './remove-euro-reference-notices.mjs';
 import {patchImmersivePortal} from './immersive-portal-patch.mjs';
 import {patchImmersivePublic} from './immersive-public-patch.mjs';
 import {patchImmersiveAnalytics} from './immersive-analytics-patch.mjs';
@@ -91,5 +92,6 @@ export function buildImmersiveWorker({original,tail,portal,css}){
  s=exact(s,'res=await pgiLocalSiteTransform(request,u,res);','res=await pgiLocalSiteTransform(request,u,res);res=pgiImmHtmlTransform(request,u,res,env);');
  // Cache version changes for enabled candidate assets via HTTP no-cache; the
  // globally disabled route returns original live bytes and headers unchanged.
- return {source:prefix+s,tail:s,summary:{originalSha:sha(original),candidateSha:sha(prefix+s),bytes:Buffer.byteLength(prefix+s),portalSha:sha(portalAsset),cssSha:sha(cssAsset),locales:Object.keys(assetsCopy.pricing).length,assetCount:Object.keys(routeAssets).length}};
+ const cleaned=removeEuroReferenceNotices(prefix+s);
+ return {source:cleaned.source,tail:cleaned.source.slice(cleaned.source.indexOf(s.slice(0,100))),summary:{originalSha:sha(original),candidateSha:sha(cleaned.source),bytes:Buffer.byteLength(cleaned.source),portalSha:cleaned.portalSha,cssSha:sha(cssAsset),locales:Object.keys(assetsCopy.pricing).length,assetCount:Object.keys(routeAssets).length}};
 }
