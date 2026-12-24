@@ -1,0 +1,65 @@
+{
+  "oldWorker": "f8518da28014bd44b80513a4b3db8dc068432096873bd2a8e5b2af538c3aef8b",
+  "expected": "13517ba7669b167fa84f5d11641c25893dc4aa6fde49a93867de5eefeaa6b900",
+  "oldPortal": "a476f010654c5bd32baa9b74f3639459863471d7ee096e6c55e1accfa628b7b1",
+  "newPortal": "43d39d4645d284a1e78d2d04de893d91f3f2cd77bf2f5444b7a0f3aeb83eb977",
+  "oldPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SI\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CZ\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IL\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IS\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"GR\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"RO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"MT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}}}",
+  "newPolicy": "{\"FR\":{\"residential\":{\"choices\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"stage\":\"application\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"CH\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"IE\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"NZ\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BE\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"NL\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"SE\":{\"residential\":{\"choices\":[\"income\",\"references\"],\"stage\":\"selected\"}},\"GB\":{\"residential\":{\"choices\":[\"identity\",\"income\",\"references\"],\"stage\":\"selected\"}},\"BR\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"PT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"FI\":{\"residential\":{\"choices\":[\"identity\",\"income\"],\"stage\":\"selected\"}},\"ES\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SI\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CZ\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LU\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"CO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IL\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"IS\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"GR\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"RO\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"LT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"MT\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"PA\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"},\"professional\":{\"choices\":[\"registration\",\"authority\"],\"stage\":\"selected\"}},\"DO\":{\"residential\":{\"choices\":[\"identity\",\"guarantor\"],\"stage\":\"selected\"}},\"CR\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"SK\":{\"residential\":{\"choices\":[\"identity\"],\"stage\":\"selected\"}},\"AT\":{\"residential\":{\"choices\":[\"income\"],\"stage\":\"selected\"}}}",
+  "oldRevision": "b2e81c21f054",
+  "newRevision": "e5fa33fa54d3",
+  "sql": "CREATE OR REPLACE FUNCTION pgi_ops.rental_requirements_valid(v jsonb,country text,transaction text,kind text) RETURNS boolean LANGUAGE plpgsql IMMUTABLE SET search_path=pg_catalog AS $fn$\nDECLARE allowed jsonb; choice jsonb; note text; scope text; seen text[]='{}';\nBEGIN\n IF v='{}'::jsonb THEN RETURN true; END IF;\n IF v IS NULL OR jsonb_typeof(v)<>'object' OR (SELECT count(*) FROM jsonb_object_keys(v))<>2 OR jsonb_typeof(v->'choices') IS DISTINCT FROM 'array' OR jsonb_typeof(v->'note') IS DISTINCT FROM 'string' THEN RETURN false; END IF;\n IF transaction NOT IN ('rent','colocation') THEN RETURN false; END IF;\n scope:=CASE WHEN kind IN ('house','flat','villa','castle','building','new_development') THEN 'residential' WHEN transaction='rent' AND kind IN ('office','shop','warehouse','hotel') THEN 'professional' END;\n allowed:=('{\"FR\":{\"residential\":[\"identity\",\"address\",\"activity\",\"income\",\"guarantor\"],\"professional\":[\"registration\",\"authority\"]},\"DE\":{\"residential\":[\"identity\",\"income\"]},\"CH\":{\"residential\":[\"identity\",\"income\"]},\"IE\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"NZ\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BE\":{\"residential\":[\"identity\",\"income\"]},\"NL\":{\"residential\":[\"income\",\"references\"]},\"SE\":{\"residential\":[\"income\",\"references\"]},\"GB\":{\"residential\":[\"identity\",\"income\",\"references\"]},\"BR\":{\"residential\":[\"identity\",\"income\"]},\"PT\":{\"residential\":[\"identity\"]},\"IT\":{\"residential\":[\"identity\"]},\"FI\":{\"residential\":[\"identity\",\"income\"]},\"ES\":{\"residential\":[\"identity\"]},\"CA\":{\"residential\":[\"identity\"]},\"AU\":{\"residential\":[\"identity\"]},\"SI\":{\"residential\":[\"identity\"]},\"CZ\":{\"residential\":[\"identity\"]},\"LU\":{\"residential\":[\"identity\"]},\"CO\":{\"residential\":[\"identity\"]},\"IL\":{\"residential\":[\"identity\"]},\"IS\":{\"residential\":[\"identity\"]},\"GR\":{\"residential\":[\"identity\"]},\"RO\":{\"residential\":[\"identity\"]},\"LT\":{\"residential\":[\"identity\"]},\"MT\":{\"residential\":[\"identity\"]},\"PA\":{\"residential\":[\"identity\"],\"professional\":[\"registration\",\"authority\"]},\"DO\":{\"residential\":[\"identity\",\"guarantor\"]},\"CR\":{\"residential\":[\"identity\"]},\"SK\":{\"residential\":[\"identity\"]},\"AT\":{\"residential\":[\"income\"]}}'::jsonb->country->scope);\n IF allowed IS NULL OR jsonb_array_length(v->'choices')>jsonb_array_length(allowed) THEN RETURN false; END IF;\n FOR choice IN SELECT value FROM jsonb_array_elements(v->'choices') LOOP\n   IF jsonb_typeof(choice)<>'string' OR NOT (allowed @> jsonb_build_array(choice)) OR (choice#>>'{}')=ANY(seen) THEN RETURN false; END IF;\n   seen:=array_append(seen,choice#>>'{}');\n END LOOP;\n note:=v->>'note';\n IF char_length(note)>350 OR note<>btrim(note) OR note ~ '[[:cntrl:]<>@]' OR note ~* 'https?:|www[.]|[0-9]{5,}|[0-9][0-9 .()+-]{6,}[0-9]' THEN RETURN false; END IF;\n RETURN cardinality(seen)>0 OR note<>'';\nEND $fn$",
+  "sources": {
+    "PA": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://www.miviot.gob.pa/formularios-arrendamiento",
+        "https://www.miviot.gob.pa/document/252c904745fae0700f89cc7e6c8c307dfa8335f47d3fc2ddf251b7a47202d172",
+        "https://www.panamadigital.gob.pa/InformacionTramite/contrato-de-arrendamiento-comercial-comercial-industrial-profesional-o-docente-tipo-c"
+      ],
+      "basis": "MIVIOT 2026 landlord/tenant registration asks for ID documents of both parties; private lease registration. Commercial Type C requires current corporate registry and legal representative evidence if tenant company. Selected stage only; no actual file or ID numbers in PGI."
+    },
+    "DO": {
+      "choices": [
+        "identity",
+        "guarantor"
+      ],
+      "sources": [
+        "https://gobernacionlavega.gob.do/wp-content/uploads/2026/03/Ley-85-25-3.pdf",
+        "https://mivhed.gob.do/transparencia/base-legal-de-la-institucion/leyes-base-legal-de-la-institucion/"
+      ],
+      "basis": "Ley 85-25 Art 5 requires general identity particulars of contracting parties; paragraph I expressly permits accrediting solidary guarantor. Optional selected-stage generic identity and guarantor proof only, no copies or numbers in PGI. Excludes tourism and special regimes."
+    },
+    "CR": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://www.asamblea.go.cr/sd/Documents/BIBLIOTECADIGITAL/DOCUMENTOS/LEYES/LEY%207527-LEY%20GENERAL%20DE%20ARRENDAMIENTOS%20URBANOS%20Y%20SUBURBANOS.pdf",
+        "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=23655&param3=1"
+      ],
+      "basis": "Law 7527 Art 11 written leases contain names, particulars and representation of both parties. Selected-stage optional identification proof only, no copies or national identification numbers entered in PGI."
+    },
+    "SK": {
+      "choices": [
+        "identity"
+      ],
+      "sources": [
+        "https://static.slov-lex.sk/static/SK/ZZ/2014/98/20160701.print.html",
+        "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1964/40/20260731/"
+      ],
+      "basis": "Act 98/2014 (valid until June 2027) requires private fixed-term apartment lease up to six years to specify identity particulars. General civil code for other rentals. Optional sighting of identity only where necessary at contracting, not an obligatory document for every tenancy. No copies or numbers submitted."
+    },
+    "AT": {
+      "choices": [
+        "income"
+      ],
+      "sources": [
+        "https://wien.arbeiterkammer.at/beratung/Wohnen/wohnungssuche/Welche_Fragen_duerfen_VermieterInnen_stellen.html",
+        "https://www.immobilienscout24.at/wissen/wohnung-finden/mietwohnung-finden.html"
+      ],
+      "basis": "Statutory chamber AK Vienna guidance allows assessing ability to pay and income, prohibits irrelevant discrimination. Private-market evidence of income corroborated by national property platform. Selected candidate stage only, with different legitimate forms of income accepted; no bank statements or ID copies."
+    }
+  }
+}
