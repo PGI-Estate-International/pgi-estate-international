@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {crmOptionProperties,syncImmersiveCrm} from './immersive-crm.mjs';
+const s={contactId:'1234',pgi_immersive_video_count:1,pgi_immersive_360_count:0,pgi_immersive_3d_count:0,pgi_immersive_pack_count:2,pgi_immersive_last_paid:'2026-12-24T05:00:00Z',email:'not-transmitted@example.invalid'};
+test('only opt-in dedicated fields; no contacts created',async()=>{let writes=0,props=Object.fromEntries(Object.keys(crmOptionProperties(s)).map(k=>[k,'']));const a={verifyPortal:async()=>({hub_id:149997061}),readContact:async()=>({id:'1234',properties:props}),patchContact:async(id,p)=>{assert.equal(id,'1234');assert.ok(!('email' in p));writes++;props=p}};
+assert.equal((await syncImmersiveCrm(s,a)).status,'disabled');a.enabled=true;assert.equal((await syncImmersiveCrm(s,a)).status,'synced');assert.equal((await syncImmersiveCrm(s,a)).status,'unchanged');assert.equal(writes,1)});
+test('wrong portal, missing fields, invalid snapshot do not write',async()=>{let writes=0;const a={enabled:true,verifyPortal:async()=>({hub_id:1}),readContact:async()=>({id:'1234',properties:{}}),patchContact:async()=>{writes++}};assert.equal((await syncImmersiveCrm(s,a)).status,'wrong_portal');a.verifyPortal=async()=>({hub_id:149997061});assert.equal((await syncImmersiveCrm(s,a)).status,'fields_or_contact_unavailable');assert.equal((await syncImmersiveCrm({...s,pgi_immersive_video_count:-1},a)).status,'invalid_snapshot');assert.equal(writes,0)});
