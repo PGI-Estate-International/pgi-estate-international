@@ -13,7 +13,7 @@ export async function mountPortalImmersive({doc,host,draftId,lang,request,format
  root.append(candidates,nativeArea,selection);host.append(root);
  const refresh=()=>{candidates.replaceChildren();selection.replaceChildren();mountImmersiveDraft({doc,host:candidates,draftId,copy,mediaCopy,request,enabled:true,onSaved:refreshSelection});refreshSelection()};
  const refreshSelection=()=>{selection.replaceChildren();mountImmersiveSelection({doc,host:selection,draftId,request,copy:selectionCopy,labels:mediaCopy,formatPrice,enabled:true,onChanged})};
- refresh();if(c.nativeEnabled===true)mountNativeUpload({doc,host:nativeArea,draftId,copy:selectionCopy,rightsCopy:copy[3],request,storageOrigin:c.storageOrigin,bucket:c.bucket,enabled:true,onSaved:refresh});return root;
+ refresh();if(c.nativeEnabled===true)mountNativeUpload({doc,host:nativeArea,draftId,copy:selectionCopy,rightsCopy:copy[3],fallbackCopy:copies.nativeFallback?.[lang]||copies.nativeFallback?.en,request,storageOrigin:c.storageOrigin,bucket:c.bucket,enabled:true,onSaved:refresh});return root;
 }
 import {makeMeasurementDispatch} from './immersive-measurement.mjs';
 function analyticsConsent(){try{const c=JSON.parse(localStorage.getItem('pgi_analytics_consent_v1')||'null');return c?.choice==='yes'&&Number.isFinite(c.time)&&c.time<=Date.now()+60000&&Date.now()-c.time<15552000000}catch{return false}}

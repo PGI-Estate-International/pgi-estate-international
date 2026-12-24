@@ -10,7 +10,7 @@ export function mountImmersiveSelection({doc,host,draftId,request,copy,labels,fo
    const renewalState=renewal?await request('/customer-immersive/renewal?id='+draftId,'GET'):null; const [c,state]=renewal?[renewalState.candidates,renewalState]:await Promise.all([request('/customer-immersive?id='+draftId,'GET'),request('/customer-immersive/selection?id='+draftId,'GET')]);
    if(rev!==version)return;
    if(!Array.isArray(c)||!Array.isArray(state?.items)||!Number.isSafeInteger(state.totalMinor)||state.currency!=='EUR')throw Error('invalid_state');
-   const groups=types.map(k=>c.filter(x=>x.kind===k&&x.state==='approved'&&x.available===true&&uuid.test(x.id||'')));
+   const groups=types.map(k=>c.filter(x=>x.kind===k&&x.state==='approved'&&x.available===true&&x.saleEligible!==false&&uuid.test(x.id||'')));
    const selected=new Map(state.items.filter(x=>skus.includes(x.sku)).map(x=>[x.sku,x]));const cards=[];
    for(let i=0;i<skus.length;i++){
     const sku=skus[i],items=i===3?[0,1,2]:[i],previous=selected.get(sku),card=el('div'),selectors=[];card.className='pgi-immersive-draft-form';
@@ -20,7 +20,7 @@ export function mountImmersiveSelection({doc,host,draftId,request,copy,labels,fo
     button.addEventListener('click',async()=>{if(busy)return;const mediaIds=previous?[]:selectors.map(s=>s.value);if(!previous&&mediaIds.some(id=>!uuid.test(id||''))){status.textContent=copy[1];return}
      busy=true;button.disabled=true;try{const r=await request(renewal?'/customer-immersive/renewal':'/customer-immersive/selection','POST',{id:draftId,sku,mediaIds,remove:Boolean(previous)});if(r?.sku!==sku||r.selected===Boolean(previous))throw Error('unconfirmed');await refresh();await onChanged()}catch{status.textContent=copy[8];button.disabled=false}finally{busy=false}});card.append(button);cards.push(card);
    }
-   cards.push(el('strong',copy[4]+' · '+formatPrice(state.totalMinor)));if(selected.size&&!state.ready)cards.push(el('p',copy[5]));body.replaceChildren(...cards);
+   cards.push(el('strong',copy[4]+' · '+formatPrice(state.totalMinor,undefined,state.items)));if(selected.size&&!state.ready)cards.push(el('p',copy[5]));body.replaceChildren(...cards);
   }catch{status.textContent=copy[8]}
  }
  void refresh();return root;

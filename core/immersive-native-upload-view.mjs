@@ -13,9 +13,9 @@ export async function uploadNativeMedia({file,draftId,rights,request,storageOrig
  const r=await fetcher(t.url,{method:'POST',body:data,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});if(!r.ok)throw Error('upload_failed');
  const done=await request('/customer-immersive/complete','POST',{assetId:t.assetId});if(!uuid.test(done?.id||'')||done.state!=='pending')throw Error('review_required');return done;
 }
-export function mountNativeUpload({doc,host,draftId,copy,rightsCopy,request,storageOrigin,bucket,enabled=false,onSaved=()=>{}}){
+export function mountNativeUpload({doc,host,draftId,copy,rightsCopy,fallbackCopy,request,storageOrigin,bucket,enabled=false,onSaved=()=>{}}){
  if(!enabled||!Array.isArray(copy)||copy.length!==9||typeof rightsCopy!=='string'||!uuid.test(draftId||'')||!storageOrigin||!bucket)return null;
- const el=(tag,text)=>{const a=doc.createElement(tag);if(text!==undefined)a.textContent=text;return a},root=el('section'),file=el('input'),rights=el('input'),label=el('label',copy[6]),rlabel=el('label',rightsCopy),b=el('button',copy[7]),status=el('p');root.className='pgi-immersive-draft';file.type='file';file.accept='video/mp4';rights.type='checkbox';b.type='button';b.className='pgi-immersive-badge';status.setAttribute('role','status');label.append(file);rlabel.append(rights);root.append(label,rlabel,b,status);host.append(root);
+ const el=(tag,text)=>{const a=doc.createElement(tag);if(text!==undefined)a.textContent=text;return a},root=el('section'),file=el('input'),rights=el('input'),label=el('label',copy[6]),rlabel=el('label',rightsCopy),b=el('button',copy[7]),status=el('p');root.className='pgi-immersive-draft';file.type='file';file.accept='video/mp4';rights.type='checkbox';b.type='button';b.className='pgi-immersive-badge';status.setAttribute('role','status');label.append(file);rlabel.append(rights);root.append(label,rlabel,b,status);if(typeof fallbackCopy==='string')root.append(el('p',fallbackCopy));host.append(root);
  let busy=false;b.addEventListener('click',async()=>{if(busy)return;busy=true;b.disabled=true;try{const done=await uploadNativeMedia({file:file.files?.[0],draftId,rights:rights.checked,request,storageOrigin,bucket});file.value='';rights.checked=false;status.textContent='✓';await onSaved(done)}catch{status.textContent=copy[8]}finally{busy=false;b.disabled=false}});
  return root;
 }

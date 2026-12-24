@@ -16,3 +16,12 @@ test('native ticket from a different host never loads',async()=>{
  const root=mountImmersiveViewer({doc,host,copy:copy.fr,media:[{kind:'video',provider:'native',providerId:id}],storageOrigin:'https://br-test.storage.c-1.eu-central-1.aws.neon.tech',bucket:'pgi-immersive-private',nativeTicket:async()=>({url:'https://outside.invalid/checked/'+id+'.mp4'})});
  root.children[0].click();await new Promise(r=>setImmediate(r));assert.equal(doc.created.filter(x=>x.tagName==='video').length,0);
 });
+test('native budget failure falls back to the verified same-video link only after click',async()=>{
+ const {doc,host}=stub();const id='12345678-1234-1234-1234-123456789abc';let requested=0;const media=[{kind:'video',provider:'native',providerId:id,fallbackProviderId:'AbCdEfG1234'}];
+ const root=mountImmersiveViewer({doc,host,copy:copy.fr,media,storageOrigin:'https://br-test.storage.c-1.eu-central-1.aws.neon.tech',bucket:'pgi-immersive-private',nativeTicket:async()=>{requested++;throw Error('quota')}});
+ assert.equal(requested,0);assert.equal(doc.created.filter(x=>x.tagName==='iframe').length,0);root.children[0].click();await new Promise(r=>setImmediate(r));assert.equal(requested,1);const iframe=doc.created.find(x=>x.tagName==='iframe');assert.match(iframe.src,/youtube-nocookie\.com\/embed\/AbCdEfG1234/);assert.match(iframe.src,/autoplay=0/);root.children[1].close();assert.equal(root.children[1].children[1].children.length,0);
+});
+test('fallback survives no native config and never accepts arbitrary destination',async()=>{
+ const id='12345678-1234-1234-1234-123456789abc';
+ for(const [fallbackProviderId,allowed] of [['AbCdEfG1234',true],['https://evil.invalid',false]]){const {doc,host}=stub();const root=mountImmersiveViewer({doc,host,copy:copy.fr,media:[{kind:'video',provider:'native',providerId:id,fallbackProviderId}]});if(!allowed){assert.equal(root,null);continue}root.children[0].click();await new Promise(r=>setImmediate(r));assert.ok(doc.created.some(x=>x.tagName==='iframe'))}
+});

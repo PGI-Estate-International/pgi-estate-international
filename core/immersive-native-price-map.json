@@ -1,0 +1,132 @@
+{
+  "version": "pgi_native_20261221_a",
+  "fxDate": "2026-12-21",
+  "currencies": {
+    "AUD": {
+      "immersive_video": 480,
+      "immersive_360": 810,
+      "immersive_3d": 1140,
+      "immersive_pack": 1640
+    },
+    "BRL": {
+      "immersive_video": 1770,
+      "immersive_360": 2980,
+      "immersive_3d": 4200,
+      "immersive_pack": 6020
+    },
+    "CAD": {
+      "immersive_video": 450,
+      "immersive_360": 760,
+      "immersive_3d": 1070,
+      "immersive_pack": 1530
+    },
+    "CHF": {
+      "immersive_video": 270,
+      "immersive_360": 460,
+      "immersive_3d": 650,
+      "immersive_pack": 920
+    },
+    "COP": {
+      "immersive_video": 1067400,
+      "immersive_360": 1803500,
+      "immersive_3d": 2539600,
+      "immersive_pack": 3643800
+    },
+    "CRC": {
+      "immersive_video": 137310,
+      "immersive_360": 232000,
+      "immersive_3d": 326690,
+      "immersive_pack": 468720
+    },
+    "CZK": {
+      "immersive_video": 7110,
+      "immersive_360": 12010,
+      "immersive_3d": 16900,
+      "immersive_pack": 24250
+    },
+    "DKK": {
+      "immersive_video": 2170,
+      "immersive_360": 3670,
+      "immersive_3d": 5160,
+      "immersive_pack": 7410
+    },
+    "DOP": {
+      "immersive_video": 19160,
+      "immersive_360": 32380,
+      "immersive_3d": 45590,
+      "immersive_pack": 65410
+    },
+    "EUR": {
+      "immersive_video": 290,
+      "immersive_360": 490,
+      "immersive_3d": 690,
+      "immersive_pack": 990
+    },
+    "GBP": {
+      "immersive_video": 250,
+      "immersive_360": 420,
+      "immersive_3d": 580,
+      "immersive_pack": 830
+    },
+    "HUF": {
+      "immersive_video": 106000,
+      "immersive_360": 179100,
+      "immersive_3d": 252200,
+      "immersive_pack": 361800
+    },
+    "ILS": {
+      "immersive_video": 1040,
+      "immersive_360": 1750,
+      "immersive_3d": 2460,
+      "immersive_pack": 3530
+    },
+    "ISK": {
+      "immersive_video": 39600,
+      "immersive_360": 66800,
+      "immersive_3d": 94100,
+      "immersive_pack": 135000
+    },
+    "MXN": {
+      "immersive_video": 6210,
+      "immersive_360": 10490,
+      "immersive_3d": 14760,
+      "immersive_pack": 21180
+    },
+    "NOK": {
+      "immersive_video": 3090,
+      "immersive_360": 5230,
+      "immersive_3d": 7360,
+      "immersive_pack": 10550
+    },
+    "NZD": {
+      "immersive_video": 580,
+      "immersive_360": 980,
+      "immersive_3d": 1380,
+      "immersive_pack": 1980
+    },
+    "PLN": {
+      "immersive_video": 1290,
+      "immersive_360": 2170,
+      "immersive_3d": 3060,
+      "immersive_pack": 4390
+    },
+    "RON": {
+      "immersive_video": 1560,
+      "immersive_360": 2630,
+      "immersive_3d": 3700,
+      "immersive_pack": 5300
+    },
+    "SEK": {
+      "immersive_video": 3270,
+      "immersive_360": 5520,
+      "immersive_3d": 7770,
+      "immersive_pack": 11140
+    },
+    "USD": {
+      "immersive_video": 320,
+      "immersive_360": 530,
+      "immersive_3d": 740,
+      "immersive_pack": 1060
+    }
+  }
+}

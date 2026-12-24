@@ -10,6 +10,8 @@ const fixedQueries=Object.freeze({
  'pgi_immersive.reserve_native_view':['SELECT pgi_immersive.reserve_native_view($1::uuid,$2::uuid) AS result',['p_listing','p_asset']],
  'pgi_immersive.reserve_admin_native_view':['SELECT pgi_immersive.reserve_admin_native_view($1::uuid) AS result',['p_media']],
  'pgi_immersive.admin_candidates':['SELECT pgi_immersive.admin_candidates() AS result',[]],
+ 'pgi_immersive.admin_fallback_candidates':['SELECT pgi_immersive.admin_fallback_candidates() AS result',[]],
+ 'pgi_immersive.review_native_fallback':['SELECT pgi_immersive.review_native_fallback($1::uuid,$2::uuid) AS result',['p_native','p_youtube']],
  'pgi_immersive.review_candidate':['SELECT pgi_immersive.review_candidate($1::uuid,$2::boolean,$3::integer,$4::boolean) AS result',['p_media','p_approve','p_verified_duration','p_available']],
  'pgi_immersive.paid_option_report':['SELECT coalesce(jsonb_agg(to_jsonb(r)),\'[]\'::jsonb) AS result FROM pgi_immersive.paid_option_report($1::timestamptz,$2::timestamptz) r',['p_from','p_to']],
  'pgi_immersive.crm_option_snapshot':['SELECT pgi_immersive.crm_option_snapshot($1::text) AS result',['p_contact']],
@@ -70,7 +72,7 @@ export function createImmersiveWorkerRouter(deps){
   if(path==='/customer-immersive'||path.startsWith('/customer-immersive/')){
    const edge=createImmersiveDraftEdge({enabled:on,origin:APP,pgiCookie,pgiSession,pgiRpc,pgiSafeError,pgiJson,pgiBoundedJson,dataBase,publicConfig:cfg});return edge(req)
   }
-  if(['/moderation/immersive','/moderation/immersive-preview','/moderation/immersive-report','/moderation/immersive-crm'].includes(path)){
+  if(['/moderation/immersive','/moderation/immersive-preview','/moderation/immersive-report','/moderation/immersive-crm','/moderation/immersive-fallback'].includes(path)){
    if(!on||u.search||req.headers.get('Sec-Fetch-Site')==='cross-site')return pgiSafeError(404);
    if(req.method!=='GET'&&(req.method!=='POST'||req.headers.get('Origin')!==APP))return pgiSafeError(403);
    const s=await admin(req);if(!s)return pgiSafeError(403);const rpc=createImmersivePrivateRpc(env,fetcher);
@@ -79,6 +81,11 @@ export function createImmersiveWorkerRouter(deps){
      if(req.method==='GET')return pgiJson(await rpc('pgi_immersive.admin_candidates'),200,s.response);
      const b=await pgiBoundedJson(req,512);if(!b||Object.keys(b).length!==4||!uuid.test(b.id)||typeof b.approved!=='boolean'||typeof b.available!=='boolean'||!(b.duration===null||Number.isInteger(b.duration)&&b.duration>=1&&b.duration<=60)||b.approved&&!b.available)return pgiSafeError(400,s.response);
      return pgiJson({confirmed:await rpc('pgi_immersive.review_candidate',{p_media:b.id,p_approve:b.approved,p_verified_duration:b.duration,p_available:b.available})===true},200,s.response)
+    }
+    if(path==='/moderation/immersive-fallback'){
+     if(req.method==='GET')return pgiJson(await rpc('pgi_immersive.admin_fallback_candidates'),200,s.response);
+     const b=await pgiBoundedJson(req,256);if(!b||Object.keys(b).length!==3||!uuid.test(b.id||'')||!uuid.test(b.fallbackId||'')||b.sameVideo!==true)return pgiSafeError(400,s.response);
+     return pgiJson({confirmed:await rpc('pgi_immersive.review_native_fallback',{p_native:b.id,p_youtube:b.fallbackId})===true},200,s.response)
     }
     if(path==='/moderation/immersive-preview'){if(req.method!=='POST'||!cfg.nativeEnabled)return pgiSafeError(405,s.response);const b=await pgiBoundedJson(req,256);if(Object.keys(b).length!==1||!uuid.test(b.id||''))return pgiSafeError(400,s.response);const ticket=await rpc('pgi_immersive.reserve_admin_native_view',{p_media:b.id});if(!uuid.test(ticket?.assetId||''))return pgiSafeError(503,s.response);return pgiJson(await createViewGet({...storageConfig(env),assetId:ticket.assetId,now:Date.now()}),200,s.response)}
     if(path==='/moderation/immersive-report'){if(req.method!=='GET')return pgiSafeError(405,s.response);const now=new Date(),start=new Date(now.getTime()-30*86400000);return pgiJson({from:start.toISOString(),to:now.toISOString(),rows:await rpc('pgi_immersive.paid_option_report',{p_from:start.toISOString(),p_to:now.toISOString()})},200,s.response)}
