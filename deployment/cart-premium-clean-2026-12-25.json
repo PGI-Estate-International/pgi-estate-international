@@ -1,0 +1,11 @@
+{
+  "base_sha256": "a4420028a61fbfb3a21f8acc4ac4be873019646f892060a922d7df03f688f881",
+  "result_sha256": "1626bc2afcc690238accc88608ca7e0a2ce9a41e15fee05a6a6befb2e5c739d6",
+  "patches": [
+    [
+      "ln.append(pgiCartIconWrap(label,code),e('strong',money(value)),pgiCartOptionRemove(rm));table.append(ln)",
+      "ln.append(pgiCartIconWrap(label,code),e('strong',money(value)));if(code==='bump')ln.append(pgiCartOptionRemove(rm));table.append(ln)"
+    ]
+  ],
+  "deployed_version": "1d36fa35-8ab4-4490-af26-5d6dbaea1138"
+}
