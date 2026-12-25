@@ -1,0 +1,135 @@
+{
+  "scope": "PGI_ORDER_PORTAL_PATCHES guest cart only",
+  "base_sha256": "02769763411fa12988109022295cfd146bf82b17b372cb2b9c5b66a0d92521ba",
+  "result_sha256": "9ae13261f22f265a89878b1958ae872ffe5f15b11eb7041026f8f4e4039bf899",
+  "replace": "width:16px!important;height:16px!important;min-width:16px!important;max-width:16px!important;min-height:16px!important",
+  "with": "width:14px!important;height:14px!important;min-width:14px!important;max-width:14px!important;min-height:14px!important",
+  "expected_occurrences": 2,
+  "localized_heading_changes": {
+    "fr": {
+      "before": "Offres et communications commerciales · Facultatif",
+      "after": "Offres et communications commerciales"
+    },
+    "en": {
+      "before": "Offers and marketing communications · Optional",
+      "after": "Offers and marketing communications"
+    },
+    "it": {
+      "before": "Offerte e comunicazioni commerciali · Facoltativo",
+      "after": "Offerte e comunicazioni commerciali"
+    },
+    "es": {
+      "before": "Ofertas y comunicaciones comerciales · Opcional",
+      "after": "Ofertas y comunicaciones comerciales"
+    },
+    "pt": {
+      "before": "Ofertas e comunicações comerciais · Opcional",
+      "after": "Ofertas e comunicações comerciais"
+    },
+    "pt-BR": {
+      "before": "Ofertas e comunicações comerciais · Opcional",
+      "after": "Ofertas e comunicações comerciais"
+    },
+    "de": {
+      "before": "Angebote und Werbung · Freiwillig",
+      "after": "Angebote und Werbung"
+    },
+    "nl": {
+      "before": "Aanbiedingen en commerciële berichten · Optioneel",
+      "after": "Aanbiedingen en commerciële berichten"
+    },
+    "pl": {
+      "before": "Oferty i komunikacja handlowa · Opcjonalne",
+      "after": "Oferty i komunikacja handlowa"
+    },
+    "el": {
+      "before": "Προσφορές και εμπορικές επικοινωνίες · Προαιρετικό",
+      "after": "Προσφορές και εμπορικές επικοινωνίες"
+    },
+    "he": {
+      "before": "הצעות ודיוור מסחרי · רשות",
+      "after": "הצעות ודיוור מסחרי"
+    },
+    "sv": {
+      "before": "Erbjudanden och marknadsföring · Frivilligt",
+      "after": "Erbjudanden och marknadsföring"
+    },
+    "ro": {
+      "before": "Oferte și comunicări comerciale · Opțional",
+      "after": "Oferte și comunicări comerciale"
+    },
+    "cs": {
+      "before": "Nabídky a obchodní sdělení · Nepovinné",
+      "after": "Nabídky a obchodní sdělení"
+    },
+    "sk": {
+      "before": "Ponuky a obchodné oznámenia · Nepovinné",
+      "after": "Ponuky a obchodné oznámenia"
+    },
+    "da": {
+      "before": "Tilbud og markedsføring · Valgfrit",
+      "after": "Tilbud og markedsføring"
+    },
+    "fi": {
+      "before": "Tarjoukset ja markkinointiviestit · Valinnainen",
+      "after": "Tarjoukset ja markkinointiviestit"
+    },
+    "nb": {
+      "before": "Tilbud og markedsføring · Valgfritt",
+      "after": "Tilbud og markedsføring"
+    },
+    "is": {
+      "before": "Tilboð og markaðssamskipti · Valfrjálst",
+      "after": "Tilboð og markaðssamskipti"
+    },
+    "hu": {
+      "before": "Ajánlatok és marketingüzenetek · Nem kötelező",
+      "after": "Ajánlatok és marketingüzenetek"
+    },
+    "bg": {
+      "before": "Оферти и търговски съобщения · По избор",
+      "after": "Оферти и търговски съобщения"
+    },
+    "hr": {
+      "before": "Ponude i komercijalne poruke · Neobavezno",
+      "after": "Ponude i komercijalne poruke"
+    },
+    "sl": {
+      "before": "Ponudbe in komercialna sporočila · Izbirno",
+      "after": "Ponudbe in komercialna sporočila"
+    },
+    "et": {
+      "before": "Pakkumised ja turundussõnumid · Valikuline",
+      "after": "Pakkumised ja turundussõnumid"
+    },
+    "lv": {
+      "before": "Piedāvājumi un komerciāli paziņojumi · Pēc izvēles",
+      "after": "Piedāvājumi un komerciāli paziņojumi"
+    },
+    "lt": {
+      "before": "Pasiūlymai ir rinkodaros pranešimai · Neprivaloma",
+      "after": "Pasiūlymai ir rinkodaros pranešimai"
+    },
+    "ca": {
+      "before": "Ofertes i comunicacions comercials · Opcional",
+      "after": "Ofertes i comunicacions comercials"
+    },
+    "mt": {
+      "before": "Offerti u komunikazzjonijiet kummerċjali · Fakultattiv",
+      "after": "Offerti u komunikazzjonijiet kummerċjali"
+    },
+    "ga": {
+      "before": "Tairiscintí agus cumarsáid mhargaíochta · Roghnach",
+      "after": "Tairiscintí agus cumarsáid mhargaíochta"
+    },
+    "lb": {
+      "before": "Offeren a kommerziell Messagen · Fräiwëlleg",
+      "after": "Offeren a kommerziell Messagen"
+    },
+    "rm": {
+      "before": "Purschidas e communicaziuns commerzialas · Facultativ",
+      "after": "Purschidas e communicaziuns commerzialas"
+    }
+  },
+  "version": "ed163f6053f148d69361bdfea7d6d79c"
+}
