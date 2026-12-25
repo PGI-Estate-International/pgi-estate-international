@@ -1,0 +1,9 @@
+{
+  "scope": "PGI_ORDER_PORTAL_PATCHES guest cart consent checkboxes only",
+  "base_sha256": "f0fe7bb2e1abc8acfdb6cbe8d412bdae6e1a9892f9528ce84ffcdebe916a299d",
+  "result_sha256": "02769763411fa12988109022295cfd146bf82b17b372cb2b9c5b66a0d92521ba",
+  "replace": "width:18px!important;height:18px!important;min-width:18px!important;max-width:18px!important;min-height:18px!important",
+  "with": "width:16px!important;height:16px!important;min-width:16px!important;max-width:16px!important;min-height:16px!important",
+  "expected_occurrences": 2,
+  "version": "ebdc1afa4f3d4614aebf5eb7d9bae381"
+}
