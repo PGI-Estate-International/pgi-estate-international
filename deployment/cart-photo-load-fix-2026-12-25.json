@@ -1,0 +1,7 @@
+{
+  "base_sha256": "fb53a57613bf05f28c797dad93ca9d15eec515084e2b52c2ab811bd9537f7080",
+  "result_sha256": "f34d246b6b56522d8622877ab01d1c0c958b006ec010d77edbc50b08f6846b6d",
+  "anchor": "picture.alt='';picture.loading='lazy';picture.decoding='async';",
+  "replacement": "picture.alt='';picture.loading='eager';picture.decoding='async';",
+  "version": "8c27f177-3983-47de-97b7-ad8eab14d695"
+}
