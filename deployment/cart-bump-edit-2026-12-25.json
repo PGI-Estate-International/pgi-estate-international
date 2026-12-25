@@ -1,0 +1,19 @@
+{
+  "base_sha256": "7c568902c4f61e4ddf37fed4c5588b5ec49cfe0e58ad9fcdfcc1abbb4449efef",
+  "result_sha256": "fcbbd4ccb061ded01cde169423b4c5d5e6121c5a3abe568c34b806454481b0ce",
+  "patches": [
+    [
+      "if((code==='bump'&&currentBump>0)||(code!=='bump'&&currentPremium)){card?.remove();continue}",
+      "if(code!=='bump'&&currentPremium){card?.remove();continue}"
+    ],
+    [
+      "days.prepend(opt);days.value='';days.setAttribute('aria-label',prompt);",
+      "days.prepend(opt);days.value=currentBump>0?String(currentBump):'';if(currentBump>0){input.checked=true;input.disabled=true}days.setAttribute('aria-label',prompt);"
+    ],
+    [
+      "bump=currentBump||selected.bump,premium=currentPremium||selected.premium",
+      "bump=selected.bump||currentBump,premium=currentPremium||selected.premium"
+    ]
+  ],
+  "deployed_version": "c526760d-68ea-45dc-b10e-dd1accbd2cfe"
+}
