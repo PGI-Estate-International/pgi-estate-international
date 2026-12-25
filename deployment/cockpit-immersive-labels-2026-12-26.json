@@ -1,0 +1,22 @@
+{
+  "base_sha256": "a0e5051141c0754f9186c8846286b8b2fb93aa05ba75fb3d594a5eb92565288c",
+  "result_sha256": "73ddfada3c828da1fbcd1483680dc117ceabfff9026890410c3fa8ae8dd5cfca",
+  "assets": [
+    {
+      "asset": "cockpit.js",
+      "before_sha256": "879fff6d95beab6f572a3900ddecb5834fb4e82f2d267cfb2c529bcc0c373040",
+      "after_sha256": "29d801a91557f323509862ba19916a2661ce4ed4adf084823b220a5d9cd5fb95",
+      "old": "business180:'Entreprise 180 jours'};",
+      "new": "business180:'Entreprise 180 jours',immersive_video:'Vidéo immersive',immersive_360:'Visite virtuelle 360°',immersive_3d:'Visite virtuelle 3D',immersive_pack:'Pack immersif'};"
+    },
+    {
+      "asset": "cockpit.html",
+      "before_sha256": "1db23133f4006cb48259fee3f8111b0e8ccabf655367a0dedcd792df04de0990",
+      "after_sha256": "12880719349b7bbee35dbd01c670945c04a7d40c07bb84de5ac6e402d6baf523",
+      "old": "cockpit.js?v=20261221-pgi-bilan-integral-v8-ponctuation1",
+      "new": "cockpit.js?v=20261221-pgi-bilan-integral-v8-ponctuation1-immersion1"
+    }
+  ],
+  "worker_version": "72722418-a96a-42bb-bec7-3649d8948bd1",
+  "verified": "21 currencies, 420 tariff entries, 47 markets and 10 launch controls; checkout remains closed"
+}
