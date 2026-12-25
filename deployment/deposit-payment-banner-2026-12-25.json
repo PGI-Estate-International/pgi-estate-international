@@ -1,0 +1,20 @@
+{
+  "base_sha256": "129298ed407e44d996f9e8997f9b48859dd372982434c184f20f7f94caadf74a",
+  "result_sha256": "130c7c785e7bfdc6a7ef95c860f54e53ba97c3953fa2e2347660aa53f8baa2ba",
+  "modify": [
+    [
+      "function pgiCartDragButton(btn){",
+      "function pgiDepositPaymentStrip(form,marketField){\n const host=e('div',undefined,'pgi-deposit-payment-host wide');\n let previous='';\n const update=()=>{\n  const site=document.documentElement.dataset.pgiMarket||new URL(location.href).searchParams.get('country')||'';\n  const market=referenceCountries.includes(site)?site:referenceCountries.includes(marketField?.value)?marketField.value:'';\n  const currency=pgiCartSiteCurrency();\n  const key=market+'|'+currency;\n  if(key===previous)return;\n  previous=key;host.replaceChildren(pgiCartPaymentStrip(market,currency,false));host.hidden=!market;\n };\n marketField?.addEventListener('change',update);form.append(host);update();return host;\n}\nfunction pgiCartDragButton(btn){"
+    ]
+  ],
+  "append": [
+    " formButton(f,cta,async fd=>{if(!f.checkValidity())return;if(d){await saveDraft(fd);return;}",
+    " if(!d)pgiDepositPaymentStrip(f,market);\n formButton(f,cta,async fd=>{if(!f.checkValidity())return;if(d){await saveDraft(fd);return;}"
+  ],
+  "css_start": "body .pgi-cart-shell .pgi-cart-payment-strip",
+  "css_end": ".pgi-drawer-scroll>.pgi-drawer-cart{box-sizing:border-box;",
+  "selector_old": "body .pgi-cart-shell",
+  "selector_new": "body :is(.pgi-cart-shell,.pgi-deposit-payment-host)",
+  "css_suffix": "body .pgi-deposit-payment-host{grid-column:1/-1;min-width:0;width:100%;max-width:100%;box-sizing:border-box}body .pgi-deposit-payment-host[hidden]{display:none!important}",
+  "tests": "2 portal variants × 47 markets × 30 locales (2,820), plus JS syntax and exact reverse patch; payment and listing workflows unchanged."
+}
