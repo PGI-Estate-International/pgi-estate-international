@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-25",
+  "scope": "Visual-only harmonisation of immersive offer cards with listing deposit pictograms. Preserves translated marketing labels, prices, links and no home checkboxes; no changes to Stripe or Neon.",
+  "production": {
+    "previousVersion": "6c585942-229a-4c6b-bd7c-c6cfe897dfcf",
+    "version": "f3c428af-436f-4d3f-85af-871b2a7fb92e",
+    "number": 603,
+    "deployment": "8462d50f-8ded-4841-a96b-9a7bebcb8210",
+    "scriptHash": "621948b09147f80663d67ab595501d31a7f508e8b0d813db8d753e59dabbe73c",
+    "bindingsPreserved": 33
+  },
+  "tests": {
+    "renderComparisons": 29610,
+    "iconMasks": 4,
+    "liveCountryPages": 47,
+    "liveLanguagePages": 30,
+    "stylesheetSHA256": "0dbafbe31d953fbf42c4444189174dee1c24ad8b3beeb7301e8ef32ce1b2e550",
+    "browserFrance": "4 computed icon masks visible in rendered screenshot, no card overflow at 299 px card width; physical Android not independently tested"
+  },
+  "patches": [
+    [
+      "const PGI_IMM_ASSETS={",
+      "const PGI_IMM_ASSETS={\"/pgi-immersive-home-v1.css\":\"/* Homepage immersive options: presentation only, matching the deposit cards. */\\n.pgi-immersive-draft .pgi-immersive-service-grid{gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}\\n.pgi-immersive-draft .pgi-immersive-service-grid .pgi-immersive-price-card{background:#fffdf8;border:1px solid #c5aa76;border-radius:12px;padding:clamp(11px,3vw,16px);box-shadow:0 2px 6px #4934270a;min-width:0;box-sizing:border-box}\\n.pgi-immersive-draft .pgi-immersive-service-grid .pgi-immersive-choice-pack{background:linear-gradient(135deg,#fffdf8,#f4e6cc);border-color:#ae8952}\\n.pgi-immersive-draft .pgi-immersive-price-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px}\\n.pgi-immersive-draft .pgi-immersive-price-head h3.pgi-immersive-choice-name{display:flex;align-items:center;gap:8px;flex:1 1 9rem;min-width:0;margin:0;font:700 clamp(.96rem,2.4vw,1.08rem)/1.3 system-ui,sans-serif;color:#593a23;overflow-wrap:anywhere;letter-spacing:normal}\\n.pgi-immersive-draft .pgi-immersive-price-head h3.pgi-immersive-choice-name:before{flex:0 0 22px;width:22px;height:22px}\\n.pgi-immersive-draft .pgi-immersive-price-head .pgi-immersive-price-amount{margin:0;border:1px solid #b5985d;border-radius:9px;padding:6px 9px;background:#f6ead7;color:#684724;line-height:1.2;font-size:clamp(.92rem,2.4vw,1.1rem);font-weight:800;max-width:100%;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}\\n.pgi-immersive-draft .pgi-immersive-price-head .pgi-immersive-price-amount .pgi-price-number{white-space:normal;overflow-wrap:anywhere}\\n.pgi-immersive-draft .pgi-immersive-price-head .pgi-price-tax{font-size:.72em;white-space:normal}\\n.pgi-immersive-draft .pgi-immersive-service-grid .pgi-immersive-price-card>p{margin:8px 0 0;color:#65584b;font:400 .94rem/1.45 system-ui,sans-serif;overflow-wrap:anywhere}\\n\","
+    ],
+    [
+      "<section class=\"pgi-immersive-draft\"><link rel=\"stylesheet\" href=\"/pgi-immersive-view.css\"><h2>",
+      "<section class=\"pgi-immersive-draft\"><link rel=\"stylesheet\" href=\"/pgi-immersive-view.css\"><link rel=\"stylesheet\" href=\"/pgi-immersive-home-v1.css\"><h2>"
+    ],
+    [
+      "'<article class=\"pgi-immersive-price-card\"><div class=\"pgi-immersive-price-head\"><h3>'+esc(labels[i])+'</h3>",
+      "'<article class=\"pgi-immersive-price-card pgi-immersive-choice-'+sku.slice(10)+'\"><div class=\"pgi-immersive-price-head\"><h3 class=\"pgi-immersive-choice-name\">'+esc(labels[i])+'</h3>"
+    ]
+  ]
+}
