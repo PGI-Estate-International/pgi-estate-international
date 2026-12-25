@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-25",
+  "scope": "Neon production readiness only; no payment flag, certificate, order or identity modified",
+  "previous": "CREATE OR REPLACE FUNCTION pgi_ops.pgi_payment_launch_readiness(p_release uuid)\n RETURNS jsonb\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'pg_catalog'\nAS $function$\n WITH required(k) AS (VALUES ('seller_identity'),('provider_live'),('card_flow'),('invoice_flow'),('refunds'),('options'),('renewals'),('event_worker'),('storefront'),('live_catalogue')),\n checks AS (SELECT r.k, EXISTS(SELECT 1 FROM pgi_ops.payment_launch_certificate c WHERE c.check_key=r.k AND c.release_id=p_release\n       AND c.catalogue_version='pgi_native_20261221_a' AND now() BETWEEN c.verified_at AND c.valid_until) ok FROM required r),\n cfg AS (SELECT public_checkout_enabled,billing_enabled,draft_visibility_checkout_enabled,invoice_legal_ready FROM pgi_ops.stripe_runtime_config WHERE singleton),\n markets AS (SELECT count(*)::int all_markets,count(*) FILTER(WHERE price_policy_state='validated' AND billing_policy_state='validated' AND provider_test_state='verified')::int ready_markets,\n     count(*) FILTER(WHERE live_enabled)::int open_markets,count(DISTINCT presentment_currency)::int currencies FROM pgi_ops.payment_market_currency_profiles),\n book AS (SELECT count(*)::int lines FROM pgi_ops.payment_native_catalog_draft WHERE version_key='pgi_native_20261221_a')\n SELECT jsonb_build_object('basis','pgi_payment_launch_v1','ready',(coalesce(p_release IS NOT NULL AND m.all_markets=47 AND m.ready_markets=47 AND b.lines=336 AND (SELECT bool_and(ok) FROM checks),false)),\n   'open',c.public_checkout_enabled,'billingOpen',c.billing_enabled,'visibilityOpen',c.draft_visibility_checkout_enabled,'invoiceFlag',c.invoice_legal_ready,\n   'totalMarkets',m.all_markets,'readyMarkets',m.ready_markets,'openMarkets',m.open_markets,'currencies',m.currencies,'referencePrices',b.lines,\n   'checks',(SELECT jsonb_object_agg(k,ok) FROM checks),'asOf',now()) FROM cfg c CROSS JOIN markets m CROSS JOIN book b;\n$function$\n",
+  "migration": "CREATE OR REPLACE FUNCTION pgi_ops.pgi_payment_launch_readiness(p_release uuid)\n RETURNS jsonb\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'pg_catalog'\nAS $function$\n WITH required(k) AS (VALUES ('seller_identity'),('provider_live'),('card_flow'),('invoice_flow'),('refunds'),('options'),('renewals'),('event_worker'),('storefront'),('live_catalogue')),\n checks AS (SELECT r.k, EXISTS(SELECT 1 FROM pgi_ops.payment_launch_certificate c WHERE c.check_key=r.k AND c.release_id=p_release\n       AND c.catalogue_version='pgi_native_20261221_a' AND now() BETWEEN c.verified_at AND c.valid_until) ok FROM required r),\n cfg AS (SELECT public_checkout_enabled,billing_enabled,draft_visibility_checkout_enabled,invoice_legal_ready FROM pgi_ops.stripe_runtime_config WHERE singleton),\n markets AS (SELECT count(*)::int all_markets,count(*) FILTER(WHERE price_policy_state='validated' AND billing_policy_state='validated' AND provider_test_state='verified')::int ready_markets,\n     count(*) FILTER(WHERE live_enabled)::int open_markets,count(DISTINCT presentment_currency)::int currencies FROM pgi_ops.payment_market_currency_profiles),\n currencies AS (SELECT DISTINCT presentment_currency AS currency FROM pgi_ops.payment_market_currency_profiles),\n expected AS (SELECT c.currency,s.offer_code,'one_time'::text AS kind FROM currencies c CROSS JOIN pgi_ops.stripe_price_catalog s UNION ALL SELECT c.currency,s.offer_code,'recurring'::text FROM currencies c CROSS JOIN pgi_ops.stripe_recurring_price_catalog s),\n actual AS (SELECT currency,offer_code,price_kind AS kind FROM pgi_ops.payment_native_catalog_draft WHERE version_key='pgi_native_20261221_a'),\n missing AS (SELECT * FROM expected EXCEPT SELECT * FROM actual),\n extra AS (SELECT * FROM actual EXCEPT SELECT * FROM expected),\n book AS (SELECT (SELECT count(*)::int FROM actual) lines,\n   (SELECT count(*) FROM expected)=420 AND (SELECT count(*) FROM actual)=420\n   AND NOT EXISTS(SELECT 1 FROM missing) AND NOT EXISTS(SELECT 1 FROM extra)\n   AND (SELECT count(*) FROM (SELECT DISTINCT * FROM actual) a)=420 AS complete)\n SELECT jsonb_build_object('basis','pgi_payment_launch_v1','ready',(coalesce(p_release IS NOT NULL AND m.all_markets=47 AND m.ready_markets=47 AND b.complete AND (SELECT bool_and(ok) FROM checks),false)),\n   'open',c.public_checkout_enabled,'billingOpen',c.billing_enabled,'visibilityOpen',c.draft_visibility_checkout_enabled,'invoiceFlag',c.invoice_legal_ready,\n   'totalMarkets',m.all_markets,'readyMarkets',m.ready_markets,'openMarkets',m.open_markets,'currencies',m.currencies,'referencePrices',b.lines,\n   'checks',(SELECT jsonb_object_agg(k,ok) FROM checks),'asOf',now()) FROM cfg c CROSS JOIN markets m CROSS JOIN book b;\n$function$\n",
+  "tests": [
+    "420 exact entries in 21 currencies",
+    "missing entry rejected",
+    "wrong SKU rejected",
+    "null and uncertified release blocked",
+    "all 10 certification gates retained"
+  ],
+  "readback": {
+    "referencePrices": 420,
+    "readyMarkets": 0,
+    "openMarkets": 0,
+    "ready": false,
+    "publicCheckout": false
+  },
+  "remaining": [
+    "seller_identity",
+    "provider live release configuration",
+    "card and invoice flow",
+    "refunds",
+    "options",
+    "renewals",
+    "event worker",
+    "storefront",
+    "live catalogue"
+  ],
+  "source": "Owner request to activate Neon; verification and safe preparation only until launch prerequisites met"
+}
