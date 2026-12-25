@@ -1,0 +1,19 @@
+{
+  "base_sha256": "2a2d9c71ff71fbe81cbb4151917f894461a011d28063f031da43ca042ea0819f",
+  "candidate_sha256": "129298ed407e44d996f9e8997f9b48859dd372982434c184f20f7f94caadf74a",
+  "patch": [
+    [
+      "function pgiCartPaymentStrip(market,currency){",
+      "function pgiCartPaymentStrip(market,currency,checkoutReady=true){"
+    ],
+    [
+      "const heading=PGI_PAYPAL_CONFIRMED&&PGI_GOOGLE_PAY_CONFIRMED?w[0]:",
+      "const heading=(!checkoutReady||(PGI_PAYPAL_CONFIRMED&&PGI_GOOGLE_PAY_CONFIRMED))?w[0]:"
+    ],
+    [
+      "box.append(pgiCartPaymentStrip(market,fx.code));syncLegal();",
+      "box.append(pgiCartPaymentStrip(market,fx.code,Boolean(ready)));syncLegal();"
+    ]
+  ],
+  "scope": "Requested accepted title on clearly unavailable prelaunch checkout, neutral if ready until both pending methods confirmed; no other display or checkout changes."
+}
