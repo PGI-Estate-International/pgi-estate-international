@@ -1,0 +1,18 @@
+{
+  "base_sha256": "2729c42b0f8f6b2f6b61c01e51e671b84921757c333cc4e229d84273137c162e",
+  "result_sha256": "a0e5051141c0754f9186c8846286b8b2fb93aa05ba75fb3d594a5eb92565288c",
+  "patches": [
+    [
+      " window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);\\n}",
+      " window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);\\n return {near(anchor){\\n  if(btn.hidden||drag)return;\\n  const r=btn.getBoundingClientRect(),v=window.visualViewport,w=v?.width||window.innerWidth,ht=v?.height||window.innerHeight,l=v?.offsetLeft||0,t=v?.offsetTop||0;\\n  const x=l+(w-r.width)/2,edge=t+ht-8;\\n  const a=anchor?.isConnected?anchor.getBoundingClientRect():null;\\n  let y=t+(ht-r.height)/2;\\n  if(a&&a.bottom>t&&a.top<edge){\\n   const below=a.bottom+8,above=a.top-r.height-8;\\n   if(below+r.height<=edge)y=below;\\n   else if(above>=t+8)y=above;\\n   else y=a.top+(a.height-r.height)/2;\\n  }\\n  position(x,y);\\n }};\\n}"
+    ],
+    [
+      "  const update=()=>{const pending=dirty(),preparing=mediaCtl?.isPreparing()===true;currentDirty=Boolean(pending||preparing);apply.hidden=!pending||preparing;syncLegal()};",
+      "  let lastAnchor=null,newAnchor=false,dragCtl=null;\\n  const captureAnchor=ev=>{const target=ev.target;if(!target?.matches?.('input[type=\\\"checkbox\\\"],select')||target.closest('dialog'))return;lastAnchor=target.closest('.pgi-cart-media-choice,.pgi-renewal-choice,.pgi-cart-bump-duration,.pgi-publish-visibility-option')||target;newAnchor=true};\\n  const update=()=>{const pending=dirty(),preparing=mediaCtl?.isPreparing()===true,wasHidden=apply.hidden;currentDirty=Boolean(pending||preparing);apply.hidden=!pending||preparing;if(!apply.hidden&&(wasHidden||newAnchor))dragCtl?.near(lastAnchor);newAnchor=false;syncLegal()};"
+    ],
+    [
+      "apply.hidden=true;body.append(apply);pgiCartDragButton(apply);vis.addEventListener('change',update);renewalSlot.addEventListener('change',update);if(PGI_IMMERSIVE_PORTAL_ENABLED){const media=e('div');body.insertBefore(media,apply);mediaCtl=pgiCartMediaQuick(media,id,display,update)}update();",
+      "apply.hidden=true;body.append(apply);dragCtl=pgiCartDragButton(apply);vis.addEventListener('change',captureAnchor,true);vis.addEventListener('change',update);renewalSlot.addEventListener('change',captureAnchor,true);renewalSlot.addEventListener('change',update);if(PGI_IMMERSIVE_PORTAL_ENABLED){const media=e('div');body.insertBefore(media,apply);media.addEventListener('change',captureAnchor,true);mediaCtl=pgiCartMediaQuick(media,id,display,update)}update();"
+    ]
+  ]
+}
