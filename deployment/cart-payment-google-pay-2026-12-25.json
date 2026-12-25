@@ -1,0 +1,27 @@
+{
+  "base_sha256": "e689d64526a506963d8642ad2a954fdfcf3477455cd4db50d23108b7eee939c7",
+  "candidate_sha256": "2a2d9c71ff71fbe81cbb4151917f894461a011d28063f031da43ca042ea0819f",
+  "patch": [
+    [
+      "const PGI_PAYPAL_CONFIRMED=false;",
+      "const PGI_PAYPAL_CONFIRMED=false;\\nconst PGI_GOOGLE_PAY_CONFIRMED=false;"
+    ],
+    [
+      "const all=[...Object.values(PGI_STRIPE_ENABLED_BRANDS).flat(),'PayPal'];",
+      "const all=[...Object.values(PGI_STRIPE_ENABLED_BRANDS).flat(),'PayPal','Google Pay'];"
+    ],
+    [
+      "if(c!=='SM')first.push('Apple Pay');",
+      "if(c!=='SM')first.push('Apple Pay');\\n first.push('Google Pay');"
+    ],
+    [
+      "const heading=PGI_PAYPAL_CONFIRMED?w[0]:",
+      "const heading=PGI_PAYPAL_CONFIRMED&&PGI_GOOGLE_PAY_CONFIRMED?w[0]:"
+    ],
+    [
+      "body .pgi-cart-shell .pgi-paypal-pal{color:#009cde}",
+      "body .pgi-cart-shell .pgi-paypal-pal{color:#009cde}body .pgi-cart-shell .pgi-cart-payment-badge[data-brand=google-pay]{color:#3c4043;font-weight:650}"
+    ]
+  ],
+  "scope": "Visual Google Pay label only; keep neutral title pending activation and other eligibility unchanged. 47 markets tested in both portal variants."
+}
