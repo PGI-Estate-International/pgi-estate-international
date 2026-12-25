@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "app": "PGI Estate International",
+  "worker": "pgi-estate-international",
+  "previous_version": "f3c428af-436f-4d3f-85af-871b2a7fb92e",
+  "candidate": "f0021c01-2e68-4fa8-a0c6-9467cf88da53",
+  "production_deployment": "72d4e3fe-a1f5-44fb-b654-9478132a8462",
+  "previous_sha256": "fea2911898aa6af8d0124dd04836e91200cc308403262a87e6739cca9587250c",
+  "candidate_sha256": "aae375a6e49c547b5cce8c72fdcece0598c3249b9cf17139de98cef6cfc6f57a",
+  "bindings_preserved": 33,
+  "cron": "2,17,32,47 * * * *",
+  "scope": "Only isolate sync/async exceptions in scheduled dispatch. Existing jobs and all fetch routes unchanged. Invoice dispatch reference was undefined in deployed source; historically v513 annotation default disabled, source/authorization insufficient to restore invoice module; no reactivation or change to billing.",
+  "tests": {
+    "scheduled_isolation": 84,
+    "alert_drain": 411,
+    "production_smoke": 77,
+    "verified_customer_delivery": false,
+    "cron_confirmation": "pending next scheduled cycle"
+  },
+  "patches": [
+    [
+      " async scheduled(controller,env,ctx){const invoiceJob=pgiInvoiceDelivery.run(env).catch(()=>console.warn(\"pgi_invoice_email_retry\"));if(ctx&&typeof ctx.waitUntil===\"function\")ctx.waitUntil(invoiceJob);else await invoiceJob;const resendJob=pgiResendMetricPrune(env);if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(resendJob);else await resendJob;const cfJob=pgiCfDirectScheduled(env).catch(()=>console.warn('pgi_cf_direct_refresh_retry'));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(cfJob);else await cfJob;const alertsJob=pgiAlertCrmDrain(env).catch(()=>console.warn('pgi_alert_crm_retry'));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(alertsJob);else await alertsJob;const mailJob=pgiAlertMailDrain(env).catch(()=>console.warn('pgi_alert_mail_retry'));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(mailJob);else await mailJob;const nativeJob=pgiNativeSettlementRun(env).catch(()=>console.warn('pgi_native_cron_job_retry'));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(nativeJob);else await nativeJob;const job=pgiStripePrivateRpc(env,'SELECT pgi_ops.run_due_paid_visibility() AS result',[]).catch(()=>console.warn('pgi_paid_visibility_job_failed'));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(job);else await job;await pgiIndexNowRun(env)},",
+      " async scheduled(controller,env,ctx){\n  const dispatch=async(label,work)=>{const job=Promise.resolve().then(work).catch(()=>console.warn(label));if(ctx&&typeof ctx.waitUntil==='function')ctx.waitUntil(job);else await job;};\n  await dispatch('pgi_invoice_email_retry',()=>pgiInvoiceDelivery.run(env));\n  await dispatch('pgi_resend_metrics_prune_retry',()=>pgiResendMetricPrune(env));\n  await dispatch('pgi_cf_direct_refresh_retry',()=>pgiCfDirectScheduled(env));\n  await dispatch('pgi_alert_crm_retry',()=>pgiAlertCrmDrain(env));\n  await dispatch('pgi_alert_mail_retry',()=>pgiAlertMailDrain(env));\n  await dispatch('pgi_native_cron_job_retry',()=>pgiNativeSettlementRun(env));\n  await dispatch('pgi_paid_visibility_job_failed',()=>pgiStripePrivateRpc(env,'SELECT pgi_ops.run_due_paid_visibility() AS result',[]));\n  await Promise.resolve().then(()=>pgiIndexNowRun(env)).catch(()=>console.warn('pgi_indexnow_cron_retry'));\n },"
+    ],
+    [
+      " async scheduled(controller,env,ctx){const job=PGI_IMM_RUNTIME.syncImmersiveCrmDue(env,{hub:PGI_IMM_HUB}).catch(()=>console.warn(\"immersive_crm_retry\"));if(ctx?.waitUntil)ctx.waitUntil(job);else await job;return pgiProductionWorker.scheduled(controller,env,ctx)},",
+      " async scheduled(controller,env,ctx){const job=Promise.resolve().then(()=>PGI_IMM_RUNTIME.syncImmersiveCrmDue(env,{hub:PGI_IMM_HUB})).catch(()=>console.warn(\"immersive_crm_retry\"));if(ctx?.waitUntil)ctx.waitUntil(job);else await job;return pgiProductionWorker.scheduled(controller,env,ctx)},"
+    ]
+  ]
+}
