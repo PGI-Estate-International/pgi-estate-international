@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PGI Estate International",
-    "version": "2026-12-15.3",
-    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 per extra, maximum 10; online payment inactive. Unpaid additional photos block review. Transaction types include monthly colocation and nightly short stays. Live public results, not selectable markets, indicate actual availability."
+    "version": "2026-12-16.1",
+    "description": "Public catalogue, verified browser workflows and revocable agent keys for authorized private drafts and review requests. No direct publication or payment by agents. Photos: two included, EUR 2 incl. tax per extra, maximum 10; online payment inactive. Unpaid additional photos block review. Transaction types include monthly colocation and nightly short stays. Live public results, not selectable markets, indicate actual availability."
   },
   "servers": [
     {
@@ -31,10 +31,13 @@
                 "BR",
                 "CA",
                 "CH",
+                "CO",
+                "CR",
                 "CY",
                 "CZ",
                 "DE",
                 "DK",
+                "DO",
                 "EE",
                 "ES",
                 "FI",
@@ -57,6 +60,7 @@
                 "NL",
                 "NO",
                 "NZ",
+                "PA",
                 "PL",
                 "PT",
                 "RO",
@@ -134,8 +138,11 @@
                 "BRL",
                 "CAD",
                 "CHF",
+                "COP",
+                "CRC",
                 "CZK",
                 "DKK",
+                "DOP",
                 "EUR",
                 "GBP",
                 "HUF",
@@ -144,6 +151,7 @@
                 "MXN",
                 "NOK",
                 "NZD",
+                "PAB",
                 "PLN",
                 "RON",
                 "SEK",
@@ -361,6 +369,19 @@
               "maximum": 1000000000000000
             },
             "description": "Minor currency units per square metre; currency and transaction are required."
+          },
+          {
+            "name": "advertiser_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "private",
+                "professional"
+              ]
+            },
+            "description": "Filter by self-declared advertiser type; no verification claim."
           }
         ],
         "responses": {
@@ -1131,6 +1152,53 @@
           }
         }
       }
+    },
+    "/customer-auth/advertiser-profile": {
+      "get": {
+        "summary": "Get authenticated advertiser preference",
+        "responses": {
+          "200": {
+            "description": "Own declared preference, nullable"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      },
+      "post": {
+        "summary": "Set authenticated advertiser preference",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "advertiser_type"
+                ],
+                "properties": {
+                  "advertiser_type": {
+                    "type": "string",
+                    "enum": [
+                      "private",
+                      "professional"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Saved own preference"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1161,7 +1229,8 @@
           "price_minor",
           "area_m2",
           "title",
-          "description"
+          "description",
+          "advertiser_type"
         ],
         "properties": {
           "country": {
@@ -1175,10 +1244,13 @@
               "BR",
               "CA",
               "CH",
+              "CO",
+              "CR",
               "CY",
               "CZ",
               "DE",
               "DK",
+              "DO",
               "EE",
               "ES",
               "FI",
@@ -1201,6 +1273,7 @@
               "NL",
               "NO",
               "NZ",
+              "PA",
               "PL",
               "PT",
               "RO",
@@ -1259,8 +1332,11 @@
               "BRL",
               "CAD",
               "CHF",
+              "COP",
+              "CRC",
               "CZK",
               "DKK",
+              "DOP",
               "EUR",
               "GBP",
               "HUF",
@@ -1269,6 +1345,7 @@
               "MXN",
               "NOK",
               "NZD",
+              "PAB",
               "PLN",
               "RON",
               "SEK",
@@ -1346,6 +1423,14 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 12000
+          },
+          "advertiser_type": {
+            "type": "string",
+            "enum": [
+              "private",
+              "professional"
+            ],
+            "description": "Explicit status declared by the advertiser. Professional status is not independently verified."
           }
         }
       },
@@ -1447,11 +1532,12 @@
             "minimum": 0
           },
           "proposed_publication_minor": {
-            "const": 100
+            "type": "integer",
+            "minimum": 490
           },
           "proposed_total_minor": {
             "type": "integer",
-            "minimum": 100
+            "minimum": 490
           },
           "currency": {
             "const": "EUR"

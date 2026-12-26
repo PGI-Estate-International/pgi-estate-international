@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {localizedSitemap} from './seo-sitemap.mjs';
 import {pgiPublicQuery} from './catalog-edge.mjs';
+import {pgiPhotoPath} from './seo-guides.mjs';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 test('each localized group has reciprocal hreflang and a single canonical sitemap entry',()=>{
@@ -26,11 +27,12 @@ test('public search supports monthly shared rentals and nightly short stays',()=
 test('public listing sitemap includes only validated and deduplicated image slots',async()=>{
  const src=await readFile(new URL('./catalogue-pages-edge.mjs',import.meta.url),'utf8');
  const id='aabbccdd-1234-1234-1234-aabbccddeeff';
- const ctx={URL,Request,Response,pgiAnonymousJwt:async()=>'',pgiRpc:async()=>new Response(JSON.stringify({items:[{id,published_at:'2026-12-15T00:00:00Z',photo_slots:[1,1,2,0,11,'3']},{id:'invalid',photo_slots:[1]}]})),pgiIdValid:x=>x===id,fetch:()=>{}};
+ const listing={id,title:'Maison à vendre',city:'Paris',published_at:'2026-12-15T00:00:00Z',photo_slots:[1,1,2,0,11,'3']};
+ const ctx={URL,Request,Response,pgiPhotoPath,pgiAnonymousJwt:async()=>'',pgiRpc:async()=>new Response(JSON.stringify({items:[listing,{id:'invalid',photo_slots:[1]}]})),pgiIdValid:x=>x===id,fetch:()=>{}};
  vm.createContext(ctx);vm.runInContext(src+'\nthis.listingSitemap=pgiListingSitemap;',ctx);
  const r=await ctx.listingSitemap(new Request('https://pgi-estate.com/sitemap-listings-1.xml'),'','',{}, {cataloguePaths:()=>[]});
  assert.equal(r.status,200);const xml=await r.text();
  assert.match(xml,/xmlns:image="http:\/\/www.google.com\/schemas\/sitemap-image\/1.1"/);
  assert.equal((xml.match(/<image:image>/g)||[]).length,2);
- assert.ok(xml.includes('/listing-photo/'+id+'/1.webp'));assert.ok(xml.includes('/listing-photo/'+id+'/2.webp'));assert.ok(!xml.includes('invalid'));
+ assert.ok(xml.includes(pgiPhotoPath(listing,id,1)));assert.ok(xml.includes(pgiPhotoPath(listing,id,2)));assert.ok(!xml.includes(pgiPhotoPath(listing,id,3)));assert.ok(!xml.includes(pgiPhotoPath(listing,id,11)));assert.ok(!xml.includes('invalid'));
 });

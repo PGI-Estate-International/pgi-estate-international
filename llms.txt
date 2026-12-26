@@ -1,6 +1,6 @@
 # PGI Estate International
 
-> International real estate portal: 30 interface languages, 43 selectable markets, a public searchable catalogue, private drafts and authenticated requests for moderation. Market availability is not a claim of active listings.
+> International real estate portal: 30 interface languages, 47 selectable markets, a public searchable catalogue, private drafts and authenticated requests for moderation. Market availability is not a claim of active listings.
 
 ## Public pages
 - [French professional catalogue](https://pgi-estate.com/fr/annonces/)
@@ -22,7 +22,7 @@
 GET /catalog/listings is public and read-only. In the account holder's verified first-party browser session, POST /customer-drafts creates a private draft, and POST /customer-submissions requests moderation using its draft_id. Use GET on the same endpoints for the holder's own records. Do not bypass identity verification or ownership; request the owner's consent before submission. A moderation request is not publication or payment. Remote OAuth and payments remain unavailable. Read-only MCP is served at https://pgi-estate.com/agent/mcp. For authorized external writes, the holder may create a revocable 30-day key at https://pgi-estate.com/agent-keys.html, then use POST /agent/drafts or, with explicit review scope, POST /agent/submissions. Send Authorization: Bearer [key] and a unique Idempotency-Key. Agents cannot directly publish or pay. No guarantees of sale, visibility or ranking.
 
 ## Photos and approval
-Up to 10 photos per listing: the first two are included; each additional photo costs EUR 2 (200 minor units). Proposed base publication price: EUR 1 per 30 days. Quote: 200 × max(0, photo_count − 2) minor units for photos, plus the base fee where applicable. Online payment is not active; unpaid extra photos prevent review/publication. A verified first-party browser session can use GET /customer-photos?draft_id=UUID for photo count, occupied slots and amount_due_minor; append &slot=N to retrieve a private image. POST /customer-photos accepts {draft_id,slot,image} where image is base64 WebP without a data URL prefix (max 200000 characters); DELETE accepts {draft_id,slot}. Slots 1–10. An external agent may upload photos with POST /agent/photos and obtain a fresh server-calculated quote with POST /agent/photo-quote using a revocable key explicitly granted the photo scope. Both require Authorization: Bearer [key] and a unique Idempotency-Key. Upload payload: {draft_id,slot,image} (base64 WebP, max 200000 characters); quote payload: {draft_id}. Use a fresh idempotency key for each new quote, since a replay returns the original snapshot. The quote returns the occupied slots, photo count, amount_due_minor, proposed_total_minor and review_url for the account holder. The review_url requires first-party sign-in; it is not a payment link. payment_available=false until checkout is activated. Existing agent keys do not gain photo permission automatically. Agents cannot pay. Public catalogue results expose photo_count and photo_slots. Each published image is available at https://pgi-estate.com/listing-photo/{listing_id}/{slot}.webp. Only approved, currently public listings are accessible. No automatic charge or publication.
+Up to 10 photos per listing: the first two are included; each additional photo costs EUR 2 incl. tax (200 minor units). Proposed base publication price: EUR 4.90 incl. tax per 30 days; renewal EUR 3.90 incl. tax per 30 days. Quote: 200 × max(0, photo_count − 2) minor units for photos, plus the base fee where applicable. Online payment is not active; unpaid extra photos prevent review/publication. A verified first-party browser session can use GET /customer-photos?draft_id=UUID for photo count, occupied slots and amount_due_minor; append &slot=N to retrieve a private image. POST /customer-photos accepts {draft_id,slot,image} where image is base64 WebP without a data URL prefix (max 200000 characters); DELETE accepts {draft_id,slot}. Slots 1–10. An external agent may upload photos with POST /agent/photos and obtain a fresh server-calculated quote with POST /agent/photo-quote using a revocable key explicitly granted the photo scope. Both require Authorization: Bearer [key] and a unique Idempotency-Key. Upload payload: {draft_id,slot,image} (base64 WebP, max 200000 characters); quote payload: {draft_id}. Use a fresh idempotency key for each new quote, since a replay returns the original snapshot. The quote returns the occupied slots, photo count, amount_due_minor, proposed_total_minor and review_url for the account holder. The review_url requires first-party sign-in; it is not a payment link. payment_available=false until checkout is activated. Existing agent keys do not gain photo permission automatically. Agents cannot pay. Public catalogue results expose photo_count and photo_slots. Each published image is available at https://pgi-estate.com/listing-photo/{listing_id}/{slot}.webp. Only approved, currently public listings are accessible. No automatic charge or publication.
 
 ## Advanced search
 The public API and read-only MCP support location, property type, transaction, currency, budget, min/max area, min/max rooms and bedrooms, keyword, energy class or maximum energy rating, features, photographs, date window, price per square metre and eight sort orders. Monetary API values use minor currency units. Unit-price comparisons require one currency and transaction. A property page exists only for a currently published listing. Do not invent inventory or use private drafts as public listings.
@@ -30,7 +30,7 @@ The public API and read-only MCP support location, property type, transaction, c
 ## Language and market discovery
 - [Machine-readable service directory](https://pgi-estate.com/agent/discovery.json): supported locales, markets, live catalogue, guide links and transaction values.
 - Transaction values: `sale`, `rent`, `invest`, `seasonal`, `colocation` (monthly), `short_stay` (nightly). Use the destination country independently of the language.
-- Supported destination codes: AD, AT, AU, BE, BG, BR, CA, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IL, IS, IT, LI, LT, LU, LV, MC, MT, MX, NL, NO, NZ, PL, PT, RO, SE, SI, SK, SM, US, VA. The actual results may be empty; query the catalogue before making availability or price claims.
+- Supported destination codes: AD, AT, AU, BE, BG, BR, CA, CH, CO, CR, CY, CZ, DE, DK, DO, EE, ES, FI, FR, GB, GR, HR, HU, IE, IL, IS, IT, LI, LT, LU, LV, MC, MT, MX, NL, NO, NZ, PA, PL, PT, RO, SE, SI, SK, SM, US, VA. The actual results may be empty; query the catalogue before making availability or price claims.
 - Prefer canonical listing pages on pgi-estate.com; distinguish original listing currency from any indicative conversion. For voice answers, state the price period, currency, place, type and observed availability explicitly.
 
 ## Local-language public resources
@@ -64,3 +64,149 @@ The public API and read-only MCP support location, property type, transaction, c
 - Gaeilge (ga): [home](https://pgi-estate.com/ga/) · [catalogue](https://pgi-estate.com/ga/listings/) · [guides](https://pgi-estate.com/ga/guides/) · [relocation](https://pgi-estate.com/ga/guides/bogadh-thar-lear/)
 - Lëtzebuergesch (lb): [home](https://pgi-estate.com/lb/) · [catalogue](https://pgi-estate.com/lb/listings/) · [guides](https://pgi-estate.com/lb/guides/) · [relocation](https://pgi-estate.com/lb/guides/an-dausland-plenne-ren/)
 - Rumantsch (rm): [home](https://pgi-estate.com/rm/) · [catalogue](https://pgi-estate.com/rm/listings/) · [guides](https://pgi-estate.com/rm/guides/) · [relocation](https://pgi-estate.com/rm/guides/midar-a-letranger/)
+
+## Global search and saved searches
+- Search the entire public site in any supported interface language using /{locale}/rechercher/?q=... (for example https://pgi-estate.com/fr/rechercher/). Search covers public properties, locations, guides, pricing and services.
+- Visitors can prepare and save criteria in /{locale}/alertes/ using a verified account. Email delivery and HubSpot synchronization are not active until explicitly confirmed. Do not promise email alerts before activation.
+- Interface language follows the explicit selection, saved language, browser preferences, then country fallback. Destination country and display language are independent. Use direct language URLs for citations; use current public catalogue results for availability and prices. Search and alert pages are not intended for indexing.
+- IndexNow is a notification mechanism for participating search engines, not a guarantee of inclusion or ranking.
+
+## Business transfers: country-specific editorial guides
+- fr-FR: Céder ou reprendre une entreprise en France : https://pgi-estate.com/fr/entreprises/france/
+- it-IT: Aziende in vendita in Italia: cessione e acquisizione di attività : https://pgi-estate.com/it/entreprises/italia/
+- es-ES: Empresas en venta y traspasos de negocios en España : https://pgi-estate.com/es/entreprises/espana/
+- de-DE: Unternehmensnachfolge und Firmenverkauf in Deutschland : https://pgi-estate.com/de/entreprises/deutschland/
+- pt-PT: Empresas à venda e trespasses comerciais em Portugal : https://pgi-estate.com/pt/entreprises/portugal/
+- en-GB: Businesses for sale in the UK: a guide for owners and buyers : https://pgi-estate.com/en/entreprises/united-kingdom/
+- en-US: Businesses for sale in the United States: prepare a business acquisition or exit : https://pgi-estate.com/en/entreprises/united-states/
+These guides contain general preparation advice and institutional references, not verified business inventory or legal advice. Professional listing prices: EUR 69 incl. tax / 30 days, EUR 109 incl. tax / 90 days, EUR 149 incl. tax / 180 days. Payment verification is required; do not imply that online checkout is operational before confirmation.
+
+## Additional country-specific business transfer guides
+- ca-AD: Empreses en venda i traspassos a Andorra : https://pgi-estate.com/ca/entreprises/andorra/
+- de-AT: Unternehmen kaufen und Betriebsnachfolge in Österreich : https://pgi-estate.com/de/entreprises/oesterreich/
+- en-AU: Businesses for sale in Australia: preparing a small business exit : https://pgi-estate.com/en/entreprises/australia/
+- nl-BE: Bedrijf te koop in België: handelszaak en bedrijfsovername : https://pgi-estate.com/nl/entreprises/belgie/
+- bg-BG: Бизнес за продажба в България: придобиване на фирма : https://pgi-estate.com/bg/entreprises/bulgaria/
+- pt-BR: Empresas à venda no Brasil: venda e sucessão empresarial : https://pgi-estate.com/pt/entreprises/brasil/
+- en-CA: Businesses for sale in Canada: preparing a company transfer : https://pgi-estate.com/en/entreprises/canada/
+- de-CH: Firma kaufen und verkaufen in der Schweiz : https://pgi-estate.com/de/entreprises/schweiz/
+- el-CY: Επιχειρήσεις προς πώληση στην Κύπρο : https://pgi-estate.com/el/entreprises/cyprus/
+- cs-CZ: Firmy na prodej v Česku: převod podniku : https://pgi-estate.com/cs/entreprises/cesko/
+- da-DK: Virksomhed til salg i Danmark: ejerskifte : https://pgi-estate.com/da/entreprises/danmark/
+- et-EE: Ettevõtted müügis Eestis: ettevõtte üleandmine : https://pgi-estate.com/et/entreprises/eesti/
+- fi-FI: Yrityksiä myytävänä Suomessa: yrityskaupan valmistelu : https://pgi-estate.com/fi/entreprises/suomi/
+- el-GR: Επιχειρήσεις προς πώληση στην Ελλάδα: μεταβίβαση και εξαγορά : https://pgi-estate.com/el/entreprises/ellada/
+- hr-HR: Poduzeća na prodaju u Hrvatskoj: preuzimanje poslovanja : https://pgi-estate.com/hr/entreprises/hrvatska/
+- hu-HU: Eladó vállalkozások Magyarországon: cégátadás : https://pgi-estate.com/hu/entreprises/magyarorszag/
+- en-IE: Businesses for sale in Ireland: succession and acquisition : https://pgi-estate.com/en/entreprises/ireland/
+- he-IL: עסקים למכירה בישראל: הכנה להעברת פעילות עסקית : https://pgi-estate.com/he/entreprises/israel/
+- is-IS: Fyrirtæki til sölu á Íslandi: undirbúningur eigendaskipta : https://pgi-estate.com/is/entreprises/island/
+- de-LI: Unternehmen kaufen und verkaufen in Liechtenstein : https://pgi-estate.com/de/entreprises/liechtenstein/
+- lt-LT: Parduodami verslai Lietuvoje: įmonės perleidimas : https://pgi-estate.com/lt/entreprises/lietuva/
+- fr-LU: Entreprises à vendre au Luxembourg : transmission et reprise : https://pgi-estate.com/fr/entreprises/luxembourg/
+- lv-LV: Uzņēmumi pārdošanai Latvijā: uzņēmuma nodošana : https://pgi-estate.com/lv/entreprises/latvija/
+- fr-MC: Fonds de commerce et entreprises à céder à Monaco : https://pgi-estate.com/fr/entreprises/monaco/
+- en-MT: Businesses for sale in Malta: preparing a business transfer : https://pgi-estate.com/en/entreprises/malta/
+- es-MX: Negocios en venta y traspasos en México : https://pgi-estate.com/es/entreprises/mexico/
+- nl-NL: Bedrijf te koop in Nederland: bedrijfsoverdracht : https://pgi-estate.com/nl/entreprises/nederland/
+- nb-NO: Bedrifter til salgs i Norge: eierskifte : https://pgi-estate.com/nb/entreprises/norge/
+- en-NZ: Businesses for sale in New Zealand: planning an exit : https://pgi-estate.com/en/entreprises/new-zealand/
+- pl-PL: Firmy na sprzedaż w Polsce: przejęcie przedsiębiorstwa : https://pgi-estate.com/pl/entreprises/polska/
+- ro-RO: Afaceri și firme de vânzare în România : https://pgi-estate.com/ro/entreprises/romania/
+- sv-SE: Företag till salu i Sverige: ägarskifte : https://pgi-estate.com/sv/entreprises/sverige/
+- sl-SI: Podjetja naprodaj v Sloveniji: prenos poslovanja : https://pgi-estate.com/sl/entreprises/slovenija/
+- sk-SK: Firmy na predaj na Slovensku: prevod podniku : https://pgi-estate.com/sk/entreprises/slovensko/
+- it-SM: Aziende in vendita a San Marino: preparare una cessione : https://pgi-estate.com/it/entreprises/san-marino/
+- it-VA: Attività economiche nella Città del Vaticano: informazioni e limiti : https://pgi-estate.com/it/entreprises/vaticano/
+All 47 configured markets now have a business guide. Vatican City is informational only: do not infer availability or authorization to transfer a business there. Each guide is general information, not local legal or tax advice. Check actual listing availability and payment readiness separately.
+
+
+## Local-language questions for search and voice assistants
+- [Questions fréquentes sur l’immobilier international](https://pgi-estate.com/fr/faq/)
+- [International property questions](https://pgi-estate.com/en/faq/)
+- [Domande frequenti sugli immobili all’estero](https://pgi-estate.com/it/faq/)
+- [Preguntas frecuentes sobre inmuebles internacionales](https://pgi-estate.com/es/faq/)
+- [Perguntas frequentes sobre imóveis no estrangeiro](https://pgi-estate.com/pt/faq/)
+- [Häufige Fragen zu Immobilien im Ausland](https://pgi-estate.com/de/faq/)
+- [Veelgestelde vragen over internationaal vastgoed](https://pgi-estate.com/nl/faq/)
+- [Pytania o nieruchomości za granicą](https://pgi-estate.com/pl/faq/)
+- [Συχνές ερωτήσεις για ακίνητα στο εξωτερικό](https://pgi-estate.com/el/faq/)
+- [שאלות נפוצות על נדל״ן בחו״ל](https://pgi-estate.com/he/faq/)
+- [Vanliga frågor om fastigheter utomlands](https://pgi-estate.com/sv/faq/)
+- [Întrebări frecvente despre imobiliare internaționale](https://pgi-estate.com/ro/faq/)
+- [Časté dotazy k nemovitostem v zahraničí](https://pgi-estate.com/cs/faq/)
+- [Časté otázky o nehnuteľnostiach v zahraničí](https://pgi-estate.com/sk/faq/)
+- [Ofte stillede spørgsmål om ejendomme i udlandet](https://pgi-estate.com/da/faq/)
+- [Usein kysytyt kysymykset ulkomaisista kiinteistöistä](https://pgi-estate.com/fi/faq/)
+- [Vanlige spørsmål om eiendom i utlandet](https://pgi-estate.com/nb/faq/)
+- [Algengar spurningar um fasteignir erlendis](https://pgi-estate.com/is/faq/)
+- [Gyakori kérdések a külföldi ingatlanokról](https://pgi-estate.com/hu/faq/)
+- [Често задавани въпроси за имоти в чужбина](https://pgi-estate.com/bg/faq/)
+- [Česta pitanja o nekretninama u inozemstvu](https://pgi-estate.com/hr/faq/)
+- [Pogosta vprašanja o nepremičninah v tujini](https://pgi-estate.com/sl/faq/)
+- [Korduma kippuvad küsimused välismaa kinnisvara kohta](https://pgi-estate.com/et/faq/)
+- [Bieži jautājumi par īpašumiem ārvalstīs](https://pgi-estate.com/lv/faq/)
+- [Dažniausi klausimai apie nekilnojamąjį turtą užsienyje](https://pgi-estate.com/lt/faq/)
+- [Preguntes freqüents sobre immobles a l’estranger](https://pgi-estate.com/ca/faq/)
+- [Mistoqsijiet frekwenti dwar proprjetà barra l-pajjiż](https://pgi-estate.com/mt/faq/)
+- [Ceisteanna coitianta faoi réadmhaoin thar lear](https://pgi-estate.com/ga/faq/)
+- [Heefeg Froen iwwer Immobilien am Ausland](https://pgi-estate.com/lb/faq/)
+- [Dumondas frequentas davart immobiglias a l’exteriur](https://pgi-estate.com/rm/faq/)
+Visible questions and answers in 30 languages. Verify current inventory and checkout availability; no ranking guarantee.
+
+
+## Local property market information
+- [Immobilien in Österreich kaufen oder mieten](https://pgi-estate.com/de-at/)
+- [Property in Australia: homes, apartments and rentals](https://pgi-estate.com/en-au/)
+- [Vastgoed in België kopen of huren](https://pgi-estate.com/nl-be/)
+- [Imóveis no Brasil para comprar ou alugar](https://pgi-estate.com/pt-br/)
+- [Real estate in Canada: homes and apartments](https://pgi-estate.com/en-ca/)
+- [Ακίνητα στην Κύπρο για αγορά ή ενοικίαση](https://pgi-estate.com/el-cy/)
+- [Immobilien in Liechtenstein kaufen oder mieten](https://pgi-estate.com/de-li/)
+- [Immobilier à Monaco : acheter ou louer](https://pgi-estate.com/fr-mc/)
+- [Bienes raíces en México: casas y departamentos](https://pgi-estate.com/es-mx/)
+- [Property in New Zealand: homes for sale and rent](https://pgi-estate.com/en-nz/)
+- [Immobili a San Marino da acquistare o affittare](https://pgi-estate.com/it-sm/)
+- [Real estate in the United States: homes for sale and rent](https://pgi-estate.com/en-us/)
+These pages contain locally relevant housing-search guidance and official reference links, not a claim of available inventory. Prices and legal eligibility require individual verification. Natural-language search recognizes common property and transaction expressions across the 30 interface languages; voice recognition depends on browser support.
+
+
+## National residential property advice
+- [Immobilier en France : préparer son achat ou sa location](https://pgi-estate.com/fr/)
+- [Finding a home in the United Kingdom](https://pgi-estate.com/en/)
+- [Immobili in Italia: case, appartamenti e compravendita](https://pgi-estate.com/it/)
+- [Viviendas en España: compra, alquiler y segunda residencia](https://pgi-estate.com/es/)
+- [Casas e apartamentos em Portugal: compra e arrendamento](https://pgi-estate.com/pt/)
+- [Immobilien in Deutschland: Wohnungen und Häuser](https://pgi-estate.com/de/)
+- [Woningen in Nederland: kopen en huren](https://pgi-estate.com/nl/)
+- [Nieruchomości w Polsce: mieszkania i domy](https://pgi-estate.com/pl/)
+- [Ακίνητα στην Ελλάδα: αγορά και ενοικίαση κατοικίας](https://pgi-estate.com/el/)
+- [נדל״ן בישראל: רכישה והשכרה של דירות ובתים](https://pgi-estate.com/he/)
+- [Bostäder i Sverige: köpa eller hyra](https://pgi-estate.com/sv/)
+- [Imobiliare în România: apartamente și case](https://pgi-estate.com/ro/)
+- [Nemovitosti v Česku: byty, domy a nájemní bydlení](https://pgi-estate.com/cs/)
+- [Nehnuteľnosti na Slovensku: byty, domy a prenájom](https://pgi-estate.com/sk/)
+- [Boliger i Danmark: køb og leje](https://pgi-estate.com/da/)
+- [Asunnot Suomessa: osto, vuokraus ja asumiskustannukset](https://pgi-estate.com/fi/)
+- [Boliger i Norge: kjøp og leie](https://pgi-estate.com/nb/)
+- [Fasteignir á Íslandi: kaup og leiga](https://pgi-estate.com/is/)
+- [Ingatlanok Magyarországon: lakásvásárlás és albérlet](https://pgi-estate.com/hu/)
+- [Имоти в България: покупка и наем на жилище](https://pgi-estate.com/bg/)
+- [Nekretnine u Hrvatskoj: kupnja i najam](https://pgi-estate.com/hr/)
+- [Nepremičnine v Sloveniji: nakup in najem](https://pgi-estate.com/sl/)
+- [Kinnisvara Eestis: korterid, majad ja üürikodud](https://pgi-estate.com/et/)
+- [Nekustamais īpašums Latvijā: dzīvokļi un mājas](https://pgi-estate.com/lv/)
+- [Nekilnojamasis turtas Lietuvoje: butai ir namai](https://pgi-estate.com/lt/)
+- [Immobiliària a Andorra: compra i lloguer](https://pgi-estate.com/ca/)
+- [Proprjetà f’Malta: xiri u kiri ta’ djar](https://pgi-estate.com/mt/)
+- [Réadmhaoin in Éirinn: tithe agus árasáin](https://pgi-estate.com/ga/)
+- [Immobilien zu Lëtzebuerg: kafen a lounen](https://pgi-estate.com/lb/)
+- [Immobiglias en Svizra: cumprar e prender a fit](https://pgi-estate.com/rm/)
+The 46 non-Vatican markets now have local housing guidance on their canonical language or regional homepage. These articles describe how to compare properties and verify documents, not guaranteed inventory, prices or eligibility. The Vatican guide is informational only.
+
+## New Latin American markets (December 2026)
+- Colombia: https://pgi-estate.com/es-co/ | https://pgi-estate.com/es/entreprises/colombia/
+- Costa Rica: https://pgi-estate.com/es-cr/ | https://pgi-estate.com/es/entreprises/costa-rica/
+- República Dominicana: https://pgi-estate.com/es-do/ | https://pgi-estate.com/es/entreprises/republica-dominicana/
+- Panamá: https://pgi-estate.com/es-pa/ | https://pgi-estate.com/es/entreprises/panama/
+New markets are searchable destinations; live inventory, publication eligibility and payments remain subject to verification. Prices can use COP, CRC, DOP or PAB; ECB indicative conversions remain available only for the existing supported currency set.
